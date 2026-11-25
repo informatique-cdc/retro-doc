@@ -35,6 +35,8 @@ class Settings(BaseSettings):
     # Blob Storage
     BLOB_STORAGE_ACCOUNT_URL: str
     BLOB_STORAGE_CONTAINER_NAME: str = "retro-doc-backend"
+    # Local development only (e.g. Azurite). Takes precedence over the URL.
+    BLOB_STORAGE_CONNECTION_STRING: SecretStr | None = None
 
     # Proxy
     HTTP_PROXY_URL: str | None = None
