@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Full, reproducible pipeline: deletes results/ and regenerates everything from scratch.
+# Full, reproducible pipeline: deletes results/ and graph_exports/by-joern/, then regenerates
+# everything from scratch.
 #
 # Usage (Git Bash, from any folder):   bash scripts/run_all.sh
 #
@@ -9,11 +10,12 @@
 #   RETRO_DOC_EXPORT  retro-doc export of that project (default: see scripts/config.py)
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"     # comparison/
-WORKSPACE="$(cd "$ROOT/../.." && pwd)"                        # _MON_DOSSIER/
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"     # testing/comparison/
+TESTING="$(cd "$ROOT/.." && pwd)"                             # retro-doc/testing/
 JOERN_HOME="${JOERN_HOME:-/c/Developpement/Joern-cli}"
-export JAVATEST_SRC="${JAVATEST_SRC:-$WORKSPACE/retro-doc/testing/repos-test/JavaTest}"
+export JAVATEST_SRC="${JAVATEST_SRC:-$TESTING/repos-test/JavaTest}"
 RES="$ROOT/results"
+BY_JOERN="$TESTING/graph_exports/by-joern"                    # must match config.BY_JOERN
 export PYTHONDONTWRITEBYTECODE=1                                # no __pycache__ in scripts/
 
 win() { cygpath -w "$1"; }   # Joern's .bat scripts expect Windows paths
@@ -38,8 +40,9 @@ echo "== 2. Joern: export the native AST and CFG (one DOT file per method)"
 echo "== 3. Joern: export the full graph as JSON (input of the comparison)"
 "$JOERN_HOME/joern-export.bat" "$(win "$RES/joern/cpg.bin")" --repr all --format graphson -o "$(win "$RES/joern/graphson")"
 
-echo "== 4. Joern: copy laid out like the retro-doc export (for side-by-side reading)"
-python "$ROOT/scripts/export_by_joern.py"
+echo "== 4. Joern: copy laid out like the retro-doc export, in graph_exports/by-joern (for side-by-side reading)"
+rm -rf "$BY_JOERN"
+python "$TESTING/scripts/export_graphs_joern.py"
 
 echo "== 5. Reference: compile with javac, disassemble with javap"
 CLASSES="$(mktemp -d)"

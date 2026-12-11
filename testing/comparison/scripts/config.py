@@ -8,21 +8,22 @@ Inputs can be overridden with environment variables:
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent           # comparison/
-WORKSPACE = ROOT.parent.parent                          # _MON_DOSSIER/
+ROOT = Path(__file__).resolve().parent.parent           # testing/comparison/
+TESTING = ROOT.parent                                   # retro-doc/testing/
+GRAPH_EXPORTS = TESTING / "graph_exports"               # by-retro-doc/ and by-joern/
 
 # ----------------------------------------------------------------------------- inputs
 SOURCES = Path(os.environ.get("JAVATEST_SRC")
-               or WORKSPACE / "retro-doc" / "testing" / "repos-test" / "JavaTest")
+               or TESTING / "repos-test" / "JavaTest")
 RETRO_DOC = Path(os.environ.get("RETRO_DOC_EXPORT")
-                 or WORKSPACE / "retro-doc" / "testing" / "graph_exports" / "by-retro-doc" / "JavaTest")
+                 or GRAPH_EXPORTS / "by-retro-doc" / "JavaTest")
 PROJECT_NAME = SOURCES.name
 
 # ----------------------------------------------------------------------------- outputs
+BY_JOERN = GRAPH_EXPORTS / "by-joern"                   # Joern AST / CFG laid out like retro-doc (next to by-retro-doc/)
 RESULTS = ROOT / "results"
 JOERN = RESULTS / "joern"
 JOERN_GRAPHSON = JOERN / "graphson" / "export.json"     # full Joern graph, JSON
-BY_JOERN = JOERN / "by-joern"                           # Joern AST / CFG laid out like retro-doc
 JAVAP = RESULTS / "reference" / "javap"                 # disassembled bytecode (reference)
 ANALYSIS = RESULTS / "analysis"
 RESULTS_JSON = ANALYSIS / "results.json"

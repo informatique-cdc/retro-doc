@@ -51,7 +51,7 @@ Generic checks on the inputs and on the reference (each must hold for every file
 | `results/joern/ast_dot/` | 230 AST files (DOT), one per method |
 | `results/joern/cfg_dot/` | 230 CFG files (DOT), one per method |
 | `results/joern/graphson/export.json` | full graph as JSON (input of the comparison) |
-| `results/joern/by-joern/` | 16 `ast.json` and 132 CFG files, laid out like the retro-doc export |
+| `testing/graph_exports/by-joern/` | 16 `ast.json` and 132 CFG files, laid out like the retro-doc export |
 
 ## 4. Step 2 — Does Joern contain the information found by retro-doc?
 

@@ -203,18 +203,19 @@ combien de critères chaque outil remporte.
 | Python 3, sans bibliothèque supplémentaire | dans le `PATH` | — |
 | Git Bash (Windows) | — | — |
 | Projet de test | `_MON_DOSSIER\retro-doc\testing\repos-test\JavaTest` | `JAVATEST_SRC` |
-| Export retro-doc du projet ( produit par le script `retro-doc/testing/export_graphs.py`) | `_MON_DOSSIER\retro-doc\testing\graph_exports\by-retro-doc\JavaTest` | `RETRO_DOC_EXPORT` |
+| Export retro-doc du projet ( produit par le script `retro-doc/testing/scripts/export_graphs_retro-doc.py`) | `_MON_DOSSIER\retro-doc\testing\graph_exports\by-retro-doc\JavaTest` | `RETRO_DOC_EXPORT` |
 
 
 ### 5.2 Une seule commande
 
-Depuis Git Bash, dans le dossier `_MON_DOSSIER\joern-bis\comparison` :
+Depuis Git Bash, dans le dossier `_MON_DOSSIER\retro-doc\testing\comparison` :
 
 ```bash
 bash scripts/run_all.sh
 ```
 
-La commande supprime `results/` et le régénère entièrement. Si un
+La commande supprime `results/` et `retro-doc/testing/graph_exports/by-joern/`, puis les
+régénère entièrement. Si un
 emplacement diffère, il suffit de le préciser devant la commande, par exemple :
 `JOERN_HOME=/c/joern/joern-cli bash scripts/run_all.sh`.
 
@@ -229,7 +230,7 @@ emplacement diffère, il suffit de le préciser devant la commande, par exemple 
 | 1 | `joern-parse.bat <projet> --language javasrc` | `results/joern/cpg.bin` |
 | 2 | `joern-export.bat --repr ast --format dot`, puis `--repr cfg` | `results/joern/ast_dot/`, `results/joern/cfg_dot/` |
 | 3 | `joern-export.bat --repr all --format graphson` | `results/joern/graphson/export.json` |
-| 4 | `python scripts/export_by_joern.py` | `results/joern/by-joern/` |
+| 4 | suppression de l'ancien dossier, puis `python ../scripts/export_graphs_joern.py` (dans `retro-doc/testing/scripts/`, à côté de `export_graphs_retro-doc.py`) | `retro-doc/testing/graph_exports/by-joern/` (à côté de `by-retro-doc/`). Copie de lecture uniquement, non utilisée par la comparaison (voir § 7) |
 | 5 | `javac -g -parameters` dans un dossier temporaire, puis `javap -p -v -c -l` pour chaque classe | `results/reference/javap/` |
 | 6 | `python scripts/compare.py` | `results/analysis/results.json` |
 | 7 | `python scripts/report.py` | `results/analysis/report.md`, `results/analysis/review_sheet.md` |
@@ -249,18 +250,21 @@ scripts/
 ├── config.py           emplacements de tous les fichiers
 ├── joern_graph.py      lecture du graphe Joern exporté en JSON
 ├── java_reference.py   lecture du code source et construction de la référence (bytecode)
-├── export_by_joern.py  étape 4 : copie des graphes Joern rangée comme l'export retro-doc
 ├── compare.py          étape 6 : comparaison Joern / retro-doc / référence
 └── report.py           étape 7 : rapport de résultats et fiche de relecture
+
+retro-doc/testing/scripts/   (scripts d'export, rangés avec export_graphs_retro-doc.py)
+└── export_graphs_joern.py  étape 4 : copie des graphes Joern rangée comme l'export retro-doc
+                            (utilise config.py et joern_graph.py ci-dessus)
 ```
 
 | Script | Ce qu'il fait | Lit | Écrit |
 |---|---|---|---|
-| `run_all.sh` | Vide `results/`, lance Joern, `javac`, `javap` et les scripts Python dans l'ordre du § 5.3. | — | tout `results/` |
+| `run_all.sh` | Vide `results/` et `graph_exports/by-joern/`, lance Joern, `javac`, `javap` et les scripts Python dans l'ordre du § 5.3. | — | tout `results/`, `graph_exports/by-joern/` |
 | `config.py` | Définit les emplacements des entrées (modifiables par variables d'environnement) et des sorties. | — | — |
 | `joern_graph.py` | Charge le graphe complet de Joern et permet de le parcourir : nœuds par type, enfants, parent, méthodes du projet. | `graphson/export.json` | — |
 | `java_reference.py` | **Source** : début et fin des méthodes, lignes portant une instruction, première ligne d'une instruction sur plusieurs lignes, complexité cyclomatique. **Bytecode** : déclarations exactes et plan de circulation de chaque méthode. Contient aussi la règle commune du § 3.3. | sources, `javap/` | — |
-| `export_by_joern.py` | Range les AST et CFG de Joern comme l'export retro-doc : un `ast.json` par fichier source, un `cfg/<méthode>.json` par méthode. Cette copie n'est pas utilisée par la comparaison ; elle sert à ouvrir les deux exports côte à côte. | `graphson/export.json` | `by-joern/` |
+| `../../scripts/export_graphs_joern.py` | Range les AST et CFG de Joern comme l'export retro-doc : un `ast.json` par fichier source, un `cfg/<méthode>.json` par méthode. Cette copie sert uniquement à ouvrir les deux exports côte à côte : ni `compare.py` ni les verdicts du rapport ne l'utilisent (§ 7). | `graphson/export.json` | `graph_exports/by-joern/` |
 | `compare.py` | Applique les règles du § 4 à chaque information d'AST et à chaque CFG, et fait les contrôles de cohérence (§ 8.1). | `export.json`, `javap/`, sources, export retro-doc | `results.json` |
 | `report.py` | Calcule tous les totaux, tableaux, listes et verdicts, et tire au sort l'échantillon de la fiche de relecture. | `results.json`, sources, dossiers de `results/joern/` | `report.md`, `review_sheet.md` |
 
@@ -277,8 +281,7 @@ results/
 │   ├── cpg.bin                  graphe complet, format interne de Joern
 │   ├── ast_dot/                 AST natifs, un fichier DOT par méthode
 │   ├── cfg_dot/                 CFG natifs, un fichier DOT par méthode
-│   ├── graphson/export.json     graphe complet en JSON
-│   └── by-joern/JavaTest/…      copie rangée comme l'export retro-doc
+│   └── graphson/export.json     graphe complet en JSON
 ├── reference/
 │   └── javap/                   bytecode de chaque classe, en texte lisible
 └── analysis/
@@ -293,11 +296,26 @@ results/
 | `joern/cpg.bin` | 1 | Le *Code Property Graph* : AST, CFG, flot de données, appels… | Rouvrir le graphe dans la console Joern ; point de départ des étapes 2 et 3 |
 | `joern/ast_dot/`, `joern/cfg_dot/` | 2 | Les AST et CFG tels que Joern les exporte, sans transformation. Fichiers numérotés ; le nom de la méthode figure sur la première ligne (`digraph "nom"`). Les méthodes de la bibliothèque Java appelées par le projet sont incluses. | Visualisation avec Graphviz |
 | `joern/graphson/export.json` | 3 | Le graphe complet en JSON, avec toutes les propriétés des nœuds (code, ligne, type…) | Seule donnée Joern lue par la comparaison |
-| `joern/by-joern/` | 4 | Pour chaque fichier Java : `ast.json` (paquet, imports, types, champs, méthodes et arbre des instructions) et `cfg/<méthode>.json` | Comparer à l'œil un fichier avec son équivalent retro-doc |
 | `reference/javap/<Classe>.txt` | 5 | Le bytecode d'une classe : déclarations, instructions, sauts, tables des lignes et des exceptions. Une classe interne s'écrit `Externe$Interne.txt`. | Base de la référence ; consultable pour vérifier un cas |
 | `analysis/results.json` | 6 | Quatre parties : `inputs` (projet analysé), `checks` (contrôles de cohérence), `ast` (une ligne par information comparée) et `cfg` (une ligne par méthode) | Source unique de tous les résultats ; permet de retrouver le verdict de n'importe quel cas |
 | `analysis/report.md` | 7 | **Tous les résultats** (voir § 8) | Lecture des résultats |
 | `analysis/review_sheet.md` | 7 | Un échantillon d'écarts tirés au sort, avec le code concerné et des cases à cocher | Relecture humaine (§ 8.2) |
+
+**Copie rangée comme l'export retro-doc (étape 4).** Elle n'est pas dans `results/` mais dans
+`retro-doc/testing/graph_exports/by-joern/JavaTest/…`, à côté de `by-retro-doc/JavaTest/…`, pour
+ouvrir les deux exports côte à côte. Pour chaque fichier Java : `ast.json` (paquet, imports, types,
+champs, méthodes et arbre des instructions) et `cfg/<méthode>.json`. Elle est aussi supprimée et
+régénérée par `run_all.sh`.
+
+> **Copie pour lecture humaine uniquement.** `by-joern/` ne sert qu'à disposer des graphes Joern
+> dans le même format que l'export retro-doc, pour comparer à l'œil un fichier avec son équivalent
+> si besoin. **Aucun résultat n'en dépend** :
+> - `compare.py` lit directement le graphe complet de Joern (`results/joern/graphson/export.json`),
+>   jamais `by-joern/` ;
+> - `report.py` se contente de compter ses fichiers pour la ligne d'inventaire du rapport.
+>
+> Supprimer ce dossier ou sauter l'étape 4 ne change ni `results.json`, ni les verdicts du rapport
+> (seul le nombre de fichiers affiché dans cette ligne passerait à 0).
 
 **Structure de `results.json`.**
 - Chaque ligne de `ast` comporte les champs suivants :

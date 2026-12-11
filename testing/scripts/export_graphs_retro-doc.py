@@ -2,7 +2,7 @@
 
 Usage (from the worker folder, so its venv provides pymongo):
     cd worker
-    uv run python ../export_graphs.py <repo_id> [output_dir]
+    uv run python ../testing/scripts/export_graphs_retro-doc.py <repo_id> [output_dir]
 
 Output layout:
     <output_dir>/<source file path>/ast.json

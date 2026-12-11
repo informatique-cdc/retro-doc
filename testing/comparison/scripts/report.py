@@ -172,7 +172,7 @@ w(f"| `results/joern/cpg.bin` | full Code Property Graph (binary, can be reopene
 w(f"| `results/joern/ast_dot/` | {count_files(config.JOERN / 'ast_dot', '*.dot')} AST files (DOT), one per method |")
 w(f"| `results/joern/cfg_dot/` | {count_files(config.JOERN / 'cfg_dot', '*.dot')} CFG files (DOT), one per method |")
 w(f"| `results/joern/graphson/export.json` | full graph as JSON (input of the comparison) |")
-w(f"| `results/joern/by-joern/` | {count_files(config.BY_JOERN, 'ast.json')} `ast.json` and "
+w(f"| `testing/graph_exports/by-joern/` | {count_files(config.BY_JOERN, 'ast.json')} `ast.json` and "
   f"{count_files(config.BY_JOERN, '*.json') - count_files(config.BY_JOERN, 'ast.json')} CFG files, laid out like the retro-doc export |\n")
 
 # ---------------------------------------------------------------- step 2
