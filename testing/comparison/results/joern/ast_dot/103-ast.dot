@@ -1,0 +1,42 @@
+digraph "clamp" {  
+node [shape="rect"];  
+"107374182503" [label = <METHOD, 129<BR/>clamp> ]
+"111669149841" [label = <PARAM, 129<BR/>double value> ]
+"111669149842" [label = <PARAM, 129<BR/>double min> ]
+"111669149843" [label = <PARAM, 129<BR/>double max> ]
+"25769803999" [label = <BLOCK, 129<BR/>&lt;empty&gt;> ]
+"141733920860" [label = <RETURN, 130<BR/>return value &lt; min ? min : (value &gt; max ? max :...> ]
+"30064772185" [label = <&lt;operator&gt;.conditional, 130<BR/>value &lt; min ? min : (value &gt; max ? max : value)> ]
+"30064772186" [label = <&lt;operator&gt;.lessThan, 130<BR/>value &lt; min> ]
+"68719477643" [label = <IDENTIFIER, 130<BR/>value<BR/>value &lt; min> ]
+"68719477644" [label = <IDENTIFIER, 130<BR/>min<BR/>value &lt; min> ]
+"68719477645" [label = <IDENTIFIER, 130<BR/>min<BR/>value &lt; min ? min : (value &gt; max ? max : value)> ]
+"30064772187" [label = <&lt;operator&gt;.conditional, 130<BR/>value &gt; max ? max : value> ]
+"30064772188" [label = <&lt;operator&gt;.greaterThan, 130<BR/>value &gt; max> ]
+"68719477646" [label = <IDENTIFIER, 130<BR/>value<BR/>value &gt; max> ]
+"68719477647" [label = <IDENTIFIER, 130<BR/>max<BR/>value &gt; max> ]
+"68719477648" [label = <IDENTIFIER, 130<BR/>max<BR/>value &gt; max ? max : value> ]
+"68719477649" [label = <IDENTIFIER, 130<BR/>value<BR/>value &gt; max ? max : value> ]
+"128849019153" [label = <MODIFIER, 129<BR/>PUBLIC> ]
+"128849019154" [label = <MODIFIER, 129<BR/>STATIC> ]
+"124554051687" [label = <METHOD_RETURN, 129<BR/>double> ]
+  "107374182503" -> "111669149841" 
+  "107374182503" -> "111669149842" 
+  "107374182503" -> "111669149843" 
+  "107374182503" -> "25769803999" 
+  "107374182503" -> "128849019153" 
+  "107374182503" -> "128849019154" 
+  "107374182503" -> "124554051687" 
+  "25769803999" -> "141733920860" 
+  "141733920860" -> "30064772185" 
+  "30064772185" -> "30064772186" 
+  "30064772185" -> "68719477645" 
+  "30064772185" -> "30064772187" 
+  "30064772186" -> "68719477643" 
+  "30064772186" -> "68719477644" 
+  "30064772187" -> "30064772188" 
+  "30064772187" -> "68719477648" 
+  "30064772187" -> "68719477649" 
+  "30064772188" -> "68719477646" 
+  "30064772188" -> "68719477647" 
+}

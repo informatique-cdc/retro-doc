@@ -1,0 +1,74 @@
+digraph "gcd" {  
+node [shape="rect"];  
+"107374182497" [label = <METHOD, 41<BR/>gcd> ]
+"111669149832" [label = <PARAM, 41<BR/>int a> ]
+"111669149833" [label = <PARAM, 41<BR/>int b> ]
+"25769803975" [label = <BLOCK, 41<BR/>&lt;empty&gt;> ]
+"30064772122" [label = <&lt;operator&gt;.assignment, 42<BR/>a = Math.abs(a)> ]
+"68719477567" [label = <IDENTIFIER, 42<BR/>a<BR/>a = Math.abs(a)> ]
+"30064772123" [label = <abs, 42<BR/>Math.abs(a)> ]
+"68719477568" [label = <IDENTIFIER, 42<BR/>Math<BR/>Math.abs(a)> ]
+"68719477569" [label = <IDENTIFIER, 42<BR/>a<BR/>Math.abs(a)> ]
+"30064772124" [label = <&lt;operator&gt;.assignment, 43<BR/>b = Math.abs(b)> ]
+"68719477570" [label = <IDENTIFIER, 43<BR/>b<BR/>b = Math.abs(b)> ]
+"30064772125" [label = <abs, 43<BR/>Math.abs(b)> ]
+"68719477571" [label = <IDENTIFIER, 43<BR/>Math<BR/>Math.abs(b)> ]
+"68719477572" [label = <IDENTIFIER, 43<BR/>b<BR/>Math.abs(b)> ]
+"47244640323" [label = <CONTROL_STRUCTURE, 44<BR/>WHILE<BR/>while (b != 0)> ]
+"30064772126" [label = <&lt;operator&gt;.notEquals, 44<BR/>b != 0> ]
+"68719477573" [label = <IDENTIFIER, 44<BR/>b<BR/>b != 0> ]
+"90194313449" [label = <LITERAL, 44<BR/>0<BR/>b != 0> ]
+"25769803976" [label = <BLOCK, 44<BR/>&lt;empty&gt;> ]
+"94489280647" [label = <LOCAL, 45<BR/>int temp: int> ]
+"30064772127" [label = <&lt;operator&gt;.assignment, 45<BR/>int temp = b> ]
+"68719477574" [label = <IDENTIFIER, 45<BR/>temp<BR/>int temp = b> ]
+"68719477575" [label = <IDENTIFIER, 45<BR/>b<BR/>int temp = b> ]
+"30064772128" [label = <&lt;operator&gt;.assignment, 46<BR/>b = a % b> ]
+"68719477576" [label = <IDENTIFIER, 46<BR/>b<BR/>b = a % b> ]
+"30064772129" [label = <&lt;operator&gt;.modulo, 46<BR/>a % b> ]
+"68719477577" [label = <IDENTIFIER, 46<BR/>a<BR/>a % b> ]
+"68719477578" [label = <IDENTIFIER, 46<BR/>b<BR/>a % b> ]
+"30064772130" [label = <&lt;operator&gt;.assignment, 47<BR/>a = temp> ]
+"68719477579" [label = <IDENTIFIER, 47<BR/>a<BR/>a = temp> ]
+"68719477580" [label = <IDENTIFIER, 47<BR/>temp<BR/>a = temp> ]
+"141733920847" [label = <RETURN, 49<BR/>return a;> ]
+"68719477581" [label = <IDENTIFIER, 49<BR/>a<BR/>return a;> ]
+"128849019141" [label = <MODIFIER, 41<BR/>PUBLIC> ]
+"128849019142" [label = <MODIFIER, 41<BR/>STATIC> ]
+"124554051681" [label = <METHOD_RETURN, 41<BR/>int> ]
+  "107374182497" -> "111669149832" 
+  "107374182497" -> "111669149833" 
+  "107374182497" -> "25769803975" 
+  "107374182497" -> "128849019141" 
+  "107374182497" -> "128849019142" 
+  "107374182497" -> "124554051681" 
+  "25769803975" -> "30064772122" 
+  "25769803975" -> "30064772124" 
+  "25769803975" -> "47244640323" 
+  "25769803975" -> "141733920847" 
+  "30064772122" -> "68719477567" 
+  "30064772122" -> "30064772123" 
+  "30064772123" -> "68719477568" 
+  "30064772123" -> "68719477569" 
+  "30064772124" -> "68719477570" 
+  "30064772124" -> "30064772125" 
+  "30064772125" -> "68719477571" 
+  "30064772125" -> "68719477572" 
+  "47244640323" -> "30064772126" 
+  "47244640323" -> "25769803976" 
+  "30064772126" -> "68719477573" 
+  "30064772126" -> "90194313449" 
+  "25769803976" -> "94489280647" 
+  "25769803976" -> "30064772127" 
+  "25769803976" -> "30064772128" 
+  "25769803976" -> "30064772130" 
+  "30064772127" -> "68719477574" 
+  "30064772127" -> "68719477575" 
+  "30064772128" -> "68719477576" 
+  "30064772128" -> "30064772129" 
+  "30064772129" -> "68719477577" 
+  "30064772129" -> "68719477578" 
+  "30064772130" -> "68719477579" 
+  "30064772130" -> "68719477580" 
+  "141733920847" -> "68719477581" 
+}

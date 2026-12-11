@@ -1,0 +1,75 @@
+  Compiled from "Shape.java"
+public interface com.example.geometry.Shape
+  minor version: 0
+  major version: 65
+  flags: (0x0601) ACC_PUBLIC, ACC_INTERFACE, ACC_ABSTRACT
+  this_class: #2                          // com/example/geometry/Shape
+  super_class: #7                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 4, attributes: 1
+Constant pool:
+   #1 = InterfaceMethodref #2.#3          // com/example/geometry/Shape.area:()D
+   #2 = Class              #4             // com/example/geometry/Shape
+   #3 = NameAndType        #5:#6          // area:()D
+   #4 = Utf8               com/example/geometry/Shape
+   #5 = Utf8               area
+   #6 = Utf8               ()D
+   #7 = Class              #8             // java/lang/Object
+   #8 = Utf8               java/lang/Object
+   #9 = Utf8               perimeter
+  #10 = Utf8               getName
+  #11 = Utf8               ()Ljava/lang/String;
+  #12 = Utf8               isLargerThan
+  #13 = Utf8               (Lcom/example/geometry/Shape;)Z
+  #14 = Utf8               Code
+  #15 = Utf8               LineNumberTable
+  #16 = Utf8               LocalVariableTable
+  #17 = Utf8               this
+  #18 = Utf8               Lcom/example/geometry/Shape;
+  #19 = Utf8               other
+  #20 = Utf8               StackMapTable
+  #21 = Utf8               MethodParameters
+  #22 = Utf8               SourceFile
+  #23 = Utf8               Shape.java
+{
+  public abstract double area();
+    descriptor: ()D
+    flags: (0x0401) ACC_PUBLIC, ACC_ABSTRACT
+
+  public abstract double perimeter();
+    descriptor: ()D
+    flags: (0x0401) ACC_PUBLIC, ACC_ABSTRACT
+
+  public abstract java.lang.String getName();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0401) ACC_PUBLIC, ACC_ABSTRACT
+
+  public default boolean isLargerThan(com.example.geometry.Shape);
+    descriptor: (Lcom/example/geometry/Shape;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=2, args_size=2
+         0: aload_0
+         1: invokeinterface #1,  1            // InterfaceMethod area:()D
+         6: aload_1
+         7: invokeinterface #1,  1            // InterfaceMethod area:()D
+        12: dcmpl
+        13: ifle          20
+        16: iconst_1
+        17: goto          21
+        20: iconst_0
+        21: ireturn
+      LineNumberTable:
+        line 16: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      22     0  this   Lcom/example/geometry/Shape;
+            0      22     1 other   Lcom/example/geometry/Shape;
+      StackMapTable: number_of_entries = 2
+        frame_type = 20 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      other
+}
+SourceFile: "Shape.java"

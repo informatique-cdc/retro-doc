@@ -1,0 +1,6 @@
+digraph "getName" {  
+node [shape="rect"];  
+"107374182452" [label = <METHOD, 12<BR/>getName> ]
+"124554051636" [label = <METHOD_RETURN, 12<BR/>java.lang.String> ]
+  "107374182452" -> "124554051636" 
+}

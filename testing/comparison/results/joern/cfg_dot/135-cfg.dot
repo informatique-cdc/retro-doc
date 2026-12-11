@@ -1,0 +1,70 @@
+digraph "modes" {  
+node [shape="rect"];  
+"30064772622" [label = <&lt;operator&gt;.assignment, 80<BR/>Map counts = new HashMap&lt;&gt;()> ]
+"30064772624" [label = <&lt;init&gt;, 80<BR/>new HashMap&lt;&gt;()> ]
+"30064772625" [label = <&lt;operator&gt;.assignment, 81<BR/>int bestCount = 0> ]
+"30064772638" [label = <&lt;operator&gt;.assignment, 89<BR/>List result = new ArrayList&lt;&gt;()> ]
+"30064772640" [label = <&lt;init&gt;, 89<BR/>new ArrayList&lt;&gt;()> ]
+"30064772641" [label = <&lt;operator&gt;.assignment, 90<BR/>counts.entrySet()> ]
+"141733920887" [label = <RETURN, 95<BR/>return result;> ]
+"30064772623" [label = <&lt;operator&gt;.alloc, 80<BR/>new HashMap&lt;&gt;()> ]
+"30064772626" [label = <&lt;operator&gt;.assignment, 82<BR/>int $idx2 = 0> ]
+"30064772627" [label = <&lt;operator&gt;.lessThan, 82<BR/>$idx2 &lt; values.length> ]
+"30064772629" [label = <&lt;operator&gt;.postIncrement, 82<BR/>$idx2++> ]
+"30064772639" [label = <&lt;operator&gt;.alloc, 89<BR/>new ArrayList&lt;&gt;()> ]
+"30064772642" [label = <iterator, 90<BR/>counts.entrySet()> ]
+"30064772644" [label = <hasNext, 90<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"30064772628" [label = <&lt;operator&gt;.sizeOf, 82<BR/>values.length> ]
+"30064772630" [label = <&lt;operator&gt;.assignment, 82<BR/>&lt;empty&gt;> ]
+"30064772632" [label = <&lt;operator&gt;.assignment, 83<BR/>int c = counts.getOrDefault(v, 0) + 1> ]
+"30064772635" [label = <put, 84<BR/>counts.put(v, c)> ]
+"30064772643" [label = <entrySet, 90<BR/>counts.entrySet()> ]
+"30064772645" [label = <&lt;operator&gt;.assignment, 90<BR/>&lt;empty&gt;> ]
+"30064772631" [label = <&lt;operator&gt;.indexAccess, 82<BR/>&lt;empty&gt;> ]
+"30064772633" [label = <&lt;operator&gt;.addition, 83<BR/>counts.getOrDefault(v, 0) + 1> ]
+"30064772636" [label = <&lt;operator&gt;.greaterThan, 85<BR/>c &gt; bestCount> ]
+"30064772646" [label = <next, 90<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"30064772647" [label = <&lt;operator&gt;.equals, 91<BR/>entry.getValue() == bestCount> ]
+"30064772634" [label = <getOrDefault, 83<BR/>counts.getOrDefault(v, 0)> ]
+"30064772637" [label = <&lt;operator&gt;.assignment, 86<BR/>bestCount = c> ]
+"30064772648" [label = <getValue, 91<BR/>entry.getValue()> ]
+"30064772649" [label = <add, 92<BR/>result.add(entry.getKey())> ]
+"30064772650" [label = <getKey, 92<BR/>entry.getKey()> ]
+"107374182535" [label = <METHOD, 79<BR/>modes> ]
+"124554051719" [label = <METHOD_RETURN, 79<BR/>java.util.List> ]
+  "30064772622" -> "30064772624" 
+  "30064772624" -> "30064772625" 
+  "30064772625" -> "30064772626" 
+  "30064772638" -> "30064772640" 
+  "30064772640" -> "30064772643" 
+  "30064772641" -> "30064772644" 
+  "141733920887" -> "124554051719" 
+  "30064772623" -> "30064772622" 
+  "30064772626" -> "30064772628" 
+  "30064772627" -> "30064772631" 
+  "30064772627" -> "30064772639" 
+  "30064772629" -> "30064772628" 
+  "30064772639" -> "30064772638" 
+  "30064772642" -> "30064772641" 
+  "30064772644" -> "30064772646" 
+  "30064772644" -> "141733920887" 
+  "30064772628" -> "30064772627" 
+  "30064772630" -> "30064772634" 
+  "30064772632" -> "30064772635" 
+  "30064772635" -> "30064772636" 
+  "30064772643" -> "30064772642" 
+  "30064772645" -> "30064772648" 
+  "30064772631" -> "30064772630" 
+  "30064772633" -> "30064772632" 
+  "30064772636" -> "30064772637" 
+  "30064772636" -> "30064772629" 
+  "30064772646" -> "30064772645" 
+  "30064772647" -> "30064772644" 
+  "30064772647" -> "30064772650" 
+  "30064772634" -> "30064772633" 
+  "30064772637" -> "30064772629" 
+  "30064772648" -> "30064772647" 
+  "30064772649" -> "30064772644" 
+  "30064772650" -> "30064772649" 
+  "107374182535" -> "30064772623" 
+}

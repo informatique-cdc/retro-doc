@@ -1,0 +1,54 @@
+digraph "rotate" {  
+node [shape="rect"];  
+"30064771450" [label = <&lt;operator&gt;.assignment, 42<BR/>double cos = Math.cos(angle)> ]
+"30064771452" [label = <&lt;operator&gt;.assignment, 43<BR/>double sin = Math.sin(angle)> ]
+"30064771454" [label = <&lt;operator&gt;.assignment, 44<BR/>double newX = x * cos - y * sin> ]
+"30064771460" [label = <&lt;operator&gt;.assignment, 45<BR/>double newY = x * sin + y * cos> ]
+"141733920784" [label = <RETURN, 46<BR/>return new Point(newX, newY);> ]
+"30064771451" [label = <cos, 42<BR/>Math.cos(angle)> ]
+"30064771453" [label = <sin, 43<BR/>Math.sin(angle)> ]
+"30064771455" [label = <&lt;operator&gt;.subtraction, 44<BR/>x * cos - y * sin> ]
+"30064771461" [label = <&lt;operator&gt;.addition, 45<BR/>x * sin + y * cos> ]
+"30064771456" [label = <&lt;operator&gt;.multiplication, 44<BR/>x * cos> ]
+"30064771458" [label = <&lt;operator&gt;.multiplication, 44<BR/>y * sin> ]
+"30064771462" [label = <&lt;operator&gt;.multiplication, 45<BR/>x * sin> ]
+"30064771464" [label = <&lt;operator&gt;.multiplication, 45<BR/>y * cos> ]
+"30064771466" [label = <&lt;operator&gt;.assignment, 46<BR/>$obj2 = new Point(newX, newY)> ]
+"30064771468" [label = <&lt;init&gt;, 46<BR/>new Point(newX, newY)> ]
+"30064771457" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.x> ]
+"30064771459" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.y> ]
+"30064771463" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>this.x> ]
+"30064771465" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>this.y> ]
+"30064771467" [label = <&lt;operator&gt;.alloc, 46<BR/>new Point(newX, newY)> ]
+"55834574929" [label = <FIELD_IDENTIFIER, 44<BR/>x> ]
+"55834574930" [label = <FIELD_IDENTIFIER, 44<BR/>y> ]
+"55834574931" [label = <FIELD_IDENTIFIER, 45<BR/>x> ]
+"55834574932" [label = <FIELD_IDENTIFIER, 45<BR/>y> ]
+"107374182429" [label = <METHOD, 41<BR/>rotate> ]
+"124554051613" [label = <METHOD_RETURN, 41<BR/>com.example.geometry.Point> ]
+  "30064771450" -> "30064771453" 
+  "30064771452" -> "55834574929" 
+  "30064771454" -> "55834574931" 
+  "30064771460" -> "30064771467" 
+  "141733920784" -> "124554051613" 
+  "30064771451" -> "30064771450" 
+  "30064771453" -> "30064771452" 
+  "30064771455" -> "30064771454" 
+  "30064771461" -> "30064771460" 
+  "30064771456" -> "55834574930" 
+  "30064771458" -> "30064771455" 
+  "30064771462" -> "55834574932" 
+  "30064771464" -> "30064771461" 
+  "30064771466" -> "30064771468" 
+  "30064771468" -> "141733920784" 
+  "30064771457" -> "30064771456" 
+  "30064771459" -> "30064771458" 
+  "30064771463" -> "30064771462" 
+  "30064771465" -> "30064771464" 
+  "30064771467" -> "30064771466" 
+  "55834574929" -> "30064771457" 
+  "55834574930" -> "30064771459" 
+  "55834574931" -> "30064771463" 
+  "55834574932" -> "30064771465" 
+  "107374182429" -> "30064771451" 
+}

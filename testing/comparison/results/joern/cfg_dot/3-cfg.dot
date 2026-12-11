@@ -1,0 +1,78 @@
+digraph "demoMatrix" {  
+node [shape="rect"];  
+"30064771175" [label = <println, 68<BR/>System.out.println(&quot;\n=== Matrices ===&quot;)> ]
+"30064771177" [label = <&lt;operator&gt;.assignment, 69<BR/>Matrix a = new Matrix(new double[][] { { 2, 0, ...> ]
+"30064771179" [label = <&lt;init&gt;, 69<BR/>new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3...> ]
+"30064771184" [label = <&lt;operator&gt;.assignment, 74<BR/>Matrix id = Matrix.identity(3)> ]
+"30064771186" [label = <println, 75<BR/>System.out.println(&quot;A =\n&quot; + a)> ]
+"30064771189" [label = <println, 76<BR/>System.out.println(&quot;A * I =\n&quot; + a.multiply(id))> ]
+"30064771193" [label = <println, 77<BR/>System.out.println(&quot;A^T =\n&quot; + a.transpose())> ]
+"30064771197" [label = <println, 78<BR/>System.out.println(&quot;det(A) = &quot; + a.determinant())> ]
+"30064771201" [label = <println, 79<BR/>System.out.println(&quot;A sym&eacute;trique ? &quot; + a.isSymm...> ]
+"30064771176" [label = <&lt;operator&gt;.fieldAccess, 68<BR/>System.out> ]
+"30064771178" [label = <&lt;operator&gt;.alloc, 69<BR/>new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3...> ]
+"30064771180" [label = <&lt;operator&gt;.arrayInitializer, 69<BR/>new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1,...> ]
+"30064771185" [label = <identity, 74<BR/>Matrix.identity(3)> ]
+"30064771187" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>System.out> ]
+"30064771188" [label = <&lt;operator&gt;.addition, 75<BR/>&quot;A =\n&quot; + a> ]
+"30064771190" [label = <&lt;operator&gt;.fieldAccess, 76<BR/>System.out> ]
+"30064771191" [label = <&lt;operator&gt;.addition, 76<BR/>&quot;A * I =\n&quot; + a.multiply(id)> ]
+"30064771194" [label = <&lt;operator&gt;.fieldAccess, 77<BR/>System.out> ]
+"30064771195" [label = <&lt;operator&gt;.addition, 77<BR/>&quot;A^T =\n&quot; + a.transpose()> ]
+"30064771198" [label = <&lt;operator&gt;.fieldAccess, 78<BR/>System.out> ]
+"30064771199" [label = <&lt;operator&gt;.addition, 78<BR/>&quot;det(A) = &quot; + a.determinant()> ]
+"30064771202" [label = <&lt;operator&gt;.fieldAccess, 79<BR/>System.out> ]
+"30064771203" [label = <&lt;operator&gt;.addition, 79<BR/>&quot;A sym&eacute;trique ? &quot; + a.isSymmetric()> ]
+"55834574863" [label = <FIELD_IDENTIFIER, 68<BR/>out> ]
+"30064771181" [label = <&lt;operator&gt;.arrayInitializer, 70<BR/>{ 2, 0, 1 }> ]
+"30064771182" [label = <&lt;operator&gt;.arrayInitializer, 71<BR/>{ 1, 3, 2 }> ]
+"30064771183" [label = <&lt;operator&gt;.arrayInitializer, 72<BR/>{ 1, 1, 1 }> ]
+"55834574864" [label = <FIELD_IDENTIFIER, 75<BR/>out> ]
+"55834574865" [label = <FIELD_IDENTIFIER, 76<BR/>out> ]
+"30064771192" [label = <multiply, 76<BR/>a.multiply(id)> ]
+"55834574866" [label = <FIELD_IDENTIFIER, 77<BR/>out> ]
+"30064771196" [label = <transpose, 77<BR/>a.transpose()> ]
+"55834574867" [label = <FIELD_IDENTIFIER, 78<BR/>out> ]
+"30064771200" [label = <determinant, 78<BR/>a.determinant()> ]
+"55834574868" [label = <FIELD_IDENTIFIER, 79<BR/>out> ]
+"30064771204" [label = <isSymmetric, 79<BR/>a.isSymmetric()> ]
+"107374182403" [label = <METHOD, 67<BR/>demoMatrix> ]
+"124554051587" [label = <METHOD_RETURN, 67<BR/>void> ]
+  "30064771175" -> "30064771178" 
+  "30064771177" -> "30064771181" 
+  "30064771179" -> "30064771185" 
+  "30064771184" -> "55834574864" 
+  "30064771186" -> "55834574865" 
+  "30064771189" -> "55834574866" 
+  "30064771193" -> "55834574867" 
+  "30064771197" -> "55834574868" 
+  "30064771201" -> "124554051587" 
+  "30064771176" -> "30064771175" 
+  "30064771178" -> "30064771177" 
+  "30064771180" -> "30064771179" 
+  "30064771185" -> "30064771184" 
+  "30064771187" -> "30064771188" 
+  "30064771188" -> "30064771186" 
+  "30064771190" -> "30064771192" 
+  "30064771191" -> "30064771189" 
+  "30064771194" -> "30064771196" 
+  "30064771195" -> "30064771193" 
+  "30064771198" -> "30064771200" 
+  "30064771199" -> "30064771197" 
+  "30064771202" -> "30064771204" 
+  "30064771203" -> "30064771201" 
+  "55834574863" -> "30064771176" 
+  "30064771181" -> "30064771182" 
+  "30064771182" -> "30064771183" 
+  "30064771183" -> "30064771180" 
+  "55834574864" -> "30064771187" 
+  "55834574865" -> "30064771190" 
+  "30064771192" -> "30064771191" 
+  "55834574866" -> "30064771194" 
+  "30064771196" -> "30064771195" 
+  "55834574867" -> "30064771198" 
+  "30064771200" -> "30064771199" 
+  "55834574868" -> "30064771202" 
+  "30064771204" -> "30064771203" 
+  "107374182403" -> "55834574863" 
+}

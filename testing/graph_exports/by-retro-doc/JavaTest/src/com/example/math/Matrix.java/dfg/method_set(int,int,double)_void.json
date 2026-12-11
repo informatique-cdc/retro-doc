@@ -1,0 +1,110 @@
+{
+  "scope": "method:com.example.math.Matrix#set(int,int,double):void",
+  "method_name": "set",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "i",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#set(int,int,double):void:i",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "j",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#set(int,int,double):void:j",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "value",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#set(int,int,double):void:value",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#set(int,int,double):void:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:51:use:f32b67c7",
+      "line": 51
+    },
+    {
+      "id": 4,
+      "variable": "data",
+      "type": "field",
+      "operation": "write",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:51:write:a17c9aaa",
+      "line": 51,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Matrix#set(int,int,double):void:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "type": "flow",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.Matrix#set(int,int,double):void:i": [
+      0
+    ],
+    "param:method:com.example.math.Matrix#set(int,int,double):void:j": [
+      1
+    ],
+    "param:method:com.example.math.Matrix#set(int,int,double):void:value": [
+      2
+    ],
+    "field:com.example.math.Matrix#data:double[][]": [
+      4
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.Matrix#set(int,int,double):void:0:value": [
+      3
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 1,
+    "writes_count": 1,
+    "variables_count": 4
+  }
+}

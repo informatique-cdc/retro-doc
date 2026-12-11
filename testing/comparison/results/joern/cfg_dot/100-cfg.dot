@@ -1,0 +1,37 @@
+digraph "power" {  
+node [shape="rect"];  
+"30064772152" [label = <&lt;operator&gt;.assignment, 84<BR/>long result = 1> ]
+"30064772153" [label = <&lt;operator&gt;.assignment, 85<BR/>long b = base> ]
+"30064772154" [label = <&lt;operator&gt;.assignment, 86<BR/>int e = exponent> ]
+"141733920855" [label = <RETURN, 94<BR/>return result;> ]
+"30064772148" [label = <&lt;operator&gt;.lessThan, 81<BR/>exponent &lt; 0> ]
+"30064772155" [label = <&lt;operator&gt;.greaterThan, 87<BR/>e &gt; 0> ]
+"30064772159" [label = <&lt;operator&gt;.assignmentMultiplication, 91<BR/>b *= b> ]
+"30064772160" [label = <&lt;operators&gt;.assignmentArithmeticShiftRight, 92<BR/>e &gt;&gt;= 1> ]
+"30064772156" [label = <&lt;operator&gt;.equals, 88<BR/>(e &amp; 1) == 1> ]
+"30064772149" [label = <&lt;operator&gt;.assignment, 82<BR/>$obj1 = new IllegalArgumentException(&quot;exposant ...> ]
+"30064772151" [label = <&lt;init&gt;, 82<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"30064772157" [label = <&lt;operator&gt;.and, 88<BR/>e &amp; 1> ]
+"30064772158" [label = <&lt;operator&gt;.assignmentMultiplication, 89<BR/>result *= b> ]
+"30064772150" [label = <&lt;operator&gt;.alloc, 82<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"107374182500" [label = <METHOD, 80<BR/>power> ]
+"124554051684" [label = <METHOD_RETURN, 80<BR/>long> ]
+  "30064772152" -> "30064772153" 
+  "30064772153" -> "30064772154" 
+  "30064772154" -> "30064772155" 
+  "141733920855" -> "124554051684" 
+  "30064772148" -> "30064772150" 
+  "30064772148" -> "30064772152" 
+  "30064772155" -> "30064772157" 
+  "30064772155" -> "141733920855" 
+  "30064772159" -> "30064772160" 
+  "30064772160" -> "30064772155" 
+  "30064772156" -> "30064772158" 
+  "30064772156" -> "30064772159" 
+  "30064772149" -> "30064772151" 
+  "30064772151" -> "124554051684" 
+  "30064772157" -> "30064772156" 
+  "30064772158" -> "30064772159" 
+  "30064772150" -> "30064772149" 
+  "107374182500" -> "30064772148" 
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "method:com.example.math.MathUtils#factorial(int):long",
+  "method_name": "factorial",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "n",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#factorial(int):long:n",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 16,
+        "line_end": 16
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:16:use:d1854cae",
+      "line": 16
+    },
+    {
+      "id": 2,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 19,
+        "line_end": 19
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:19:use:d1854cae",
+      "line": 19
+    },
+    {
+      "id": 3,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 22,
+        "line_end": 22
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:22:use:d1854cae",
+      "line": 22
+    },
+    {
+      "id": 4,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 22,
+        "line_end": 22
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:22:use:d1854cae",
+      "line": 22
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#factorial(int):long:0:n",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#factorial(int):long:n": [
+      0
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#factorial(int):long:0:n": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 4,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "scope": "method:com.example.geometry.Rectangle#diagonal():double",
+  "method_name": "diagonal",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "width",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Rectangle#width:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:42:use:70bec8a9",
+      "line": 42,
+      "owner_fqn": "com.example.geometry.Rectangle",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "width",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Rectangle#width:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:42:use:70bec8a9",
+      "line": 42,
+      "owner_fqn": "com.example.geometry.Rectangle",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "height",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Rectangle#height:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:42:use:73e7e545",
+      "line": 42,
+      "owner_fqn": "com.example.geometry.Rectangle",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "height",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Rectangle#height:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:42:use:73e7e545",
+      "line": 42,
+      "owner_fqn": "com.example.geometry.Rectangle",
+      "type_simple": "double",
+      "type_fqn": "double"
+    }
+  ],
+  "edges": [],
+  "defs": {},
+  "uses": {
+    "field:com.example.geometry.Rectangle#width:double": [
+      0,
+      1
+    ],
+    "field:com.example.geometry.Rectangle#height:double": [
+      2,
+      3
+    ]
+  },
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 4,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

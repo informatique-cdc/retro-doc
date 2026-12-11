@@ -1,0 +1,24 @@
+digraph "standardDeviation" {  
+node [shape="rect"];  
+"107374182532" [label = <METHOD, 52<BR/>standardDeviation> ]
+"111669149885" [label = <PARAM, 52<BR/>this> ]
+"25769804095" [label = <BLOCK, 52<BR/>&lt;empty&gt;> ]
+"141733920884" [label = <RETURN, 53<BR/>return MathUtils.sqrtNewton(variance());> ]
+"30064772592" [label = <sqrtNewton, 53<BR/>MathUtils.sqrtNewton(variance())> ]
+"68719477982" [label = <IDENTIFIER, 53<BR/>MathUtils<BR/>MathUtils.sqrtNewton(variance())> ]
+"30064772593" [label = <variance, 53<BR/>this.variance()> ]
+"68719477929" [label = <IDENTIFIER, 53<BR/>this<BR/>this.variance()> ]
+"128849019243" [label = <MODIFIER, 52<BR/>PUBLIC> ]
+"128849019244" [label = <MODIFIER, 52<BR/>VIRTUAL> ]
+"124554051716" [label = <METHOD_RETURN, 52<BR/>double> ]
+  "107374182532" -> "111669149885" 
+  "107374182532" -> "25769804095" 
+  "107374182532" -> "128849019243" 
+  "107374182532" -> "128849019244" 
+  "107374182532" -> "124554051716" 
+  "25769804095" -> "141733920884" 
+  "141733920884" -> "30064772592" 
+  "30064772592" -> "68719477982" 
+  "30064772592" -> "30064772593" 
+  "30064772593" -> "68719477929" 
+}

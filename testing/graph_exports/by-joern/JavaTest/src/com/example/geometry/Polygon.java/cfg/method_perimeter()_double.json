@@ -1,0 +1,469 @@
+{
+  "method": "com.example.geometry.Polygon.perimeter:double()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public double perimeter()",
+      "line": 40,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "total",
+      "line": 41,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 41,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "double total = 0",
+      "line": 41,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 42,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 42,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 42,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 42,
+      "column": 17,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "this.vertices.size()",
+      "line": 42,
+      "column": 17,
+      "method_full_name": "java.util.List.size:int()"
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "int n = vertices.size()",
+      "line": 42,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 43,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 43,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "int i = 0",
+      "line": 43,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 43,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 43,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "i < n",
+      "line": 43,
+      "column": 25,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "total",
+      "line": 44,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 44,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 44,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 44,
+      "column": 22,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 44,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "this.vertices.get(i)",
+      "line": 44,
+      "column": 22,
+      "method_full_name": "java.util.List.get:java.lang.Object(int)"
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 44,
+      "column": 49,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 44,
+      "column": 49,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 44,
+      "column": 49,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 44,
+      "column": 63,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 44,
+      "column": 67,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "i + 1",
+      "line": 44,
+      "column": 63,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 44,
+      "column": 72,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "(i + 1) % n",
+      "line": 44,
+      "column": 62,
+      "method_full_name": "<operator>.modulo"
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "this.vertices.get((i + 1) % n)",
+      "line": 44,
+      "column": 49,
+      "method_full_name": "java.util.List.get:java.lang.Object(int)"
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "this.vertices.get(i).distanceTo(vertices.get((i + 1) % n))",
+      "line": 44,
+      "column": 22,
+      "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)"
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "total += vertices.get(i).distanceTo(vertices.get((i + 1) % n))",
+      "line": 44,
+      "column": 13,
+      "method_full_name": "<operator>.assignmentPlus"
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 43,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "i++",
+      "line": 43,
+      "column": 32,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 35,
+      "type": "IDENTIFIER",
+      "label": "total",
+      "line": 46,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "RETURN",
+      "label": "return total;",
+      "line": 46,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "exit",
+      "label": "RET",
+      "line": 40,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 35
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 13
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    }
+  ],
+  "metrics": {
+    "nodes_count": 38,
+    "edges_count": 38,
+    "cyclomatic_complexity": 2,
+    "branch_nodes": 1
+  }
+}

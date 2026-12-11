@@ -1,0 +1,589 @@
+{
+  "method": "com.example.geometry.ShapeUtils.countByType:int[](java.util.List)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static int[] countByType(List<? extends Shape> shapes)",
+      "line": 51,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "circles",
+      "line": 52,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 52,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "int circles = 0",
+      "line": 52,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "squares",
+      "line": 53,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 53,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "int squares = 0",
+      "line": 53,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "rectangles",
+      "line": 54,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 54,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "int rectangles = 0",
+      "line": 54,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "others",
+      "line": 55,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 55,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "int others = 0",
+      "line": 55,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "$iterLocal2",
+      "line": 56,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "shapes",
+      "line": 56,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "shapes",
+      "line": 56,
+      "column": 24,
+      "method_full_name": "java.util.List.iterator:java.util.Iterator()"
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "shapes",
+      "line": 56,
+      "column": 24,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "$iterLocal2",
+      "line": 56,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "for (Shape s : shapes) {\n    if (s instanceof Circle) {\n        circles++;\n    } else if (s instanceof Square) {\n        squares++;\n    } else if (s instanceof Rectangle) {\n        rectangles++;\n    } else {\n        others++;\n    }\n}",
+      "line": 56,
+      "column": 9,
+      "method_full_name": "java.util.Iterator.hasNext:boolean()"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 56,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "$iterLocal2",
+      "line": 56,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "for (Shape s : shapes) {\n    if (s instanceof Circle) {\n        circles++;\n    } else if (s instanceof Square) {\n        squares++;\n    } else if (s instanceof Rectangle) {\n        rectangles++;\n    } else {\n        others++;\n    }\n}",
+      "line": 56,
+      "column": 9,
+      "method_full_name": "java.util.Iterator.next:java.lang.Object()"
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "<empty>",
+      "line": 56,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 23,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 57,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "TYPE_REF",
+      "label": "Circle",
+      "line": 57,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "s instanceof Circle",
+      "line": 57,
+      "column": 17,
+      "method_full_name": "<operator>.instanceOf"
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "circles",
+      "line": 58,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "circles++",
+      "line": 58,
+      "column": 17,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 59,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "TYPE_REF",
+      "label": "Square",
+      "line": 59,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "s instanceof Square",
+      "line": 59,
+      "column": 24,
+      "method_full_name": "<operator>.instanceOf"
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "squares",
+      "line": 60,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "squares++",
+      "line": 60,
+      "column": 17,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 61,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "TYPE_REF",
+      "label": "Rectangle",
+      "line": 61,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "s instanceof Rectangle",
+      "line": 61,
+      "column": 24,
+      "method_full_name": "<operator>.instanceOf"
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "rectangles",
+      "line": 62,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "CALL",
+      "label": "rectangles++",
+      "line": 62,
+      "column": 17,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 38,
+      "type": "IDENTIFIER",
+      "label": "others",
+      "line": 64,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "others++",
+      "line": 64,
+      "column": 17,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 40,
+      "type": "IDENTIFIER",
+      "label": "circles",
+      "line": 67,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "IDENTIFIER",
+      "label": "squares",
+      "line": 67,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "rectangles",
+      "line": 67,
+      "column": 44,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "IDENTIFIER",
+      "label": "others",
+      "line": 67,
+      "column": 56,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "new int[] { circles, squares, rectangles, others }",
+      "line": 67,
+      "column": 25,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 45,
+      "type": "RETURN",
+      "label": "return new int[] { circles, squares, rectangles, others };",
+      "line": 67,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "exit",
+      "label": "RET",
+      "line": 51,
+      "column": 19,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 40
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 17
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 30,
+      "to": 33
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 17
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 35,
+      "to": 38
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 17
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 17
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    }
+  ],
+  "metrics": {
+    "nodes_count": 47,
+    "edges_count": 50,
+    "cyclomatic_complexity": 5,
+    "branch_nodes": 4
+  }
+}

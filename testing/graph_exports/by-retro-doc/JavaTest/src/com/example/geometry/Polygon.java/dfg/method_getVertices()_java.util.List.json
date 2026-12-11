@@ -1,0 +1,37 @@
+{
+  "scope": "method:com.example.geometry.Polygon#getVertices():java.util.List",
+  "method_name": "getVertices",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "vertices",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Polygon#vertices:java.util.List",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 23,
+        "line_end": 23
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:23:use:de82e16e",
+      "line": 23,
+      "owner_fqn": "com.example.geometry.Polygon",
+      "type_simple": "List<Point>",
+      "type_fqn": "java.util.List"
+    }
+  ],
+  "edges": [],
+  "defs": {},
+  "uses": {
+    "field:com.example.geometry.Polygon#vertices:java.util.List": [
+      0
+    ]
+  },
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 1,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

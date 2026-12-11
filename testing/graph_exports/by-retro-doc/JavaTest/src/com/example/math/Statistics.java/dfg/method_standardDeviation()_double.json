@@ -1,0 +1,14 @@
+{
+  "scope": "method:com.example.math.Statistics#standardDeviation():double",
+  "method_name": "standardDeviation",
+  "nodes": [],
+  "edges": [],
+  "defs": {},
+  "uses": {},
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 0
+  }
+}

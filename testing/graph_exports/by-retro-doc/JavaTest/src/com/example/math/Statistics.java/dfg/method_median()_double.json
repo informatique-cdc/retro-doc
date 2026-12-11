@@ -1,0 +1,178 @@
+{
+  "scope": "method:com.example.math.Statistics#median():double",
+  "method_name": "median",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "sorted",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:32:def:7aa99300",
+      "line": 32,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "values",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Statistics#values:double[]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:32:use:048b0cb1",
+      "line": 32,
+      "owner_fqn": "com.example.math.Statistics",
+      "type_simple": "double[]",
+      "type_fqn": "double[]"
+    },
+    {
+      "id": 2,
+      "variable": "sorted",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:33:use:24777457",
+      "line": 33
+    },
+    {
+      "id": 3,
+      "variable": "middle",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:middle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:34:def:9e96ab48",
+      "line": 34,
+      "type_simple": "int"
+    },
+    {
+      "id": 4,
+      "variable": "sorted",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:36:use:24777457",
+      "line": 36
+    },
+    {
+      "id": 5,
+      "variable": "sorted",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:36:use:24777457",
+      "line": 36
+    },
+    {
+      "id": 6,
+      "variable": "sorted",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 38,
+        "line_end": 38
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:38:use:24777457",
+      "line": 38
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Statistics#median():double:0:sorted",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.math.Statistics#median():double:0:sorted": [
+      0
+    ],
+    "local:method:com.example.math.Statistics#median():double:0:middle": [
+      3
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Statistics#values:double[]": [
+      1
+    ],
+    "local:method:com.example.math.Statistics#median():double:0:sorted": [
+      2,
+      4,
+      5,
+      6
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 5,
+    "writes_count": 0,
+    "variables_count": 3
+  }
+}

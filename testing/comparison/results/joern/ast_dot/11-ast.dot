@@ -1,0 +1,20 @@
+digraph "getInstanceCount" {  
+node [shape="rect"];  
+"107374182411" [label = <METHOD, 22<BR/>getInstanceCount> ]
+"25769803805" [label = <BLOCK, 22<BR/>&lt;empty&gt;> ]
+"141733920770" [label = <RETURN, 23<BR/>return instanceCount;> ]
+"30064771365" [label = <&lt;operator&gt;.fieldAccess, 23<BR/>AbstractShape.instanceCount> ]
+"176093659137" [label = <TYPE_REF, 23<BR/>AbstractShape> ]
+"55834574894" [label = <FIELD_IDENTIFIER, 23<BR/>instanceCount> ]
+"128849018907" [label = <MODIFIER, 22<BR/>PUBLIC> ]
+"128849018908" [label = <MODIFIER, 22<BR/>STATIC> ]
+"124554051595" [label = <METHOD_RETURN, 22<BR/>int> ]
+  "107374182411" -> "25769803805" 
+  "107374182411" -> "128849018907" 
+  "107374182411" -> "128849018908" 
+  "107374182411" -> "124554051595" 
+  "25769803805" -> "141733920770" 
+  "141733920770" -> "30064771365" 
+  "30064771365" -> "176093659137" 
+  "30064771365" -> "55834574894" 
+}

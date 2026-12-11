@@ -1,0 +1,152 @@
+digraph "demoMatrix" {  
+node [shape="rect"];  
+"107374182403" [label = <METHOD, 67<BR/>demoMatrix> ]
+"25769803785" [label = <BLOCK, 67<BR/>&lt;empty&gt;> ]
+"30064771175" [label = <println, 68<BR/>System.out.println(&quot;\n=== Matrices ===&quot;)> ]
+"30064771176" [label = <&lt;operator&gt;.fieldAccess, 68<BR/>System.out> ]
+"68719476801" [label = <IDENTIFIER, 68<BR/>System<BR/>System.out.println(&quot;\n=== Matrices ===&quot;)> ]
+"55834574863" [label = <FIELD_IDENTIFIER, 68<BR/>out> ]
+"90194313257" [label = <LITERAL, 68<BR/>&quot;\n=== Matrices ===&quot;<BR/>System.out.println(&quot;\n=== Matrices ===&quot;)> ]
+"94489280519" [label = <LOCAL, 69<BR/>Matrix a: com.example.math.Matrix> ]
+"30064771177" [label = <&lt;operator&gt;.assignment, 69<BR/>Matrix a = new Matrix(new double[][] { { 2, 0, ...> ]
+"68719476802" [label = <IDENTIFIER, 69<BR/>a<BR/>Matrix a = new Matrix(new double[][] { { 2, 0, ...> ]
+"30064771178" [label = <&lt;operator&gt;.alloc, 69<BR/>new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3...> ]
+"30064771179" [label = <&lt;init&gt;, 69<BR/>new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3...> ]
+"68719476803" [label = <IDENTIFIER, 69<BR/>a<BR/>new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3...> ]
+"30064771180" [label = <&lt;operator&gt;.arrayInitializer, 69<BR/>new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1,...> ]
+"30064771181" [label = <&lt;operator&gt;.arrayInitializer, 70<BR/>{ 2, 0, 1 }> ]
+"90194313258" [label = <LITERAL, 70<BR/>2<BR/>{ 2, 0, 1 }> ]
+"90194313259" [label = <LITERAL, 70<BR/>0<BR/>{ 2, 0, 1 }> ]
+"90194313260" [label = <LITERAL, 70<BR/>1<BR/>{ 2, 0, 1 }> ]
+"30064771182" [label = <&lt;operator&gt;.arrayInitializer, 71<BR/>{ 1, 3, 2 }> ]
+"90194313261" [label = <LITERAL, 71<BR/>1<BR/>{ 1, 3, 2 }> ]
+"90194313262" [label = <LITERAL, 71<BR/>3<BR/>{ 1, 3, 2 }> ]
+"90194313263" [label = <LITERAL, 71<BR/>2<BR/>{ 1, 3, 2 }> ]
+"30064771183" [label = <&lt;operator&gt;.arrayInitializer, 72<BR/>{ 1, 1, 1 }> ]
+"90194313264" [label = <LITERAL, 72<BR/>1<BR/>{ 1, 1, 1 }> ]
+"90194313265" [label = <LITERAL, 72<BR/>1<BR/>{ 1, 1, 1 }> ]
+"90194313266" [label = <LITERAL, 72<BR/>1<BR/>{ 1, 1, 1 }> ]
+"94489280520" [label = <LOCAL, 74<BR/>Matrix id: com.example.math.Matrix> ]
+"30064771184" [label = <&lt;operator&gt;.assignment, 74<BR/>Matrix id = Matrix.identity(3)> ]
+"68719476804" [label = <IDENTIFIER, 74<BR/>id<BR/>Matrix id = Matrix.identity(3)> ]
+"30064771185" [label = <identity, 74<BR/>Matrix.identity(3)> ]
+"68719476805" [label = <IDENTIFIER, 74<BR/>Matrix<BR/>Matrix.identity(3)> ]
+"90194313267" [label = <LITERAL, 74<BR/>3<BR/>Matrix.identity(3)> ]
+"30064771186" [label = <println, 75<BR/>System.out.println(&quot;A =\n&quot; + a)> ]
+"30064771187" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>System.out> ]
+"68719476806" [label = <IDENTIFIER, 75<BR/>System<BR/>System.out.println(&quot;A =\n&quot; + a)> ]
+"55834574864" [label = <FIELD_IDENTIFIER, 75<BR/>out> ]
+"30064771188" [label = <&lt;operator&gt;.addition, 75<BR/>&quot;A =\n&quot; + a> ]
+"90194313268" [label = <LITERAL, 75<BR/>&quot;A =\n&quot;<BR/>&quot;A =\n&quot; + a> ]
+"68719476807" [label = <IDENTIFIER, 75<BR/>a<BR/>&quot;A =\n&quot; + a> ]
+"30064771189" [label = <println, 76<BR/>System.out.println(&quot;A * I =\n&quot; + a.multiply(id))> ]
+"30064771190" [label = <&lt;operator&gt;.fieldAccess, 76<BR/>System.out> ]
+"68719476808" [label = <IDENTIFIER, 76<BR/>System<BR/>System.out.println(&quot;A * I =\n&quot; + a.multiply(id))> ]
+"55834574865" [label = <FIELD_IDENTIFIER, 76<BR/>out> ]
+"30064771191" [label = <&lt;operator&gt;.addition, 76<BR/>&quot;A * I =\n&quot; + a.multiply(id)> ]
+"90194313269" [label = <LITERAL, 76<BR/>&quot;A * I =\n&quot;<BR/>&quot;A * I =\n&quot; + a.multiply(id)> ]
+"30064771192" [label = <multiply, 76<BR/>a.multiply(id)> ]
+"68719476809" [label = <IDENTIFIER, 76<BR/>a<BR/>a.multiply(id)> ]
+"68719476810" [label = <IDENTIFIER, 76<BR/>id<BR/>a.multiply(id)> ]
+"30064771193" [label = <println, 77<BR/>System.out.println(&quot;A^T =\n&quot; + a.transpose())> ]
+"30064771194" [label = <&lt;operator&gt;.fieldAccess, 77<BR/>System.out> ]
+"68719476811" [label = <IDENTIFIER, 77<BR/>System<BR/>System.out.println(&quot;A^T =\n&quot; + a.transpose())> ]
+"55834574866" [label = <FIELD_IDENTIFIER, 77<BR/>out> ]
+"30064771195" [label = <&lt;operator&gt;.addition, 77<BR/>&quot;A^T =\n&quot; + a.transpose()> ]
+"90194313270" [label = <LITERAL, 77<BR/>&quot;A^T =\n&quot;<BR/>&quot;A^T =\n&quot; + a.transpose()> ]
+"30064771196" [label = <transpose, 77<BR/>a.transpose()> ]
+"68719476812" [label = <IDENTIFIER, 77<BR/>a<BR/>a.transpose()> ]
+"30064771197" [label = <println, 78<BR/>System.out.println(&quot;det(A) = &quot; + a.determinant())> ]
+"30064771198" [label = <&lt;operator&gt;.fieldAccess, 78<BR/>System.out> ]
+"68719476813" [label = <IDENTIFIER, 78<BR/>System<BR/>System.out.println(&quot;det(A) = &quot; + a.determinant())> ]
+"55834574867" [label = <FIELD_IDENTIFIER, 78<BR/>out> ]
+"30064771199" [label = <&lt;operator&gt;.addition, 78<BR/>&quot;det(A) = &quot; + a.determinant()> ]
+"90194313271" [label = <LITERAL, 78<BR/>&quot;det(A) = &quot;<BR/>&quot;det(A) = &quot; + a.determinant()> ]
+"30064771200" [label = <determinant, 78<BR/>a.determinant()> ]
+"68719476814" [label = <IDENTIFIER, 78<BR/>a<BR/>a.determinant()> ]
+"30064771201" [label = <println, 79<BR/>System.out.println(&quot;A sym&eacute;trique ? &quot; + a.isSymm...> ]
+"30064771202" [label = <&lt;operator&gt;.fieldAccess, 79<BR/>System.out> ]
+"68719476815" [label = <IDENTIFIER, 79<BR/>System<BR/>System.out.println(&quot;A sym&eacute;trique ? &quot; + a.isSymm...> ]
+"55834574868" [label = <FIELD_IDENTIFIER, 79<BR/>out> ]
+"30064771203" [label = <&lt;operator&gt;.addition, 79<BR/>&quot;A sym&eacute;trique ? &quot; + a.isSymmetric()> ]
+"90194313272" [label = <LITERAL, 79<BR/>&quot;A sym&eacute;trique ? &quot;<BR/>&quot;A sym&eacute;trique ? &quot; + a.isSymmetric()> ]
+"30064771204" [label = <isSymmetric, 79<BR/>a.isSymmetric()> ]
+"68719476816" [label = <IDENTIFIER, 79<BR/>a<BR/>a.isSymmetric()> ]
+"128849018886" [label = <MODIFIER, 67<BR/>PRIVATE> ]
+"128849018887" [label = <MODIFIER, 67<BR/>STATIC> ]
+"124554051587" [label = <METHOD_RETURN, 67<BR/>void> ]
+  "107374182403" -> "25769803785" 
+  "107374182403" -> "128849018886" 
+  "107374182403" -> "128849018887" 
+  "107374182403" -> "124554051587" 
+  "25769803785" -> "30064771175" 
+  "25769803785" -> "94489280519" 
+  "25769803785" -> "30064771177" 
+  "25769803785" -> "30064771179" 
+  "25769803785" -> "94489280520" 
+  "25769803785" -> "30064771184" 
+  "25769803785" -> "30064771186" 
+  "25769803785" -> "30064771189" 
+  "25769803785" -> "30064771193" 
+  "25769803785" -> "30064771197" 
+  "25769803785" -> "30064771201" 
+  "30064771175" -> "30064771176" 
+  "30064771175" -> "90194313257" 
+  "30064771176" -> "68719476801" 
+  "30064771176" -> "55834574863" 
+  "30064771177" -> "68719476802" 
+  "30064771177" -> "30064771178" 
+  "30064771179" -> "68719476803" 
+  "30064771179" -> "30064771180" 
+  "30064771180" -> "30064771181" 
+  "30064771180" -> "30064771182" 
+  "30064771180" -> "30064771183" 
+  "30064771181" -> "90194313258" 
+  "30064771181" -> "90194313259" 
+  "30064771181" -> "90194313260" 
+  "30064771182" -> "90194313261" 
+  "30064771182" -> "90194313262" 
+  "30064771182" -> "90194313263" 
+  "30064771183" -> "90194313264" 
+  "30064771183" -> "90194313265" 
+  "30064771183" -> "90194313266" 
+  "30064771184" -> "68719476804" 
+  "30064771184" -> "30064771185" 
+  "30064771185" -> "68719476805" 
+  "30064771185" -> "90194313267" 
+  "30064771186" -> "30064771187" 
+  "30064771186" -> "30064771188" 
+  "30064771187" -> "68719476806" 
+  "30064771187" -> "55834574864" 
+  "30064771188" -> "90194313268" 
+  "30064771188" -> "68719476807" 
+  "30064771189" -> "30064771190" 
+  "30064771189" -> "30064771191" 
+  "30064771190" -> "68719476808" 
+  "30064771190" -> "55834574865" 
+  "30064771191" -> "90194313269" 
+  "30064771191" -> "30064771192" 
+  "30064771192" -> "68719476809" 
+  "30064771192" -> "68719476810" 
+  "30064771193" -> "30064771194" 
+  "30064771193" -> "30064771195" 
+  "30064771194" -> "68719476811" 
+  "30064771194" -> "55834574866" 
+  "30064771195" -> "90194313270" 
+  "30064771195" -> "30064771196" 
+  "30064771196" -> "68719476812" 
+  "30064771197" -> "30064771198" 
+  "30064771197" -> "30064771199" 
+  "30064771198" -> "68719476813" 
+  "30064771198" -> "55834574867" 
+  "30064771199" -> "90194313271" 
+  "30064771199" -> "30064771200" 
+  "30064771200" -> "68719476814" 
+  "30064771201" -> "30064771202" 
+  "30064771201" -> "30064771203" 
+  "30064771202" -> "68719476815" 
+  "30064771202" -> "55834574868" 
+  "30064771203" -> "90194313272" 
+  "30064771203" -> "30064771204" 
+  "30064771204" -> "68719476816" 
+}

@@ -1,0 +1,33 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771513" [label = <&lt;init&gt;, 15<BR/>super(&quot;Polygone&quot;);> ]
+"30064771519" [label = <&lt;operator&gt;.assignment, 19<BR/>this.vertices = new ArrayList&lt;&gt;(vertices)> ]
+"30064771522" [label = <&lt;init&gt;, 19<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"30064771514" [label = <&lt;operator&gt;.lessThan, 16<BR/>vertices.size() &lt; 3> ]
+"30064771520" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.vertices> ]
+"30064771521" [label = <&lt;operator&gt;.alloc, 19<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"30064771523" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.vertices> ]
+"30064771515" [label = <size, 16<BR/>vertices.size()> ]
+"55834574948" [label = <FIELD_IDENTIFIER, 19<BR/>vertices> ]
+"55834574949" [label = <FIELD_IDENTIFIER, 19<BR/>vertices> ]
+"30064771516" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new IllegalArgumentException(&quot;Un polygo...> ]
+"30064771518" [label = <&lt;init&gt;, 17<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"30064771517" [label = <&lt;operator&gt;.alloc, 17<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"107374182435" [label = <METHOD, 14<BR/>&lt;init&gt;> ]
+"124554051619" [label = <METHOD_RETURN, 14<BR/>void> ]
+  "30064771513" -> "30064771515" 
+  "30064771519" -> "55834574949" 
+  "30064771522" -> "124554051619" 
+  "30064771514" -> "30064771517" 
+  "30064771514" -> "55834574948" 
+  "30064771520" -> "30064771521" 
+  "30064771521" -> "30064771519" 
+  "30064771523" -> "30064771522" 
+  "30064771515" -> "30064771514" 
+  "55834574948" -> "30064771520" 
+  "55834574949" -> "30064771523" 
+  "30064771516" -> "30064771518" 
+  "30064771518" -> "124554051619" 
+  "30064771517" -> "30064771516" 
+  "107374182435" -> "30064771513" 
+}

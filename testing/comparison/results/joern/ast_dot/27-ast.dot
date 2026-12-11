@@ -1,0 +1,56 @@
+digraph "translate" {  
+node [shape="rect"];  
+"107374182427" [label = <METHOD, 32<BR/>translate> ]
+"111669149726" [label = <PARAM, 32<BR/>this> ]
+"111669149727" [label = <PARAM, 32<BR/>double dx> ]
+"111669149728" [label = <PARAM, 32<BR/>double dy> ]
+"25769803823" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"141733920782" [label = <RETURN, 33<BR/>return new Point(x + dx, y + dy);> ]
+"25769803824" [label = <BLOCK, 33<BR/>new Point(x + dx, y + dy)> ]
+"94489280550" [label = <LOCAL, 33<BR/>$obj0: com.example.geometry.Point> ]
+"30064771432" [label = <&lt;operator&gt;.assignment, 33<BR/>$obj0 = new Point(x + dx, y + dy)> ]
+"68719476996" [label = <IDENTIFIER, 33<BR/>$obj0<BR/>$obj0 = new Point(x + dx, y + dy)> ]
+"30064771433" [label = <&lt;operator&gt;.alloc, 33<BR/>new Point(x + dx, y + dy)> ]
+"30064771434" [label = <&lt;init&gt;, 33<BR/>new Point(x + dx, y + dy)> ]
+"68719476997" [label = <IDENTIFIER, 33<BR/>$obj0<BR/>new Point(x + dx, y + dy)> ]
+"30064771435" [label = <&lt;operator&gt;.addition, 33<BR/>x + dx> ]
+"30064771436" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.x> ]
+"68719476998" [label = <IDENTIFIER, 33<BR/>this<BR/>x + dx> ]
+"55834574923" [label = <FIELD_IDENTIFIER, 33<BR/>x> ]
+"68719476999" [label = <IDENTIFIER, 33<BR/>dx<BR/>x + dx> ]
+"30064771437" [label = <&lt;operator&gt;.addition, 33<BR/>y + dy> ]
+"30064771438" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.y> ]
+"68719477000" [label = <IDENTIFIER, 33<BR/>this<BR/>y + dy> ]
+"55834574924" [label = <FIELD_IDENTIFIER, 33<BR/>y> ]
+"68719477001" [label = <IDENTIFIER, 33<BR/>dy<BR/>y + dy> ]
+"68719477002" [label = <IDENTIFIER, 33<BR/>$obj0<BR/>new Point(x + dx, y + dy)> ]
+"128849018952" [label = <MODIFIER, 32<BR/>PUBLIC> ]
+"128849018953" [label = <MODIFIER, 32<BR/>VIRTUAL> ]
+"124554051611" [label = <METHOD_RETURN, 32<BR/>com.example.geometry.Point> ]
+  "107374182427" -> "111669149726" 
+  "107374182427" -> "111669149727" 
+  "107374182427" -> "111669149728" 
+  "107374182427" -> "25769803823" 
+  "107374182427" -> "128849018952" 
+  "107374182427" -> "128849018953" 
+  "107374182427" -> "124554051611" 
+  "25769803823" -> "141733920782" 
+  "141733920782" -> "25769803824" 
+  "25769803824" -> "94489280550" 
+  "25769803824" -> "30064771432" 
+  "25769803824" -> "30064771434" 
+  "25769803824" -> "68719477002" 
+  "30064771432" -> "68719476996" 
+  "30064771432" -> "30064771433" 
+  "30064771434" -> "68719476997" 
+  "30064771434" -> "30064771435" 
+  "30064771434" -> "30064771437" 
+  "30064771435" -> "30064771436" 
+  "30064771435" -> "68719476999" 
+  "30064771436" -> "68719476998" 
+  "30064771436" -> "55834574923" 
+  "30064771437" -> "30064771438" 
+  "30064771437" -> "68719477001" 
+  "30064771438" -> "68719477000" 
+  "30064771438" -> "55834574924" 
+}

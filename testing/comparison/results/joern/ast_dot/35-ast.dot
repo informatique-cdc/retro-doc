@@ -1,0 +1,74 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182435" [label = <METHOD, 14<BR/>&lt;init&gt;> ]
+"111669149737" [label = <PARAM, 14<BR/>this> ]
+"111669149738" [label = <PARAM, 14<BR/>List&lt;Point&gt; vertices> ]
+"25769803839" [label = <BLOCK, 14<BR/>&lt;empty&gt;> ]
+"30064771513" [label = <&lt;init&gt;, 15<BR/>super(&quot;Polygone&quot;);> ]
+"68719477052" [label = <IDENTIFIER, 15<BR/>this<BR/>super(&quot;Polygone&quot;);> ]
+"90194313356" [label = <LITERAL, 15<BR/>&quot;Polygone&quot;<BR/>super(&quot;Polygone&quot;);> ]
+"47244640268" [label = <CONTROL_STRUCTURE, 16<BR/>IF<BR/>if (vertices.size() &lt; 3)> ]
+"30064771514" [label = <&lt;operator&gt;.lessThan, 16<BR/>vertices.size() &lt; 3> ]
+"30064771515" [label = <size, 16<BR/>vertices.size()> ]
+"68719477054" [label = <IDENTIFIER, 16<BR/>vertices<BR/>vertices.size()> ]
+"90194313357" [label = <LITERAL, 16<BR/>3<BR/>vertices.size() &lt; 3> ]
+"25769803840" [label = <BLOCK, 16<BR/>&lt;empty&gt;> ]
+"47244640269" [label = <CONTROL_STRUCTURE, 17<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Un polygone...> ]
+"25769803841" [label = <BLOCK, 17<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"94489280558" [label = <LOCAL, 17<BR/>$obj0: java.lang.IllegalArgumentException> ]
+"30064771516" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new IllegalArgumentException(&quot;Un polygo...> ]
+"68719477055" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>$obj0 = new IllegalArgumentException(&quot;Un polygo...> ]
+"30064771517" [label = <&lt;operator&gt;.alloc, 17<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"30064771518" [label = <&lt;init&gt;, 17<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"68719477056" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"90194313358" [label = <LITERAL, 17<BR/>&quot;Un polygone a au moins 3 sommets&quot;<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"68719477057" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new IllegalArgumentException(&quot;Un polygone a au ...> ]
+"30064771519" [label = <&lt;operator&gt;.assignment, 19<BR/>this.vertices = new ArrayList&lt;&gt;(vertices)> ]
+"30064771520" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.vertices> ]
+"68719477053" [label = <IDENTIFIER, 19<BR/>this<BR/>this.vertices = new ArrayList&lt;&gt;(vertices)> ]
+"55834574948" [label = <FIELD_IDENTIFIER, 19<BR/>vertices> ]
+"30064771521" [label = <&lt;operator&gt;.alloc, 19<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"30064771522" [label = <&lt;init&gt;, 19<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"30064771523" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.vertices> ]
+"68719477058" [label = <IDENTIFIER, 19<BR/>this<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"55834574949" [label = <FIELD_IDENTIFIER, 19<BR/>vertices> ]
+"68719477059" [label = <IDENTIFIER, 19<BR/>vertices<BR/>new ArrayList&lt;&gt;(vertices)> ]
+"128849018970" [label = <> ]
+"128849018971" [label = <MODIFIER, 14<BR/>PUBLIC> ]
+"124554051619" [label = <METHOD_RETURN, 14<BR/>void> ]
+  "107374182435" -> "111669149737" 
+  "107374182435" -> "111669149738" 
+  "107374182435" -> "25769803839" 
+  "107374182435" -> "128849018970" 
+  "107374182435" -> "128849018971" 
+  "107374182435" -> "124554051619" 
+  "25769803839" -> "30064771513" 
+  "25769803839" -> "47244640268" 
+  "25769803839" -> "30064771519" 
+  "25769803839" -> "30064771522" 
+  "30064771513" -> "68719477052" 
+  "30064771513" -> "90194313356" 
+  "47244640268" -> "30064771514" 
+  "47244640268" -> "25769803840" 
+  "30064771514" -> "30064771515" 
+  "30064771514" -> "90194313357" 
+  "30064771515" -> "68719477054" 
+  "25769803840" -> "47244640269" 
+  "47244640269" -> "25769803841" 
+  "25769803841" -> "94489280558" 
+  "25769803841" -> "30064771516" 
+  "25769803841" -> "30064771518" 
+  "25769803841" -> "68719477057" 
+  "30064771516" -> "68719477055" 
+  "30064771516" -> "30064771517" 
+  "30064771518" -> "68719477056" 
+  "30064771518" -> "90194313358" 
+  "30064771519" -> "30064771520" 
+  "30064771519" -> "30064771521" 
+  "30064771520" -> "68719477053" 
+  "30064771520" -> "55834574948" 
+  "30064771522" -> "30064771523" 
+  "30064771522" -> "68719477059" 
+  "30064771523" -> "68719477058" 
+  "30064771523" -> "55834574949" 
+}

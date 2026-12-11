@@ -1,0 +1,105 @@
+{
+  "method": "com.example.Main.main:void(java.lang.String[])",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static void main(String[] args)",
+      "line": 23,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "CALL",
+      "label": "demoMath()",
+      "line": 24,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoMath:void()"
+    },
+    {
+      "id": 2,
+      "type": "CALL",
+      "label": "demoFractions()",
+      "line": 25,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoFractions:void()"
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "demoMatrix()",
+      "line": 26,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoMatrix:void()"
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "demoStatistics()",
+      "line": 27,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoStatistics:void()"
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "demoCalculator()",
+      "line": 28,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoCalculator:void()"
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "demoGeometry()",
+      "line": 29,
+      "column": 9,
+      "method_full_name": "com.example.Main.demoGeometry:void()"
+    },
+    {
+      "id": 7,
+      "type": "exit",
+      "label": "RET",
+      "line": 23,
+      "column": 19,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 7,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

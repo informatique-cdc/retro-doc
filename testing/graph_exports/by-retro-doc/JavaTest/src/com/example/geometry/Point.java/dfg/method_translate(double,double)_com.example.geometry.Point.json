@@ -1,0 +1,136 @@
+{
+  "scope": "method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point",
+  "method_name": "translate",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "dx",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:dx",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "dy",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:dy",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:33:use:11f6ad8e",
+      "line": 33,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "dx",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dx",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:33:use:4a2b94f8",
+      "line": 33
+    },
+    {
+      "id": 4,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:33:use:95cb0bfd",
+      "line": 33,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 5,
+      "variable": "dy",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dy",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:33:use:d7dd16a4",
+      "line": 33
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dx",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dy",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:dx": [
+      0
+    ],
+    "param:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:dy": [
+      1
+    ]
+  },
+  "uses": {
+    "field:com.example.geometry.Point#x:double": [
+      2
+    ],
+    "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dx": [
+      3
+    ],
+    "field:com.example.geometry.Point#y:double": [
+      4
+    ],
+    "local:method:com.example.geometry.Point#translate(double,double):com.example.geometry.Point:0:dy": [
+      5
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 4,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

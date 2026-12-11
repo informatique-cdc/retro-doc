@@ -1,0 +1,50 @@
+digraph "add" {  
+node [shape="rect"];  
+"30064772017" [label = <&lt;operator&gt;.assignment, 40<BR/>int num = this.numerator * other.denominator + ...> ]
+"30064772025" [label = <&lt;operator&gt;.assignment, 41<BR/>int den = this.denominator * other.denominator> ]
+"141733920831" [label = <RETURN, 42<BR/>return new Fraction(num, den);> ]
+"30064772018" [label = <&lt;operator&gt;.addition, 40<BR/>this.numerator * other.denominator + other.nume...> ]
+"30064772026" [label = <&lt;operator&gt;.multiplication, 41<BR/>this.denominator * other.denominator> ]
+"30064772019" [label = <&lt;operator&gt;.multiplication, 40<BR/>this.numerator * other.denominator> ]
+"30064772022" [label = <&lt;operator&gt;.multiplication, 40<BR/>other.numerator * this.denominator> ]
+"30064772027" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.denominator> ]
+"30064772028" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>other.denominator> ]
+"30064772029" [label = <&lt;operator&gt;.assignment, 42<BR/>$obj0 = new Fraction(num, den)> ]
+"30064772031" [label = <&lt;init&gt;, 42<BR/>new Fraction(num, den)> ]
+"30064772020" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>this.numerator> ]
+"30064772021" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>other.denominator> ]
+"30064772023" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>other.numerator> ]
+"30064772024" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>this.denominator> ]
+"55834575046" [label = <FIELD_IDENTIFIER, 41<BR/>denominator> ]
+"55834575047" [label = <FIELD_IDENTIFIER, 41<BR/>denominator> ]
+"30064772030" [label = <&lt;operator&gt;.alloc, 42<BR/>new Fraction(num, den)> ]
+"55834575042" [label = <FIELD_IDENTIFIER, 40<BR/>numerator> ]
+"55834575043" [label = <FIELD_IDENTIFIER, 40<BR/>denominator> ]
+"55834575044" [label = <FIELD_IDENTIFIER, 40<BR/>numerator> ]
+"55834575045" [label = <FIELD_IDENTIFIER, 40<BR/>denominator> ]
+"107374182484" [label = <METHOD, 39<BR/>add> ]
+"124554051668" [label = <METHOD_RETURN, 39<BR/>com.example.math.Fraction> ]
+  "30064772017" -> "55834575046" 
+  "30064772025" -> "30064772030" 
+  "141733920831" -> "124554051668" 
+  "30064772018" -> "30064772017" 
+  "30064772026" -> "30064772025" 
+  "30064772019" -> "55834575044" 
+  "30064772022" -> "30064772018" 
+  "30064772027" -> "55834575047" 
+  "30064772028" -> "30064772026" 
+  "30064772029" -> "30064772031" 
+  "30064772031" -> "141733920831" 
+  "30064772020" -> "55834575043" 
+  "30064772021" -> "30064772019" 
+  "30064772023" -> "55834575045" 
+  "30064772024" -> "30064772022" 
+  "55834575046" -> "30064772027" 
+  "55834575047" -> "30064772028" 
+  "30064772030" -> "30064772029" 
+  "55834575042" -> "30064772020" 
+  "55834575043" -> "30064772021" 
+  "55834575044" -> "30064772023" 
+  "55834575045" -> "30064772024" 
+  "107374182484" -> "55834575042" 
+}

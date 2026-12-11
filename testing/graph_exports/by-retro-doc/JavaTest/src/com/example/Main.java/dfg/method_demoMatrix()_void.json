@@ -1,0 +1,106 @@
+{
+  "scope": "method:com.example.Main#demoMatrix():void",
+  "method_name": "demoMatrix",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "a",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:69:def:a1573cb3",
+      "line": 69,
+      "type_simple": "Matrix"
+    },
+    {
+      "id": 1,
+      "variable": "id",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:id",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:74:def:c2926fda",
+      "line": 74,
+      "type_simple": "Matrix"
+    },
+    {
+      "id": 2,
+      "variable": "a",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:75:use:86f7e437",
+      "line": 75
+    },
+    {
+      "id": 3,
+      "variable": "id",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:id",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 76,
+        "line_end": 76
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:76:use:87ea5dfc",
+      "line": 76
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:a",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoMatrix():void:0:id",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.Main#demoMatrix():void:0:a": [
+      0
+    ],
+    "local:method:com.example.Main#demoMatrix():void:0:id": [
+      1
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#demoMatrix():void:0:a": [
+      2
+    ],
+    "local:method:com.example.Main#demoMatrix():void:0:id": [
+      3
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 2,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

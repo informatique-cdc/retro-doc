@@ -1,0 +1,14 @@
+digraph "valueOf" {  
+node [shape="rect"];  
+"107374182526" [label = <METHOD, 6<BR/>valueOf> ]
+"111669149883" [label = <PARAM, 6<BR/>java.lang.String name> ]
+"25769804083" [label = <> ]
+"128849019229" [label = <MODIFIER, 6<BR/>PUBLIC> ]
+"128849019230" [label = <MODIFIER, 6<BR/>STATIC> ]
+"124554051710" [label = <METHOD_RETURN, 6<BR/>com.example.math.Operation> ]
+  "107374182526" -> "111669149883" 
+  "107374182526" -> "25769804083" 
+  "107374182526" -> "128849019229" 
+  "107374182526" -> "128849019230" 
+  "107374182526" -> "124554051710" 
+}

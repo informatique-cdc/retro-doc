@@ -1,0 +1,2921 @@
+{
+  "file": "src\\com\\example\\math\\Operation.java",
+  "namespace": "com.example.math",
+  "imports": [],
+  "types": [
+    {
+      "name": "Operation",
+      "full_name": "com.example.math.Operation",
+      "line_start": 6,
+      "code": "public enum Operation",
+      "inherits_from": "java.lang.Enum",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "ADD",
+          "type": "com.example.math.Operation",
+          "line": 7,
+          "code": "ADD(\"+\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "SUBTRACT",
+          "type": "com.example.math.Operation",
+          "line": 8,
+          "code": "SUBTRACT(\"-\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "MULTIPLY",
+          "type": "com.example.math.Operation",
+          "line": 9,
+          "code": "MULTIPLY(\"*\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "DIVIDE",
+          "type": "com.example.math.Operation",
+          "line": 10,
+          "code": "DIVIDE(\"/\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "MODULO",
+          "type": "com.example.math.Operation",
+          "line": 11,
+          "code": "MODULO(\"%\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "POWER",
+          "type": "com.example.math.Operation",
+          "line": 12,
+          "code": "POWER(\"^\")",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "symbol",
+          "type": "java.lang.String",
+          "line": 14,
+          "code": "String symbol",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "$VALUES",
+          "type": "com.example.math.Operation[]",
+          "line": 6,
+          "code": "com.example.math.Operation[] $VALUES",
+          "modifiers": [
+            "final",
+            "private",
+            "static"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+          "signature": "void(java.lang.String,int,java.lang.String)",
+          "code": "Operation(String symbol)",
+          "line_start": 16,
+          "line_end": 18,
+          "modifiers": [
+            "constructor"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Operation",
+              "index": 0,
+              "varargs": false,
+              "line": 16
+            },
+            {
+              "name": "$name",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 16
+            },
+            {
+              "name": "$ordinal",
+              "type": "int",
+              "index": 2,
+              "varargs": false,
+              "line": 16
+            },
+            {
+              "name": "symbol",
+              "type": "java.lang.String",
+              "index": 3,
+              "varargs": false,
+              "line": 16
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 16,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 5,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.symbol = symbol",
+                "line_number": 17,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.lang.String",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.symbol",
+                    "line_number": 17,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 17,
+                        "column_number": 9,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "symbol",
+                        "line_number": 17,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "symbol",
+                    "code": "symbol",
+                    "line_number": 17,
+                    "column_number": 23,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getSymbol",
+          "full_name": "com.example.math.Operation.getSymbol:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String getSymbol()",
+          "line_start": 20,
+          "line_end": 22,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Operation",
+              "index": 0,
+              "varargs": false,
+              "line": 20
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 20,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return symbol;",
+                "line_number": 21,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.symbol",
+                    "line_number": 21,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 21,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "symbol",
+                        "line_number": 21,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "apply",
+          "full_name": "com.example.math.Operation.apply:double(double,double)",
+          "signature": "double(double,double)",
+          "code": "public double apply(double a, double b)",
+          "line_start": 24,
+          "line_end": 52,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Operation",
+              "index": 0,
+              "varargs": false,
+              "line": 24
+            },
+            {
+              "name": "a",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 24
+            },
+            {
+              "name": "b",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 24
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 24,
+            "column_number": 45,
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "result",
+                "code": "double result",
+                "line_number": 25,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "switch(this)",
+                "line_number": 26,
+                "column_number": 9,
+                "control_structure_type": "SWITCH",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 26,
+                    "column_number": 17,
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": -1
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 26,
+                    "column_number": 9,
+                    "type_full_name": "ANY",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "ADD",
+                        "order": 1,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.ADD",
+                        "line_number": 27,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 27,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "ADD",
+                            "line_number": 27,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 28,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = a + b",
+                            "line_number": 28,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 28,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "a + b",
+                                "line_number": 28,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 28,
+                                    "column_number": 26,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 28,
+                                    "column_number": 30,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 29,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 2,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "SUBTRACT",
+                        "order": 4,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.SUBTRACT",
+                        "line_number": 30,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 5,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 30,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "SUBTRACT",
+                            "line_number": 30,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 31,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 6,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = a - b",
+                            "line_number": 31,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 31,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.subtraction",
+                                "code": "a - b",
+                                "line_number": 31,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.subtraction",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 31,
+                                    "column_number": 26,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 31,
+                                    "column_number": 30,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 32,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 2,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "MULTIPLY",
+                        "order": 7,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.MULTIPLY",
+                        "line_number": 33,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 8,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 33,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "MULTIPLY",
+                            "line_number": 33,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 34,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 9,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = a * b",
+                            "line_number": 34,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 34,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.multiplication",
+                                "code": "a * b",
+                                "line_number": 34,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.multiplication",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 34,
+                                    "column_number": 26,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 34,
+                                    "column_number": 30,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 35,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 2,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "DIVIDE",
+                        "order": 10,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.DIVIDE",
+                        "line_number": 36,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 11,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 36,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "DIVIDE",
+                            "line_number": 36,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 37,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 12,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "if (b == 0)",
+                            "line_number": 37,
+                            "column_number": 17,
+                            "control_structure_type": "IF",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.equals",
+                                "code": "b == 0",
+                                "line_number": 37,
+                                "column_number": 21,
+                                "method_full_name": "<operator>.equals",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 37,
+                                    "column_number": 21,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "0",
+                                    "line_number": 37,
+                                    "column_number": 26,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "BLOCK",
+                                "line_number": 37,
+                                "column_number": 29,
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "CONTROL_STRUCTURE",
+                                    "code": "throw new ArithmeticException(\"Division par zéro\");",
+                                    "line_number": 38,
+                                    "column_number": 21,
+                                    "control_structure_type": "THROW",
+                                    "order": 1,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "BLOCK",
+                                        "code": "new ArithmeticException(\"Division par zéro\")",
+                                        "line_number": 38,
+                                        "column_number": 27,
+                                        "type_full_name": "java.lang.ArithmeticException",
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "LOCAL",
+                                            "name": "$obj0",
+                                            "code": "$obj0",
+                                            "line_number": 38,
+                                            "column_number": 27,
+                                            "type_full_name": "java.lang.ArithmeticException",
+                                            "order": 1
+                                          },
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<operator>.assignment",
+                                            "code": "$obj0 = new ArithmeticException(\"Division par zéro\")",
+                                            "line_number": 38,
+                                            "column_number": 27,
+                                            "method_full_name": "<operator>.assignment",
+                                            "type_full_name": "java.lang.ArithmeticException",
+                                            "order": 2,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "IDENTIFIER",
+                                                "name": "$obj0",
+                                                "code": "$obj0",
+                                                "line_number": 38,
+                                                "column_number": 27,
+                                                "type_full_name": "java.lang.ArithmeticException",
+                                                "order": 1,
+                                                "argument_index": 1
+                                              },
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.alloc",
+                                                "code": "new ArithmeticException(\"Division par zéro\")",
+                                                "line_number": 38,
+                                                "column_number": 27,
+                                                "method_full_name": "<operator>.alloc",
+                                                "type_full_name": "java.lang.ArithmeticException",
+                                                "order": 2,
+                                                "argument_index": 2
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<init>",
+                                            "code": "new ArithmeticException(\"Division par zéro\")",
+                                            "line_number": 38,
+                                            "method_full_name": "java.lang.ArithmeticException.<init>:void(java.lang.String)",
+                                            "type_full_name": "void",
+                                            "order": 3,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "IDENTIFIER",
+                                                "name": "$obj0",
+                                                "code": "$obj0",
+                                                "line_number": 38,
+                                                "column_number": 27,
+                                                "type_full_name": "java.lang.ArithmeticException",
+                                                "order": 1,
+                                                "argument_index": 0
+                                              },
+                                              {
+                                                "kind": "LITERAL",
+                                                "code": "\"Division par zéro\"",
+                                                "line_number": 38,
+                                                "column_number": 51,
+                                                "type_full_name": "java.lang.String",
+                                                "order": 2,
+                                                "argument_index": 1
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "$obj0",
+                                            "code": "$obj0",
+                                            "line_number": 38,
+                                            "column_number": 27,
+                                            "type_full_name": "java.lang.ArithmeticException",
+                                            "order": 4,
+                                            "argument_index": 1
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = a / b",
+                            "line_number": 40,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 40,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.division",
+                                "code": "a / b",
+                                "line_number": 40,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.division",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 40,
+                                    "column_number": 26,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 40,
+                                    "column_number": 30,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 41,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 3,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "MODULO",
+                        "order": 13,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.MODULO",
+                        "line_number": 42,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 14,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 42,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "MODULO",
+                            "line_number": 42,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 43,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 15,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = a % b",
+                            "line_number": 43,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 43,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.modulo",
+                                "code": "a % b",
+                                "line_number": 43,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.modulo",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 43,
+                                    "column_number": 26,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 43,
+                                    "column_number": 30,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 44,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 2,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "case",
+                        "code": "POWER",
+                        "order": 16,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.POWER",
+                        "line_number": 45,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 17,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 45,
+                            "column_number": 18,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "POWER",
+                            "line_number": 45,
+                            "column_number": 18,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 46,
+                        "column_number": 17,
+                        "type_full_name": "ANY",
+                        "order": 18,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.assignment",
+                            "code": "result = Math.pow(a, b)",
+                            "line_number": 46,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.assignment",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "result",
+                                "code": "result",
+                                "line_number": 46,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "pow",
+                                "code": "Math.pow(a, b)",
+                                "line_number": 46,
+                                "column_number": 26,
+                                "method_full_name": "java.lang.Math.pow:double(double,double)",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "Math",
+                                    "code": "Math",
+                                    "line_number": 46,
+                                    "column_number": 26,
+                                    "type_full_name": "java.lang.Math",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 46,
+                                    "column_number": 35,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 46,
+                                    "column_number": 38,
+                                    "type_full_name": "double",
+                                    "order": 3,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CONTROL_STRUCTURE",
+                            "code": "break;",
+                            "line_number": 47,
+                            "column_number": 17,
+                            "control_structure_type": "BREAK",
+                            "order": 2,
+                            "argument_index": -1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "JUMP_TARGET",
+                        "name": "default",
+                        "code": "default",
+                        "order": 19,
+                        "argument_index": -1
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalStateException(\"Opération inconnue : \" + this);",
+                        "line_number": 49,
+                        "column_number": 17,
+                        "control_structure_type": "THROW",
+                        "order": 20,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalStateException(\"Opération inconnue : \" + this)",
+                            "line_number": 49,
+                            "column_number": 23,
+                            "type_full_name": "java.lang.IllegalStateException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 49,
+                                "column_number": 23,
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj1 = new IllegalStateException(\"Opération inconnue : \" + this)",
+                                "line_number": 49,
+                                "column_number": 23,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 49,
+                                    "column_number": 23,
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalStateException(\"Opération inconnue : \" + this)",
+                                    "line_number": 49,
+                                    "column_number": 23,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalStateException(\"Opération inconnue : \" + this)",
+                                "line_number": 49,
+                                "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 49,
+                                    "column_number": 23,
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "\"Opération inconnue : \" + this",
+                                    "line_number": 49,
+                                    "column_number": 49,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "\"Opération inconnue : \"",
+                                        "line_number": 49,
+                                        "column_number": 49,
+                                        "type_full_name": "java.lang.String",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 49,
+                                        "column_number": 75,
+                                        "type_full_name": "com.example.math.Operation",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 49,
+                                "column_number": 23,
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return result;",
+                "line_number": 51,
+                "column_number": 9,
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "result",
+                    "code": "result",
+                    "line_number": 51,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "fromSymbol",
+          "full_name": "com.example.math.Operation.fromSymbol:com.example.math.Operation(java.lang.String)",
+          "signature": "com.example.math.Operation(java.lang.String)",
+          "code": "public static Operation fromSymbol(String symbol)",
+          "line_start": 54,
+          "line_end": 61,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Operation",
+          "parameters": [
+            {
+              "name": "symbol",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 54
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 54,
+            "column_number": 55,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "$iterLocal0",
+                "code": "$iterLocal0",
+                "line_number": 55,
+                "column_number": 29,
+                "type_full_name": "com.example.math.Operation[]",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "values()",
+                "line_number": 55,
+                "column_number": 29,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation[]",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "$iterLocal0",
+                    "code": "$iterLocal0",
+                    "line_number": 55,
+                    "column_number": 29,
+                    "type_full_name": "com.example.math.Operation[]",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "values",
+                    "code": "values()",
+                    "line_number": 55,
+                    "column_number": 29,
+                    "method_full_name": "com.example.math.Operation.values:com.example.math.Operation[]()",
+                    "type_full_name": "com.example.math.Operation[]",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (Operation op : values()) {\n    if (op.symbol.equals(symbol)) {\n        return op;\n    }\n}",
+                "line_number": 55,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "LOCAL",
+                    "name": "$idx0",
+                    "code": "$idx0",
+                    "line_number": 55,
+                    "type_full_name": "int",
+                    "order": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.assignment",
+                    "code": "int $idx0 = 0",
+                    "line_number": 55,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.assignment",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "$idx0 < $iterLocal0.length",
+                    "line_number": 55,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.sizeOf",
+                        "code": "$iterLocal0.length",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.sizeOf",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$iterLocal0",
+                            "code": "$iterLocal0",
+                            "line_number": 55,
+                            "column_number": 9,
+                            "type_full_name": "com.example.math.Operation[]",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "$idx0++",
+                    "line_number": 55,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 55,
+                    "column_number": 39,
+                    "order": 5,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "op",
+                        "code": "op",
+                        "line_number": 55,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "line_number": 55,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "op",
+                            "code": "op",
+                            "line_number": 55,
+                            "column_number": 9,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.indexAccess",
+                            "line_number": 55,
+                            "column_number": 9,
+                            "method_full_name": "<operator>.indexAccess",
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$iterLocal0",
+                                "code": "$iterLocal0",
+                                "line_number": 55,
+                                "column_number": 9,
+                                "type_full_name": "com.example.math.Operation[]",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$idx0",
+                                "code": "$idx0",
+                                "line_number": 55,
+                                "column_number": 9,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (op.symbol.equals(symbol))",
+                        "line_number": 56,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "equals",
+                            "code": "op.symbol.equals(symbol)",
+                            "line_number": 56,
+                            "column_number": 17,
+                            "method_full_name": "java.lang.String.equals:boolean(java.lang.Object)",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "op.symbol",
+                                "line_number": 56,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.lang.String",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "op",
+                                    "code": "op",
+                                    "line_number": 56,
+                                    "column_number": 17,
+                                    "type_full_name": "com.example.math.Operation",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "symbol",
+                                    "line_number": 56,
+                                    "column_number": 20,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "symbol",
+                                "code": "symbol",
+                                "line_number": 56,
+                                "column_number": 34,
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 56,
+                            "column_number": 43,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "RETURN",
+                                "code": "return op;",
+                                "line_number": 57,
+                                "column_number": 17,
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "op",
+                                    "code": "op",
+                                    "line_number": 57,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.math.Operation",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "throw new IllegalArgumentException(\"Symbole inconnu : \" + symbol);",
+                "line_number": 60,
+                "column_number": 9,
+                "control_structure_type": "THROW",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new IllegalArgumentException(\"Symbole inconnu : \" + symbol)",
+                    "line_number": 60,
+                    "column_number": 15,
+                    "type_full_name": "java.lang.IllegalArgumentException",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj2",
+                        "code": "$obj2",
+                        "line_number": 60,
+                        "column_number": 15,
+                        "type_full_name": "java.lang.IllegalArgumentException",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj2 = new IllegalArgumentException(\"Symbole inconnu : \" + symbol)",
+                        "line_number": 60,
+                        "column_number": 15,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "java.lang.IllegalArgumentException",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj2",
+                            "code": "$obj2",
+                            "line_number": 60,
+                            "column_number": 15,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new IllegalArgumentException(\"Symbole inconnu : \" + symbol)",
+                            "line_number": 60,
+                            "column_number": 15,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new IllegalArgumentException(\"Symbole inconnu : \" + symbol)",
+                        "line_number": 60,
+                        "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj2",
+                            "code": "$obj2",
+                            "line_number": 60,
+                            "column_number": 15,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "\"Symbole inconnu : \" + symbol",
+                            "line_number": 60,
+                            "column_number": 44,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "java.lang.String",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "LITERAL",
+                                "code": "\"Symbole inconnu : \"",
+                                "line_number": 60,
+                                "column_number": 44,
+                                "type_full_name": "java.lang.String",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "symbol",
+                                "code": "symbol",
+                                "line_number": 60,
+                                "column_number": 67,
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj2",
+                        "code": "$obj2",
+                        "line_number": 60,
+                        "column_number": 15,
+                        "type_full_name": "java.lang.IllegalArgumentException",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "values",
+          "full_name": "com.example.math.Operation.values:com.example.math.Operation[]()",
+          "signature": "com.example.math.Operation[]()",
+          "code": "values",
+          "line_start": 6,
+          "line_end": 62,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Operation[]",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 1,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "valueOf",
+          "full_name": "com.example.math.Operation.valueOf:com.example.math.Operation(java.lang.String)",
+          "signature": "com.example.math.Operation(java.lang.String)",
+          "code": "valueOf",
+          "line_start": 6,
+          "line_end": 62,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Operation",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 6
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "<clinit>",
+          "full_name": "com.example.math.Operation.<clinit>:void()",
+          "signature": "void()",
+          "code": "<clinit>",
+          "line_start": 6,
+          "line_end": 62,
+          "modifiers": [
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 1,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.ADD = ADD(\"+\")",
+                "line_number": 7,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.ADD",
+                    "line_number": 7,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 7,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "ADD",
+                        "line_number": 7,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "ADD(\"+\")",
+                    "line_number": 7,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"ADD\", 0, \"+\")",
+                "line_number": 7,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.ADD",
+                    "line_number": 7,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 7,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "ADD",
+                        "line_number": 7,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"ADD\"",
+                    "line_number": 7,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 7,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"+\"",
+                    "line_number": 7,
+                    "column_number": 9,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.SUBTRACT = SUBTRACT(\"-\")",
+                "line_number": 8,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.SUBTRACT",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "SUBTRACT",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "SUBTRACT(\"-\")",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"SUBTRACT\", 1, \"-\")",
+                "line_number": 8,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.SUBTRACT",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "SUBTRACT",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"SUBTRACT\"",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "1",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"-\"",
+                    "line_number": 8,
+                    "column_number": 14,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.MULTIPLY = MULTIPLY(\"*\")",
+                "line_number": 9,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.MULTIPLY",
+                    "line_number": 9,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 9,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "MULTIPLY",
+                        "line_number": 9,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "MULTIPLY(\"*\")",
+                    "line_number": 9,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"MULTIPLY\", 2, \"*\")",
+                "line_number": 9,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.MULTIPLY",
+                    "line_number": 9,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 9,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "MULTIPLY",
+                        "line_number": 9,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"MULTIPLY\"",
+                    "line_number": 9,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "2",
+                    "line_number": 9,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"*\"",
+                    "line_number": 9,
+                    "column_number": 14,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.DIVIDE = DIVIDE(\"/\")",
+                "line_number": 10,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.DIVIDE",
+                    "line_number": 10,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 10,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "DIVIDE",
+                        "line_number": 10,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "DIVIDE(\"/\")",
+                    "line_number": 10,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"DIVIDE\", 3, \"/\")",
+                "line_number": 10,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.DIVIDE",
+                    "line_number": 10,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 10,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "DIVIDE",
+                        "line_number": 10,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"DIVIDE\"",
+                    "line_number": 10,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "3",
+                    "line_number": 10,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"/\"",
+                    "line_number": 10,
+                    "column_number": 12,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.MODULO = MODULO(\"%\")",
+                "line_number": 11,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 9,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.MODULO",
+                    "line_number": 11,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 11,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "MODULO",
+                        "line_number": 11,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "MODULO(\"%\")",
+                    "line_number": 11,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"MODULO\", 4, \"%\")",
+                "line_number": 11,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 10,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.MODULO",
+                    "line_number": 11,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 11,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "MODULO",
+                        "line_number": 11,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"MODULO\"",
+                    "line_number": 11,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "4",
+                    "line_number": 11,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"%\"",
+                    "line_number": 11,
+                    "column_number": 12,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Operation.POWER = POWER(\"^\")",
+                "line_number": 12,
+                "column_number": 5,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation",
+                "order": 11,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.POWER",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "POWER",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "POWER(\"^\")",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "com.example.math.Operation(\"POWER\", 5, \"^\")",
+                "line_number": 12,
+                "column_number": 5,
+                "method_full_name": "com.example.math.Operation.<init>:void(java.lang.String,int,java.lang.String)",
+                "type_full_name": "void",
+                "order": 12,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.POWER",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "POWER",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"POWER\"",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "5",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"^\"",
+                    "line_number": 12,
+                    "column_number": 11,
+                    "type_full_name": "java.lang.String",
+                    "order": 4,
+                    "argument_index": 3
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "$VALUES = {ADD, SUBTRACT, MULTIPLY, DIVIDE, MODULO, POWER}",
+                "line_number": 6,
+                "column_number": 1,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Operation[]",
+                "order": 13,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Operation.$VALUES",
+                    "line_number": 6,
+                    "column_number": 1,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.math.Operation[]",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Operation",
+                        "line_number": 6,
+                        "column_number": 1,
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "$VALUES",
+                        "line_number": 6,
+                        "column_number": 1,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.arrayInitializer",
+                    "code": "{ADD, SUBTRACT, MULTIPLY, DIVIDE, MODULO, POWER}",
+                    "line_number": 6,
+                    "column_number": 1,
+                    "method_full_name": "<operator>.arrayInitializer",
+                    "type_full_name": "com.example.math.Operation[]",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.ADD",
+                        "line_number": 7,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 7,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "ADD",
+                            "line_number": 7,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.SUBTRACT",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 8,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "SUBTRACT",
+                            "line_number": 8,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.MULTIPLY",
+                        "line_number": 9,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 3,
+                        "argument_index": 3,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 9,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "MULTIPLY",
+                            "line_number": 9,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.DIVIDE",
+                        "line_number": 10,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 4,
+                        "argument_index": 4,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 10,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "DIVIDE",
+                            "line_number": 10,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.MODULO",
+                        "line_number": 11,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 5,
+                        "argument_index": 5,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 11,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "MODULO",
+                            "line_number": 11,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "Operation.POWER",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.math.Operation",
+                        "order": 6,
+                        "argument_index": 6,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Operation",
+                            "line_number": 12,
+                            "column_number": 5,
+                            "type_full_name": "com.example.math.Operation",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "POWER",
+                            "line_number": 12,
+                            "column_number": 5,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

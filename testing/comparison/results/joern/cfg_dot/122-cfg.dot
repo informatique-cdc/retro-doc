@@ -1,0 +1,12 @@
+digraph "getSymbol" {  
+node [shape="rect"];  
+"141733920877" [label = <RETURN, 21<BR/>return symbol;> ]
+"30064772456" [label = <&lt;operator&gt;.fieldAccess, 21<BR/>this.symbol> ]
+"55834575141" [label = <FIELD_IDENTIFIER, 21<BR/>symbol> ]
+"107374182522" [label = <METHOD, 20<BR/>getSymbol> ]
+"124554051706" [label = <METHOD_RETURN, 20<BR/>java.lang.String> ]
+  "141733920877" -> "124554051706" 
+  "30064772456" -> "141733920877" 
+  "55834575141" -> "30064772456" 
+  "107374182522" -> "55834575141" 
+}

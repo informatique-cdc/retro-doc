@@ -1,0 +1,14 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"30064772193" [label = <&lt;operator&gt;.assignment, 8<BR/>double MathUtils.EPSILON = 1e-9> ]
+"30064772194" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>MathUtils.EPSILON> ]
+"176093659163" [label = <TYPE_REF, 8<BR/>MathUtils> ]
+"55834575078" [label = <FIELD_IDENTIFIER, 8<BR/>EPSILON> ]
+"107374182505" [label = <METHOD, 6<BR/>&lt;clinit&gt;> ]
+"124554051689" [label = <METHOD_RETURN, 6<BR/>void> ]
+  "30064772193" -> "124554051689" 
+  "30064772194" -> "30064772193" 
+  "176093659163" -> "55834575078" 
+  "55834575078" -> "30064772194" 
+  "107374182505" -> "176093659163" 
+}

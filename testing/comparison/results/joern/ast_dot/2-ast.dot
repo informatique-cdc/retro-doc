@@ -1,0 +1,264 @@
+digraph "demoFractions" {  
+node [shape="rect"];  
+"107374182402" [label = <METHOD, 51<BR/>demoFractions> ]
+"25769803781" [label = <BLOCK, 51<BR/>&lt;empty&gt;> ]
+"30064771122" [label = <println, 52<BR/>System.out.println(&quot;\n=== Fractions ===&quot;)> ]
+"30064771123" [label = <&lt;operator&gt;.fieldAccess, 52<BR/>System.out> ]
+"68719476762" [label = <IDENTIFIER, 52<BR/>System<BR/>System.out.println(&quot;\n=== Fractions ===&quot;)> ]
+"55834574857" [label = <FIELD_IDENTIFIER, 52<BR/>out> ]
+"90194313238" [label = <LITERAL, 52<BR/>&quot;\n=== Fractions ===&quot;<BR/>System.out.println(&quot;\n=== Fractions ===&quot;)> ]
+"94489280514" [label = <LOCAL, 53<BR/>Fraction half: com.example.math.Fraction> ]
+"30064771124" [label = <&lt;operator&gt;.assignment, 53<BR/>Fraction half = new Fraction(1, 2)> ]
+"68719476763" [label = <IDENTIFIER, 53<BR/>half<BR/>Fraction half = new Fraction(1, 2)> ]
+"30064771125" [label = <&lt;operator&gt;.alloc, 53<BR/>new Fraction(1, 2)> ]
+"30064771126" [label = <&lt;init&gt;, 53<BR/>new Fraction(1, 2)> ]
+"68719476764" [label = <IDENTIFIER, 53<BR/>half<BR/>new Fraction(1, 2)> ]
+"90194313239" [label = <LITERAL, 53<BR/>1<BR/>new Fraction(1, 2)> ]
+"90194313240" [label = <LITERAL, 53<BR/>2<BR/>new Fraction(1, 2)> ]
+"94489280515" [label = <LOCAL, 54<BR/>Fraction third: com.example.math.Fraction> ]
+"30064771127" [label = <&lt;operator&gt;.assignment, 54<BR/>Fraction third = new Fraction(1, 3)> ]
+"68719476765" [label = <IDENTIFIER, 54<BR/>third<BR/>Fraction third = new Fraction(1, 3)> ]
+"30064771128" [label = <&lt;operator&gt;.alloc, 54<BR/>new Fraction(1, 3)> ]
+"30064771129" [label = <&lt;init&gt;, 54<BR/>new Fraction(1, 3)> ]
+"68719476766" [label = <IDENTIFIER, 54<BR/>third<BR/>new Fraction(1, 3)> ]
+"90194313241" [label = <LITERAL, 54<BR/>1<BR/>new Fraction(1, 3)> ]
+"90194313242" [label = <LITERAL, 54<BR/>3<BR/>new Fraction(1, 3)> ]
+"30064771130" [label = <println, 55<BR/>System.out.println(half + &quot; + &quot; + third + &quot; = &quot;...> ]
+"30064771131" [label = <&lt;operator&gt;.fieldAccess, 55<BR/>System.out> ]
+"68719476767" [label = <IDENTIFIER, 55<BR/>System<BR/>System.out.println(half + &quot; + &quot; + third + &quot; = &quot;...> ]
+"55834574858" [label = <FIELD_IDENTIFIER, 55<BR/>out> ]
+"30064771132" [label = <&lt;operator&gt;.addition, 55<BR/>half + &quot; + &quot; + third + &quot; = &quot; + half.add(third)> ]
+"30064771133" [label = <&lt;operator&gt;.addition, 55<BR/>half + &quot; + &quot; + third + &quot; = &quot;> ]
+"30064771134" [label = <&lt;operator&gt;.addition, 55<BR/>half + &quot; + &quot; + third> ]
+"30064771135" [label = <&lt;operator&gt;.addition, 55<BR/>half + &quot; + &quot;> ]
+"68719476768" [label = <IDENTIFIER, 55<BR/>half<BR/>half + &quot; + &quot;> ]
+"90194313243" [label = <LITERAL, 55<BR/>&quot; + &quot;<BR/>half + &quot; + &quot;> ]
+"68719476769" [label = <IDENTIFIER, 55<BR/>third<BR/>half + &quot; + &quot; + third> ]
+"90194313244" [label = <LITERAL, 55<BR/>&quot; = &quot;<BR/>half + &quot; + &quot; + third + &quot; = &quot;> ]
+"30064771136" [label = <add, 55<BR/>half.add(third)> ]
+"68719476770" [label = <IDENTIFIER, 55<BR/>half<BR/>half.add(third)> ]
+"68719476771" [label = <IDENTIFIER, 55<BR/>third<BR/>half.add(third)> ]
+"30064771137" [label = <println, 56<BR/>System.out.println(half + &quot; - &quot; + third + &quot; = &quot;...> ]
+"30064771138" [label = <&lt;operator&gt;.fieldAccess, 56<BR/>System.out> ]
+"68719476772" [label = <IDENTIFIER, 56<BR/>System<BR/>System.out.println(half + &quot; - &quot; + third + &quot; = &quot;...> ]
+"55834574859" [label = <FIELD_IDENTIFIER, 56<BR/>out> ]
+"30064771139" [label = <&lt;operator&gt;.addition, 56<BR/>half + &quot; - &quot; + third + &quot; = &quot; + half.subtract(th...> ]
+"30064771140" [label = <&lt;operator&gt;.addition, 56<BR/>half + &quot; - &quot; + third + &quot; = &quot;> ]
+"30064771141" [label = <&lt;operator&gt;.addition, 56<BR/>half + &quot; - &quot; + third> ]
+"30064771142" [label = <&lt;operator&gt;.addition, 56<BR/>half + &quot; - &quot;> ]
+"68719476773" [label = <IDENTIFIER, 56<BR/>half<BR/>half + &quot; - &quot;> ]
+"90194313245" [label = <LITERAL, 56<BR/>&quot; - &quot;<BR/>half + &quot; - &quot;> ]
+"68719476774" [label = <IDENTIFIER, 56<BR/>third<BR/>half + &quot; - &quot; + third> ]
+"90194313246" [label = <LITERAL, 56<BR/>&quot; = &quot;<BR/>half + &quot; - &quot; + third + &quot; = &quot;> ]
+"30064771143" [label = <subtract, 56<BR/>half.subtract(third)> ]
+"68719476775" [label = <IDENTIFIER, 56<BR/>half<BR/>half.subtract(third)> ]
+"68719476776" [label = <IDENTIFIER, 56<BR/>third<BR/>half.subtract(third)> ]
+"30064771144" [label = <println, 57<BR/>System.out.println(half + &quot; * &quot; + third + &quot; = &quot;...> ]
+"30064771145" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>System.out> ]
+"68719476777" [label = <IDENTIFIER, 57<BR/>System<BR/>System.out.println(half + &quot; * &quot; + third + &quot; = &quot;...> ]
+"55834574860" [label = <FIELD_IDENTIFIER, 57<BR/>out> ]
+"30064771146" [label = <&lt;operator&gt;.addition, 57<BR/>half + &quot; * &quot; + third + &quot; = &quot; + half.multiply(th...> ]
+"30064771147" [label = <&lt;operator&gt;.addition, 57<BR/>half + &quot; * &quot; + third + &quot; = &quot;> ]
+"30064771148" [label = <&lt;operator&gt;.addition, 57<BR/>half + &quot; * &quot; + third> ]
+"30064771149" [label = <&lt;operator&gt;.addition, 57<BR/>half + &quot; * &quot;> ]
+"68719476778" [label = <IDENTIFIER, 57<BR/>half<BR/>half + &quot; * &quot;> ]
+"90194313247" [label = <LITERAL, 57<BR/>&quot; * &quot;<BR/>half + &quot; * &quot;> ]
+"68719476779" [label = <IDENTIFIER, 57<BR/>third<BR/>half + &quot; * &quot; + third> ]
+"90194313248" [label = <LITERAL, 57<BR/>&quot; = &quot;<BR/>half + &quot; * &quot; + third + &quot; = &quot;> ]
+"30064771150" [label = <multiply, 57<BR/>half.multiply(third)> ]
+"68719476780" [label = <IDENTIFIER, 57<BR/>half<BR/>half.multiply(third)> ]
+"68719476781" [label = <IDENTIFIER, 57<BR/>third<BR/>half.multiply(third)> ]
+"30064771151" [label = <println, 58<BR/>System.out.println(half + &quot; / &quot; + third + &quot; = &quot;...> ]
+"30064771152" [label = <&lt;operator&gt;.fieldAccess, 58<BR/>System.out> ]
+"68719476782" [label = <IDENTIFIER, 58<BR/>System<BR/>System.out.println(half + &quot; / &quot; + third + &quot; = &quot;...> ]
+"55834574861" [label = <FIELD_IDENTIFIER, 58<BR/>out> ]
+"30064771153" [label = <&lt;operator&gt;.addition, 58<BR/>half + &quot; / &quot; + third + &quot; = &quot; + half.divide(third)> ]
+"30064771154" [label = <&lt;operator&gt;.addition, 58<BR/>half + &quot; / &quot; + third + &quot; = &quot;> ]
+"30064771155" [label = <&lt;operator&gt;.addition, 58<BR/>half + &quot; / &quot; + third> ]
+"30064771156" [label = <&lt;operator&gt;.addition, 58<BR/>half + &quot; / &quot;> ]
+"68719476783" [label = <IDENTIFIER, 58<BR/>half<BR/>half + &quot; / &quot;> ]
+"90194313249" [label = <LITERAL, 58<BR/>&quot; / &quot;<BR/>half + &quot; / &quot;> ]
+"68719476784" [label = <IDENTIFIER, 58<BR/>third<BR/>half + &quot; / &quot; + third> ]
+"90194313250" [label = <LITERAL, 58<BR/>&quot; = &quot;<BR/>half + &quot; / &quot; + third + &quot; = &quot;> ]
+"30064771157" [label = <divide, 58<BR/>half.divide(third)> ]
+"68719476785" [label = <IDENTIFIER, 58<BR/>half<BR/>half.divide(third)> ]
+"68719476786" [label = <IDENTIFIER, 58<BR/>third<BR/>half.divide(third)> ]
+"94489280516" [label = <LOCAL, 60<BR/>Fraction sum: com.example.math.Fraction> ]
+"30064771158" [label = <&lt;operator&gt;.assignment, 60<BR/>Fraction sum = new Fraction(0)> ]
+"68719476787" [label = <IDENTIFIER, 60<BR/>sum<BR/>Fraction sum = new Fraction(0)> ]
+"30064771159" [label = <&lt;operator&gt;.alloc, 60<BR/>new Fraction(0)> ]
+"30064771160" [label = <&lt;init&gt;, 60<BR/>new Fraction(0)> ]
+"68719476788" [label = <IDENTIFIER, 60<BR/>sum<BR/>new Fraction(0)> ]
+"90194313251" [label = <LITERAL, 60<BR/>0<BR/>new Fraction(0)> ]
+"47244640258" [label = <CONTROL_STRUCTURE, 61<BR/>FOR<BR/>for (int i = 1; i &lt;= 5; i++)> ]
+"25769803782" [label = <BLOCK, 61<BR/>&lt;empty&gt;> ]
+"94489280517" [label = <LOCAL, 61<BR/>int i: int> ]
+"30064771161" [label = <&lt;operator&gt;.assignment, 61<BR/>int i = 1> ]
+"68719476789" [label = <IDENTIFIER, 61<BR/>i<BR/>int i = 1> ]
+"90194313252" [label = <LITERAL, 61<BR/>1<BR/>int i = 1> ]
+"30064771162" [label = <&lt;operator&gt;.lessEqualsThan, 61<BR/>i &lt;= 5> ]
+"68719476790" [label = <IDENTIFIER, 61<BR/>i<BR/>i &lt;= 5> ]
+"90194313253" [label = <LITERAL, 61<BR/>5<BR/>i &lt;= 5> ]
+"30064771163" [label = <&lt;operator&gt;.postIncrement, 61<BR/>i++> ]
+"68719476791" [label = <IDENTIFIER, 61<BR/>i<BR/>i++> ]
+"25769803783" [label = <BLOCK, 61<BR/>&lt;empty&gt;> ]
+"30064771164" [label = <&lt;operator&gt;.assignment, 62<BR/>sum = sum.add(new Fraction(1, i))> ]
+"68719476792" [label = <IDENTIFIER, 62<BR/>sum<BR/>sum = sum.add(new Fraction(1, i))> ]
+"30064771165" [label = <add, 62<BR/>sum.add(new Fraction(1, i))> ]
+"68719476793" [label = <IDENTIFIER, 62<BR/>sum<BR/>sum.add(new Fraction(1, i))> ]
+"25769803784" [label = <BLOCK, 62<BR/>new Fraction(1, i)> ]
+"94489280518" [label = <LOCAL, 62<BR/>$obj0: com.example.math.Fraction> ]
+"30064771166" [label = <&lt;operator&gt;.assignment, 62<BR/>$obj0 = new Fraction(1, i)> ]
+"68719476794" [label = <IDENTIFIER, 62<BR/>$obj0<BR/>$obj0 = new Fraction(1, i)> ]
+"30064771167" [label = <&lt;operator&gt;.alloc, 62<BR/>new Fraction(1, i)> ]
+"30064771168" [label = <&lt;init&gt;, 62<BR/>new Fraction(1, i)> ]
+"68719476795" [label = <IDENTIFIER, 62<BR/>$obj0<BR/>new Fraction(1, i)> ]
+"90194313254" [label = <LITERAL, 62<BR/>1<BR/>new Fraction(1, i)> ]
+"68719476796" [label = <IDENTIFIER, 62<BR/>i<BR/>new Fraction(1, i)> ]
+"68719476797" [label = <IDENTIFIER, 62<BR/>$obj0<BR/>new Fraction(1, i)> ]
+"30064771169" [label = <println, 64<BR/>System.out.println(&quot;Somme harmonique H5 = &quot; + s...> ]
+"30064771170" [label = <&lt;operator&gt;.fieldAccess, 64<BR/>System.out> ]
+"68719476798" [label = <IDENTIFIER, 64<BR/>System<BR/>System.out.println(&quot;Somme harmonique H5 = &quot; + s...> ]
+"55834574862" [label = <FIELD_IDENTIFIER, 64<BR/>out> ]
+"30064771171" [label = <&lt;operator&gt;.addition, 64<BR/>&quot;Somme harmonique H5 = &quot; + sum + &quot; ~ &quot; + sum.to...> ]
+"30064771172" [label = <&lt;operator&gt;.addition, 64<BR/>&quot;Somme harmonique H5 = &quot; + sum + &quot; ~ &quot;> ]
+"30064771173" [label = <&lt;operator&gt;.addition, 64<BR/>&quot;Somme harmonique H5 = &quot; + sum> ]
+"90194313255" [label = <LITERAL, 64<BR/>&quot;Somme harmonique H5 = &quot;<BR/>&quot;Somme harmonique H5 = &quot; + sum> ]
+"68719476799" [label = <IDENTIFIER, 64<BR/>sum<BR/>&quot;Somme harmonique H5 = &quot; + sum> ]
+"90194313256" [label = <LITERAL, 64<BR/>&quot; ~ &quot;<BR/>&quot;Somme harmonique H5 = &quot; + sum + &quot; ~ &quot;> ]
+"30064771174" [label = <toDouble, 64<BR/>sum.toDouble()> ]
+"68719476800" [label = <IDENTIFIER, 64<BR/>sum<BR/>sum.toDouble()> ]
+"128849018884" [label = <MODIFIER, 51<BR/>PRIVATE> ]
+"128849018885" [label = <MODIFIER, 51<BR/>STATIC> ]
+"124554051586" [label = <METHOD_RETURN, 51<BR/>void> ]
+  "107374182402" -> "25769803781" 
+  "107374182402" -> "128849018884" 
+  "107374182402" -> "128849018885" 
+  "107374182402" -> "124554051586" 
+  "25769803781" -> "30064771122" 
+  "25769803781" -> "94489280514" 
+  "25769803781" -> "30064771124" 
+  "25769803781" -> "30064771126" 
+  "25769803781" -> "94489280515" 
+  "25769803781" -> "30064771127" 
+  "25769803781" -> "30064771129" 
+  "25769803781" -> "30064771130" 
+  "25769803781" -> "30064771137" 
+  "25769803781" -> "30064771144" 
+  "25769803781" -> "30064771151" 
+  "25769803781" -> "94489280516" 
+  "25769803781" -> "30064771158" 
+  "25769803781" -> "30064771160" 
+  "25769803781" -> "47244640258" 
+  "25769803781" -> "30064771169" 
+  "30064771122" -> "30064771123" 
+  "30064771122" -> "90194313238" 
+  "30064771123" -> "68719476762" 
+  "30064771123" -> "55834574857" 
+  "30064771124" -> "68719476763" 
+  "30064771124" -> "30064771125" 
+  "30064771126" -> "68719476764" 
+  "30064771126" -> "90194313239" 
+  "30064771126" -> "90194313240" 
+  "30064771127" -> "68719476765" 
+  "30064771127" -> "30064771128" 
+  "30064771129" -> "68719476766" 
+  "30064771129" -> "90194313241" 
+  "30064771129" -> "90194313242" 
+  "30064771130" -> "30064771131" 
+  "30064771130" -> "30064771132" 
+  "30064771131" -> "68719476767" 
+  "30064771131" -> "55834574858" 
+  "30064771132" -> "30064771133" 
+  "30064771132" -> "30064771136" 
+  "30064771133" -> "30064771134" 
+  "30064771133" -> "90194313244" 
+  "30064771134" -> "30064771135" 
+  "30064771134" -> "68719476769" 
+  "30064771135" -> "68719476768" 
+  "30064771135" -> "90194313243" 
+  "30064771136" -> "68719476770" 
+  "30064771136" -> "68719476771" 
+  "30064771137" -> "30064771138" 
+  "30064771137" -> "30064771139" 
+  "30064771138" -> "68719476772" 
+  "30064771138" -> "55834574859" 
+  "30064771139" -> "30064771140" 
+  "30064771139" -> "30064771143" 
+  "30064771140" -> "30064771141" 
+  "30064771140" -> "90194313246" 
+  "30064771141" -> "30064771142" 
+  "30064771141" -> "68719476774" 
+  "30064771142" -> "68719476773" 
+  "30064771142" -> "90194313245" 
+  "30064771143" -> "68719476775" 
+  "30064771143" -> "68719476776" 
+  "30064771144" -> "30064771145" 
+  "30064771144" -> "30064771146" 
+  "30064771145" -> "68719476777" 
+  "30064771145" -> "55834574860" 
+  "30064771146" -> "30064771147" 
+  "30064771146" -> "30064771150" 
+  "30064771147" -> "30064771148" 
+  "30064771147" -> "90194313248" 
+  "30064771148" -> "30064771149" 
+  "30064771148" -> "68719476779" 
+  "30064771149" -> "68719476778" 
+  "30064771149" -> "90194313247" 
+  "30064771150" -> "68719476780" 
+  "30064771150" -> "68719476781" 
+  "30064771151" -> "30064771152" 
+  "30064771151" -> "30064771153" 
+  "30064771152" -> "68719476782" 
+  "30064771152" -> "55834574861" 
+  "30064771153" -> "30064771154" 
+  "30064771153" -> "30064771157" 
+  "30064771154" -> "30064771155" 
+  "30064771154" -> "90194313250" 
+  "30064771155" -> "30064771156" 
+  "30064771155" -> "68719476784" 
+  "30064771156" -> "68719476783" 
+  "30064771156" -> "90194313249" 
+  "30064771157" -> "68719476785" 
+  "30064771157" -> "68719476786" 
+  "30064771158" -> "68719476787" 
+  "30064771158" -> "30064771159" 
+  "30064771160" -> "68719476788" 
+  "30064771160" -> "90194313251" 
+  "47244640258" -> "25769803782" 
+  "47244640258" -> "30064771162" 
+  "47244640258" -> "30064771163" 
+  "47244640258" -> "25769803783" 
+  "25769803782" -> "94489280517" 
+  "25769803782" -> "30064771161" 
+  "30064771161" -> "68719476789" 
+  "30064771161" -> "90194313252" 
+  "30064771162" -> "68719476790" 
+  "30064771162" -> "90194313253" 
+  "30064771163" -> "68719476791" 
+  "25769803783" -> "30064771164" 
+  "30064771164" -> "68719476792" 
+  "30064771164" -> "30064771165" 
+  "30064771165" -> "68719476793" 
+  "30064771165" -> "25769803784" 
+  "25769803784" -> "94489280518" 
+  "25769803784" -> "30064771166" 
+  "25769803784" -> "30064771168" 
+  "25769803784" -> "68719476797" 
+  "30064771166" -> "68719476794" 
+  "30064771166" -> "30064771167" 
+  "30064771168" -> "68719476795" 
+  "30064771168" -> "90194313254" 
+  "30064771168" -> "68719476796" 
+  "30064771169" -> "30064771170" 
+  "30064771169" -> "30064771171" 
+  "30064771170" -> "68719476798" 
+  "30064771170" -> "55834574862" 
+  "30064771171" -> "30064771172" 
+  "30064771171" -> "30064771174" 
+  "30064771172" -> "30064771173" 
+  "30064771172" -> "90194313256" 
+  "30064771173" -> "90194313255" 
+  "30064771173" -> "68719476799" 
+  "30064771174" -> "68719476800" 
+}

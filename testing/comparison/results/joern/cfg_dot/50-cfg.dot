@@ -1,0 +1,6 @@
+digraph "area" {  
+node [shape="rect"];  
+"107374182450" [label = <METHOD, 8<BR/>area> ]
+"124554051634" [label = <METHOD_RETURN, 8<BR/>double> ]
+  "107374182450" -> "124554051634" 
+}

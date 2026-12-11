@@ -1,0 +1,20 @@
+digraph "hashCode" {  
+node [shape="rect"];  
+"141733920841" [label = <RETURN, 89<BR/>return 31 * numerator + denominator;> ]
+"30064772090" [label = <&lt;operator&gt;.addition, 89<BR/>31 * numerator + denominator> ]
+"30064772091" [label = <&lt;operator&gt;.multiplication, 89<BR/>31 * numerator> ]
+"30064772093" [label = <&lt;operator&gt;.fieldAccess, 89<BR/>this.denominator> ]
+"30064772092" [label = <&lt;operator&gt;.fieldAccess, 89<BR/>this.numerator> ]
+"55834575070" [label = <FIELD_IDENTIFIER, 89<BR/>denominator> ]
+"55834575069" [label = <FIELD_IDENTIFIER, 89<BR/>numerator> ]
+"107374182492" [label = <METHOD, 88<BR/>hashCode> ]
+"124554051676" [label = <METHOD_RETURN, 88<BR/>int> ]
+  "141733920841" -> "124554051676" 
+  "30064772090" -> "141733920841" 
+  "30064772091" -> "55834575070" 
+  "30064772093" -> "30064772090" 
+  "30064772092" -> "30064772091" 
+  "55834575070" -> "30064772093" 
+  "55834575069" -> "30064772092" 
+  "107374182492" -> "55834575069" 
+}

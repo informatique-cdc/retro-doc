@@ -1,0 +1,154 @@
+{
+  "scope": "method:com.example.math.Matrix#add(com.example.math.Matrix):com.example.math.Matrix",
+  "method_name": "add",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "checkSameSize(other)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:55:stmt:207672e8",
+        "normalized_text": "checkSameSize(other)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "Matrix result = new Matrix(rows, cols)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 56,
+          "line_end": 56
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:56:stmt:ee66689e",
+        "normalized_text": "Matrix result = new Matrix(rows, cols)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:57:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 58,
+          "line_end": 58
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:58:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.data = this.data.ArraySelector.ArraySelector + str.data",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 59,
+          "line_end": 59
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:59:stmt:c9745ef4",
+        "normalized_text": "str.data = this.data.ArraySelector.ArraySelector + str.data"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return result",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 62,
+          "line_end": 62
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:62:return:81fbf5a9",
+        "normalized_text": "return result"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "label": "loop"
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 9,
+    "cyclomatic_complexity": 3
+  }
+}

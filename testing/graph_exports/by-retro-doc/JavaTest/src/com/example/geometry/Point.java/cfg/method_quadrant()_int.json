@@ -1,0 +1,135 @@
+{
+  "scope": "method:com.example.geometry.Point#quadrant():int",
+  "method_name": "quadrant",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (x == \"0\" || y == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 51,
+          "line_end": 51
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:51:if:c013ecd4",
+        "normalized_text": "if (x == \"0\" || y == \"0\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 52,
+          "line_end": 52
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:52:return:d27599fc",
+        "normalized_text": "return \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (x > \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 54,
+          "line_end": 54
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:54:if:8e55fb70",
+        "normalized_text": "if (x > \"0\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return y > \"0\" ? \"1\" : \"4\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:55:return:532c03ee",
+        "normalized_text": "return y > \"0\" ? \"1\" : \"4\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return y > \"0\" ? \"2\" : \"3\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:57:return:a6fae34d",
+        "normalized_text": "return y > \"0\" ? \"2\" : \"3\""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 8,
+    "cyclomatic_complexity": 3
+  }
+}

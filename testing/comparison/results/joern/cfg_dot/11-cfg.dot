@@ -1,0 +1,14 @@
+digraph "getInstanceCount" {  
+node [shape="rect"];  
+"141733920770" [label = <RETURN, 23<BR/>return instanceCount;> ]
+"30064771365" [label = <&lt;operator&gt;.fieldAccess, 23<BR/>AbstractShape.instanceCount> ]
+"176093659137" [label = <TYPE_REF, 23<BR/>AbstractShape> ]
+"55834574894" [label = <FIELD_IDENTIFIER, 23<BR/>instanceCount> ]
+"107374182411" [label = <METHOD, 22<BR/>getInstanceCount> ]
+"124554051595" [label = <METHOD_RETURN, 22<BR/>int> ]
+  "141733920770" -> "124554051595" 
+  "30064771365" -> "141733920770" 
+  "176093659137" -> "55834574894" 
+  "55834574894" -> "30064771365" 
+  "107374182411" -> "176093659137" 
+}

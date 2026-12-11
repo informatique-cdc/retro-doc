@@ -1,0 +1,74 @@
+digraph "add" {  
+node [shape="rect"];  
+"30064772245" [label = <checkSameSize, 55<BR/>this.checkSameSize(other)> ]
+"30064772246" [label = <&lt;operator&gt;.assignment, 56<BR/>Matrix result = new Matrix(rows, cols)> ]
+"30064772248" [label = <&lt;init&gt;, 56<BR/>new Matrix(rows, cols)> ]
+"141733920866" [label = <RETURN, 62<BR/>return result;> ]
+"30064772247" [label = <&lt;operator&gt;.alloc, 56<BR/>new Matrix(rows, cols)> ]
+"30064772249" [label = <&lt;operator&gt;.fieldAccess, 56<BR/>this.rows> ]
+"30064772250" [label = <&lt;operator&gt;.fieldAccess, 56<BR/>this.cols> ]
+"30064772252" [label = <&lt;operator&gt;.lessThan, 57<BR/>i &lt; rows> ]
+"30064772254" [label = <&lt;operator&gt;.postIncrement, 57<BR/>i++> ]
+"55834575090" [label = <FIELD_IDENTIFIER, 56<BR/>rows> ]
+"55834575091" [label = <FIELD_IDENTIFIER, 56<BR/>cols> ]
+"30064772251" [label = <&lt;operator&gt;.assignment, 57<BR/>int i = 0> ]
+"30064772253" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.rows> ]
+"55834575092" [label = <FIELD_IDENTIFIER, 57<BR/>rows> ]
+"30064772256" [label = <&lt;operator&gt;.lessThan, 58<BR/>j &lt; cols> ]
+"30064772258" [label = <&lt;operator&gt;.postIncrement, 58<BR/>j++> ]
+"30064772255" [label = <&lt;operator&gt;.assignment, 58<BR/>int j = 0> ]
+"30064772257" [label = <&lt;operator&gt;.fieldAccess, 58<BR/>this.cols> ]
+"30064772259" [label = <&lt;operator&gt;.assignment, 59<BR/>result.data[i][j] = this.data[i][j] + other.dat...> ]
+"55834575093" [label = <FIELD_IDENTIFIER, 58<BR/>cols> ]
+"30064772260" [label = <&lt;operator&gt;.indexAccess, 59<BR/>result.data[i][j]> ]
+"30064772263" [label = <&lt;operator&gt;.addition, 59<BR/>this.data[i][j] + other.data[i][j]> ]
+"30064772261" [label = <&lt;operator&gt;.indexAccess, 59<BR/>result.data[i]> ]
+"30064772264" [label = <&lt;operator&gt;.indexAccess, 59<BR/>this.data[i][j]> ]
+"30064772267" [label = <&lt;operator&gt;.indexAccess, 59<BR/>other.data[i][j]> ]
+"30064772262" [label = <&lt;operator&gt;.fieldAccess, 59<BR/>result.data> ]
+"30064772265" [label = <&lt;operator&gt;.indexAccess, 59<BR/>this.data[i]> ]
+"30064772268" [label = <&lt;operator&gt;.indexAccess, 59<BR/>other.data[i]> ]
+"55834575094" [label = <FIELD_IDENTIFIER, 59<BR/>data> ]
+"30064772266" [label = <&lt;operator&gt;.fieldAccess, 59<BR/>this.data> ]
+"30064772269" [label = <&lt;operator&gt;.fieldAccess, 59<BR/>other.data> ]
+"55834575095" [label = <FIELD_IDENTIFIER, 59<BR/>data> ]
+"55834575096" [label = <FIELD_IDENTIFIER, 59<BR/>data> ]
+"107374182513" [label = <METHOD, 54<BR/>add> ]
+"124554051697" [label = <METHOD_RETURN, 54<BR/>com.example.math.Matrix> ]
+  "30064772245" -> "30064772247" 
+  "30064772246" -> "55834575090" 
+  "30064772248" -> "30064772251" 
+  "141733920866" -> "124554051697" 
+  "30064772247" -> "30064772246" 
+  "30064772249" -> "55834575091" 
+  "30064772250" -> "30064772248" 
+  "30064772252" -> "30064772255" 
+  "30064772252" -> "141733920866" 
+  "30064772254" -> "55834575092" 
+  "55834575090" -> "30064772249" 
+  "55834575091" -> "30064772250" 
+  "30064772251" -> "55834575092" 
+  "30064772253" -> "30064772252" 
+  "55834575092" -> "30064772253" 
+  "30064772256" -> "55834575094" 
+  "30064772256" -> "30064772254" 
+  "30064772258" -> "55834575093" 
+  "30064772255" -> "55834575093" 
+  "30064772257" -> "30064772256" 
+  "30064772259" -> "30064772258" 
+  "55834575093" -> "30064772257" 
+  "30064772260" -> "55834575095" 
+  "30064772263" -> "30064772259" 
+  "30064772261" -> "30064772260" 
+  "30064772264" -> "55834575096" 
+  "30064772267" -> "30064772263" 
+  "30064772262" -> "30064772261" 
+  "30064772265" -> "30064772264" 
+  "30064772268" -> "30064772267" 
+  "55834575094" -> "30064772262" 
+  "30064772266" -> "30064772265" 
+  "30064772269" -> "30064772268" 
+  "55834575095" -> "30064772266" 
+  "55834575096" -> "30064772269" 
+  "107374182513" -> "30064772245" 
+}

@@ -19,23 +19,28 @@ _container_client: ContainerClient | None = None
 def init_blob_storage() -> None:
     """Initialize the Azure Blob Storage client.
 
-    Selects the credential based on APP_DEBUG:
+    If BLOB_STORAGE_CONNECTION_STRING is set (local development with Azurite),
+    it is used directly. Otherwise, selects the credential based on APP_DEBUG:
     - True: InteractiveBrowserCredential (interactive login)
     - False: DefaultAzureCredential (managed identity / env vars)
     """
     logger.info("Core: Initializing Blob Storage resources...")
     global _blob_service, _container_client
 
-    credential = (
-        InteractiveBrowserCredential()
-        if settings.APP_DEBUG
-        else DefaultAzureCredential()
-    )
-
-    _blob_service = BlobServiceClient(
-        settings.BLOB_STORAGE_ACCOUNT_URL,
-        credential=credential,  # type: ignore[arg-type]
-    )
+    if settings.BLOB_STORAGE_CONNECTION_STRING:
+        _blob_service = BlobServiceClient.from_connection_string(
+            settings.BLOB_STORAGE_CONNECTION_STRING.get_secret_value()
+        )
+    else:
+        credential = (
+            InteractiveBrowserCredential()
+            if settings.APP_DEBUG
+            else DefaultAzureCredential()
+        )
+        _blob_service = BlobServiceClient(
+            settings.BLOB_STORAGE_ACCOUNT_URL,
+            credential=credential,  # type: ignore[arg-type]
+        )
     _container_client = _blob_service.get_container_client(
         settings.BLOB_STORAGE_CONTAINER_NAME
     )

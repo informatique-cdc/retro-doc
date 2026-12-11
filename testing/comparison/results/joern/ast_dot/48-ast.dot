@@ -1,0 +1,112 @@
+digraph "contains" {  
+node [shape="rect"];  
+"107374182448" [label = <METHOD, 45<BR/>contains> ]
+"111669149759" [label = <PARAM, 45<BR/>this> ]
+"111669149760" [label = <PARAM, 45<BR/>Point p> ]
+"25769803870" [label = <BLOCK, 45<BR/>&lt;empty&gt;> ]
+"94489280584" [label = <LOCAL, 46<BR/>boolean insideX: boolean> ]
+"30064771683" [label = <&lt;operator&gt;.assignment, 46<BR/>boolean insideX = p.getX() &gt;= topLeft.getX() &amp;&amp;...> ]
+"68719477195" [label = <IDENTIFIER, 46<BR/>insideX<BR/>boolean insideX = p.getX() &gt;= topLeft.getX() &amp;&amp;...> ]
+"30064771684" [label = <&lt;operator&gt;.logicalAnd, 46<BR/>p.getX() &gt;= topLeft.getX() &amp;&amp; p.getX() &lt;= topLe...> ]
+"30064771685" [label = <&lt;operator&gt;.greaterEqualsThan, 46<BR/>p.getX() &gt;= topLeft.getX()> ]
+"30064771686" [label = <getX, 46<BR/>p.getX()> ]
+"68719477196" [label = <IDENTIFIER, 46<BR/>p<BR/>p.getX()> ]
+"30064771687" [label = <getX, 46<BR/>this.topLeft.getX()> ]
+"30064771688" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.topLeft> ]
+"68719477197" [label = <IDENTIFIER, 46<BR/>this<BR/>this.topLeft.getX()> ]
+"55834574977" [label = <FIELD_IDENTIFIER, 46<BR/>topLeft> ]
+"30064771689" [label = <&lt;operator&gt;.lessEqualsThan, 46<BR/>p.getX() &lt;= topLeft.getX() + width> ]
+"30064771690" [label = <getX, 46<BR/>p.getX()> ]
+"68719477198" [label = <IDENTIFIER, 46<BR/>p<BR/>p.getX()> ]
+"30064771691" [label = <&lt;operator&gt;.addition, 46<BR/>topLeft.getX() + width> ]
+"30064771692" [label = <getX, 46<BR/>this.topLeft.getX()> ]
+"30064771693" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.topLeft> ]
+"68719477199" [label = <IDENTIFIER, 46<BR/>this<BR/>this.topLeft.getX()> ]
+"55834574978" [label = <FIELD_IDENTIFIER, 46<BR/>topLeft> ]
+"30064771694" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.width> ]
+"68719477200" [label = <IDENTIFIER, 46<BR/>this<BR/>topLeft.getX() + width> ]
+"55834574979" [label = <FIELD_IDENTIFIER, 46<BR/>width> ]
+"94489280585" [label = <LOCAL, 47<BR/>boolean insideY: boolean> ]
+"30064771695" [label = <&lt;operator&gt;.assignment, 47<BR/>boolean insideY = p.getY() &lt;= topLeft.getY() &amp;&amp;...> ]
+"68719477201" [label = <IDENTIFIER, 47<BR/>insideY<BR/>boolean insideY = p.getY() &lt;= topLeft.getY() &amp;&amp;...> ]
+"30064771696" [label = <&lt;operator&gt;.logicalAnd, 47<BR/>p.getY() &lt;= topLeft.getY() &amp;&amp; p.getY() &gt;= topLe...> ]
+"30064771697" [label = <&lt;operator&gt;.lessEqualsThan, 47<BR/>p.getY() &lt;= topLeft.getY()> ]
+"30064771698" [label = <getY, 47<BR/>p.getY()> ]
+"68719477202" [label = <IDENTIFIER, 47<BR/>p<BR/>p.getY()> ]
+"30064771699" [label = <getY, 47<BR/>this.topLeft.getY()> ]
+"30064771700" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.topLeft> ]
+"68719477203" [label = <IDENTIFIER, 47<BR/>this<BR/>this.topLeft.getY()> ]
+"55834574980" [label = <FIELD_IDENTIFIER, 47<BR/>topLeft> ]
+"30064771701" [label = <&lt;operator&gt;.greaterEqualsThan, 47<BR/>p.getY() &gt;= topLeft.getY() - height> ]
+"30064771702" [label = <getY, 47<BR/>p.getY()> ]
+"68719477204" [label = <IDENTIFIER, 47<BR/>p<BR/>p.getY()> ]
+"30064771703" [label = <&lt;operator&gt;.subtraction, 47<BR/>topLeft.getY() - height> ]
+"30064771704" [label = <getY, 47<BR/>this.topLeft.getY()> ]
+"30064771705" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.topLeft> ]
+"68719477205" [label = <IDENTIFIER, 47<BR/>this<BR/>this.topLeft.getY()> ]
+"55834574981" [label = <FIELD_IDENTIFIER, 47<BR/>topLeft> ]
+"30064771706" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.height> ]
+"68719477206" [label = <IDENTIFIER, 47<BR/>this<BR/>topLeft.getY() - height> ]
+"55834574982" [label = <FIELD_IDENTIFIER, 47<BR/>height> ]
+"141733920804" [label = <RETURN, 48<BR/>return insideX &amp;&amp; insideY;> ]
+"30064771707" [label = <&lt;operator&gt;.logicalAnd, 48<BR/>insideX &amp;&amp; insideY> ]
+"68719477207" [label = <IDENTIFIER, 48<BR/>insideX<BR/>insideX &amp;&amp; insideY> ]
+"68719477208" [label = <IDENTIFIER, 48<BR/>insideY<BR/>insideX &amp;&amp; insideY> ]
+"128849019003" [label = <MODIFIER, 45<BR/>PUBLIC> ]
+"128849019004" [label = <MODIFIER, 45<BR/>VIRTUAL> ]
+"124554051632" [label = <METHOD_RETURN, 45<BR/>boolean> ]
+  "107374182448" -> "111669149759" 
+  "107374182448" -> "111669149760" 
+  "107374182448" -> "25769803870" 
+  "107374182448" -> "128849019003" 
+  "107374182448" -> "128849019004" 
+  "107374182448" -> "124554051632" 
+  "25769803870" -> "94489280584" 
+  "25769803870" -> "30064771683" 
+  "25769803870" -> "94489280585" 
+  "25769803870" -> "30064771695" 
+  "25769803870" -> "141733920804" 
+  "30064771683" -> "68719477195" 
+  "30064771683" -> "30064771684" 
+  "30064771684" -> "30064771685" 
+  "30064771684" -> "30064771689" 
+  "30064771685" -> "30064771686" 
+  "30064771685" -> "30064771687" 
+  "30064771686" -> "68719477196" 
+  "30064771687" -> "30064771688" 
+  "30064771688" -> "68719477197" 
+  "30064771688" -> "55834574977" 
+  "30064771689" -> "30064771690" 
+  "30064771689" -> "30064771691" 
+  "30064771690" -> "68719477198" 
+  "30064771691" -> "30064771692" 
+  "30064771691" -> "30064771694" 
+  "30064771692" -> "30064771693" 
+  "30064771693" -> "68719477199" 
+  "30064771693" -> "55834574978" 
+  "30064771694" -> "68719477200" 
+  "30064771694" -> "55834574979" 
+  "30064771695" -> "68719477201" 
+  "30064771695" -> "30064771696" 
+  "30064771696" -> "30064771697" 
+  "30064771696" -> "30064771701" 
+  "30064771697" -> "30064771698" 
+  "30064771697" -> "30064771699" 
+  "30064771698" -> "68719477202" 
+  "30064771699" -> "30064771700" 
+  "30064771700" -> "68719477203" 
+  "30064771700" -> "55834574980" 
+  "30064771701" -> "30064771702" 
+  "30064771701" -> "30064771703" 
+  "30064771702" -> "68719477204" 
+  "30064771703" -> "30064771704" 
+  "30064771703" -> "30064771706" 
+  "30064771704" -> "30064771705" 
+  "30064771705" -> "68719477205" 
+  "30064771705" -> "55834574981" 
+  "30064771706" -> "68719477206" 
+  "30064771706" -> "55834574982" 
+  "141733920804" -> "30064771707" 
+  "30064771707" -> "68719477207" 
+  "30064771707" -> "68719477208" 
+}

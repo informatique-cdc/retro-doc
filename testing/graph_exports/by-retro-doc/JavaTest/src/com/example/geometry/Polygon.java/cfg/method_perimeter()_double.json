@@ -1,0 +1,130 @@
+{
+  "scope": "method:com.example.geometry.Polygon#perimeter():double",
+  "method_name": "perimeter",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double total = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 41,
+          "line_end": 41
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:41:stmt:c8811c33",
+        "normalized_text": "double total = \"0\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "int n = str.size()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 42,
+          "line_end": 42
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:42:stmt:c3dd7876",
+        "normalized_text": "int n = str.size()"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:43:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "total = str.get(i)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:44:stmt:009fdcf9",
+        "normalized_text": "total = str.get(i)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return total",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 46,
+          "line_end": 46
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:46:return:a068d411",
+        "normalized_text": "return total"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 7,
+    "cyclomatic_complexity": 2
+  }
+}

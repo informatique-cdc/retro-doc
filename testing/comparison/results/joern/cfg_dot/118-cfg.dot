@@ -1,0 +1,68 @@
+digraph "isSymmetric" {  
+node [shape="rect"];  
+"141733920875" [label = <RETURN, 142<BR/>return true;> ]
+"30064772400" [label = <&lt;operator&gt;.notEquals, 132<BR/>rows != cols> ]
+"30064772404" [label = <&lt;operator&gt;.lessThan, 135<BR/>i &lt; rows> ]
+"30064772406" [label = <&lt;operator&gt;.postIncrement, 135<BR/>i++> ]
+"30064772401" [label = <&lt;operator&gt;.fieldAccess, 132<BR/>this.rows> ]
+"30064772402" [label = <&lt;operator&gt;.fieldAccess, 132<BR/>this.cols> ]
+"141733920873" [label = <RETURN, 133<BR/>return false;> ]
+"30064772403" [label = <&lt;operator&gt;.assignment, 135<BR/>int i = 0> ]
+"30064772405" [label = <&lt;operator&gt;.fieldAccess, 135<BR/>this.rows> ]
+"55834575130" [label = <FIELD_IDENTIFIER, 132<BR/>rows> ]
+"55834575131" [label = <FIELD_IDENTIFIER, 132<BR/>cols> ]
+"55834575132" [label = <FIELD_IDENTIFIER, 135<BR/>rows> ]
+"30064772409" [label = <&lt;operator&gt;.lessThan, 136<BR/>j &lt; cols> ]
+"30064772411" [label = <&lt;operator&gt;.postIncrement, 136<BR/>j++> ]
+"30064772407" [label = <&lt;operator&gt;.assignment, 136<BR/>int j = i + 1> ]
+"30064772410" [label = <&lt;operator&gt;.fieldAccess, 136<BR/>this.cols> ]
+"30064772408" [label = <&lt;operator&gt;.addition, 136<BR/>i + 1> ]
+"55834575133" [label = <FIELD_IDENTIFIER, 136<BR/>cols> ]
+"30064772412" [label = <&lt;operator&gt;.logicalNot, 137<BR/>!MathUtils.almostEqual(data[i][j], data[j][i])> ]
+"30064772413" [label = <almostEqual, 137<BR/>MathUtils.almostEqual(data[i][j], data[j][i])> ]
+"141733920874" [label = <RETURN, 138<BR/>return false;> ]
+"30064772414" [label = <&lt;operator&gt;.indexAccess, 137<BR/>data[i][j]> ]
+"30064772417" [label = <&lt;operator&gt;.indexAccess, 137<BR/>data[j][i]> ]
+"30064772415" [label = <&lt;operator&gt;.indexAccess, 137<BR/>data[i]> ]
+"30064772418" [label = <&lt;operator&gt;.indexAccess, 137<BR/>data[j]> ]
+"30064772416" [label = <&lt;operator&gt;.fieldAccess, 137<BR/>this.data> ]
+"30064772419" [label = <&lt;operator&gt;.fieldAccess, 137<BR/>this.data> ]
+"55834575134" [label = <FIELD_IDENTIFIER, 137<BR/>data> ]
+"55834575135" [label = <FIELD_IDENTIFIER, 137<BR/>data> ]
+"107374182518" [label = <METHOD, 131<BR/>isSymmetric> ]
+"124554051702" [label = <METHOD_RETURN, 131<BR/>boolean> ]
+  "141733920875" -> "124554051702" 
+  "30064772400" -> "141733920873" 
+  "30064772400" -> "30064772403" 
+  "30064772404" -> "30064772408" 
+  "30064772404" -> "141733920875" 
+  "30064772406" -> "55834575132" 
+  "30064772401" -> "55834575131" 
+  "30064772402" -> "30064772400" 
+  "141733920873" -> "124554051702" 
+  "30064772403" -> "55834575132" 
+  "30064772405" -> "30064772404" 
+  "55834575130" -> "30064772401" 
+  "55834575131" -> "30064772402" 
+  "55834575132" -> "30064772405" 
+  "30064772409" -> "55834575134" 
+  "30064772409" -> "30064772406" 
+  "30064772411" -> "55834575133" 
+  "30064772407" -> "55834575133" 
+  "30064772410" -> "30064772409" 
+  "30064772408" -> "30064772407" 
+  "55834575133" -> "30064772410" 
+  "30064772412" -> "141733920874" 
+  "30064772412" -> "30064772411" 
+  "30064772413" -> "30064772412" 
+  "141733920874" -> "124554051702" 
+  "30064772414" -> "55834575135" 
+  "30064772417" -> "30064772413" 
+  "30064772415" -> "30064772414" 
+  "30064772418" -> "30064772417" 
+  "30064772416" -> "30064772415" 
+  "30064772419" -> "30064772418" 
+  "55834575134" -> "30064772416" 
+  "55834575135" -> "30064772419" 
+  "107374182518" -> "55834575130" 
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.AbstractShape#describe():java.lang.String",
+  "method_name": "describe",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return str.format(\"\"%s [aire=%.2f, périmètre=%.2f]\"\", name, area(), perimeter())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/AbstractShape.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/AbstractShape.java:28:return:ef631d4a",
+        "normalized_text": "return str.format(\"\"%s [aire=%.2f, périmètre=%.2f]\"\", name, area(), perimeter())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

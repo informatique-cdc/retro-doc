@@ -1,0 +1,281 @@
+{
+  "method": "com.example.math.MathUtils.sumOfPrimesBelow:int(int)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static int sumOfPrimesBelow(int limit)",
+      "line": 117,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "sum",
+      "line": 118,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 118,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "int sum = 0",
+      "line": 118,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 119,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 119,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "int i = 0",
+      "line": 119,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 119,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "limit",
+      "line": 119,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "i < limit",
+      "line": 119,
+      "column": 25,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 120,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "isPrime(i)",
+      "line": 120,
+      "column": 18,
+      "method_full_name": "com.example.math.MathUtils.isPrime:boolean(int)"
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "!isPrime(i)",
+      "line": 120,
+      "column": 17,
+      "method_full_name": "<operator>.logicalNot"
+    },
+    {
+      "id": 13,
+      "type": "CONTROL_STRUCTURE",
+      "label": "continue;",
+      "line": 121,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 119,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "i++",
+      "line": 119,
+      "column": 36,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "sum",
+      "line": 123,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 123,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "sum += i",
+      "line": 123,
+      "column": 13,
+      "method_full_name": "<operator>.assignmentPlus"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "sum",
+      "line": 125,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "RETURN",
+      "label": "return sum;",
+      "line": 125,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "exit",
+      "label": "RET",
+      "line": 117,
+      "column": 19,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 19
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 7
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 14
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    }
+  ],
+  "metrics": {
+    "nodes_count": 22,
+    "edges_count": 23,
+    "cyclomatic_complexity": 3,
+    "branch_nodes": 2
+  }
+}

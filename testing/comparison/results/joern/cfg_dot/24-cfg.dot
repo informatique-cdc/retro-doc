@@ -1,0 +1,12 @@
+digraph "getX" {  
+node [shape="rect"];  
+"141733920779" [label = <RETURN, 19<BR/>return x;> ]
+"30064771418" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.x> ]
+"55834574917" [label = <FIELD_IDENTIFIER, 19<BR/>x> ]
+"107374182424" [label = <METHOD, 18<BR/>getX> ]
+"124554051608" [label = <METHOD_RETURN, 18<BR/>double> ]
+  "141733920779" -> "124554051608" 
+  "30064771418" -> "141733920779" 
+  "55834574917" -> "30064771418" 
+  "107374182424" -> "55834574917" 
+}

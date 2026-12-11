@@ -1,0 +1,35 @@
+digraph "toString" {  
+node [shape="rect"];  
+"141733920842" [label = <RETURN, 94<BR/>return denominator == 1 ? String.valueOf(numera...> ]
+"30064772094" [label = <&lt;operator&gt;.conditional, 94<BR/>denominator == 1 ? String.valueOf(numerator) : ...> ]
+"30064772095" [label = <&lt;operator&gt;.equals, 94<BR/>denominator == 1> ]
+"30064772097" [label = <valueOf, 94<BR/>String.valueOf(numerator)> ]
+"30064772099" [label = <&lt;operator&gt;.addition, 94<BR/>numerator + &quot;/&quot; + denominator> ]
+"30064772096" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.denominator> ]
+"30064772098" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.numerator> ]
+"30064772100" [label = <&lt;operator&gt;.addition, 94<BR/>numerator + &quot;/&quot;> ]
+"30064772102" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.denominator> ]
+"55834575071" [label = <FIELD_IDENTIFIER, 94<BR/>denominator> ]
+"55834575072" [label = <FIELD_IDENTIFIER, 94<BR/>numerator> ]
+"30064772101" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.numerator> ]
+"55834575074" [label = <FIELD_IDENTIFIER, 94<BR/>denominator> ]
+"55834575073" [label = <FIELD_IDENTIFIER, 94<BR/>numerator> ]
+"107374182493" [label = <METHOD, 93<BR/>toString> ]
+"124554051677" [label = <METHOD_RETURN, 93<BR/>java.lang.String> ]
+  "141733920842" -> "124554051677" 
+  "30064772094" -> "141733920842" 
+  "30064772095" -> "55834575072" 
+  "30064772095" -> "55834575073" 
+  "30064772097" -> "30064772094" 
+  "30064772099" -> "30064772094" 
+  "30064772096" -> "30064772095" 
+  "30064772098" -> "30064772097" 
+  "30064772100" -> "55834575074" 
+  "30064772102" -> "30064772099" 
+  "55834575071" -> "30064772096" 
+  "55834575072" -> "30064772098" 
+  "30064772101" -> "30064772100" 
+  "55834575074" -> "30064772102" 
+  "55834575073" -> "30064772101" 
+  "107374182493" -> "55834575071" 
+}

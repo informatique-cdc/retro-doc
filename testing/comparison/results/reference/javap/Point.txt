@@ -1,0 +1,513 @@
+  Compiled from "Point.java"
+public class com.example.geometry.Point
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // com/example/geometry/Point
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 3, methods: 12, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Fieldref           #8.#9         // com/example/geometry/Point.x:D
+    #8 = Class              #10           // com/example/geometry/Point
+    #9 = NameAndType        #11:#12       // x:D
+   #10 = Utf8               com/example/geometry/Point
+   #11 = Utf8               x
+   #12 = Utf8               D
+   #13 = Fieldref           #8.#14        // com/example/geometry/Point.y:D
+   #14 = NameAndType        #15:#12       // y:D
+   #15 = Utf8               y
+   #16 = Methodref          #17.#18       // java/lang/Math.sqrt:(D)D
+   #17 = Class              #19           // java/lang/Math
+   #18 = NameAndType        #20:#21       // sqrt:(D)D
+   #19 = Utf8               java/lang/Math
+   #20 = Utf8               sqrt
+   #21 = Utf8               (D)D
+   #22 = Methodref          #8.#23        // com/example/geometry/Point."<init>":(DD)V
+   #23 = NameAndType        #5:#24        // "<init>":(DD)V
+   #24 = Utf8               (DD)V
+   #25 = Double             2.0d
+   #27 = Methodref          #17.#28       // java/lang/Math.cos:(D)D
+   #28 = NameAndType        #29:#21       // cos:(D)D
+   #29 = Utf8               cos
+   #30 = Methodref          #17.#31       // java/lang/Math.sin:(D)D
+   #31 = NameAndType        #32:#21       // sin:(D)D
+   #32 = Utf8               sin
+   #33 = Methodref          #34.#35       // java/lang/Double.compare:(DD)I
+   #34 = Class              #36           // java/lang/Double
+   #35 = NameAndType        #37:#38       // compare:(DD)I
+   #36 = Utf8               java/lang/Double
+   #37 = Utf8               compare
+   #38 = Utf8               (DD)I
+   #39 = Methodref          #34.#40       // java/lang/Double.hashCode:(D)I
+   #40 = NameAndType        #41:#42       // hashCode:(D)I
+   #41 = Utf8               hashCode
+   #42 = Utf8               (D)I
+   #43 = InvokeDynamic      #0:#44        // #0:makeConcatWithConstants:(DD)Ljava/lang/String;
+   #44 = NameAndType        #45:#46       // makeConcatWithConstants:(DD)Ljava/lang/String;
+   #45 = Utf8               makeConcatWithConstants
+   #46 = Utf8               (DD)Ljava/lang/String;
+   #47 = Fieldref           #8.#48        // com/example/geometry/Point.ORIGIN:Lcom/example/geometry/Point;
+   #48 = NameAndType        #49:#50       // ORIGIN:Lcom/example/geometry/Point;
+   #49 = Utf8               ORIGIN
+   #50 = Utf8               Lcom/example/geometry/Point;
+   #51 = Utf8               Code
+   #52 = Utf8               LineNumberTable
+   #53 = Utf8               LocalVariableTable
+   #54 = Utf8               this
+   #55 = Utf8               MethodParameters
+   #56 = Utf8               getX
+   #57 = Utf8               ()D
+   #58 = Utf8               getY
+   #59 = Utf8               distanceTo
+   #60 = Utf8               (Lcom/example/geometry/Point;)D
+   #61 = Utf8               other
+   #62 = Utf8               dx
+   #63 = Utf8               dy
+   #64 = Utf8               translate
+   #65 = Utf8               (DD)Lcom/example/geometry/Point;
+   #66 = Utf8               midpoint
+   #67 = Utf8               (Lcom/example/geometry/Point;)Lcom/example/geometry/Point;
+   #68 = Utf8               rotate
+   #69 = Utf8               (D)Lcom/example/geometry/Point;
+   #70 = Utf8               angle
+   #71 = Utf8               newX
+   #72 = Utf8               newY
+   #73 = Utf8               quadrant
+   #74 = Utf8               ()I
+   #75 = Utf8               StackMapTable
+   #76 = Utf8               equals
+   #77 = Utf8               (Ljava/lang/Object;)Z
+   #78 = Utf8               obj
+   #79 = Utf8               Ljava/lang/Object;
+   #80 = Utf8               p
+   #81 = Utf8               toString
+   #82 = Utf8               ()Ljava/lang/String;
+   #83 = Utf8               <clinit>
+   #84 = Utf8               SourceFile
+   #85 = Utf8               Point.java
+   #86 = Utf8               BootstrapMethods
+   #87 = String             #88           // (\u0001, \u0001)
+   #88 = Utf8               (\u0001, \u0001)
+   #89 = MethodHandle       6:#90         // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #90 = Methodref          #91.#92       // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #91 = Class              #93           // java/lang/invoke/StringConcatFactory
+   #92 = NameAndType        #45:#94       // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #93 = Utf8               java/lang/invoke/StringConcatFactory
+   #94 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #95 = Utf8               InnerClasses
+   #96 = Class              #97           // java/lang/invoke/MethodHandles$Lookup
+   #97 = Utf8               java/lang/invoke/MethodHandles$Lookup
+   #98 = Class              #99           // java/lang/invoke/MethodHandles
+   #99 = Utf8               java/lang/invoke/MethodHandles
+  #100 = Utf8               Lookup
+{
+  public static final com.example.geometry.Point ORIGIN;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL
+
+  private final double x;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final double y;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.geometry.Point(double, double);
+    descriptor: (DD)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=5, args_size=3
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: dload_1
+         6: putfield      #7                  // Field x:D
+         9: aload_0
+        10: dload_3
+        11: putfield      #13                 // Field y:D
+        14: return
+      LineNumberTable:
+        line 13: 0
+        line 14: 4
+        line 15: 9
+        line 16: 14
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      15     0  this   Lcom/example/geometry/Point;
+            0      15     1     x   D
+            0      15     3     y   D
+    MethodParameters:
+      Name                           Flags
+      x
+      y
+
+  public double getX();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field x:D
+         4: dreturn
+      LineNumberTable:
+        line 19: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Point;
+
+  public double getY();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #13                 // Field y:D
+         4: dreturn
+      LineNumberTable:
+        line 23: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Point;
+
+  public double distanceTo(com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;)D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=6, args_size=2
+         0: aload_1
+         1: getfield      #7                  // Field x:D
+         4: aload_0
+         5: getfield      #7                  // Field x:D
+         8: dsub
+         9: dstore_2
+        10: aload_1
+        11: getfield      #13                 // Field y:D
+        14: aload_0
+        15: getfield      #13                 // Field y:D
+        18: dsub
+        19: dstore        4
+        21: dload_2
+        22: dload_2
+        23: dmul
+        24: dload         4
+        26: dload         4
+        28: dmul
+        29: dadd
+        30: invokestatic  #16                 // Method java/lang/Math.sqrt:(D)D
+        33: dreturn
+      LineNumberTable:
+        line 27: 0
+        line 28: 10
+        line 29: 21
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      34     0  this   Lcom/example/geometry/Point;
+            0      34     1 other   Lcom/example/geometry/Point;
+           10      24     2    dx   D
+           21      13     4    dy   D
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.geometry.Point translate(double, double);
+    descriptor: (DD)Lcom/example/geometry/Point;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=5, args_size=3
+         0: new           #8                  // class com/example/geometry/Point
+         3: dup
+         4: aload_0
+         5: getfield      #7                  // Field x:D
+         8: dload_1
+         9: dadd
+        10: aload_0
+        11: getfield      #13                 // Field y:D
+        14: dload_3
+        15: dadd
+        16: invokespecial #22                 // Method "<init>":(DD)V
+        19: areturn
+      LineNumberTable:
+        line 33: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      20     0  this   Lcom/example/geometry/Point;
+            0      20     1    dx   D
+            0      20     3    dy   D
+    MethodParameters:
+      Name                           Flags
+      dx
+      dy
+
+  public com.example.geometry.Point midpoint(com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;)Lcom/example/geometry/Point;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=2, args_size=2
+         0: new           #8                  // class com/example/geometry/Point
+         3: dup
+         4: aload_0
+         5: getfield      #7                  // Field x:D
+         8: aload_1
+         9: getfield      #7                  // Field x:D
+        12: dadd
+        13: ldc2_w        #25                 // double 2.0d
+        16: ddiv
+        17: aload_0
+        18: getfield      #13                 // Field y:D
+        21: aload_1
+        22: getfield      #13                 // Field y:D
+        25: dadd
+        26: ldc2_w        #25                 // double 2.0d
+        29: ddiv
+        30: invokespecial #22                 // Method "<init>":(DD)V
+        33: areturn
+      LineNumberTable:
+        line 37: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      34     0  this   Lcom/example/geometry/Point;
+            0      34     1 other   Lcom/example/geometry/Point;
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.geometry.Point rotate(double);
+    descriptor: (D)Lcom/example/geometry/Point;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=11, args_size=2
+         0: dload_1
+         1: invokestatic  #27                 // Method java/lang/Math.cos:(D)D
+         4: dstore_3
+         5: dload_1
+         6: invokestatic  #30                 // Method java/lang/Math.sin:(D)D
+         9: dstore        5
+        11: aload_0
+        12: getfield      #7                  // Field x:D
+        15: dload_3
+        16: dmul
+        17: aload_0
+        18: getfield      #13                 // Field y:D
+        21: dload         5
+        23: dmul
+        24: dsub
+        25: dstore        7
+        27: aload_0
+        28: getfield      #7                  // Field x:D
+        31: dload         5
+        33: dmul
+        34: aload_0
+        35: getfield      #13                 // Field y:D
+        38: dload_3
+        39: dmul
+        40: dadd
+        41: dstore        9
+        43: new           #8                  // class com/example/geometry/Point
+        46: dup
+        47: dload         7
+        49: dload         9
+        51: invokespecial #22                 // Method "<init>":(DD)V
+        54: areturn
+      LineNumberTable:
+        line 42: 0
+        line 43: 5
+        line 44: 11
+        line 45: 27
+        line 46: 43
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      55     0  this   Lcom/example/geometry/Point;
+            0      55     1 angle   D
+            5      50     3   cos   D
+           11      44     5   sin   D
+           27      28     7  newX   D
+           43      12     9  newY   D
+    MethodParameters:
+      Name                           Flags
+      angle
+
+  public int quadrant();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field x:D
+         4: dconst_0
+         5: dcmpl
+         6: ifeq          18
+         9: aload_0
+        10: getfield      #13                 // Field y:D
+        13: dconst_0
+        14: dcmpl
+        15: ifne          20
+        18: iconst_0
+        19: ireturn
+        20: aload_0
+        21: getfield      #7                  // Field x:D
+        24: dconst_0
+        25: dcmpl
+        26: ifle          44
+        29: aload_0
+        30: getfield      #13                 // Field y:D
+        33: dconst_0
+        34: dcmpl
+        35: ifle          42
+        38: iconst_1
+        39: goto          43
+        42: iconst_4
+        43: ireturn
+        44: aload_0
+        45: getfield      #13                 // Field y:D
+        48: dconst_0
+        49: dcmpl
+        50: ifle          57
+        53: iconst_2
+        54: goto          58
+        57: iconst_3
+        58: ireturn
+      LineNumberTable:
+        line 51: 0
+        line 52: 18
+        line 54: 20
+        line 55: 29
+        line 57: 44
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      59     0  this   Lcom/example/geometry/Point;
+      StackMapTable: number_of_entries = 7
+        frame_type = 18 /* same */
+        frame_type = 1 /* same */
+        frame_type = 21 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 0 /* same */
+        frame_type = 12 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=3, args_size=2
+         0: aload_0
+         1: aload_1
+         2: if_acmpne     7
+         5: iconst_1
+         6: ireturn
+         7: aload_1
+         8: instanceof    #8                  // class com/example/geometry/Point
+        11: ifne          16
+        14: iconst_0
+        15: ireturn
+        16: aload_1
+        17: checkcast     #8                  // class com/example/geometry/Point
+        20: astore_2
+        21: aload_0
+        22: getfield      #7                  // Field x:D
+        25: aload_2
+        26: getfield      #7                  // Field x:D
+        29: invokestatic  #33                 // Method java/lang/Double.compare:(DD)I
+        32: ifne          53
+        35: aload_0
+        36: getfield      #13                 // Field y:D
+        39: aload_2
+        40: getfield      #13                 // Field y:D
+        43: invokestatic  #33                 // Method java/lang/Double.compare:(DD)I
+        46: ifne          53
+        49: iconst_1
+        50: goto          54
+        53: iconst_0
+        54: ireturn
+      LineNumberTable:
+        line 63: 0
+        line 64: 5
+        line 66: 7
+        line 67: 14
+        line 69: 16
+        line 70: 21
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      55     0  this   Lcom/example/geometry/Point;
+            0      55     1   obj   Ljava/lang/Object;
+           21      34     2     p   Lcom/example/geometry/Point;
+      StackMapTable: number_of_entries = 4
+        frame_type = 7 /* same */
+        frame_type = 8 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 36
+          locals = [ class com/example/geometry/Point ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      obj
+
+  public int hashCode();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field x:D
+         4: invokestatic  #39                 // Method java/lang/Double.hashCode:(D)I
+         7: bipush        31
+         9: imul
+        10: aload_0
+        11: getfield      #13                 // Field y:D
+        14: invokestatic  #39                 // Method java/lang/Double.hashCode:(D)I
+        17: iadd
+        18: ireturn
+      LineNumberTable:
+        line 75: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      19     0  this   Lcom/example/geometry/Point;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field x:D
+         4: aload_0
+         5: getfield      #13                 // Field y:D
+         8: invokedynamic #43,  0             // InvokeDynamic #0:makeConcatWithConstants:(DD)Ljava/lang/String;
+        13: areturn
+      LineNumberTable:
+        line 80: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      14     0  this   Lcom/example/geometry/Point;
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=6, locals=0, args_size=0
+         0: new           #8                  // class com/example/geometry/Point
+         3: dup
+         4: dconst_0
+         5: dconst_0
+         6: invokespecial #22                 // Method "<init>":(DD)V
+         9: putstatic     #47                 // Field ORIGIN:Lcom/example/geometry/Point;
+        12: return
+      LineNumberTable:
+        line 8: 0
+}
+SourceFile: "Point.java"
+BootstrapMethods:
+  0: #89 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #87 (\u0001, \u0001)
+InnerClasses:
+  public static final #100= #96 of #98;   // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

@@ -1,0 +1,777 @@
+{
+  "method": "com.example.Main.demoStatistics:void()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "private static void demoStatistics()",
+      "line": 82,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 83,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 83,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 83,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 4,
+      "type": "LITERAL",
+      "label": "\"\\n=== Statistiques ===\"",
+      "line": 83,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "System.out.println(\"\\n=== Statistiques ===\")",
+      "line": 83,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 84,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "new Statistics(4, 8, 15, 16, 23, 42, 8)",
+      "line": 84,
+      "column": 28,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "Statistics stats = new Statistics(4, 8, 15, 16, 23, 42, 8)",
+      "line": 84,
+      "column": 20,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 84,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "LITERAL",
+      "label": "4",
+      "line": 84,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "8",
+      "line": 84,
+      "column": 46,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "15",
+      "line": 84,
+      "column": 49,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "LITERAL",
+      "label": "16",
+      "line": 84,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "LITERAL",
+      "label": "23",
+      "line": 84,
+      "column": 57,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "LITERAL",
+      "label": "42",
+      "line": 84,
+      "column": 61,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "LITERAL",
+      "label": "8",
+      "line": 84,
+      "column": 65,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "new Statistics(4, 8, 15, 16, 23, 42, 8)",
+      "line": 84,
+      "column": null,
+      "method_full_name": "com.example.math.Statistics.<init>:<unresolvedSignature>(7)"
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 85,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 85,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 85,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 21,
+      "type": "LITERAL",
+      "label": "\"moyenne = \"",
+      "line": 85,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 85,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "stats.mean()",
+      "line": 85,
+      "column": 43,
+      "method_full_name": "com.example.math.Statistics.mean:double()"
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "\"moyenne = \" + stats.mean()",
+      "line": 85,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "System.out.println(\"moyenne = \" + stats.mean())",
+      "line": 85,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 86,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 86,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 86,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 29,
+      "type": "LITERAL",
+      "label": "\"médiane = \"",
+      "line": 86,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 86,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "stats.median()",
+      "line": 86,
+      "column": 43,
+      "method_full_name": "com.example.math.Statistics.median:double()"
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "\"médiane = \" + stats.median()",
+      "line": 86,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "System.out.println(\"médiane = \" + stats.median())",
+      "line": 86,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 34,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 87,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 87,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 87,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 37,
+      "type": "LITERAL",
+      "label": "\"écart-type = \"",
+      "line": 87,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 87,
+      "column": 46,
+      "method_full_name": null
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "stats.standardDeviation()",
+      "line": 87,
+      "column": 46,
+      "method_full_name": "com.example.math.Statistics.standardDeviation:double()"
+    },
+    {
+      "id": 40,
+      "type": "CALL",
+      "label": "\"écart-type = \" + stats.standardDeviation()",
+      "line": 87,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 41,
+      "type": "CALL",
+      "label": "System.out.println(\"écart-type = \" + stats.standardDeviation())",
+      "line": 87,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 88,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 88,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 88,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 45,
+      "type": "LITERAL",
+      "label": "\"min = \"",
+      "line": 88,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 88,
+      "column": 39,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "stats.min()",
+      "line": 88,
+      "column": 39,
+      "method_full_name": "com.example.math.Statistics.min:double()"
+    },
+    {
+      "id": 48,
+      "type": "CALL",
+      "label": "\"min = \" + stats.min()",
+      "line": 88,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 49,
+      "type": "LITERAL",
+      "label": "\", max = \"",
+      "line": 88,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "CALL",
+      "label": "\"min = \" + stats.min() + \", max = \"",
+      "line": 88,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 51,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 88,
+      "column": 66,
+      "method_full_name": null
+    },
+    {
+      "id": 52,
+      "type": "CALL",
+      "label": "stats.max()",
+      "line": 88,
+      "column": 66,
+      "method_full_name": "com.example.math.Statistics.max:double()"
+    },
+    {
+      "id": 53,
+      "type": "CALL",
+      "label": "\"min = \" + stats.min() + \", max = \" + stats.max()",
+      "line": 88,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 54,
+      "type": "CALL",
+      "label": "System.out.println(\"min = \" + stats.min() + \", max = \" + stats.max())",
+      "line": 88,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 55,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 89,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 56,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 89,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 57,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 89,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 58,
+      "type": "LITERAL",
+      "label": "\"modes = \"",
+      "line": 89,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 59,
+      "type": "IDENTIFIER",
+      "label": "stats",
+      "line": 89,
+      "column": 41,
+      "method_full_name": null
+    },
+    {
+      "id": 60,
+      "type": "CALL",
+      "label": "stats.modes()",
+      "line": 89,
+      "column": 41,
+      "method_full_name": "com.example.math.Statistics.modes:java.util.List()"
+    },
+    {
+      "id": 61,
+      "type": "CALL",
+      "label": "\"modes = \" + stats.modes()",
+      "line": 89,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 62,
+      "type": "CALL",
+      "label": "System.out.println(\"modes = \" + stats.modes())",
+      "line": 89,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 63,
+      "type": "exit",
+      "label": "RET",
+      "line": 82,
+      "column": 20,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 60,
+      "to": 61
+    },
+    {
+      "from": 61,
+      "to": 62
+    },
+    {
+      "from": 62,
+      "to": 63
+    }
+  ],
+  "metrics": {
+    "nodes_count": 64,
+    "edges_count": 63,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

@@ -1,0 +1,36 @@
+digraph "perimeter" {  
+node [shape="rect"];  
+"107374182446" [label = <METHOD, 37<BR/>perimeter> ]
+"111669149757" [label = <PARAM, 37<BR/>this> ]
+"25769803868" [label = <BLOCK, 37<BR/>&lt;empty&gt;> ]
+"141733920802" [label = <RETURN, 38<BR/>return 2 * (width + height);> ]
+"30064771671" [label = <&lt;operator&gt;.multiplication, 38<BR/>2 * (width + height)> ]
+"90194313384" [label = <LITERAL, 38<BR/>2<BR/>2 * (width + height)> ]
+"30064771672" [label = <&lt;operator&gt;.addition, 38<BR/>width + height> ]
+"30064771673" [label = <&lt;operator&gt;.fieldAccess, 38<BR/>this.width> ]
+"68719477188" [label = <IDENTIFIER, 38<BR/>this<BR/>width + height> ]
+"55834574971" [label = <FIELD_IDENTIFIER, 38<BR/>width> ]
+"30064771674" [label = <&lt;operator&gt;.fieldAccess, 38<BR/>this.height> ]
+"68719477189" [label = <IDENTIFIER, 38<BR/>this<BR/>width + height> ]
+"55834574972" [label = <FIELD_IDENTIFIER, 38<BR/>height> ]
+"128849018999" [label = <MODIFIER, 36<BR/>PUBLIC> ]
+"128849019000" [label = <MODIFIER, 36<BR/>VIRTUAL> ]
+"10" [label = <ANNOTATION, 36<BR/>@Override> ]
+"124554051630" [label = <METHOD_RETURN, 37<BR/>double> ]
+  "107374182446" -> "111669149757" 
+  "107374182446" -> "25769803868" 
+  "107374182446" -> "128849018999" 
+  "107374182446" -> "128849019000" 
+  "107374182446" -> "10" 
+  "107374182446" -> "124554051630" 
+  "25769803868" -> "141733920802" 
+  "141733920802" -> "30064771671" 
+  "30064771671" -> "90194313384" 
+  "30064771671" -> "30064771672" 
+  "30064771672" -> "30064771673" 
+  "30064771672" -> "30064771674" 
+  "30064771673" -> "68719477188" 
+  "30064771673" -> "55834574971" 
+  "30064771674" -> "68719477189" 
+  "30064771674" -> "55834574972" 
+}

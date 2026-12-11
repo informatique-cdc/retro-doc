@@ -1,0 +1,44 @@
+digraph "hashCode" {  
+node [shape="rect"];  
+"107374182432" [label = <METHOD, 74<BR/>hashCode> ]
+"111669149735" [label = <PARAM, 74<BR/>this> ]
+"25769803836" [label = <BLOCK, 74<BR/>&lt;empty&gt;> ]
+"141733920791" [label = <RETURN, 75<BR/>return Double.hashCode(x) * 31 + Double.hashCod...> ]
+"30064771496" [label = <&lt;operator&gt;.addition, 75<BR/>Double.hashCode(x) * 31 + Double.hashCode(y)> ]
+"30064771497" [label = <&lt;operator&gt;.multiplication, 75<BR/>Double.hashCode(x) * 31> ]
+"30064771498" [label = <hashCode, 75<BR/>Double.hashCode(x)> ]
+"68719477046" [label = <IDENTIFIER, 75<BR/>Double<BR/>Double.hashCode(x)> ]
+"30064771499" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>this.x> ]
+"68719477047" [label = <IDENTIFIER, 75<BR/>this<BR/>Double.hashCode(x)> ]
+"55834574942" [label = <FIELD_IDENTIFIER, 75<BR/>x> ]
+"90194313350" [label = <LITERAL, 75<BR/>31<BR/>Double.hashCode(x) * 31> ]
+"30064771500" [label = <hashCode, 75<BR/>Double.hashCode(y)> ]
+"68719477048" [label = <IDENTIFIER, 75<BR/>Double<BR/>Double.hashCode(y)> ]
+"30064771501" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>this.y> ]
+"68719477049" [label = <IDENTIFIER, 75<BR/>this<BR/>Double.hashCode(y)> ]
+"55834574943" [label = <FIELD_IDENTIFIER, 75<BR/>y> ]
+"128849018962" [label = <MODIFIER, 73<BR/>PUBLIC> ]
+"128849018963" [label = <MODIFIER, 73<BR/>VIRTUAL> ]
+"5" [label = <ANNOTATION, 73<BR/>@Override> ]
+"124554051616" [label = <METHOD_RETURN, 74<BR/>int> ]
+  "107374182432" -> "111669149735" 
+  "107374182432" -> "25769803836" 
+  "107374182432" -> "128849018962" 
+  "107374182432" -> "128849018963" 
+  "107374182432" -> "5" 
+  "107374182432" -> "124554051616" 
+  "25769803836" -> "141733920791" 
+  "141733920791" -> "30064771496" 
+  "30064771496" -> "30064771497" 
+  "30064771496" -> "30064771500" 
+  "30064771497" -> "30064771498" 
+  "30064771497" -> "90194313350" 
+  "30064771498" -> "68719477046" 
+  "30064771498" -> "30064771499" 
+  "30064771499" -> "68719477047" 
+  "30064771499" -> "55834574942" 
+  "30064771500" -> "68719477048" 
+  "30064771500" -> "30064771501" 
+  "30064771501" -> "68719477049" 
+  "30064771501" -> "55834574943" 
+}

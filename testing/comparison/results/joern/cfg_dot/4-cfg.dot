@@ -1,0 +1,74 @@
+digraph "demoStatistics" {  
+node [shape="rect"];  
+"30064771205" [label = <println, 83<BR/>System.out.println(&quot;\n=== Statistiques ===&quot;)> ]
+"30064771207" [label = <&lt;operator&gt;.assignment, 84<BR/>Statistics stats = new Statistics(4, 8, 15, 16,...> ]
+"30064771209" [label = <&lt;init&gt;, 84<BR/>new Statistics(4, 8, 15, 16, 23, 42, 8)> ]
+"30064771210" [label = <println, 85<BR/>System.out.println(&quot;moyenne = &quot; + stats.mean())> ]
+"30064771214" [label = <println, 86<BR/>System.out.println(&quot;m&eacute;diane = &quot; + stats.median())> ]
+"30064771218" [label = <println, 87<BR/>System.out.println(&quot;&eacute;cart-type = &quot; + stats.stan...> ]
+"30064771222" [label = <println, 88<BR/>System.out.println(&quot;min = &quot; + stats.min() + &quot;, ...> ]
+"30064771229" [label = <println, 89<BR/>System.out.println(&quot;modes = &quot; + stats.modes())> ]
+"30064771206" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>System.out> ]
+"30064771208" [label = <&lt;operator&gt;.alloc, 84<BR/>new Statistics(4, 8, 15, 16, 23, 42, 8)> ]
+"30064771211" [label = <&lt;operator&gt;.fieldAccess, 85<BR/>System.out> ]
+"30064771212" [label = <&lt;operator&gt;.addition, 85<BR/>&quot;moyenne = &quot; + stats.mean()> ]
+"30064771215" [label = <&lt;operator&gt;.fieldAccess, 86<BR/>System.out> ]
+"30064771216" [label = <&lt;operator&gt;.addition, 86<BR/>&quot;m&eacute;diane = &quot; + stats.median()> ]
+"30064771219" [label = <&lt;operator&gt;.fieldAccess, 87<BR/>System.out> ]
+"30064771220" [label = <&lt;operator&gt;.addition, 87<BR/>&quot;&eacute;cart-type = &quot; + stats.standardDeviation()> ]
+"30064771223" [label = <&lt;operator&gt;.fieldAccess, 88<BR/>System.out> ]
+"30064771224" [label = <&lt;operator&gt;.addition, 88<BR/>&quot;min = &quot; + stats.min() + &quot;, max = &quot; + stats.max()> ]
+"30064771230" [label = <&lt;operator&gt;.fieldAccess, 89<BR/>System.out> ]
+"30064771231" [label = <&lt;operator&gt;.addition, 89<BR/>&quot;modes = &quot; + stats.modes()> ]
+"55834574869" [label = <FIELD_IDENTIFIER, 83<BR/>out> ]
+"55834574870" [label = <FIELD_IDENTIFIER, 85<BR/>out> ]
+"30064771213" [label = <mean, 85<BR/>stats.mean()> ]
+"55834574871" [label = <FIELD_IDENTIFIER, 86<BR/>out> ]
+"30064771217" [label = <median, 86<BR/>stats.median()> ]
+"55834574872" [label = <FIELD_IDENTIFIER, 87<BR/>out> ]
+"30064771221" [label = <standardDeviation, 87<BR/>stats.standardDeviation()> ]
+"55834574873" [label = <FIELD_IDENTIFIER, 88<BR/>out> ]
+"30064771225" [label = <&lt;operator&gt;.addition, 88<BR/>&quot;min = &quot; + stats.min() + &quot;, max = &quot;> ]
+"30064771228" [label = <max, 88<BR/>stats.max()> ]
+"55834574874" [label = <FIELD_IDENTIFIER, 89<BR/>out> ]
+"30064771232" [label = <modes, 89<BR/>stats.modes()> ]
+"30064771226" [label = <&lt;operator&gt;.addition, 88<BR/>&quot;min = &quot; + stats.min()> ]
+"30064771227" [label = <min, 88<BR/>stats.min()> ]
+"107374182404" [label = <METHOD, 82<BR/>demoStatistics> ]
+"124554051588" [label = <METHOD_RETURN, 82<BR/>void> ]
+  "30064771205" -> "30064771208" 
+  "30064771207" -> "30064771209" 
+  "30064771209" -> "55834574870" 
+  "30064771210" -> "55834574871" 
+  "30064771214" -> "55834574872" 
+  "30064771218" -> "55834574873" 
+  "30064771222" -> "55834574874" 
+  "30064771229" -> "124554051588" 
+  "30064771206" -> "30064771205" 
+  "30064771208" -> "30064771207" 
+  "30064771211" -> "30064771213" 
+  "30064771212" -> "30064771210" 
+  "30064771215" -> "30064771217" 
+  "30064771216" -> "30064771214" 
+  "30064771219" -> "30064771221" 
+  "30064771220" -> "30064771218" 
+  "30064771223" -> "30064771227" 
+  "30064771224" -> "30064771222" 
+  "30064771230" -> "30064771232" 
+  "30064771231" -> "30064771229" 
+  "55834574869" -> "30064771206" 
+  "55834574870" -> "30064771211" 
+  "30064771213" -> "30064771212" 
+  "55834574871" -> "30064771215" 
+  "30064771217" -> "30064771216" 
+  "55834574872" -> "30064771219" 
+  "30064771221" -> "30064771220" 
+  "55834574873" -> "30064771223" 
+  "30064771225" -> "30064771228" 
+  "30064771228" -> "30064771224" 
+  "55834574874" -> "30064771230" 
+  "30064771232" -> "30064771231" 
+  "30064771226" -> "30064771225" 
+  "30064771227" -> "30064771226" 
+  "107374182404" -> "55834574869" 
+}

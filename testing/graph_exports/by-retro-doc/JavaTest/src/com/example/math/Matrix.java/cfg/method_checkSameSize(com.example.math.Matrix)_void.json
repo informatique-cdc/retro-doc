@@ -1,0 +1,73 @@
+{
+  "scope": "method:com.example.math.Matrix#checkSameSize(com.example.math.Matrix):void",
+  "method_name": "checkSameSize",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (rows != str.rows || cols != str.cols)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 146,
+          "line_end": 146
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:146:if:a1f1db27",
+        "normalized_text": "if (rows != str.rows || cols != str.cols)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "ThrowStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 147,
+          "line_end": 147
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:147:stmt:867b4090",
+        "normalized_text": "ThrowStatement"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "true"
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 4,
+    "edges_count": 4,
+    "cyclomatic_complexity": 2
+  }
+}

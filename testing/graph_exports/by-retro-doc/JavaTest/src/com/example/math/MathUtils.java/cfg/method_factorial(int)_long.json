@@ -1,0 +1,135 @@
+{
+  "scope": "method:com.example.math.MathUtils#factorial(int):long",
+  "method_name": "factorial",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (n < \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 16,
+          "line_end": 16
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:16:if:ecef5d3a",
+        "normalized_text": "if (n < \"0\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "ThrowStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 17,
+          "line_end": 17
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:17:stmt:867b4090",
+        "normalized_text": "ThrowStatement"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (n <= \"1\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 19,
+          "line_end": 19
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:19:if:c4042a9c",
+        "normalized_text": "if (n <= \"1\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return \"1\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 20,
+          "line_end": 20
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:20:return:0a7ea799",
+        "normalized_text": "return \"1\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return n * factorial(n - \"1\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 22,
+          "line_end": 22
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:22:return:c798f643",
+        "normalized_text": "return n * factorial(n - \"1\")"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "true"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 8,
+    "cyclomatic_complexity": 3
+  }
+}

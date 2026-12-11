@@ -1,0 +1,14 @@
+digraph "getVertices" {  
+node [shape="rect"];  
+"141733920793" [label = <RETURN, 23<BR/>return Collections.unmodifiableList(vertices);> ]
+"30064771524" [label = <unmodifiableList, 23<BR/>Collections.unmodifiableList(vertices)> ]
+"30064771525" [label = <&lt;operator&gt;.fieldAccess, 23<BR/>this.vertices> ]
+"55834574950" [label = <FIELD_IDENTIFIER, 23<BR/>vertices> ]
+"107374182436" [label = <METHOD, 22<BR/>getVertices> ]
+"124554051620" [label = <METHOD_RETURN, 22<BR/>java.util.List> ]
+  "141733920793" -> "124554051620" 
+  "30064771524" -> "141733920793" 
+  "30064771525" -> "30064771524" 
+  "55834574950" -> "30064771525" 
+  "107374182436" -> "55834574950" 
+}

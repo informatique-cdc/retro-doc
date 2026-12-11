@@ -1,0 +1,568 @@
+{
+  "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+  "key": "file:JavaTest2/src/com/example/geometry/Triangle.java",
+  "package": "com.example.geometry",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "Triangle",
+      "type": "class",
+      "fqn": "com.example.geometry.Triangle",
+      "key": "type:com.example.geometry.Triangle",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": "AbstractShape",
+      "implements": [],
+      "fields": [
+        {
+          "name": "a",
+          "type": "Point",
+          "type_simple": "Point",
+          "type_fqn": "com.example.geometry.Point",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "key": "field:com.example.geometry.Triangle#a:com.example.geometry.Point",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 9,
+            "line_end": 9,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 9,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "b",
+          "type": "Point",
+          "type_simple": "Point",
+          "type_fqn": "com.example.geometry.Point",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "key": "field:com.example.geometry.Triangle#b:com.example.geometry.Point",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 10,
+            "line_end": 10,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 10,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "c",
+          "type": "Point",
+          "type_simple": "Point",
+          "type_fqn": "com.example.geometry.Point",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "key": "field:com.example.geometry.Triangle#c:com.example.geometry.Point",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 11,
+            "line_end": 11,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 11,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "isDegenerate",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "boolean",
+          "signature_simple": "isDegenerate(Point,Point,Point)",
+          "signature_resolved": "isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point)",
+          "key": "method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [
+            {
+              "name": "a",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            },
+            {
+              "name": "b",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            },
+            {
+              "name": "c",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double cross = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 24,
+                "line_end": 24
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:24:localvardecl:741ea274"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 26,
+                "line_end": 26
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:26:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 23,
+            "line_end": 29,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 23,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "area",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "double",
+          "signature_simple": "area()",
+          "signature_resolved": "area()",
+          "key": "method:com.example.geometry.Triangle#area():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double s = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 32,
+                "line_end": 32
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:32:localvardecl:b687edb8"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double ab = a.distanceTo(b)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:33:localvardecl:e78ab50f"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double bc = b.distanceTo(c)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:34:localvardecl:a4caf369"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double ca = c.distanceTo(a)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 35,
+                "line_end": 35
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:35:localvardecl:a5fe3a39"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Math.sqrt(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:returnstatement:ae34739c"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 30,
+            "line_end": 39,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 30,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "perimeter",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "double",
+          "signature_simple": "perimeter()",
+          "signature_resolved": "perimeter()",
+          "key": "method:com.example.geometry.Triangle#perimeter():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 41,
+                "line_end": 41
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:41:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 40,
+            "line_end": 43,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 40,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "classify",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "com.example.geometry.Kind",
+          "signature_simple": "classify()",
+          "signature_resolved": "classify()",
+          "key": "method:com.example.geometry.Triangle#classify():com.example.geometry.Kind",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double ab = a.distanceTo(b)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 45,
+                "line_end": 45
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:45:localvardecl:e78ab50f"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double bc = b.distanceTo(c)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 46,
+                "line_end": 46
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:46:localvardecl:a4caf369"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double ca = c.distanceTo(a)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 47,
+                "line_end": 47
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:47:localvardecl:a5fe3a39"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean abEqBc = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 48,
+                "line_end": 48
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:48:localvardecl:f57d9952"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean bcEqCa = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 49,
+                "line_end": 49
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:49:localvardecl:0b2b728d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean caEqAb = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 50,
+                "line_end": 50
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:50:localvardecl:58788a25"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Kind.EQUILATERAL",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 53,
+                "line_end": 53
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:53:returnstatement:152f57d1"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Kind.ISOSCELES",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:55:returnstatement:f39f6e23"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Kind.SCALENE",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:57:returnstatement:46589d6f"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 44,
+            "line_end": 61,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 44,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "isRightTriangle",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "boolean",
+          "signature_simple": "isRightTriangle()",
+          "signature_resolved": "isRightTriangle()",
+          "key": "method:com.example.geometry.Triangle#isRightTriangle():boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sides = ArrayInitializer",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 63,
+                "line_end": 63
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:63:localvardecl:e4f20185"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int maxIndex = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 65,
+                "line_end": 65
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:65:localvardecl:e66575fe"
+            },
+            {
+              "kind": "Assignment",
+              "text": "maxIndex = i",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 68,
+                "line_end": 68
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:68:assignment:9f40532d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double hyp = sides",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 71,
+                "line_end": 71
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:71:localvardecl:9301e631"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sumSquares = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 72,
+                "line_end": 72
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:72:localvardecl:7743c628"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sumSquares = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 75,
+                "line_end": 75
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:75:assignment:4296478e"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 78,
+                "line_end": 78
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:78:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 62,
+            "line_end": 80,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 62,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "centroid",
+          "owner_fqn": "com.example.geometry.Triangle",
+          "return_type_fqn": "com.example.geometry.Point",
+          "signature_simple": "centroid()",
+          "signature_resolved": "centroid()",
+          "key": "method:com.example.geometry.Triangle#centroid():com.example.geometry.Point",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Point(BinaryOperation, BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+                "line_start": 82,
+                "line_end": 82
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:82:returnstatement:5e543a4e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+            "line_start": 81,
+            "line_end": 86,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 81,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 3,
+        "line_end": 86,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 3
+    }
+  ],
+  "interfaces": [],
+  "enums": [
+    {
+      "name": "Kind",
+      "type": "enum",
+      "fqn": "com.example.geometry.Kind",
+      "key": "type:com.example.geometry.Kind",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "implements": [],
+      "body": [
+        "EQUILATERAL",
+        "ISOSCELES",
+        "SCALENE"
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 5,
+        "line_end": 86,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 5
+    }
+  ]
+}

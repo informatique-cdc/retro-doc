@@ -1,0 +1,96 @@
+digraph "min" {  
+node [shape="rect"];  
+"107374182533" [label = <METHOD, 56<BR/>min> ]
+"111669149890" [label = <PARAM, 56<BR/>this> ]
+"25769804096" [label = <BLOCK, 56<BR/>&lt;empty&gt;> ]
+"94489280709" [label = <LOCAL, 57<BR/>double result: double> ]
+"30064772594" [label = <&lt;operator&gt;.assignment, 57<BR/>double result = values[0]> ]
+"68719477983" [label = <IDENTIFIER, 57<BR/>result<BR/>double result = values[0]> ]
+"30064772595" [label = <&lt;operator&gt;.indexAccess, 57<BR/>values[0]> ]
+"30064772596" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.values> ]
+"68719477984" [label = <IDENTIFIER, 57<BR/>this<BR/>double result = values[0]> ]
+"55834575173" [label = <FIELD_IDENTIFIER, 57<BR/>values> ]
+"90194313573" [label = <LITERAL, 57<BR/>0<BR/>double result = values[0]> ]
+"47244640392" [label = <CONTROL_STRUCTURE, 58<BR/>FOR<BR/>for (int i = 1; i &lt; values.length; i++)> ]
+"25769804097" [label = <BLOCK, 58<BR/>&lt;empty&gt;> ]
+"94489280710" [label = <LOCAL, 58<BR/>int i: int> ]
+"30064772597" [label = <&lt;operator&gt;.assignment, 58<BR/>int i = 1> ]
+"68719477985" [label = <IDENTIFIER, 58<BR/>i<BR/>int i = 1> ]
+"90194313574" [label = <LITERAL, 58<BR/>1<BR/>int i = 1> ]
+"30064772598" [label = <&lt;operator&gt;.lessThan, 58<BR/>i &lt; values.length> ]
+"68719477986" [label = <IDENTIFIER, 58<BR/>i<BR/>i &lt; values.length> ]
+"30064772599" [label = <&lt;operator&gt;.sizeOf, 58<BR/>values.length> ]
+"30064772600" [label = <&lt;operator&gt;.fieldAccess, 58<BR/>this.values> ]
+"68719477987" [label = <IDENTIFIER, 58<BR/>this<BR/>values.length> ]
+"55834575174" [label = <FIELD_IDENTIFIER, 58<BR/>values> ]
+"30064772601" [label = <&lt;operator&gt;.postIncrement, 58<BR/>i++> ]
+"68719477988" [label = <IDENTIFIER, 58<BR/>i<BR/>i++> ]
+"25769804098" [label = <BLOCK, 58<BR/>&lt;empty&gt;> ]
+"47244640393" [label = <CONTROL_STRUCTURE, 59<BR/>IF<BR/>if (values[i] &lt; result)> ]
+"30064772602" [label = <&lt;operator&gt;.lessThan, 59<BR/>values[i] &lt; result> ]
+"30064772603" [label = <&lt;operator&gt;.indexAccess, 59<BR/>values[i]> ]
+"30064772604" [label = <&lt;operator&gt;.fieldAccess, 59<BR/>this.values> ]
+"68719477989" [label = <IDENTIFIER, 59<BR/>this<BR/>values[i] &lt; result> ]
+"55834575175" [label = <FIELD_IDENTIFIER, 59<BR/>values> ]
+"68719477990" [label = <IDENTIFIER, 59<BR/>i<BR/>values[i] &lt; result> ]
+"68719477991" [label = <IDENTIFIER, 59<BR/>result<BR/>values[i] &lt; result> ]
+"25769804099" [label = <BLOCK, 59<BR/>&lt;empty&gt;> ]
+"30064772605" [label = <&lt;operator&gt;.assignment, 60<BR/>result = values[i]> ]
+"68719477992" [label = <IDENTIFIER, 60<BR/>result<BR/>result = values[i]> ]
+"30064772606" [label = <&lt;operator&gt;.indexAccess, 60<BR/>values[i]> ]
+"30064772607" [label = <&lt;operator&gt;.fieldAccess, 60<BR/>this.values> ]
+"68719477993" [label = <IDENTIFIER, 60<BR/>this<BR/>result = values[i]> ]
+"55834575176" [label = <FIELD_IDENTIFIER, 60<BR/>values> ]
+"68719477994" [label = <IDENTIFIER, 60<BR/>i<BR/>result = values[i]> ]
+"141733920885" [label = <RETURN, 63<BR/>return result;> ]
+"68719477995" [label = <IDENTIFIER, 63<BR/>result<BR/>return result;> ]
+"128849019245" [label = <MODIFIER, 56<BR/>PUBLIC> ]
+"128849019246" [label = <MODIFIER, 56<BR/>VIRTUAL> ]
+"124554051717" [label = <METHOD_RETURN, 56<BR/>double> ]
+  "107374182533" -> "111669149890" 
+  "107374182533" -> "25769804096" 
+  "107374182533" -> "128849019245" 
+  "107374182533" -> "128849019246" 
+  "107374182533" -> "124554051717" 
+  "25769804096" -> "94489280709" 
+  "25769804096" -> "30064772594" 
+  "25769804096" -> "47244640392" 
+  "25769804096" -> "141733920885" 
+  "30064772594" -> "68719477983" 
+  "30064772594" -> "30064772595" 
+  "30064772595" -> "30064772596" 
+  "30064772595" -> "90194313573" 
+  "30064772596" -> "68719477984" 
+  "30064772596" -> "55834575173" 
+  "47244640392" -> "25769804097" 
+  "47244640392" -> "30064772598" 
+  "47244640392" -> "30064772601" 
+  "47244640392" -> "25769804098" 
+  "25769804097" -> "94489280710" 
+  "25769804097" -> "30064772597" 
+  "30064772597" -> "68719477985" 
+  "30064772597" -> "90194313574" 
+  "30064772598" -> "68719477986" 
+  "30064772598" -> "30064772599" 
+  "30064772599" -> "30064772600" 
+  "30064772600" -> "68719477987" 
+  "30064772600" -> "55834575174" 
+  "30064772601" -> "68719477988" 
+  "25769804098" -> "47244640393" 
+  "47244640393" -> "30064772602" 
+  "47244640393" -> "25769804099" 
+  "30064772602" -> "30064772603" 
+  "30064772602" -> "68719477991" 
+  "30064772603" -> "30064772604" 
+  "30064772603" -> "68719477990" 
+  "30064772604" -> "68719477989" 
+  "30064772604" -> "55834575175" 
+  "25769804099" -> "30064772605" 
+  "30064772605" -> "68719477992" 
+  "30064772605" -> "30064772606" 
+  "30064772606" -> "30064772607" 
+  "30064772606" -> "68719477994" 
+  "30064772607" -> "68719477993" 
+  "30064772607" -> "55834575176" 
+  "141733920885" -> "68719477995" 
+}

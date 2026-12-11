@@ -1,0 +1,53 @@
+digraph "buildRegularPolygon" {  
+node [shape="rect"];  
+"30064771339" [label = <&lt;operator&gt;.assignment, 127<BR/>Point[] points = new Point[sides]> ]
+"30064771341" [label = <&lt;operator&gt;.assignment, 128<BR/>double step = 2 * Math.PI / sides> ]
+"141733920768" [label = <RETURN, 132<BR/>return new Polygon(Arrays.asList(points));> ]
+"30064771340" [label = <&lt;operator&gt;.alloc, 127<BR/>new Point[sides]> ]
+"30064771342" [label = <&lt;operator&gt;.division, 128<BR/>2 * Math.PI / sides> ]
+"30064771346" [label = <&lt;operator&gt;.lessThan, 129<BR/>i &lt; sides> ]
+"30064771347" [label = <&lt;operator&gt;.postIncrement, 129<BR/>i++> ]
+"30064771343" [label = <&lt;operator&gt;.multiplication, 128<BR/>2 * Math.PI> ]
+"30064771345" [label = <&lt;operator&gt;.assignment, 129<BR/>int i = 0> ]
+"30064771348" [label = <&lt;operator&gt;.assignment, 130<BR/>points[i] = new Point(radius, 0).rotate(i * step)> ]
+"30064771355" [label = <&lt;operator&gt;.assignment, 132<BR/>$obj8 = new Polygon(Arrays.asList(points))> ]
+"30064771357" [label = <&lt;init&gt;, 132<BR/>new Polygon(Arrays.asList(points))> ]
+"30064771344" [label = <&lt;operator&gt;.fieldAccess, 128<BR/>Math.PI> ]
+"30064771349" [label = <&lt;operator&gt;.indexAccess, 130<BR/>points[i]> ]
+"30064771350" [label = <rotate, 130<BR/>new Point(radius, 0).rotate(i * step)> ]
+"30064771356" [label = <&lt;operator&gt;.alloc, 132<BR/>new Polygon(Arrays.asList(points))> ]
+"30064771358" [label = <asList, 132<BR/>Arrays.asList(points)> ]
+"55834574890" [label = <FIELD_IDENTIFIER, 128<BR/>PI> ]
+"30064771354" [label = <&lt;operator&gt;.multiplication, 130<BR/>i * step> ]
+"30064771359" [label = <&lt;operator&gt;.arrayInitializer, 132<BR/>&lt;operator&gt;.arrayInitializer> ]
+"30064771351" [label = <&lt;operator&gt;.assignment, 130<BR/>$obj7 = new Point(radius, 0)> ]
+"30064771353" [label = <&lt;init&gt;, 130<BR/>new Point(radius, 0)> ]
+"30064771352" [label = <&lt;operator&gt;.alloc, 130<BR/>new Point(radius, 0)> ]
+"107374182407" [label = <METHOD, 126<BR/>buildRegularPolygon> ]
+"124554051591" [label = <METHOD_RETURN, 126<BR/>com.example.geometry.Polygon> ]
+  "30064771339" -> "55834574890" 
+  "30064771341" -> "30064771345" 
+  "141733920768" -> "124554051591" 
+  "30064771340" -> "30064771339" 
+  "30064771342" -> "30064771341" 
+  "30064771346" -> "30064771349" 
+  "30064771346" -> "30064771356" 
+  "30064771347" -> "30064771346" 
+  "30064771343" -> "30064771342" 
+  "30064771345" -> "30064771346" 
+  "30064771348" -> "30064771347" 
+  "30064771355" -> "30064771359" 
+  "30064771357" -> "141733920768" 
+  "30064771344" -> "30064771343" 
+  "30064771349" -> "30064771352" 
+  "30064771350" -> "30064771348" 
+  "30064771356" -> "30064771355" 
+  "30064771358" -> "30064771357" 
+  "55834574890" -> "30064771344" 
+  "30064771354" -> "30064771350" 
+  "30064771359" -> "30064771358" 
+  "30064771351" -> "30064771353" 
+  "30064771353" -> "30064771354" 
+  "30064771352" -> "30064771351" 
+  "107374182407" -> "30064771340" 
+}

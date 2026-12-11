@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.math.Fraction#multiply(com.example.math.Fraction):com.example.math.Fraction",
+  "method_name": "multiply",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return new Fraction(this.numerator * str.numerator, this.denominator * str.denominator)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Fraction.java",
+          "line_start": 50,
+          "line_end": 50
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:50:return:123883e1",
+        "normalized_text": "return new Fraction(this.numerator * str.numerator, this.denominator * str.denominator)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

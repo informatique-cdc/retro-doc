@@ -1,0 +1,154 @@
+{
+  "scope": "method:com.example.geometry.Point#equals(java.lang.Object):boolean",
+  "method_name": "equals",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (this == obj)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 63,
+          "line_end": 63
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:63:if:85cb4666",
+        "normalized_text": "if (this == obj)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 64,
+          "line_end": 64
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:64:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (obj instanceof ReferenceType)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 66,
+          "line_end": 66
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:66:if:481f73f6",
+        "normalized_text": "if (obj instanceof ReferenceType)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 67,
+          "line_end": 67
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:67:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "Point p = (Point) obj",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 69,
+          "line_end": 69
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:69:stmt:8399f1b9",
+        "normalized_text": "Point p = (Point) obj"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return str.compare(x, str.x) == \"0\" && str.compare(y, str.y) == \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 70,
+          "line_end": 70
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:70:return:a921e0cc",
+        "normalized_text": "return str.compare(x, str.x) == \"0\" && str.compare(y, str.y) == \"0\""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 9,
+    "cyclomatic_complexity": 3
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "method": "com.example.geometry.Point.quadrant:int()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public int quadrant()",
+      "line": 50,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 51,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 51,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 51,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 4,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 51,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "x == 0",
+      "line": 51,
+      "column": 13,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 51,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 51,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 51,
+      "column": 23,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 9,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 51,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "y == 0",
+      "line": 51,
+      "column": 23,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "x == 0 || y == 0",
+      "line": 51,
+      "column": 13,
+      "method_full_name": "<operator>.logicalOr"
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 52,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "RETURN",
+      "label": "return 0;",
+      "line": 52,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "exit",
+      "label": "RET",
+      "line": 50,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 54,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 54,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 54,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 18,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 54,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "x > 0",
+      "line": 54,
+      "column": 13,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 55,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 55,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 55,
+      "column": 20,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 23,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 55,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "y > 0",
+      "line": 55,
+      "column": 20,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 25,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 55,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "CALL",
+      "label": "y > 0 ? 1 : 4",
+      "line": 55,
+      "column": 20,
+      "method_full_name": "<operator>.conditional"
+    },
+    {
+      "id": 27,
+      "type": "RETURN",
+      "label": "return y > 0 ? 1 : 4;",
+      "line": 55,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "LITERAL",
+      "label": "4",
+      "line": 55,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 57,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 57,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 57,
+      "column": 20,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 32,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 57,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "y > 0",
+      "line": 57,
+      "column": 20,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 34,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 57,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "y > 0 ? 2 : 3",
+      "line": 57,
+      "column": 20,
+      "method_full_name": "<operator>.conditional"
+    },
+    {
+      "id": 36,
+      "type": "RETURN",
+      "label": "return y > 0 ? 2 : 3;",
+      "line": 57,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "LITERAL",
+      "label": "3",
+      "line": 57,
+      "column": 32,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 11
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 15
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 29
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 24,
+      "to": 28
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 14
+    },
+    {
+      "from": 28,
+      "to": 26
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 33,
+      "to": 37
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 14
+    },
+    {
+      "from": 37,
+      "to": 35
+    }
+  ],
+  "metrics": {
+    "nodes_count": 38,
+    "edges_count": 42,
+    "cyclomatic_complexity": 6,
+    "branch_nodes": 5
+  }
+}

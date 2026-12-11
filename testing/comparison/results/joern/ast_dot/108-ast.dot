@@ -1,0 +1,76 @@
+digraph "identity" {  
+node [shape="rect"];  
+"107374182508" [label = <METHOD, 30<BR/>identity> ]
+"111669149854" [label = <PARAM, 30<BR/>int size> ]
+"25769804010" [label = <BLOCK, 30<BR/>&lt;empty&gt;> ]
+"94489280661" [label = <LOCAL, 31<BR/>Matrix m: com.example.math.Matrix> ]
+"30064772226" [label = <&lt;operator&gt;.assignment, 31<BR/>Matrix m = new Matrix(size, size)> ]
+"68719477690" [label = <IDENTIFIER, 31<BR/>m<BR/>Matrix m = new Matrix(size, size)> ]
+"30064772227" [label = <&lt;operator&gt;.alloc, 31<BR/>new Matrix(size, size)> ]
+"30064772228" [label = <&lt;init&gt;, 31<BR/>new Matrix(size, size)> ]
+"68719477691" [label = <IDENTIFIER, 31<BR/>m<BR/>new Matrix(size, size)> ]
+"68719477692" [label = <IDENTIFIER, 31<BR/>size<BR/>new Matrix(size, size)> ]
+"68719477693" [label = <IDENTIFIER, 31<BR/>size<BR/>new Matrix(size, size)> ]
+"47244640344" [label = <CONTROL_STRUCTURE, 32<BR/>FOR<BR/>for (int i = 0; i &lt; size; i++)> ]
+"25769804011" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"94489280662" [label = <LOCAL, 32<BR/>int i: int> ]
+"30064772229" [label = <&lt;operator&gt;.assignment, 32<BR/>int i = 0> ]
+"68719477694" [label = <IDENTIFIER, 32<BR/>i<BR/>int i = 0> ]
+"90194313487" [label = <LITERAL, 32<BR/>0<BR/>int i = 0> ]
+"30064772230" [label = <&lt;operator&gt;.lessThan, 32<BR/>i &lt; size> ]
+"68719477695" [label = <IDENTIFIER, 32<BR/>i<BR/>i &lt; size> ]
+"68719477696" [label = <IDENTIFIER, 32<BR/>size<BR/>i &lt; size> ]
+"30064772231" [label = <&lt;operator&gt;.postIncrement, 32<BR/>i++> ]
+"68719477697" [label = <IDENTIFIER, 32<BR/>i<BR/>i++> ]
+"25769804012" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"30064772232" [label = <&lt;operator&gt;.assignment, 33<BR/>m.data[i][i] = 1.0> ]
+"30064772233" [label = <&lt;operator&gt;.indexAccess, 33<BR/>m.data[i][i]> ]
+"30064772234" [label = <&lt;operator&gt;.indexAccess, 33<BR/>m.data[i]> ]
+"30064772235" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>m.data> ]
+"68719477698" [label = <IDENTIFIER, 33<BR/>m<BR/>m.data[i][i] = 1.0> ]
+"55834575085" [label = <FIELD_IDENTIFIER, 33<BR/>data> ]
+"68719477699" [label = <IDENTIFIER, 33<BR/>i<BR/>m.data[i][i] = 1.0> ]
+"68719477700" [label = <IDENTIFIER, 33<BR/>i<BR/>m.data[i][i] = 1.0> ]
+"90194313488" [label = <LITERAL, 33<BR/>1.0<BR/>m.data[i][i] = 1.0> ]
+"141733920862" [label = <RETURN, 35<BR/>return m;> ]
+"68719477701" [label = <IDENTIFIER, 35<BR/>m<BR/>return m;> ]
+"128849019170" [label = <MODIFIER, 30<BR/>PUBLIC> ]
+"128849019171" [label = <MODIFIER, 30<BR/>STATIC> ]
+"124554051692" [label = <METHOD_RETURN, 30<BR/>com.example.math.Matrix> ]
+  "107374182508" -> "111669149854" 
+  "107374182508" -> "25769804010" 
+  "107374182508" -> "128849019170" 
+  "107374182508" -> "128849019171" 
+  "107374182508" -> "124554051692" 
+  "25769804010" -> "94489280661" 
+  "25769804010" -> "30064772226" 
+  "25769804010" -> "30064772228" 
+  "25769804010" -> "47244640344" 
+  "25769804010" -> "141733920862" 
+  "30064772226" -> "68719477690" 
+  "30064772226" -> "30064772227" 
+  "30064772228" -> "68719477691" 
+  "30064772228" -> "68719477692" 
+  "30064772228" -> "68719477693" 
+  "47244640344" -> "25769804011" 
+  "47244640344" -> "30064772230" 
+  "47244640344" -> "30064772231" 
+  "47244640344" -> "25769804012" 
+  "25769804011" -> "94489280662" 
+  "25769804011" -> "30064772229" 
+  "30064772229" -> "68719477694" 
+  "30064772229" -> "90194313487" 
+  "30064772230" -> "68719477695" 
+  "30064772230" -> "68719477696" 
+  "30064772231" -> "68719477697" 
+  "25769804012" -> "30064772232" 
+  "30064772232" -> "30064772233" 
+  "30064772232" -> "90194313488" 
+  "30064772233" -> "30064772234" 
+  "30064772233" -> "68719477700" 
+  "30064772234" -> "30064772235" 
+  "30064772234" -> "68719477699" 
+  "30064772235" -> "68719477698" 
+  "30064772235" -> "55834575085" 
+  "141733920862" -> "68719477701" 
+}

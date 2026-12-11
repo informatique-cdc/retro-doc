@@ -1,0 +1,12 @@
+digraph "getHeight" {  
+node [shape="rect"];  
+"141733920800" [label = <RETURN, 28<BR/>return height;> ]
+"30064771667" [label = <&lt;operator&gt;.fieldAccess, 28<BR/>this.height> ]
+"55834574968" [label = <FIELD_IDENTIFIER, 28<BR/>height> ]
+"107374182444" [label = <METHOD, 27<BR/>getHeight> ]
+"124554051628" [label = <METHOD_RETURN, 27<BR/>double> ]
+  "141733920800" -> "124554051628" 
+  "30064771667" -> "141733920800" 
+  "55834574968" -> "30064771667" 
+  "107374182444" -> "55834574968" 
+}

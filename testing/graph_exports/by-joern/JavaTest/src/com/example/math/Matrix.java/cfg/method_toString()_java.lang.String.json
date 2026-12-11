@@ -1,0 +1,705 @@
+{
+  "method": "com.example.math.Matrix.toString:java.lang.String()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public String toString()",
+      "line": 152,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 153,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "CALL",
+      "label": "new StringBuilder()",
+      "line": 153,
+      "column": 28,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "StringBuilder sb = new StringBuilder()",
+      "line": 153,
+      "column": 23,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 153,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "new StringBuilder()",
+      "line": 153,
+      "column": null,
+      "method_full_name": "java.lang.StringBuilder.<init>:void()"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "int $idx0 = 0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "data",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "data.length",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "$idx0 < data.length",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "row",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "data",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "<empty>",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "<empty>",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 155,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "LITERAL",
+      "label": "\"[\"",
+      "line": 155,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "sb.append(\"[\")",
+      "line": 155,
+      "column": 13,
+      "method_full_name": "java.lang.StringBuilder.append:java.lang.StringBuilder(java.lang.String)"
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 156,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 156,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "int j = 0",
+      "line": 156,
+      "column": 22,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 156,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "row",
+      "line": 156,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "CALL",
+      "label": "row.length",
+      "line": 156,
+      "column": 33,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "j < row.length",
+      "line": 156,
+      "column": 29,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 157,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "String",
+      "line": 157,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "LITERAL",
+      "label": "\"%6.2f\"",
+      "line": 157,
+      "column": 41,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "row",
+      "line": 157,
+      "column": 50,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 157,
+      "column": 54,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "row[j]",
+      "line": 157,
+      "column": 50,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "<operator>.arrayInitializer",
+      "line": 157,
+      "column": 27,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "String.format(\"%6.2f\", row[j])",
+      "line": 157,
+      "column": 27,
+      "method_full_name": "java.lang.String.format:java.lang.String(java.lang.String,java.lang.Object[])"
+    },
+    {
+      "id": 36,
+      "type": "CALL",
+      "label": "sb.append(String.format(\"%6.2f\", row[j]))",
+      "line": 157,
+      "column": 17,
+      "method_full_name": "java.lang.StringBuilder.append:java.lang.StringBuilder(java.lang.String)"
+    },
+    {
+      "id": 37,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 158,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "IDENTIFIER",
+      "label": "row",
+      "line": 158,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "row.length",
+      "line": 158,
+      "column": 25,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 40,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 158,
+      "column": 38,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "CALL",
+      "label": "row.length - 1",
+      "line": 158,
+      "column": 25,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 42,
+      "type": "CALL",
+      "label": "j < row.length - 1",
+      "line": 158,
+      "column": 21,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 43,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 159,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "LITERAL",
+      "label": "\", \"",
+      "line": 159,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 45,
+      "type": "CALL",
+      "label": "sb.append(\", \")",
+      "line": 159,
+      "column": 21,
+      "method_full_name": "java.lang.StringBuilder.append:java.lang.StringBuilder(java.lang.String)"
+    },
+    {
+      "id": 46,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 156,
+      "column": 45,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "j++",
+      "line": 156,
+      "column": 45,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 48,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 162,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "LITERAL",
+      "label": "\"]\\n\"",
+      "line": 162,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "CALL",
+      "label": "sb.append(\"]\\n\")",
+      "line": 162,
+      "column": 13,
+      "method_full_name": "java.lang.StringBuilder.append:java.lang.StringBuilder(java.lang.String)"
+    },
+    {
+      "id": 51,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 154,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 52,
+      "type": "CALL",
+      "label": "$idx0++",
+      "line": 154,
+      "column": 9,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 53,
+      "type": "IDENTIFIER",
+      "label": "sb",
+      "line": 164,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 54,
+      "type": "CALL",
+      "label": "sb.toString()",
+      "line": 164,
+      "column": 16,
+      "method_full_name": "java.lang.StringBuilder.toString:java.lang.String()"
+    },
+    {
+      "id": 55,
+      "type": "RETURN",
+      "label": "return sb.toString();",
+      "line": 164,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 56,
+      "type": "exit",
+      "label": "RET",
+      "line": 152,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 53
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 27,
+      "to": 48
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 42,
+      "to": 46
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 24
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 9
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    }
+  ],
+  "metrics": {
+    "nodes_count": 57,
+    "edges_count": 59,
+    "cyclomatic_complexity": 4,
+    "branch_nodes": 3
+  }
+}

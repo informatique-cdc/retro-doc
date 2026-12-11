@@ -1,0 +1,28 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182416" [label = <METHOD, 17<BR/>&lt;init&gt;> ]
+"111669149707" [label = <PARAM, 17<BR/>this> ]
+"111669149708" [label = <PARAM, 17<BR/>double radius> ]
+"25769803812" [label = <BLOCK, 17<BR/>&lt;empty&gt;> ]
+"30064771375" [label = <&lt;init&gt;, 18<BR/>this(Point.ORIGIN, radius);> ]
+"68719476951" [label = <IDENTIFIER, 18<BR/>this<BR/>this(Point.ORIGIN, radius);> ]
+"30064771376" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>Point.ORIGIN> ]
+"68719476952" [label = <IDENTIFIER, 18<BR/>Point<BR/>this(Point.ORIGIN, radius);> ]
+"55834574897" [label = <FIELD_IDENTIFIER, 18<BR/>ORIGIN> ]
+"68719476953" [label = <IDENTIFIER, 18<BR/>radius<BR/>this(Point.ORIGIN, radius);> ]
+"128849018922" [label = <> ]
+"128849018923" [label = <MODIFIER, 17<BR/>PUBLIC> ]
+"124554051600" [label = <METHOD_RETURN, 17<BR/>void> ]
+  "107374182416" -> "111669149707" 
+  "107374182416" -> "111669149708" 
+  "107374182416" -> "25769803812" 
+  "107374182416" -> "128849018922" 
+  "107374182416" -> "128849018923" 
+  "107374182416" -> "124554051600" 
+  "25769803812" -> "30064771375" 
+  "30064771375" -> "68719476951" 
+  "30064771375" -> "30064771376" 
+  "30064771375" -> "68719476953" 
+  "30064771376" -> "68719476952" 
+  "30064771376" -> "55834574897" 
+}

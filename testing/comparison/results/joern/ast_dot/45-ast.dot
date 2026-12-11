@@ -1,0 +1,32 @@
+digraph "area" {  
+node [shape="rect"];  
+"107374182445" [label = <METHOD, 32<BR/>area> ]
+"111669149756" [label = <PARAM, 32<BR/>this> ]
+"25769803867" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"141733920801" [label = <RETURN, 33<BR/>return width * height;> ]
+"30064771668" [label = <&lt;operator&gt;.multiplication, 33<BR/>width * height> ]
+"30064771669" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.width> ]
+"68719477186" [label = <IDENTIFIER, 33<BR/>this<BR/>width * height> ]
+"55834574969" [label = <FIELD_IDENTIFIER, 33<BR/>width> ]
+"30064771670" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.height> ]
+"68719477187" [label = <IDENTIFIER, 33<BR/>this<BR/>width * height> ]
+"55834574970" [label = <FIELD_IDENTIFIER, 33<BR/>height> ]
+"128849018997" [label = <MODIFIER, 31<BR/>PUBLIC> ]
+"128849018998" [label = <MODIFIER, 31<BR/>VIRTUAL> ]
+"9" [label = <ANNOTATION, 31<BR/>@Override> ]
+"124554051629" [label = <METHOD_RETURN, 32<BR/>double> ]
+  "107374182445" -> "111669149756" 
+  "107374182445" -> "25769803867" 
+  "107374182445" -> "128849018997" 
+  "107374182445" -> "128849018998" 
+  "107374182445" -> "9" 
+  "107374182445" -> "124554051629" 
+  "25769803867" -> "141733920801" 
+  "141733920801" -> "30064771668" 
+  "30064771668" -> "30064771669" 
+  "30064771668" -> "30064771670" 
+  "30064771669" -> "68719477186" 
+  "30064771669" -> "55834574969" 
+  "30064771670" -> "68719477187" 
+  "30064771670" -> "55834574970" 
+}

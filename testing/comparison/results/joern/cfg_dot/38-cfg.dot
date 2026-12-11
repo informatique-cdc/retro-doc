@@ -1,0 +1,45 @@
+digraph "perimeter" {  
+node [shape="rect"];  
+"30064771551" [label = <&lt;operator&gt;.assignment, 41<BR/>double total = 0> ]
+"30064771552" [label = <&lt;operator&gt;.assignment, 42<BR/>int n = vertices.size()> ]
+"141733920795" [label = <RETURN, 46<BR/>return total;> ]
+"30064771553" [label = <size, 42<BR/>this.vertices.size()> ]
+"30064771556" [label = <&lt;operator&gt;.lessThan, 43<BR/>i &lt; n> ]
+"30064771557" [label = <&lt;operator&gt;.postIncrement, 43<BR/>i++> ]
+"30064771554" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>this.vertices> ]
+"30064771555" [label = <&lt;operator&gt;.assignment, 43<BR/>int i = 0> ]
+"30064771558" [label = <&lt;operator&gt;.assignmentPlus, 44<BR/>total += vertices.get(i).distanceTo(vertices.ge...> ]
+"55834574954" [label = <FIELD_IDENTIFIER, 42<BR/>vertices> ]
+"30064771559" [label = <distanceTo, 44<BR/>this.vertices.get(i).distanceTo(vertices.get((i...> ]
+"30064771560" [label = <get, 44<BR/>this.vertices.get(i)> ]
+"30064771562" [label = <get, 44<BR/>this.vertices.get((i + 1) % n)> ]
+"30064771561" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.vertices> ]
+"30064771563" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.vertices> ]
+"30064771564" [label = <&lt;operator&gt;.modulo, 44<BR/>(i + 1) % n> ]
+"55834574955" [label = <FIELD_IDENTIFIER, 44<BR/>vertices> ]
+"55834574956" [label = <FIELD_IDENTIFIER, 44<BR/>vertices> ]
+"30064771565" [label = <&lt;operator&gt;.addition, 44<BR/>i + 1> ]
+"107374182438" [label = <METHOD, 40<BR/>perimeter> ]
+"124554051622" [label = <METHOD_RETURN, 40<BR/>double> ]
+  "30064771551" -> "55834574954" 
+  "30064771552" -> "30064771555" 
+  "141733920795" -> "124554051622" 
+  "30064771553" -> "30064771552" 
+  "30064771556" -> "55834574955" 
+  "30064771556" -> "141733920795" 
+  "30064771557" -> "30064771556" 
+  "30064771554" -> "30064771553" 
+  "30064771555" -> "30064771556" 
+  "30064771558" -> "30064771557" 
+  "55834574954" -> "30064771554" 
+  "30064771559" -> "30064771558" 
+  "30064771560" -> "55834574956" 
+  "30064771562" -> "30064771559" 
+  "30064771561" -> "30064771560" 
+  "30064771563" -> "30064771565" 
+  "30064771564" -> "30064771562" 
+  "55834574955" -> "30064771561" 
+  "55834574956" -> "30064771563" 
+  "30064771565" -> "30064771564" 
+  "107374182438" -> "30064771551" 
+}

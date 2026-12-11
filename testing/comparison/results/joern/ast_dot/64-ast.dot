@@ -1,0 +1,30 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182464" [label = <METHOD, 5<BR/>&lt;init&gt;> ]
+"111669149781" [label = <PARAM, 5<BR/>this> ]
+"111669149785" [label = <PARAM, 5<BR/>java.lang.String $name> ]
+"111669149786" [label = <PARAM, 5<BR/>int $ordinal> ]
+"111669149782" [label = <PARAM, 5<BR/>outerClass> ]
+"25769803898" [label = <BLOCK, 5<BR/>&lt;empty&gt;> ]
+"30064771769" [label = <&lt;operator&gt;.assignment, 5<BR/>this.outerClass = outerClass> ]
+"30064771770" [label = <&lt;operator&gt;.fieldAccess, 5<BR/>this.outerClass> ]
+"68719477275" [label = <IDENTIFIER, 5<BR/>this<BR/>this.outerClass = outerClass> ]
+"55834574985" [label = <FIELD_IDENTIFIER, 5<BR/>outerClass> ]
+"68719477276" [label = <IDENTIFIER, 5<BR/>outerClass<BR/>this.outerClass = outerClass> ]
+"128849019055" [label = <MODIFIER, 5<BR/>CONSTRUCTOR> ]
+"128849019056" [label = <MODIFIER, 5<BR/>PUBLIC> ]
+"124554051648" [label = <METHOD_RETURN, 5<BR/>void> ]
+  "107374182464" -> "111669149781" 
+  "107374182464" -> "111669149785" 
+  "107374182464" -> "111669149786" 
+  "107374182464" -> "111669149782" 
+  "107374182464" -> "25769803898" 
+  "107374182464" -> "128849019055" 
+  "107374182464" -> "128849019056" 
+  "107374182464" -> "124554051648" 
+  "25769803898" -> "30064771769" 
+  "30064771769" -> "30064771770" 
+  "30064771769" -> "68719477276" 
+  "30064771770" -> "68719477275" 
+  "30064771770" -> "55834574985" 
+}

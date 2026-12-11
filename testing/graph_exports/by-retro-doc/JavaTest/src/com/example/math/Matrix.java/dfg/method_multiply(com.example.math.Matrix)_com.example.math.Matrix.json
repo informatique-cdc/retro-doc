@@ -1,0 +1,304 @@
+{
+  "scope": "method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix",
+  "method_name": "multiply",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "other",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:other",
+      "var_kind": "param",
+      "type_simple": "Matrix",
+      "type_fqn": "com.example.math.Matrix"
+    },
+    {
+      "id": 1,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 66,
+        "line_end": 66
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:66:use:136d18f2",
+      "line": 66,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "result",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:69:def:f4c2272c",
+      "line": 69,
+      "type_simple": "Matrix"
+    },
+    {
+      "id": 3,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:69:use:6c30d261",
+      "line": 69,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 4,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:70:use:042dc451",
+      "line": 70
+    },
+    {
+      "id": 5,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:70:use:6c30d261",
+      "line": 70,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 6,
+      "variable": "j",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:j",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 71,
+        "line_end": 71
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:71:use:5c2dd944",
+      "line": 71
+    },
+    {
+      "id": 7,
+      "variable": "sum",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 72,
+        "line_end": 72
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:72:def:a9572bce",
+      "line": 72,
+      "type_simple": "double"
+    },
+    {
+      "id": 8,
+      "variable": "k",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:k",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 73,
+        "line_end": 73
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:73:use:13fbd79c",
+      "line": 73
+    },
+    {
+      "id": 9,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 73,
+        "line_end": 73
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:73:use:136d18f2",
+      "line": 73,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 10,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:74:use:a17c9aaa",
+      "line": 74,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 11,
+      "variable": "sum",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:74:write:e9dff355",
+      "line": 74
+    },
+    {
+      "id": 12,
+      "variable": "sum",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 76,
+        "line_end": 76
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:76:use:e9dff355",
+      "line": 76
+    },
+    {
+      "id": 13,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 79,
+        "line_end": 79
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:79:use:37a5301a",
+      "line": 79
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:other": [
+      0
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result": [
+      2
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum": [
+      7,
+      11
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Matrix#cols:int": [
+      1,
+      9
+    ],
+    "field:com.example.math.Matrix#rows:int": [
+      3,
+      5
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:i": [
+      4
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:j": [
+      6
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:k": [
+      8
+    ],
+    "field:com.example.math.Matrix#data:double[][]": [
+      10
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:sum": [
+      12
+    ],
+    "local:method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix:0:result": [
+      13
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 10,
+    "writes_count": 1,
+    "variables_count": 9
+  }
+}

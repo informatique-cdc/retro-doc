@@ -1,0 +1,40 @@
+digraph "distanceTo" {  
+node [shape="rect"];  
+"30064771420" [label = <&lt;operator&gt;.assignment, 27<BR/>double dx = other.x - this.x> ]
+"30064771424" [label = <&lt;operator&gt;.assignment, 28<BR/>double dy = other.y - this.y> ]
+"141733920781" [label = <RETURN, 29<BR/>return Math.sqrt(dx * dx + dy * dy);> ]
+"30064771421" [label = <&lt;operator&gt;.subtraction, 27<BR/>other.x - this.x> ]
+"30064771425" [label = <&lt;operator&gt;.subtraction, 28<BR/>other.y - this.y> ]
+"30064771428" [label = <sqrt, 29<BR/>Math.sqrt(dx * dx + dy * dy)> ]
+"30064771422" [label = <&lt;operator&gt;.fieldAccess, 27<BR/>other.x> ]
+"30064771423" [label = <&lt;operator&gt;.fieldAccess, 27<BR/>this.x> ]
+"30064771426" [label = <&lt;operator&gt;.fieldAccess, 28<BR/>other.y> ]
+"30064771427" [label = <&lt;operator&gt;.fieldAccess, 28<BR/>this.y> ]
+"30064771429" [label = <&lt;operator&gt;.addition, 29<BR/>dx * dx + dy * dy> ]
+"55834574919" [label = <FIELD_IDENTIFIER, 27<BR/>x> ]
+"55834574920" [label = <FIELD_IDENTIFIER, 27<BR/>x> ]
+"55834574921" [label = <FIELD_IDENTIFIER, 28<BR/>y> ]
+"55834574922" [label = <FIELD_IDENTIFIER, 28<BR/>y> ]
+"30064771430" [label = <&lt;operator&gt;.multiplication, 29<BR/>dx * dx> ]
+"30064771431" [label = <&lt;operator&gt;.multiplication, 29<BR/>dy * dy> ]
+"107374182426" [label = <METHOD, 26<BR/>distanceTo> ]
+"124554051610" [label = <METHOD_RETURN, 26<BR/>double> ]
+  "30064771420" -> "55834574921" 
+  "30064771424" -> "30064771430" 
+  "141733920781" -> "124554051610" 
+  "30064771421" -> "30064771420" 
+  "30064771425" -> "30064771424" 
+  "30064771428" -> "141733920781" 
+  "30064771422" -> "55834574920" 
+  "30064771423" -> "30064771421" 
+  "30064771426" -> "55834574922" 
+  "30064771427" -> "30064771425" 
+  "30064771429" -> "30064771428" 
+  "55834574919" -> "30064771422" 
+  "55834574920" -> "30064771423" 
+  "55834574921" -> "30064771426" 
+  "55834574922" -> "30064771427" 
+  "30064771430" -> "30064771431" 
+  "30064771431" -> "30064771429" 
+  "107374182426" -> "55834574919" 
+}

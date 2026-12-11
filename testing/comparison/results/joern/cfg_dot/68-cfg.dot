@@ -1,0 +1,35 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771768" [label = <&lt;init&gt;, 14<BR/>super(&quot;Triangle&quot;);> ]
+"30064771796" [label = <&lt;operator&gt;.assignment, 18<BR/>this.a = a> ]
+"30064771798" [label = <&lt;operator&gt;.assignment, 19<BR/>this.b = b> ]
+"30064771800" [label = <&lt;operator&gt;.assignment, 20<BR/>this.c = c> ]
+"30064771792" [label = <isDegenerate, 15<BR/>isDegenerate(a, b, c)> ]
+"30064771797" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>this.a> ]
+"30064771799" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.b> ]
+"30064771801" [label = <&lt;operator&gt;.fieldAccess, 20<BR/>this.c> ]
+"55834574996" [label = <FIELD_IDENTIFIER, 18<BR/>a> ]
+"55834574997" [label = <FIELD_IDENTIFIER, 19<BR/>b> ]
+"55834574998" [label = <FIELD_IDENTIFIER, 20<BR/>c> ]
+"30064771793" [label = <&lt;operator&gt;.assignment, 16<BR/>$obj1 = new IllegalArgumentException(&quot;Les trois...> ]
+"30064771795" [label = <&lt;init&gt;, 16<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"30064771794" [label = <&lt;operator&gt;.alloc, 16<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"107374182468" [label = <METHOD, 13<BR/>&lt;init&gt;> ]
+"124554051652" [label = <METHOD_RETURN, 13<BR/>void> ]
+  "30064771768" -> "30064771792" 
+  "30064771796" -> "55834574997" 
+  "30064771798" -> "55834574998" 
+  "30064771800" -> "124554051652" 
+  "30064771792" -> "30064771794" 
+  "30064771792" -> "55834574996" 
+  "30064771797" -> "30064771796" 
+  "30064771799" -> "30064771798" 
+  "30064771801" -> "30064771800" 
+  "55834574996" -> "30064771797" 
+  "55834574997" -> "30064771799" 
+  "55834574998" -> "30064771801" 
+  "30064771793" -> "30064771795" 
+  "30064771795" -> "124554051652" 
+  "30064771794" -> "30064771793" 
+  "107374182468" -> "30064771768" 
+}

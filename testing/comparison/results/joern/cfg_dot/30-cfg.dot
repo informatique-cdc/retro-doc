@@ -1,0 +1,51 @@
+digraph "quadrant" {  
+node [shape="rect"];  
+"30064771469" [label = <&lt;operator&gt;.logicalOr, 51<BR/>x == 0 || y == 0> ]
+"30064771474" [label = <&lt;operator&gt;.greaterThan, 54<BR/>x &gt; 0> ]
+"30064771470" [label = <&lt;operator&gt;.equals, 51<BR/>x == 0> ]
+"30064771472" [label = <&lt;operator&gt;.equals, 51<BR/>y == 0> ]
+"141733920785" [label = <RETURN, 52<BR/>return 0;> ]
+"30064771475" [label = <&lt;operator&gt;.fieldAccess, 54<BR/>this.x> ]
+"141733920786" [label = <RETURN, 55<BR/>return y &gt; 0 ? 1 : 4;> ]
+"141733920787" [label = <RETURN, 57<BR/>return y &gt; 0 ? 2 : 3;> ]
+"30064771471" [label = <&lt;operator&gt;.fieldAccess, 51<BR/>this.x> ]
+"30064771473" [label = <&lt;operator&gt;.fieldAccess, 51<BR/>this.y> ]
+"55834574935" [label = <FIELD_IDENTIFIER, 54<BR/>x> ]
+"30064771476" [label = <&lt;operator&gt;.conditional, 55<BR/>y &gt; 0 ? 1 : 4> ]
+"30064771479" [label = <&lt;operator&gt;.conditional, 57<BR/>y &gt; 0 ? 2 : 3> ]
+"55834574933" [label = <FIELD_IDENTIFIER, 51<BR/>x> ]
+"55834574934" [label = <FIELD_IDENTIFIER, 51<BR/>y> ]
+"30064771477" [label = <&lt;operator&gt;.greaterThan, 55<BR/>y &gt; 0> ]
+"30064771480" [label = <&lt;operator&gt;.greaterThan, 57<BR/>y &gt; 0> ]
+"30064771478" [label = <&lt;operator&gt;.fieldAccess, 55<BR/>this.y> ]
+"30064771481" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.y> ]
+"55834574936" [label = <FIELD_IDENTIFIER, 55<BR/>y> ]
+"55834574937" [label = <FIELD_IDENTIFIER, 57<BR/>y> ]
+"107374182430" [label = <METHOD, 50<BR/>quadrant> ]
+"124554051614" [label = <METHOD_RETURN, 50<BR/>int> ]
+  "30064771469" -> "141733920785" 
+  "30064771469" -> "55834574935" 
+  "30064771474" -> "55834574936" 
+  "30064771474" -> "55834574937" 
+  "30064771470" -> "30064771469" 
+  "30064771470" -> "55834574934" 
+  "30064771472" -> "30064771469" 
+  "141733920785" -> "124554051614" 
+  "30064771475" -> "30064771474" 
+  "141733920786" -> "124554051614" 
+  "141733920787" -> "124554051614" 
+  "30064771471" -> "30064771470" 
+  "30064771473" -> "30064771472" 
+  "55834574935" -> "30064771475" 
+  "30064771476" -> "141733920786" 
+  "30064771479" -> "141733920787" 
+  "55834574933" -> "30064771471" 
+  "55834574934" -> "30064771473" 
+  "30064771477" -> "30064771476" 
+  "30064771480" -> "30064771479" 
+  "30064771478" -> "30064771477" 
+  "30064771481" -> "30064771480" 
+  "55834574936" -> "30064771478" 
+  "55834574937" -> "30064771481" 
+  "107374182430" -> "55834574933" 
+}

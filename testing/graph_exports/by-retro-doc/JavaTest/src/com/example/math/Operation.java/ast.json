@@ -1,0 +1,38 @@
+{
+  "file": "JavaTest2/src/com/example/math/Operation.java",
+  "key": "file:JavaTest2/src/com/example/math/Operation.java",
+  "package": "com.example.math",
+  "imports": [],
+  "import_map": {},
+  "classes": [],
+  "interfaces": [],
+  "enums": [
+    {
+      "name": "Operation",
+      "type": "enum",
+      "fqn": "com.example.math.Operation",
+      "key": "type:com.example.math.Operation",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "implements": [],
+      "body": [
+        "ADD",
+        "SUBTRACT",
+        "MULTIPLY",
+        "DIVIDE",
+        "MODULO",
+        "POWER"
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Operation.java",
+        "line_start": 6,
+        "line_end": 63,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 6
+    }
+  ]
+}

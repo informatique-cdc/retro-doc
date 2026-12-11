@@ -1,0 +1,76 @@
+digraph "compareTo" {  
+node [shape="rect"];  
+"107374182490" [label = <METHOD, 69<BR/>compareTo> ]
+"111669149810" [label = <PARAM, 69<BR/>this> ]
+"111669149825" [label = <PARAM, 69<BR/>Fraction other> ]
+"25769803960" [label = <BLOCK, 69<BR/>&lt;empty&gt;> ]
+"94489280639" [label = <LOCAL, 70<BR/>long left: long> ]
+"30064772067" [label = <&lt;operator&gt;.assignment, 70<BR/>long left = (long) this.numerator * other.denom...> ]
+"68719477522" [label = <IDENTIFIER, 70<BR/>left<BR/>long left = (long) this.numerator * other.denom...> ]
+"30064772068" [label = <&lt;operator&gt;.multiplication, 70<BR/>(long) this.numerator * other.denominator> ]
+"30064772069" [label = <&lt;operator&gt;.cast, 70<BR/>(long) this.numerator> ]
+"176093659157" [label = <TYPE_REF, 70<BR/>long> ]
+"30064772070" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.numerator> ]
+"68719477462" [label = <IDENTIFIER, 70<BR/>this<BR/>(long) this.numerator> ]
+"55834575061" [label = <FIELD_IDENTIFIER, 70<BR/>numerator> ]
+"30064772071" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>other.denominator> ]
+"68719477523" [label = <IDENTIFIER, 70<BR/>other<BR/>(long) this.numerator * other.denominator> ]
+"55834575062" [label = <FIELD_IDENTIFIER, 70<BR/>denominator> ]
+"94489280640" [label = <LOCAL, 71<BR/>long right: long> ]
+"30064772072" [label = <&lt;operator&gt;.assignment, 71<BR/>long right = (long) other.numerator * this.deno...> ]
+"68719477524" [label = <IDENTIFIER, 71<BR/>right<BR/>long right = (long) other.numerator * this.deno...> ]
+"30064772073" [label = <&lt;operator&gt;.multiplication, 71<BR/>(long) other.numerator * this.denominator> ]
+"30064772074" [label = <&lt;operator&gt;.cast, 71<BR/>(long) other.numerator> ]
+"176093659158" [label = <TYPE_REF, 71<BR/>long> ]
+"30064772075" [label = <&lt;operator&gt;.fieldAccess, 71<BR/>other.numerator> ]
+"68719477525" [label = <IDENTIFIER, 71<BR/>other<BR/>(long) other.numerator> ]
+"55834575063" [label = <FIELD_IDENTIFIER, 71<BR/>numerator> ]
+"30064772076" [label = <&lt;operator&gt;.fieldAccess, 71<BR/>this.denominator> ]
+"68719477463" [label = <IDENTIFIER, 71<BR/>this<BR/>(long) other.numerator * this.denominator> ]
+"55834575064" [label = <FIELD_IDENTIFIER, 71<BR/>denominator> ]
+"141733920837" [label = <RETURN, 72<BR/>return Long.compare(left, right);> ]
+"30064772077" [label = <compare, 72<BR/>Long.compare(left, right)> ]
+"68719477526" [label = <IDENTIFIER, 72<BR/>Long<BR/>Long.compare(left, right)> ]
+"68719477527" [label = <IDENTIFIER, 72<BR/>left<BR/>Long.compare(left, right)> ]
+"68719477528" [label = <IDENTIFIER, 72<BR/>right<BR/>Long.compare(left, right)> ]
+"128849019123" [label = <MODIFIER, 68<BR/>PUBLIC> ]
+"128849019124" [label = <MODIFIER, 68<BR/>VIRTUAL> ]
+"13" [label = <ANNOTATION, 68<BR/>@Override> ]
+"124554051674" [label = <METHOD_RETURN, 69<BR/>int> ]
+  "107374182490" -> "111669149810" 
+  "107374182490" -> "111669149825" 
+  "107374182490" -> "25769803960" 
+  "107374182490" -> "128849019123" 
+  "107374182490" -> "128849019124" 
+  "107374182490" -> "13" 
+  "107374182490" -> "124554051674" 
+  "25769803960" -> "94489280639" 
+  "25769803960" -> "30064772067" 
+  "25769803960" -> "94489280640" 
+  "25769803960" -> "30064772072" 
+  "25769803960" -> "141733920837" 
+  "30064772067" -> "68719477522" 
+  "30064772067" -> "30064772068" 
+  "30064772068" -> "30064772069" 
+  "30064772068" -> "30064772071" 
+  "30064772069" -> "176093659157" 
+  "30064772069" -> "30064772070" 
+  "30064772070" -> "68719477462" 
+  "30064772070" -> "55834575061" 
+  "30064772071" -> "68719477523" 
+  "30064772071" -> "55834575062" 
+  "30064772072" -> "68719477524" 
+  "30064772072" -> "30064772073" 
+  "30064772073" -> "30064772074" 
+  "30064772073" -> "30064772076" 
+  "30064772074" -> "176093659158" 
+  "30064772074" -> "30064772075" 
+  "30064772075" -> "68719477525" 
+  "30064772075" -> "55834575063" 
+  "30064772076" -> "68719477463" 
+  "30064772076" -> "55834575064" 
+  "141733920837" -> "30064772077" 
+  "30064772077" -> "68719477526" 
+  "30064772077" -> "68719477527" 
+  "30064772077" -> "68719477528" 
+}

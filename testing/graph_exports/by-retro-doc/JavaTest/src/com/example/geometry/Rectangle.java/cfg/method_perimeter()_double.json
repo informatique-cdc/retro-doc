@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Rectangle#perimeter():double",
+  "method_name": "perimeter",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return \"2\" * width + height",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+          "line_start": 38,
+          "line_end": 38
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:38:return:6c0417cc",
+        "normalized_text": "return \"2\" * width + height"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

@@ -1,0 +1,46 @@
+digraph "min" {  
+node [shape="rect"];  
+"30064772594" [label = <&lt;operator&gt;.assignment, 57<BR/>double result = values[0]> ]
+"141733920885" [label = <RETURN, 63<BR/>return result;> ]
+"30064772595" [label = <&lt;operator&gt;.indexAccess, 57<BR/>values[0]> ]
+"30064772598" [label = <&lt;operator&gt;.lessThan, 58<BR/>i &lt; values.length> ]
+"30064772601" [label = <&lt;operator&gt;.postIncrement, 58<BR/>i++> ]
+"30064772596" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.values> ]
+"30064772597" [label = <&lt;operator&gt;.assignment, 58<BR/>int i = 1> ]
+"30064772599" [label = <&lt;operator&gt;.sizeOf, 58<BR/>values.length> ]
+"55834575173" [label = <FIELD_IDENTIFIER, 57<BR/>values> ]
+"30064772600" [label = <&lt;operator&gt;.fieldAccess, 58<BR/>this.values> ]
+"30064772602" [label = <&lt;operator&gt;.lessThan, 59<BR/>values[i] &lt; result> ]
+"55834575174" [label = <FIELD_IDENTIFIER, 58<BR/>values> ]
+"30064772603" [label = <&lt;operator&gt;.indexAccess, 59<BR/>values[i]> ]
+"30064772605" [label = <&lt;operator&gt;.assignment, 60<BR/>result = values[i]> ]
+"30064772604" [label = <&lt;operator&gt;.fieldAccess, 59<BR/>this.values> ]
+"30064772606" [label = <&lt;operator&gt;.indexAccess, 60<BR/>values[i]> ]
+"55834575175" [label = <FIELD_IDENTIFIER, 59<BR/>values> ]
+"30064772607" [label = <&lt;operator&gt;.fieldAccess, 60<BR/>this.values> ]
+"55834575176" [label = <FIELD_IDENTIFIER, 60<BR/>values> ]
+"107374182533" [label = <METHOD, 56<BR/>min> ]
+"124554051717" [label = <METHOD_RETURN, 56<BR/>double> ]
+  "30064772594" -> "30064772597" 
+  "141733920885" -> "124554051717" 
+  "30064772595" -> "30064772594" 
+  "30064772598" -> "55834575175" 
+  "30064772598" -> "141733920885" 
+  "30064772601" -> "55834575174" 
+  "30064772596" -> "30064772595" 
+  "30064772597" -> "55834575174" 
+  "30064772599" -> "30064772598" 
+  "55834575173" -> "30064772596" 
+  "30064772600" -> "30064772599" 
+  "30064772602" -> "55834575176" 
+  "30064772602" -> "30064772601" 
+  "55834575174" -> "30064772600" 
+  "30064772603" -> "30064772602" 
+  "30064772605" -> "30064772601" 
+  "30064772604" -> "30064772603" 
+  "30064772606" -> "30064772605" 
+  "55834575175" -> "30064772604" 
+  "30064772607" -> "30064772606" 
+  "55834575176" -> "30064772607" 
+  "107374182533" -> "55834575173" 
+}

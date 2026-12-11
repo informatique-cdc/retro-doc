@@ -1,0 +1,33 @@
+{
+  "method": "com.example.Main.<init>:void()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "<empty>",
+      "line": 21,
+      "column": 1,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "RET",
+      "line": 21,
+      "column": 1,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "metrics": {
+    "nodes_count": 2,
+    "edges_count": 1,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

@@ -1,0 +1,24 @@
+digraph "getName" {  
+node [shape="rect"];  
+"107374182410" [label = <METHOD, 18<BR/>getName> ]
+"111669149704" [label = <PARAM, 18<BR/>this> ]
+"25769803804" [label = <BLOCK, 18<BR/>&lt;empty&gt;> ]
+"141733920769" [label = <RETURN, 19<BR/>return name;> ]
+"30064771364" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.name> ]
+"68719476943" [label = <IDENTIFIER, 19<BR/>this<BR/>return name;> ]
+"55834574893" [label = <FIELD_IDENTIFIER, 19<BR/>name> ]
+"128849018905" [label = <MODIFIER, 17<BR/>PUBLIC> ]
+"128849018906" [label = <MODIFIER, 17<BR/>VIRTUAL> ]
+"0" [label = <ANNOTATION, 17<BR/>@Override> ]
+"124554051594" [label = <METHOD_RETURN, 18<BR/>java.lang.String> ]
+  "107374182410" -> "111669149704" 
+  "107374182410" -> "25769803804" 
+  "107374182410" -> "128849018905" 
+  "107374182410" -> "128849018906" 
+  "107374182410" -> "0" 
+  "107374182410" -> "124554051594" 
+  "25769803804" -> "141733920769" 
+  "141733920769" -> "30064771364" 
+  "30064771364" -> "68719476943" 
+  "30064771364" -> "55834574893" 
+}

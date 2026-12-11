@@ -1,0 +1,178 @@
+digraph "modes" {  
+node [shape="rect"];  
+"107374182535" [label = <METHOD, 79<BR/>modes> ]
+"111669149892" [label = <PARAM, 79<BR/>this> ]
+"25769804103" [label = <BLOCK, 79<BR/>&lt;empty&gt;> ]
+"94489280713" [label = <LOCAL, 80<BR/>Map&lt;Double, Integer&gt; counts: java.util.Map> ]
+"30064772622" [label = <&lt;operator&gt;.assignment, 80<BR/>Map counts = new HashMap&lt;&gt;()> ]
+"68719478009" [label = <IDENTIFIER, 80<BR/>counts<BR/>Map counts = new HashMap&lt;&gt;()> ]
+"30064772623" [label = <&lt;operator&gt;.alloc, 80<BR/>new HashMap&lt;&gt;()> ]
+"30064772624" [label = <&lt;init&gt;, 80<BR/>new HashMap&lt;&gt;()> ]
+"68719478010" [label = <IDENTIFIER, 80<BR/>counts<BR/>new HashMap&lt;&gt;()> ]
+"94489280714" [label = <LOCAL, 81<BR/>int bestCount: int> ]
+"30064772625" [label = <&lt;operator&gt;.assignment, 81<BR/>int bestCount = 0> ]
+"68719478011" [label = <IDENTIFIER, 81<BR/>bestCount<BR/>int bestCount = 0> ]
+"90194313577" [label = <LITERAL, 81<BR/>0<BR/>int bestCount = 0> ]
+"47244640396" [label = <CONTROL_STRUCTURE, 82<BR/>FOR<BR/>for (double v : values) { int c = counts.ge...> ]
+"94489280715" [label = <LOCAL, 82<BR/>$idx2: int> ]
+"30064772626" [label = <&lt;operator&gt;.assignment, 82<BR/>int $idx2 = 0> ]
+"68719478012" [label = <IDENTIFIER, 82<BR/>$idx2<BR/>int $idx2 = 0> ]
+"90194313578" [label = <LITERAL, 82<BR/>0<BR/>int $idx2 = 0> ]
+"30064772627" [label = <&lt;operator&gt;.lessThan, 82<BR/>$idx2 &lt; values.length> ]
+"68719478013" [label = <IDENTIFIER, 82<BR/>$idx2<BR/>$idx2 &lt; values.length> ]
+"30064772628" [label = <&lt;operator&gt;.sizeOf, 82<BR/>values.length> ]
+"68719478014" [label = <IDENTIFIER, 82<BR/>values<BR/>values.length> ]
+"30064772629" [label = <&lt;operator&gt;.postIncrement, 82<BR/>$idx2++> ]
+"68719478015" [label = <IDENTIFIER, 82<BR/>$idx2<BR/>$idx2++> ]
+"25769804104" [label = <BLOCK, 82<BR/>&lt;empty&gt;> ]
+"94489280716" [label = <LOCAL, 82<BR/>v: double> ]
+"30064772630" [label = <&lt;operator&gt;.assignment, 82<BR/>&lt;empty&gt;> ]
+"68719478016" [label = <IDENTIFIER, 82<BR/>v<BR/>&lt;empty&gt;> ]
+"30064772631" [label = <&lt;operator&gt;.indexAccess, 82<BR/>&lt;empty&gt;> ]
+"68719478017" [label = <IDENTIFIER, 82<BR/>values<BR/>&lt;empty&gt;> ]
+"68719478018" [label = <IDENTIFIER, 82<BR/>$idx2<BR/>&lt;empty&gt;> ]
+"94489280717" [label = <LOCAL, 83<BR/>int c: int> ]
+"30064772632" [label = <&lt;operator&gt;.assignment, 83<BR/>int c = counts.getOrDefault(v, 0) + 1> ]
+"68719478019" [label = <IDENTIFIER, 83<BR/>c<BR/>int c = counts.getOrDefault(v, 0) + 1> ]
+"30064772633" [label = <&lt;operator&gt;.addition, 83<BR/>counts.getOrDefault(v, 0) + 1> ]
+"30064772634" [label = <getOrDefault, 83<BR/>counts.getOrDefault(v, 0)> ]
+"68719478020" [label = <IDENTIFIER, 83<BR/>counts<BR/>counts.getOrDefault(v, 0)> ]
+"68719478021" [label = <IDENTIFIER, 83<BR/>v<BR/>counts.getOrDefault(v, 0)> ]
+"90194313579" [label = <LITERAL, 83<BR/>0<BR/>counts.getOrDefault(v, 0)> ]
+"90194313580" [label = <LITERAL, 83<BR/>1<BR/>counts.getOrDefault(v, 0) + 1> ]
+"30064772635" [label = <put, 84<BR/>counts.put(v, c)> ]
+"68719478022" [label = <IDENTIFIER, 84<BR/>counts<BR/>counts.put(v, c)> ]
+"68719478023" [label = <IDENTIFIER, 84<BR/>v<BR/>counts.put(v, c)> ]
+"68719478024" [label = <IDENTIFIER, 84<BR/>c<BR/>counts.put(v, c)> ]
+"47244640397" [label = <CONTROL_STRUCTURE, 85<BR/>IF<BR/>if (c &gt; bestCount)> ]
+"30064772636" [label = <&lt;operator&gt;.greaterThan, 85<BR/>c &gt; bestCount> ]
+"68719478025" [label = <IDENTIFIER, 85<BR/>c<BR/>c &gt; bestCount> ]
+"68719478026" [label = <IDENTIFIER, 85<BR/>bestCount<BR/>c &gt; bestCount> ]
+"25769804105" [label = <BLOCK, 85<BR/>&lt;empty&gt;> ]
+"30064772637" [label = <&lt;operator&gt;.assignment, 86<BR/>bestCount = c> ]
+"68719478027" [label = <IDENTIFIER, 86<BR/>bestCount<BR/>bestCount = c> ]
+"68719478028" [label = <IDENTIFIER, 86<BR/>c<BR/>bestCount = c> ]
+"94489280718" [label = <LOCAL, 89<BR/>List&lt;Double&gt; result: java.util.List> ]
+"30064772638" [label = <&lt;operator&gt;.assignment, 89<BR/>List result = new ArrayList&lt;&gt;()> ]
+"68719478029" [label = <IDENTIFIER, 89<BR/>result<BR/>List result = new ArrayList&lt;&gt;()> ]
+"30064772639" [label = <&lt;operator&gt;.alloc, 89<BR/>new ArrayList&lt;&gt;()> ]
+"30064772640" [label = <&lt;init&gt;, 89<BR/>new ArrayList&lt;&gt;()> ]
+"68719478030" [label = <IDENTIFIER, 89<BR/>result<BR/>new ArrayList&lt;&gt;()> ]
+"94489280719" [label = <LOCAL, 90<BR/>$iterLocal0: java.util.Iterator> ]
+"30064772641" [label = <&lt;operator&gt;.assignment, 90<BR/>counts.entrySet()> ]
+"68719478031" [label = <IDENTIFIER, 90<BR/>$iterLocal0<BR/>counts.entrySet()> ]
+"30064772642" [label = <iterator, 90<BR/>counts.entrySet()> ]
+"30064772643" [label = <entrySet, 90<BR/>counts.entrySet()> ]
+"68719478032" [label = <IDENTIFIER, 90<BR/>counts<BR/>counts.entrySet()> ]
+"47244640398" [label = <CONTROL_STRUCTURE, 90<BR/>WHILE<BR/>FOR> ]
+"30064772644" [label = <hasNext, 90<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"68719478033" [label = <IDENTIFIER, 90<BR/>$iterLocal0<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"25769804106" [label = <BLOCK, 90<BR/>&lt;empty&gt;> ]
+"94489280720" [label = <LOCAL, 90<BR/>entry: java.util.Map$Entry> ]
+"30064772645" [label = <&lt;operator&gt;.assignment, 90<BR/>&lt;empty&gt;> ]
+"68719478034" [label = <IDENTIFIER, 90<BR/>entry<BR/>&lt;empty&gt;> ]
+"30064772646" [label = <next, 90<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"68719478035" [label = <IDENTIFIER, 90<BR/>$iterLocal0<BR/>for (Map.Entry&lt;Double, Integer&gt; entry : counts....> ]
+"47244640399" [label = <CONTROL_STRUCTURE, 91<BR/>IF<BR/>if (entry.getValue() == bestCount)> ]
+"30064772647" [label = <&lt;operator&gt;.equals, 91<BR/>entry.getValue() == bestCount> ]
+"30064772648" [label = <getValue, 91<BR/>entry.getValue()> ]
+"68719478036" [label = <IDENTIFIER, 91<BR/>entry<BR/>entry.getValue()> ]
+"68719478037" [label = <IDENTIFIER, 91<BR/>bestCount<BR/>entry.getValue() == bestCount> ]
+"25769804107" [label = <BLOCK, 91<BR/>&lt;empty&gt;> ]
+"30064772649" [label = <add, 92<BR/>result.add(entry.getKey())> ]
+"68719478038" [label = <IDENTIFIER, 92<BR/>result<BR/>result.add(entry.getKey())> ]
+"30064772650" [label = <getKey, 92<BR/>entry.getKey()> ]
+"68719478039" [label = <IDENTIFIER, 92<BR/>entry<BR/>entry.getKey()> ]
+"141733920887" [label = <RETURN, 95<BR/>return result;> ]
+"68719478040" [label = <IDENTIFIER, 95<BR/>result<BR/>return result;> ]
+"128849019249" [label = <MODIFIER, 79<BR/>PUBLIC> ]
+"128849019250" [label = <MODIFIER, 79<BR/>VIRTUAL> ]
+"124554051719" [label = <METHOD_RETURN, 79<BR/>java.util.List> ]
+  "107374182535" -> "111669149892" 
+  "107374182535" -> "25769804103" 
+  "107374182535" -> "128849019249" 
+  "107374182535" -> "128849019250" 
+  "107374182535" -> "124554051719" 
+  "25769804103" -> "94489280713" 
+  "25769804103" -> "30064772622" 
+  "25769804103" -> "30064772624" 
+  "25769804103" -> "94489280714" 
+  "25769804103" -> "30064772625" 
+  "25769804103" -> "47244640396" 
+  "25769804103" -> "94489280718" 
+  "25769804103" -> "30064772638" 
+  "25769804103" -> "30064772640" 
+  "25769804103" -> "94489280719" 
+  "25769804103" -> "30064772641" 
+  "25769804103" -> "47244640398" 
+  "25769804103" -> "141733920887" 
+  "30064772622" -> "68719478009" 
+  "30064772622" -> "30064772623" 
+  "30064772624" -> "68719478010" 
+  "30064772625" -> "68719478011" 
+  "30064772625" -> "90194313577" 
+  "47244640396" -> "94489280715" 
+  "47244640396" -> "30064772626" 
+  "47244640396" -> "30064772627" 
+  "47244640396" -> "30064772629" 
+  "47244640396" -> "25769804104" 
+  "30064772626" -> "68719478012" 
+  "30064772626" -> "90194313578" 
+  "30064772627" -> "68719478013" 
+  "30064772627" -> "30064772628" 
+  "30064772628" -> "68719478014" 
+  "30064772629" -> "68719478015" 
+  "25769804104" -> "94489280716" 
+  "25769804104" -> "30064772630" 
+  "25769804104" -> "94489280717" 
+  "25769804104" -> "30064772632" 
+  "25769804104" -> "30064772635" 
+  "25769804104" -> "47244640397" 
+  "30064772630" -> "68719478016" 
+  "30064772630" -> "30064772631" 
+  "30064772631" -> "68719478017" 
+  "30064772631" -> "68719478018" 
+  "30064772632" -> "68719478019" 
+  "30064772632" -> "30064772633" 
+  "30064772633" -> "30064772634" 
+  "30064772633" -> "90194313580" 
+  "30064772634" -> "68719478020" 
+  "30064772634" -> "68719478021" 
+  "30064772634" -> "90194313579" 
+  "30064772635" -> "68719478022" 
+  "30064772635" -> "68719478023" 
+  "30064772635" -> "68719478024" 
+  "47244640397" -> "30064772636" 
+  "47244640397" -> "25769804105" 
+  "30064772636" -> "68719478025" 
+  "30064772636" -> "68719478026" 
+  "25769804105" -> "30064772637" 
+  "30064772637" -> "68719478027" 
+  "30064772637" -> "68719478028" 
+  "30064772638" -> "68719478029" 
+  "30064772638" -> "30064772639" 
+  "30064772640" -> "68719478030" 
+  "30064772641" -> "68719478031" 
+  "30064772641" -> "30064772642" 
+  "30064772642" -> "30064772643" 
+  "30064772643" -> "68719478032" 
+  "47244640398" -> "30064772644" 
+  "47244640398" -> "25769804106" 
+  "30064772644" -> "68719478033" 
+  "25769804106" -> "94489280720" 
+  "25769804106" -> "30064772645" 
+  "25769804106" -> "47244640399" 
+  "30064772645" -> "68719478034" 
+  "30064772645" -> "30064772646" 
+  "30064772646" -> "68719478035" 
+  "47244640399" -> "30064772647" 
+  "47244640399" -> "25769804107" 
+  "30064772647" -> "30064772648" 
+  "30064772647" -> "68719478037" 
+  "30064772648" -> "68719478036" 
+  "25769804107" -> "30064772649" 
+  "30064772649" -> "68719478038" 
+  "30064772649" -> "30064772650" 
+  "30064772650" -> "68719478039" 
+  "141733920887" -> "68719478040" 
+}

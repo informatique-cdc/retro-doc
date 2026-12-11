@@ -1,0 +1,852 @@
+{
+  "file": "JavaTest2/src/com/example/math/MathUtils.java",
+  "key": "file:JavaTest2/src/com/example/math/MathUtils.java",
+  "package": "com.example.math",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "MathUtils",
+      "type": "class",
+      "fqn": "com.example.math.MathUtils",
+      "key": "type:com.example.math.MathUtils",
+      "modifiers": [
+        "public",
+        "final"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [],
+      "fields": [
+        {
+          "name": "EPSILON",
+          "type": "double",
+          "type_simple": "double",
+          "type_fqn": "double",
+          "owner_fqn": "com.example.math.MathUtils",
+          "key": "field:com.example.math.MathUtils#EPSILON:double",
+          "modifiers": [
+            "static",
+            "public",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 8,
+            "line_end": 8,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 8,
+          "confidence": 0.5,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "factorial",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "long",
+          "signature_simple": "factorial(int)",
+          "signature_resolved": "factorial(int)",
+          "key": "method:com.example.math.MathUtils#factorial(int):long",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return 1",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 20,
+                "line_end": 20
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:20:returnstatement:e0e1f9fa"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 22,
+                "line_end": 22
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:22:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 15,
+            "line_end": 25,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 15,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "fibonacci",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "long",
+          "signature_simple": "fibonacci(int)",
+          "signature_resolved": "fibonacci(int)",
+          "key": "method:com.example.math.MathUtils#fibonacci(int):long",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 28,
+                "line_end": 28
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:28:returnstatement:06d3d9b2"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "long previous = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 30,
+                "line_end": 30
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:30:localvardecl:2fd9573e"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "long current = 1",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 31,
+                "line_end": 31
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:31:localvardecl:dcf19105"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "long next = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:33:localvardecl:f4e0f1d0"
+            },
+            {
+              "kind": "Assignment",
+              "text": "previous = current",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:34:assignment:4977c6e4"
+            },
+            {
+              "kind": "Assignment",
+              "text": "current = next",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 35,
+                "line_end": 35
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:35:assignment:952364ad"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return current",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 37,
+                "line_end": 37
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:37:returnstatement:9381d98f"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 26,
+            "line_end": 40,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 26,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "gcd",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "int",
+          "signature_simple": "gcd(int,int)",
+          "signature_resolved": "gcd(int,int)",
+          "key": "method:com.example.math.MathUtils#gcd(int,int):int",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "a",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "b",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "Assignment",
+              "text": "a = Math.abs(a)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 42,
+                "line_end": 42
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:42:assignment:b3e1d8dc"
+            },
+            {
+              "kind": "Assignment",
+              "text": "b = Math.abs(b)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 43,
+                "line_end": 43
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:43:assignment:ce37548b"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int temp = b",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 45,
+                "line_end": 45
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:45:localvardecl:665e195d"
+            },
+            {
+              "kind": "Assignment",
+              "text": "b = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 46,
+                "line_end": 46
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:46:assignment:50f2e12d"
+            },
+            {
+              "kind": "Assignment",
+              "text": "a = temp",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 47,
+                "line_end": 47
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:47:assignment:36d145e1"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return a",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 49,
+                "line_end": 49
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:49:returnstatement:bbfcd1ec"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 41,
+            "line_end": 52,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 41,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "lcm",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "int",
+          "signature_simple": "lcm(int,int)",
+          "signature_resolved": "lcm(int,int)",
+          "key": "method:com.example.math.MathUtils#lcm(int,int):int",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "a",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "b",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:55:returnstatement:06d3d9b2"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Math.abs(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:57:returnstatement:96e2dc80"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 53,
+            "line_end": 60,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 53,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "isPrime",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "boolean",
+          "signature_simple": "isPrime(int)",
+          "signature_resolved": "isPrime(int)",
+          "key": "method:com.example.math.MathUtils#isPrime(int):boolean",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 63,
+                "line_end": 63
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:63:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 66,
+                "line_end": 66
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:66:returnstatement:b36f6a25"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 69,
+                "line_end": 69
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:69:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 73,
+                "line_end": 73
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:73:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 76,
+                "line_end": 76
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:76:returnstatement:b36f6a25"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 61,
+            "line_end": 79,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 61,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "power",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "long",
+          "signature_simple": "power(long,int)",
+          "signature_resolved": "power(long,int)",
+          "key": "method:com.example.math.MathUtils#power(long,int):long",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "base",
+              "type": "long",
+              "type_simple": "long",
+              "type_fqn": "long",
+              "varargs": false
+            },
+            {
+              "name": "exponent",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "long result = 1",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 84,
+                "line_end": 84
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:84:localvardecl:e2fd6ef0"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "long b = base",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 85,
+                "line_end": 85
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:85:localvardecl:266e762b"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int e = exponent",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 86,
+                "line_end": 86
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:86:localvardecl:d97292e3"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result = b",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 89,
+                "line_end": 89
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:89:assignment:b2989fcf"
+            },
+            {
+              "kind": "Assignment",
+              "text": "b = b",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 91,
+                "line_end": 91
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:91:assignment:19338ee9"
+            },
+            {
+              "kind": "Assignment",
+              "text": "e = 1",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 92,
+                "line_end": 92
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:92:assignment:9c8f0bef"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 94,
+                "line_end": 94
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:94:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 80,
+            "line_end": 97,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 80,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "sqrtNewton",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "double",
+          "signature_simple": "sqrtNewton(double)",
+          "signature_resolved": "sqrtNewton(double)",
+          "key": "method:com.example.math.MathUtils#sqrtNewton(double):double",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "value",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return Double.NaN",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 100,
+                "line_end": 100
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:100:returnstatement:ade613ab"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 103,
+                "line_end": 103
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:103:returnstatement:06d3d9b2"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double x = value",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 105,
+                "line_end": 105
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:105:localvardecl:231c7d3e"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double previous",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 106,
+                "line_end": 106
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:106:localvardecl:b637a022"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int iterations = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 107,
+                "line_end": 107
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:107:localvardecl:9ed41c87"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return x",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 113,
+                "line_end": 113
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:113:returnstatement:03c38773"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 98,
+            "line_end": 116,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 98,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "sumOfPrimesBelow",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "int",
+          "signature_simple": "sumOfPrimesBelow(int)",
+          "signature_resolved": "sumOfPrimesBelow(int)",
+          "key": "method:com.example.math.MathUtils#sumOfPrimesBelow(int):int",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "limit",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "int sum = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 118,
+                "line_end": 118
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:118:localvardecl:b4137bd6"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sum = i",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 123,
+                "line_end": 123
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:123:assignment:939fc80f"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return sum",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 125,
+                "line_end": 125
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:125:returnstatement:a1211cf7"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 117,
+            "line_end": 128,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 117,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "clamp",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "double",
+          "signature_simple": "clamp(double,double,double)",
+          "signature_resolved": "clamp(double,double,double)",
+          "key": "method:com.example.math.MathUtils#clamp(double,double,double):double",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "value",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            },
+            {
+              "name": "min",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            },
+            {
+              "name": "max",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return TernaryExpression",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 130,
+                "line_end": 130
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:returnstatement:6113be2b"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 129,
+            "line_end": 132,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 129,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "almostEqual",
+          "owner_fqn": "com.example.math.MathUtils",
+          "return_type_fqn": "boolean",
+          "signature_simple": "almostEqual(double,double)",
+          "signature_resolved": "almostEqual(double,double)",
+          "key": "method:com.example.math.MathUtils#almostEqual(double,double):boolean",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "a",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            },
+            {
+              "name": "b",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/MathUtils.java",
+                "line_start": 134,
+                "line_end": 134
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:134:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/MathUtils.java",
+            "line_start": 133,
+            "line_end": 137,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 133,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 6,
+        "line_end": 137,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 6
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

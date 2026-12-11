@@ -1,0 +1,43 @@
+digraph "variance" {  
+node [shape="rect"];  
+"30064772576" [label = <&lt;operator&gt;.assignment, 43<BR/>double m = mean()> ]
+"30064772578" [label = <&lt;operator&gt;.assignment, 44<BR/>double acc = 0> ]
+"141733920883" [label = <RETURN, 49<BR/>return acc / values.length;> ]
+"30064772577" [label = <mean, 43<BR/>this.mean()> ]
+"30064772579" [label = <&lt;operator&gt;.assignment, 45<BR/>int $idx1 = 0> ]
+"30064772580" [label = <&lt;operator&gt;.lessThan, 45<BR/>$idx1 &lt; values.length> ]
+"30064772582" [label = <&lt;operator&gt;.postIncrement, 45<BR/>$idx1++> ]
+"30064772589" [label = <&lt;operator&gt;.division, 49<BR/>acc / values.length> ]
+"30064772581" [label = <&lt;operator&gt;.sizeOf, 45<BR/>values.length> ]
+"30064772583" [label = <&lt;operator&gt;.assignment, 45<BR/>&lt;empty&gt;> ]
+"30064772585" [label = <&lt;operator&gt;.assignment, 46<BR/>double diff = v - m> ]
+"30064772587" [label = <&lt;operator&gt;.assignmentPlus, 47<BR/>acc += diff * diff> ]
+"30064772590" [label = <&lt;operator&gt;.sizeOf, 49<BR/>values.length> ]
+"30064772584" [label = <&lt;operator&gt;.indexAccess, 45<BR/>&lt;empty&gt;> ]
+"30064772586" [label = <&lt;operator&gt;.subtraction, 46<BR/>v - m> ]
+"30064772588" [label = <&lt;operator&gt;.multiplication, 47<BR/>diff * diff> ]
+"30064772591" [label = <&lt;operator&gt;.fieldAccess, 49<BR/>this.values> ]
+"55834575172" [label = <FIELD_IDENTIFIER, 49<BR/>values> ]
+"107374182531" [label = <METHOD, 42<BR/>variance> ]
+"124554051715" [label = <METHOD_RETURN, 42<BR/>double> ]
+  "30064772576" -> "30064772578" 
+  "30064772578" -> "30064772579" 
+  "141733920883" -> "124554051715" 
+  "30064772577" -> "30064772576" 
+  "30064772579" -> "30064772581" 
+  "30064772580" -> "30064772584" 
+  "30064772580" -> "55834575172" 
+  "30064772582" -> "30064772581" 
+  "30064772589" -> "141733920883" 
+  "30064772581" -> "30064772580" 
+  "30064772583" -> "30064772586" 
+  "30064772585" -> "30064772588" 
+  "30064772587" -> "30064772582" 
+  "30064772590" -> "30064772589" 
+  "30064772584" -> "30064772583" 
+  "30064772586" -> "30064772585" 
+  "30064772588" -> "30064772587" 
+  "30064772591" -> "30064772590" 
+  "55834575172" -> "30064772591" 
+  "107374182531" -> "30064772577" 
+}

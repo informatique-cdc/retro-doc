@@ -1,0 +1,12 @@
+digraph "standardDeviation" {  
+node [shape="rect"];  
+"141733920884" [label = <RETURN, 53<BR/>return MathUtils.sqrtNewton(variance());> ]
+"30064772592" [label = <sqrtNewton, 53<BR/>MathUtils.sqrtNewton(variance())> ]
+"30064772593" [label = <variance, 53<BR/>this.variance()> ]
+"107374182532" [label = <METHOD, 52<BR/>standardDeviation> ]
+"124554051716" [label = <METHOD_RETURN, 52<BR/>double> ]
+  "141733920884" -> "124554051716" 
+  "30064772592" -> "141733920884" 
+  "30064772593" -> "30064772592" 
+  "107374182532" -> "30064772593" 
+}

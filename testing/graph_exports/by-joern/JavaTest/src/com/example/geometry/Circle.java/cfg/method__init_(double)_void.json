@@ -1,0 +1,105 @@
+{
+  "method": "com.example.geometry.Circle.<init>:void(double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Circle(double radius)",
+      "line": 17,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "Point",
+      "line": 18,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "FIELD_IDENTIFIER",
+      "label": "ORIGIN",
+      "line": 18,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "Point.ORIGIN",
+      "line": 18,
+      "column": 14,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "radius",
+      "line": 18,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "this(Point.ORIGIN, radius);",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "com.example.geometry.Circle.<init>:void(com.example.geometry.Point,double)"
+    },
+    {
+      "id": 7,
+      "type": "exit",
+      "label": "RET",
+      "line": 17,
+      "column": 5,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 7,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

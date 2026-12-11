@@ -1,0 +1,405 @@
+{
+  "method": "com.example.geometry.Triangle.isDegenerate:boolean(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "private static boolean isDegenerate(Point a, Point b, Point c)",
+      "line": 23,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "cross",
+      "line": 24,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 24,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "b.getX()",
+      "line": 24,
+      "column": 25,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 24,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "a.getX()",
+      "line": 24,
+      "column": 36,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "b.getX() - a.getX()",
+      "line": 24,
+      "column": 25,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "c",
+      "line": 24,
+      "column": 49,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "c.getY()",
+      "line": 24,
+      "column": 49,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 24,
+      "column": 60,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "a.getY()",
+      "line": 24,
+      "column": 60,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "c.getY() - a.getY()",
+      "line": 24,
+      "column": 49,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "(b.getX() - a.getX()) * (c.getY() - a.getY())",
+      "line": 24,
+      "column": 24,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 25,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "b.getY()",
+      "line": 25,
+      "column": 20,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 25,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "a.getY()",
+      "line": 25,
+      "column": 31,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "b.getY() - a.getY()",
+      "line": 25,
+      "column": 20,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "c",
+      "line": 25,
+      "column": 44,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "c.getX()",
+      "line": 25,
+      "column": 44,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 25,
+      "column": 55,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "a.getX()",
+      "line": 25,
+      "column": 55,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "c.getX() - a.getX()",
+      "line": 25,
+      "column": 44,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "(b.getY() - a.getY()) * (c.getX() - a.getX())",
+      "line": 25,
+      "column": 19,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "(b.getX() - a.getX()) * (c.getY() - a.getY()) - (b.getY() - a.getY()) * (c.getX() - a.getX())",
+      "line": 24,
+      "column": 24,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "double cross = (b.getX() - a.getX()) * (c.getY() - a.getY()) - (b.getY() - a.getY()) * (c.getX() - a.getX())",
+      "line": 24,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 26,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "IDENTIFIER",
+      "label": "cross",
+      "line": 26,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "Math.abs(cross)",
+      "line": 26,
+      "column": 16,
+      "method_full_name": "java.lang.Math.abs:double(double)"
+    },
+    {
+      "id": 29,
+      "type": "LITERAL",
+      "label": "1e-9",
+      "line": 26,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "Math.abs(cross) < 1e-9",
+      "line": 26,
+      "column": 16,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 31,
+      "type": "RETURN",
+      "label": "return Math.abs(cross) < 1e-9;",
+      "line": 26,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "exit",
+      "label": "RET",
+      "line": 23,
+      "column": 20,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    }
+  ],
+  "metrics": {
+    "nodes_count": 33,
+    "edges_count": 32,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

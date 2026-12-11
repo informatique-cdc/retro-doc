@@ -1,0 +1,312 @@
+{
+  "scope": "method:com.example.geometry.ShapeUtils#countByType(java.util.List):int[]",
+  "method_name": "countByType",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "int circles = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 52,
+          "line_end": 52
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:52:stmt:36a6723a",
+        "normalized_text": "int circles = \"0\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "int squares = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 53,
+          "line_end": 53
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:53:stmt:50a3fc8a",
+        "normalized_text": "int squares = \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "int rectangles = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 54,
+          "line_end": 54
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:54:stmt:e6476d82",
+        "normalized_text": "int rectangles = \"0\""
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "int others = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:55:stmt:fd6fac8c",
+        "normalized_text": "int others = \"0\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 56,
+          "line_end": 56
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:56:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "branch",
+      "label": "if (s instanceof ReferenceType)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:57:if:eb55501e",
+        "normalized_text": "if (s instanceof ReferenceType)"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "circles",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 58,
+          "line_end": 58
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:58:stmt:021a201c",
+        "normalized_text": "circles"
+      }
+    },
+    {
+      "id": 9,
+      "type": "branch",
+      "label": "if (s instanceof ReferenceType)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 59,
+          "line_end": 59
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:59:if:eb55501e",
+        "normalized_text": "if (s instanceof ReferenceType)"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "squares",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 60,
+          "line_end": 60
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:60:stmt:2ea4db5c",
+        "normalized_text": "squares"
+      }
+    },
+    {
+      "id": 11,
+      "type": "branch",
+      "label": "if (s instanceof ReferenceType)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 61,
+          "line_end": 61
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:61:if:eb55501e",
+        "normalized_text": "if (s instanceof ReferenceType)"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "rectangles",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 62,
+          "line_end": 62
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:62:stmt:3d88b18a",
+        "normalized_text": "rectangles"
+      }
+    },
+    {
+      "id": 13,
+      "type": "statement",
+      "label": "others",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 64,
+          "line_end": 64
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:64:stmt:11119f5f",
+        "normalized_text": "others"
+      }
+    },
+    {
+      "id": 14,
+      "type": "statement",
+      "label": "return ArrayCreator",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 67,
+          "line_end": 67
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:67:return:564733fa",
+        "normalized_text": "return ArrayCreator"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 6,
+      "to": 14,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "label": "false"
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "label": "loop"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": "true"
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "label": "false"
+    },
+    {
+      "from": 10,
+      "to": 6,
+      "label": "loop"
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": "true"
+    },
+    {
+      "from": 11,
+      "to": 13,
+      "label": "false"
+    },
+    {
+      "from": 12,
+      "to": 6,
+      "label": "loop"
+    },
+    {
+      "from": 13,
+      "to": 6,
+      "label": "loop"
+    },
+    {
+      "from": 14,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 15,
+    "edges_count": 21,
+    "cyclomatic_complexity": 8
+  }
+}

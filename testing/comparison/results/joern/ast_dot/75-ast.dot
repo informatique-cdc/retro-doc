@@ -1,0 +1,224 @@
+digraph "evaluateRpn" {  
+node [shape="rect"];  
+"107374182475" [label = <METHOD, 14<BR/>evaluateRpn> ]
+"111669149799" [label = <PARAM, 14<BR/>this> ]
+"111669149800" [label = <PARAM, 14<BR/>String expression> ]
+"25769803922" [label = <BLOCK, 14<BR/>&lt;empty&gt;> ]
+"94489280620" [label = <LOCAL, 15<BR/>Deque&lt;Double&gt; stack: java.util.Deque> ]
+"30064771940" [label = <&lt;operator&gt;.assignment, 15<BR/>Deque stack = new ArrayDeque&lt;&gt;()> ]
+"68719477402" [label = <IDENTIFIER, 15<BR/>stack<BR/>Deque stack = new ArrayDeque&lt;&gt;()> ]
+"30064771941" [label = <&lt;operator&gt;.alloc, 15<BR/>new ArrayDeque&lt;&gt;()> ]
+"30064771942" [label = <&lt;init&gt;, 15<BR/>new ArrayDeque&lt;&gt;()> ]
+"68719477403" [label = <IDENTIFIER, 15<BR/>stack<BR/>new ArrayDeque&lt;&gt;()> ]
+"94489280621" [label = <LOCAL, 16<BR/>String[] tokens: java.lang.String[]> ]
+"30064771943" [label = <&lt;operator&gt;.assignment, 16<BR/>String[] tokens = expression.trim().split(&quot;\\s+&quot;)> ]
+"68719477404" [label = <IDENTIFIER, 16<BR/>tokens<BR/>String[] tokens = expression.trim().split(&quot;\\s+&quot;)> ]
+"30064771944" [label = <split, 16<BR/>expression.trim().split(&quot;\\s+&quot;)> ]
+"30064771945" [label = <trim, 16<BR/>expression.trim()> ]
+"68719477405" [label = <IDENTIFIER, 16<BR/>expression<BR/>expression.trim()> ]
+"90194313414" [label = <LITERAL, 16<BR/>&quot;\\s+&quot;<BR/>expression.trim().split(&quot;\\s+&quot;)> ]
+"47244640298" [label = <CONTROL_STRUCTURE, 18<BR/>FOR<BR/>for (String token : tokens) { if (isNumber(...> ]
+"94489280622" [label = <LOCAL, 18<BR/>$idx0: int> ]
+"30064771946" [label = <&lt;operator&gt;.assignment, 18<BR/>int $idx0 = 0> ]
+"68719477406" [label = <IDENTIFIER, 18<BR/>$idx0<BR/>int $idx0 = 0> ]
+"90194313415" [label = <LITERAL, 18<BR/>0<BR/>int $idx0 = 0> ]
+"30064771947" [label = <&lt;operator&gt;.lessThan, 18<BR/>$idx0 &lt; tokens.length> ]
+"68719477407" [label = <IDENTIFIER, 18<BR/>$idx0<BR/>$idx0 &lt; tokens.length> ]
+"30064771948" [label = <&lt;operator&gt;.sizeOf, 18<BR/>tokens.length> ]
+"68719477408" [label = <IDENTIFIER, 18<BR/>tokens<BR/>tokens.length> ]
+"30064771949" [label = <&lt;operator&gt;.postIncrement, 18<BR/>$idx0++> ]
+"68719477409" [label = <IDENTIFIER, 18<BR/>$idx0<BR/>$idx0++> ]
+"25769803923" [label = <BLOCK, 18<BR/>&lt;empty&gt;> ]
+"94489280623" [label = <LOCAL, 18<BR/>token: java.lang.String> ]
+"30064771950" [label = <&lt;operator&gt;.assignment, 18<BR/>&lt;empty&gt;> ]
+"68719477410" [label = <IDENTIFIER, 18<BR/>token<BR/>&lt;empty&gt;> ]
+"30064771951" [label = <&lt;operator&gt;.indexAccess, 18<BR/>&lt;empty&gt;> ]
+"68719477411" [label = <IDENTIFIER, 18<BR/>tokens<BR/>&lt;empty&gt;> ]
+"68719477412" [label = <IDENTIFIER, 18<BR/>$idx0<BR/>&lt;empty&gt;> ]
+"47244640299" [label = <CONTROL_STRUCTURE, 19<BR/>IF<BR/>if (isNumber(token))> ]
+"30064771952" [label = <isNumber, 19<BR/>isNumber(token)> ]
+"68719477413" [label = <IDENTIFIER, 19<BR/>token<BR/>isNumber(token)> ]
+"25769803924" [label = <BLOCK, 19<BR/>&lt;empty&gt;> ]
+"30064771953" [label = <push, 20<BR/>stack.push(Double.parseDouble(token))> ]
+"68719477414" [label = <IDENTIFIER, 20<BR/>stack<BR/>stack.push(Double.parseDouble(token))> ]
+"30064771954" [label = <parseDouble, 20<BR/>Double.parseDouble(token)> ]
+"68719477415" [label = <IDENTIFIER, 20<BR/>Double<BR/>Double.parseDouble(token)> ]
+"68719477416" [label = <IDENTIFIER, 20<BR/>token<BR/>Double.parseDouble(token)> ]
+"25769803925" [label = <BLOCK, 21<BR/>&lt;empty&gt;> ]
+"47244640300" [label = <CONTROL_STRUCTURE, 22<BR/>IF<BR/>if (stack.size() &lt; 2)> ]
+"30064771955" [label = <&lt;operator&gt;.lessThan, 22<BR/>stack.size() &lt; 2> ]
+"30064771956" [label = <size, 22<BR/>stack.size()> ]
+"68719477417" [label = <IDENTIFIER, 22<BR/>stack<BR/>stack.size()> ]
+"90194313416" [label = <LITERAL, 22<BR/>2<BR/>stack.size() &lt; 2> ]
+"25769803926" [label = <BLOCK, 22<BR/>&lt;empty&gt;> ]
+"47244640301" [label = <CONTROL_STRUCTURE, 23<BR/>THROW<BR/>throw new IllegalStateException(&quot;Expression inv...> ]
+"25769803927" [label = <BLOCK, 23<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"94489280624" [label = <LOCAL, 23<BR/>$obj0: java.lang.IllegalStateException> ]
+"30064771957" [label = <&lt;operator&gt;.assignment, 23<BR/>$obj0 = new IllegalStateException(&quot;Expression i...> ]
+"68719477418" [label = <IDENTIFIER, 23<BR/>$obj0<BR/>$obj0 = new IllegalStateException(&quot;Expression i...> ]
+"30064771958" [label = <&lt;operator&gt;.alloc, 23<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"30064771959" [label = <&lt;init&gt;, 23<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"68719477419" [label = <IDENTIFIER, 23<BR/>$obj0<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"30064771960" [label = <&lt;operator&gt;.addition, 23<BR/>&quot;Expression invalide pr&egrave;s de : &quot; + token> ]
+"90194313417" [label = <LITERAL, 23<BR/>&quot;Expression invalide pr&egrave;s de : &quot;<BR/>&quot;Expression invalide pr&egrave;s de : &quot; + token> ]
+"68719477420" [label = <IDENTIFIER, 23<BR/>token<BR/>&quot;Expression invalide pr&egrave;s de : &quot; + token> ]
+"68719477421" [label = <IDENTIFIER, 23<BR/>$obj0<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"94489280625" [label = <LOCAL, 25<BR/>double right: double> ]
+"30064771961" [label = <&lt;operator&gt;.assignment, 25<BR/>double right = stack.pop()> ]
+"68719477422" [label = <IDENTIFIER, 25<BR/>right<BR/>double right = stack.pop()> ]
+"30064771962" [label = <pop, 25<BR/>stack.pop()> ]
+"68719477423" [label = <IDENTIFIER, 25<BR/>stack<BR/>stack.pop()> ]
+"94489280626" [label = <LOCAL, 26<BR/>double left: double> ]
+"30064771963" [label = <&lt;operator&gt;.assignment, 26<BR/>double left = stack.pop()> ]
+"68719477424" [label = <IDENTIFIER, 26<BR/>left<BR/>double left = stack.pop()> ]
+"30064771964" [label = <pop, 26<BR/>stack.pop()> ]
+"68719477425" [label = <IDENTIFIER, 26<BR/>stack<BR/>stack.pop()> ]
+"94489280627" [label = <LOCAL, 27<BR/>Operation op: com.example.math.Operation> ]
+"30064771965" [label = <&lt;operator&gt;.assignment, 27<BR/>Operation op = Operation.fromSymbol(token)> ]
+"68719477426" [label = <IDENTIFIER, 27<BR/>op<BR/>Operation op = Operation.fromSymbol(token)> ]
+"30064771966" [label = <fromSymbol, 27<BR/>Operation.fromSymbol(token)> ]
+"68719477427" [label = <IDENTIFIER, 27<BR/>Operation<BR/>Operation.fromSymbol(token)> ]
+"68719477428" [label = <IDENTIFIER, 27<BR/>token<BR/>Operation.fromSymbol(token)> ]
+"30064771967" [label = <push, 28<BR/>stack.push(op.apply(left, right))> ]
+"68719477429" [label = <IDENTIFIER, 28<BR/>stack<BR/>stack.push(op.apply(left, right))> ]
+"30064771968" [label = <apply, 28<BR/>op.apply(left, right)> ]
+"68719477430" [label = <IDENTIFIER, 28<BR/>op<BR/>op.apply(left, right)> ]
+"68719477431" [label = <IDENTIFIER, 28<BR/>left<BR/>op.apply(left, right)> ]
+"68719477432" [label = <IDENTIFIER, 28<BR/>right<BR/>op.apply(left, right)> ]
+"47244640302" [label = <CONTROL_STRUCTURE, 32<BR/>IF<BR/>if (stack.size() != 1)> ]
+"30064771969" [label = <&lt;operator&gt;.notEquals, 32<BR/>stack.size() != 1> ]
+"30064771970" [label = <size, 32<BR/>stack.size()> ]
+"68719477433" [label = <IDENTIFIER, 32<BR/>stack<BR/>stack.size()> ]
+"90194313418" [label = <LITERAL, 32<BR/>1<BR/>stack.size() != 1> ]
+"25769803928" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"47244640303" [label = <CONTROL_STRUCTURE, 33<BR/>THROW<BR/>throw new IllegalStateException(&quot;Expression mal...> ]
+"25769803929" [label = <BLOCK, 33<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"94489280628" [label = <LOCAL, 33<BR/>$obj1: java.lang.IllegalStateException> ]
+"30064771971" [label = <&lt;operator&gt;.assignment, 33<BR/>$obj1 = new IllegalStateException(&quot;Expression m...> ]
+"68719477434" [label = <IDENTIFIER, 33<BR/>$obj1<BR/>$obj1 = new IllegalStateException(&quot;Expression m...> ]
+"30064771972" [label = <&lt;operator&gt;.alloc, 33<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"30064771973" [label = <&lt;init&gt;, 33<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"68719477435" [label = <IDENTIFIER, 33<BR/>$obj1<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"90194313419" [label = <LITERAL, 33<BR/>&quot;Expression mal form&eacute;e&quot;<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"68719477436" [label = <IDENTIFIER, 33<BR/>$obj1<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"30064771974" [label = <&lt;operator&gt;.postIncrement, 35<BR/>evaluationCount++> ]
+"30064771975" [label = <&lt;operator&gt;.fieldAccess, 35<BR/>this.evaluationCount> ]
+"68719477437" [label = <IDENTIFIER, 35<BR/>this<BR/>evaluationCount++> ]
+"55834575032" [label = <FIELD_IDENTIFIER, 35<BR/>evaluationCount> ]
+"141733920824" [label = <RETURN, 36<BR/>return stack.pop();> ]
+"30064771976" [label = <pop, 36<BR/>stack.pop()> ]
+"68719477438" [label = <IDENTIFIER, 36<BR/>stack<BR/>stack.pop()> ]
+"128849019088" [label = <MODIFIER, 14<BR/>PUBLIC> ]
+"128849019089" [label = <MODIFIER, 14<BR/>VIRTUAL> ]
+"124554051659" [label = <METHOD_RETURN, 14<BR/>double> ]
+  "107374182475" -> "111669149799" 
+  "107374182475" -> "111669149800" 
+  "107374182475" -> "25769803922" 
+  "107374182475" -> "128849019088" 
+  "107374182475" -> "128849019089" 
+  "107374182475" -> "124554051659" 
+  "25769803922" -> "94489280620" 
+  "25769803922" -> "30064771940" 
+  "25769803922" -> "30064771942" 
+  "25769803922" -> "94489280621" 
+  "25769803922" -> "30064771943" 
+  "25769803922" -> "47244640298" 
+  "25769803922" -> "47244640302" 
+  "25769803922" -> "30064771974" 
+  "25769803922" -> "141733920824" 
+  "30064771940" -> "68719477402" 
+  "30064771940" -> "30064771941" 
+  "30064771942" -> "68719477403" 
+  "30064771943" -> "68719477404" 
+  "30064771943" -> "30064771944" 
+  "30064771944" -> "30064771945" 
+  "30064771944" -> "90194313414" 
+  "30064771945" -> "68719477405" 
+  "47244640298" -> "94489280622" 
+  "47244640298" -> "30064771946" 
+  "47244640298" -> "30064771947" 
+  "47244640298" -> "30064771949" 
+  "47244640298" -> "25769803923" 
+  "30064771946" -> "68719477406" 
+  "30064771946" -> "90194313415" 
+  "30064771947" -> "68719477407" 
+  "30064771947" -> "30064771948" 
+  "30064771948" -> "68719477408" 
+  "30064771949" -> "68719477409" 
+  "25769803923" -> "94489280623" 
+  "25769803923" -> "30064771950" 
+  "25769803923" -> "47244640299" 
+  "30064771950" -> "68719477410" 
+  "30064771950" -> "30064771951" 
+  "30064771951" -> "68719477411" 
+  "30064771951" -> "68719477412" 
+  "47244640299" -> "30064771952" 
+  "47244640299" -> "25769803924" 
+  "47244640299" -> "25769803925" 
+  "30064771952" -> "68719477413" 
+  "25769803924" -> "30064771953" 
+  "30064771953" -> "68719477414" 
+  "30064771953" -> "30064771954" 
+  "30064771954" -> "68719477415" 
+  "30064771954" -> "68719477416" 
+  "25769803925" -> "47244640300" 
+  "25769803925" -> "94489280625" 
+  "25769803925" -> "30064771961" 
+  "25769803925" -> "94489280626" 
+  "25769803925" -> "30064771963" 
+  "25769803925" -> "94489280627" 
+  "25769803925" -> "30064771965" 
+  "25769803925" -> "30064771967" 
+  "47244640300" -> "30064771955" 
+  "47244640300" -> "25769803926" 
+  "30064771955" -> "30064771956" 
+  "30064771955" -> "90194313416" 
+  "30064771956" -> "68719477417" 
+  "25769803926" -> "47244640301" 
+  "47244640301" -> "25769803927" 
+  "25769803927" -> "94489280624" 
+  "25769803927" -> "30064771957" 
+  "25769803927" -> "30064771959" 
+  "25769803927" -> "68719477421" 
+  "30064771957" -> "68719477418" 
+  "30064771957" -> "30064771958" 
+  "30064771959" -> "68719477419" 
+  "30064771959" -> "30064771960" 
+  "30064771960" -> "90194313417" 
+  "30064771960" -> "68719477420" 
+  "30064771961" -> "68719477422" 
+  "30064771961" -> "30064771962" 
+  "30064771962" -> "68719477423" 
+  "30064771963" -> "68719477424" 
+  "30064771963" -> "30064771964" 
+  "30064771964" -> "68719477425" 
+  "30064771965" -> "68719477426" 
+  "30064771965" -> "30064771966" 
+  "30064771966" -> "68719477427" 
+  "30064771966" -> "68719477428" 
+  "30064771967" -> "68719477429" 
+  "30064771967" -> "30064771968" 
+  "30064771968" -> "68719477430" 
+  "30064771968" -> "68719477431" 
+  "30064771968" -> "68719477432" 
+  "47244640302" -> "30064771969" 
+  "47244640302" -> "25769803928" 
+  "30064771969" -> "30064771970" 
+  "30064771969" -> "90194313418" 
+  "30064771970" -> "68719477433" 
+  "25769803928" -> "47244640303" 
+  "47244640303" -> "25769803929" 
+  "25769803929" -> "94489280628" 
+  "25769803929" -> "30064771971" 
+  "25769803929" -> "30064771973" 
+  "25769803929" -> "68719477436" 
+  "30064771971" -> "68719477434" 
+  "30064771971" -> "30064771972" 
+  "30064771973" -> "68719477435" 
+  "30064771973" -> "90194313419" 
+  "30064771974" -> "30064771975" 
+  "30064771975" -> "68719477437" 
+  "30064771975" -> "55834575032" 
+  "141733920824" -> "30064771976" 
+  "30064771976" -> "68719477438" 
+}

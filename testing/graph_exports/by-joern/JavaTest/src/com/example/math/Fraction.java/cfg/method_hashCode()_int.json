@@ -1,0 +1,153 @@
+{
+  "method": "com.example.math.Fraction.hashCode:int()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public int hashCode()",
+      "line": 88,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "LITERAL",
+      "label": "31",
+      "line": 89,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 89,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "FIELD_IDENTIFIER",
+      "label": "numerator",
+      "line": 89,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "this.numerator",
+      "line": 89,
+      "column": 21,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "31 * numerator",
+      "line": 89,
+      "column": 16,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 89,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "FIELD_IDENTIFIER",
+      "label": "denominator",
+      "line": 89,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "this.denominator",
+      "line": 89,
+      "column": 33,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "31 * numerator + denominator",
+      "line": 89,
+      "column": 16,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 10,
+      "type": "RETURN",
+      "label": "return 31 * numerator + denominator;",
+      "line": 89,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "exit",
+      "label": "RET",
+      "line": 88,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    }
+  ],
+  "metrics": {
+    "nodes_count": 12,
+    "edges_count": 11,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

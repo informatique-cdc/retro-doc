@@ -1,0 +1,12 @@
+digraph "values" {  
+node [shape="rect"];  
+"107374182525" [label = <METHOD, 6<BR/>values> ]
+"25769804082" [label = <> ]
+"128849019227" [label = <MODIFIER, 6<BR/>PUBLIC> ]
+"128849019228" [label = <MODIFIER, 6<BR/>STATIC> ]
+"124554051709" [label = <METHOD_RETURN, 6<BR/>com.example.math.Operation[]> ]
+  "107374182525" -> "25769804082" 
+  "107374182525" -> "128849019227" 
+  "107374182525" -> "128849019228" 
+  "107374182525" -> "124554051709" 
+}

@@ -1,0 +1,103 @@
+digraph "contains" {  
+node [shape="rect"];  
+"30064771610" [label = <&lt;operator&gt;.assignment, 74<BR/>boolean inside = false> ]
+"30064771611" [label = <&lt;operator&gt;.assignment, 75<BR/>int n = vertices.size()> ]
+"141733920798" [label = <RETURN, 88<BR/>return inside;> ]
+"30064771612" [label = <size, 75<BR/>this.vertices.size()> ]
+"30064771617" [label = <&lt;operator&gt;.lessThan, 76<BR/>i &lt; n> ]
+"30064771618" [label = <&lt;operator&gt;.assignment, 76<BR/>j = i++> ]
+"30064771613" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>this.vertices> ]
+"30064771614" [label = <&lt;operator&gt;.assignment, 76<BR/>int i = 0> ]
+"30064771615" [label = <&lt;operator&gt;.assignment, 76<BR/>int j = n - 1> ]
+"30064771619" [label = <&lt;operator&gt;.postIncrement, 76<BR/>i++> ]
+"30064771620" [label = <&lt;operator&gt;.assignment, 77<BR/>Point vi = vertices.get(i)> ]
+"30064771623" [label = <&lt;operator&gt;.assignment, 78<BR/>Point vj = vertices.get(j)> ]
+"30064771626" [label = <&lt;operator&gt;.assignment, 79<BR/>boolean crosses = (vi.getY() &gt; p.getY()) != (vj...> ]
+"55834574961" [label = <FIELD_IDENTIFIER, 75<BR/>vertices> ]
+"30064771616" [label = <&lt;operator&gt;.subtraction, 76<BR/>n - 1> ]
+"30064771621" [label = <get, 77<BR/>this.vertices.get(i)> ]
+"30064771624" [label = <get, 78<BR/>this.vertices.get(j)> ]
+"30064771627" [label = <&lt;operator&gt;.notEquals, 79<BR/>(vi.getY() &gt; p.getY()) != (vj.getY() &gt; p.getY())> ]
+"68719477153" [label = <IDENTIFIER, 80<BR/>crosses<BR/>if (crosses)> ]
+"30064771622" [label = <&lt;operator&gt;.fieldAccess, 77<BR/>this.vertices> ]
+"30064771625" [label = <&lt;operator&gt;.fieldAccess, 78<BR/>this.vertices> ]
+"30064771628" [label = <&lt;operator&gt;.greaterThan, 79<BR/>vi.getY() &gt; p.getY()> ]
+"30064771631" [label = <&lt;operator&gt;.greaterThan, 79<BR/>vj.getY() &gt; p.getY()> ]
+"30064771634" [label = <&lt;operator&gt;.assignment, 81<BR/>double xIntersect = (vj.getX() - vi.getX()) * (...> ]
+"55834574962" [label = <FIELD_IDENTIFIER, 77<BR/>vertices> ]
+"55834574963" [label = <FIELD_IDENTIFIER, 78<BR/>vertices> ]
+"30064771629" [label = <getY, 79<BR/>vi.getY()> ]
+"30064771630" [label = <getY, 79<BR/>p.getY()> ]
+"30064771632" [label = <getY, 79<BR/>vj.getY()> ]
+"30064771633" [label = <getY, 79<BR/>p.getY()> ]
+"30064771635" [label = <&lt;operator&gt;.addition, 81<BR/>(vj.getX() - vi.getX()) * (p.getY() - vi.getY()...> ]
+"30064771648" [label = <&lt;operator&gt;.lessThan, 83<BR/>p.getX() &lt; xIntersect> ]
+"30064771636" [label = <&lt;operator&gt;.division, 81<BR/>(vj.getX() - vi.getX()) * (p.getY() - vi.getY()...> ]
+"30064771647" [label = <getX, 82<BR/>vi.getX()> ]
+"30064771649" [label = <getX, 83<BR/>p.getX()> ]
+"30064771650" [label = <&lt;operator&gt;.assignment, 84<BR/>inside = !inside> ]
+"30064771637" [label = <&lt;operator&gt;.multiplication, 81<BR/>(vj.getX() - vi.getX()) * (p.getY() - vi.getY())> ]
+"30064771644" [label = <&lt;operator&gt;.subtraction, 82<BR/>vj.getY() - vi.getY()> ]
+"30064771651" [label = <&lt;operator&gt;.logicalNot, 84<BR/>!inside> ]
+"30064771638" [label = <&lt;operator&gt;.subtraction, 81<BR/>vj.getX() - vi.getX()> ]
+"30064771641" [label = <&lt;operator&gt;.subtraction, 81<BR/>p.getY() - vi.getY()> ]
+"30064771645" [label = <getY, 82<BR/>vj.getY()> ]
+"30064771646" [label = <getY, 82<BR/>vi.getY()> ]
+"30064771639" [label = <getX, 81<BR/>vj.getX()> ]
+"30064771640" [label = <getX, 81<BR/>vi.getX()> ]
+"30064771642" [label = <getY, 81<BR/>p.getY()> ]
+"30064771643" [label = <getY, 81<BR/>vi.getY()> ]
+"107374182440" [label = <METHOD, 73<BR/>contains> ]
+"124554051624" [label = <METHOD_RETURN, 73<BR/>boolean> ]
+  "30064771610" -> "55834574961" 
+  "30064771611" -> "30064771614" 
+  "141733920798" -> "124554051624" 
+  "30064771612" -> "30064771611" 
+  "30064771617" -> "55834574962" 
+  "30064771617" -> "141733920798" 
+  "30064771618" -> "30064771617" 
+  "30064771613" -> "30064771612" 
+  "30064771614" -> "30064771616" 
+  "30064771615" -> "30064771617" 
+  "30064771619" -> "30064771618" 
+  "30064771620" -> "55834574963" 
+  "30064771623" -> "30064771629" 
+  "30064771626" -> "68719477153" 
+  "55834574961" -> "30064771613" 
+  "30064771616" -> "30064771615" 
+  "30064771621" -> "30064771620" 
+  "30064771624" -> "30064771623" 
+  "30064771627" -> "30064771626" 
+  "68719477153" -> "30064771639" 
+  "68719477153" -> "30064771619" 
+  "30064771622" -> "30064771621" 
+  "30064771625" -> "30064771624" 
+  "30064771628" -> "30064771632" 
+  "30064771631" -> "30064771627" 
+  "30064771634" -> "30064771649" 
+  "55834574962" -> "30064771622" 
+  "55834574963" -> "30064771625" 
+  "30064771629" -> "30064771630" 
+  "30064771630" -> "30064771628" 
+  "30064771632" -> "30064771633" 
+  "30064771633" -> "30064771631" 
+  "30064771635" -> "30064771634" 
+  "30064771648" -> "30064771651" 
+  "30064771648" -> "30064771619" 
+  "30064771636" -> "30064771647" 
+  "30064771647" -> "30064771635" 
+  "30064771649" -> "30064771648" 
+  "30064771650" -> "30064771619" 
+  "30064771637" -> "30064771645" 
+  "30064771644" -> "30064771636" 
+  "30064771651" -> "30064771650" 
+  "30064771638" -> "30064771642" 
+  "30064771641" -> "30064771637" 
+  "30064771645" -> "30064771646" 
+  "30064771646" -> "30064771644" 
+  "30064771639" -> "30064771640" 
+  "30064771640" -> "30064771638" 
+  "30064771642" -> "30064771643" 
+  "30064771643" -> "30064771641" 
+  "107374182440" -> "30064771610" 
+}

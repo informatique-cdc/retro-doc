@@ -1,0 +1,6 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182408" [label = <METHOD, 21<BR/>&lt;init&gt;> ]
+"124554051592" [label = <METHOD_RETURN, 21<BR/>void> ]
+  "107374182408" -> "124554051592" 
+}

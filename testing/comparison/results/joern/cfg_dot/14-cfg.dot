@@ -1,0 +1,14 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"30064771372" [label = <&lt;operator&gt;.assignment, 8<BR/>int AbstractShape.instanceCount = 0> ]
+"30064771373" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>AbstractShape.instanceCount> ]
+"176093659138" [label = <TYPE_REF, 8<BR/>AbstractShape> ]
+"55834574896" [label = <FIELD_IDENTIFIER, 8<BR/>instanceCount> ]
+"107374182414" [label = <METHOD, 6<BR/>&lt;clinit&gt;> ]
+"124554051598" [label = <METHOD_RETURN, 6<BR/>void> ]
+  "30064771372" -> "124554051598" 
+  "30064771373" -> "30064771372" 
+  "176093659138" -> "55834574896" 
+  "55834574896" -> "30064771373" 
+  "107374182414" -> "176093659138" 
+}

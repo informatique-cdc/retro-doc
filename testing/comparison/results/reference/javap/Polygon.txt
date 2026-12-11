@@ -1,0 +1,618 @@
+  Compiled from "Polygon.java"
+public class com.example.geometry.Polygon extends com.example.geometry.AbstractShape
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #26                         // com/example/geometry/Polygon
+  super_class: #4                         // com/example/geometry/AbstractShape
+  interfaces: 0, fields: 1, methods: 6, attributes: 1
+Constant pool:
+    #1 = String             #2            // Polygone
+    #2 = Utf8               Polygone
+    #3 = Methodref          #4.#5         // com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+    #4 = Class              #6            // com/example/geometry/AbstractShape
+    #5 = NameAndType        #7:#8         // "<init>":(Ljava/lang/String;)V
+    #6 = Utf8               com/example/geometry/AbstractShape
+    #7 = Utf8               <init>
+    #8 = Utf8               (Ljava/lang/String;)V
+    #9 = InterfaceMethodref #10.#11       // java/util/List.size:()I
+   #10 = Class              #12           // java/util/List
+   #11 = NameAndType        #13:#14       // size:()I
+   #12 = Utf8               java/util/List
+   #13 = Utf8               size
+   #14 = Utf8               ()I
+   #15 = Class              #16           // java/lang/IllegalArgumentException
+   #16 = Utf8               java/lang/IllegalArgumentException
+   #17 = String             #18           // Un polygone a au moins 3 sommets
+   #18 = Utf8               Un polygone a au moins 3 sommets
+   #19 = Methodref          #15.#5        // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+   #20 = Class              #21           // java/util/ArrayList
+   #21 = Utf8               java/util/ArrayList
+   #22 = Methodref          #20.#23       // java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+   #23 = NameAndType        #7:#24        // "<init>":(Ljava/util/Collection;)V
+   #24 = Utf8               (Ljava/util/Collection;)V
+   #25 = Fieldref           #26.#27       // com/example/geometry/Polygon.vertices:Ljava/util/List;
+   #26 = Class              #28           // com/example/geometry/Polygon
+   #27 = NameAndType        #29:#30       // vertices:Ljava/util/List;
+   #28 = Utf8               com/example/geometry/Polygon
+   #29 = Utf8               vertices
+   #30 = Utf8               Ljava/util/List;
+   #31 = Methodref          #32.#33       // java/util/Collections.unmodifiableList:(Ljava/util/List;)Ljava/util/List;
+   #32 = Class              #34           // java/util/Collections
+   #33 = NameAndType        #35:#36       // unmodifiableList:(Ljava/util/List;)Ljava/util/List;
+   #34 = Utf8               java/util/Collections
+   #35 = Utf8               unmodifiableList
+   #36 = Utf8               (Ljava/util/List;)Ljava/util/List;
+   #37 = InterfaceMethodref #10.#38       // java/util/List.get:(I)Ljava/lang/Object;
+   #38 = NameAndType        #39:#40       // get:(I)Ljava/lang/Object;
+   #39 = Utf8               get
+   #40 = Utf8               (I)Ljava/lang/Object;
+   #41 = Class              #42           // com/example/geometry/Point
+   #42 = Utf8               com/example/geometry/Point
+   #43 = Methodref          #41.#44       // com/example/geometry/Point.getX:()D
+   #44 = NameAndType        #45:#46       // getX:()D
+   #45 = Utf8               getX
+   #46 = Utf8               ()D
+   #47 = Methodref          #41.#48       // com/example/geometry/Point.getY:()D
+   #48 = NameAndType        #49:#46       // getY:()D
+   #49 = Utf8               getY
+   #50 = Methodref          #51.#52       // java/lang/Math.abs:(D)D
+   #51 = Class              #53           // java/lang/Math
+   #52 = NameAndType        #54:#55       // abs:(D)D
+   #53 = Utf8               java/lang/Math
+   #54 = Utf8               abs
+   #55 = Utf8               (D)D
+   #56 = Double             2.0d
+   #58 = Methodref          #41.#59       // com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+   #59 = NameAndType        #60:#61       // distanceTo:(Lcom/example/geometry/Point;)D
+   #60 = Utf8               distanceTo
+   #61 = Utf8               (Lcom/example/geometry/Point;)D
+   #62 = Utf8               Signature
+   #63 = Utf8               Ljava/util/List<Lcom/example/geometry/Point;>;
+   #64 = Utf8               (Ljava/util/List;)V
+   #65 = Utf8               Code
+   #66 = Utf8               LineNumberTable
+   #67 = Utf8               LocalVariableTable
+   #68 = Utf8               this
+   #69 = Utf8               Lcom/example/geometry/Polygon;
+   #70 = Utf8               LocalVariableTypeTable
+   #71 = Utf8               StackMapTable
+   #72 = Utf8               MethodParameters
+   #73 = Utf8               (Ljava/util/List<Lcom/example/geometry/Point;>;)V
+   #74 = Utf8               getVertices
+   #75 = Utf8               ()Ljava/util/List;
+   #76 = Utf8               ()Ljava/util/List<Lcom/example/geometry/Point;>;
+   #77 = Utf8               area
+   #78 = Utf8               current
+   #79 = Utf8               Lcom/example/geometry/Point;
+   #80 = Utf8               next
+   #81 = Utf8               i
+   #82 = Utf8               I
+   #83 = Utf8               sum
+   #84 = Utf8               D
+   #85 = Utf8               n
+   #86 = Utf8               perimeter
+   #87 = Utf8               total
+   #88 = Utf8               isConvex
+   #89 = Utf8               ()Z
+   #90 = Utf8               p0
+   #91 = Utf8               p1
+   #92 = Utf8               p2
+   #93 = Utf8               cross
+   #94 = Utf8               currentSign
+   #95 = Utf8               sign
+   #96 = Utf8               contains
+   #97 = Utf8               (Lcom/example/geometry/Point;)Z
+   #98 = Utf8               xIntersect
+   #99 = Utf8               vi
+  #100 = Utf8               vj
+  #101 = Utf8               crosses
+  #102 = Utf8               Z
+  #103 = Utf8               j
+  #104 = Utf8               p
+  #105 = Utf8               inside
+  #106 = Utf8               SourceFile
+  #107 = Utf8               Polygon.java
+{
+  private final java.util.List<com.example.geometry.Point> vertices;
+    descriptor: Ljava/util/List;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+    Signature: #63                          // Ljava/util/List<Lcom/example/geometry/Point;>;
+
+  public com.example.geometry.Polygon(java.util.List<com.example.geometry.Point>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=2, args_size=2
+         0: aload_0
+         1: ldc           #1                  // String Polygone
+         3: invokespecial #3                  // Method com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+         6: aload_1
+         7: invokeinterface #9,  1            // InterfaceMethod java/util/List.size:()I
+        12: iconst_3
+        13: if_icmpge     26
+        16: new           #15                 // class java/lang/IllegalArgumentException
+        19: dup
+        20: ldc           #17                 // String Un polygone a au moins 3 sommets
+        22: invokespecial #19                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        25: athrow
+        26: aload_0
+        27: new           #20                 // class java/util/ArrayList
+        30: dup
+        31: aload_1
+        32: invokespecial #22                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+        35: putfield      #25                 // Field vertices:Ljava/util/List;
+        38: return
+      LineNumberTable:
+        line 15: 0
+        line 16: 6
+        line 17: 16
+        line 19: 26
+        line 20: 38
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      39     0  this   Lcom/example/geometry/Polygon;
+            0      39     1 vertices   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0      39     1 vertices   Ljava/util/List<Lcom/example/geometry/Point;>;
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 26
+          locals = [ class com/example/geometry/Polygon, class java/util/List ]
+          stack = []
+    MethodParameters:
+      Name                           Flags
+      vertices
+    Signature: #73                          // (Ljava/util/List<Lcom/example/geometry/Point;>;)V
+
+  public java.util.List<com.example.geometry.Point> getVertices();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #25                 // Field vertices:Ljava/util/List;
+         4: invokestatic  #31                 // Method java/util/Collections.unmodifiableList:(Ljava/util/List;)Ljava/util/List;
+         7: areturn
+      LineNumberTable:
+        line 23: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       8     0  this   Lcom/example/geometry/Polygon;
+    Signature: #76                          // ()Ljava/util/List<Lcom/example/geometry/Point;>;
+
+  public double area();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=7, args_size=1
+         0: dconst_0
+         1: dstore_1
+         2: aload_0
+         3: getfield      #25                 // Field vertices:Ljava/util/List;
+         6: invokeinterface #9,  1            // InterfaceMethod java/util/List.size:()I
+        11: istore_3
+        12: iconst_0
+        13: istore        4
+        15: iload         4
+        17: iload_3
+        18: if_icmpge     89
+        21: aload_0
+        22: getfield      #25                 // Field vertices:Ljava/util/List;
+        25: iload         4
+        27: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        32: checkcast     #41                 // class com/example/geometry/Point
+        35: astore        5
+        37: aload_0
+        38: getfield      #25                 // Field vertices:Ljava/util/List;
+        41: iload         4
+        43: iconst_1
+        44: iadd
+        45: iload_3
+        46: irem
+        47: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        52: checkcast     #41                 // class com/example/geometry/Point
+        55: astore        6
+        57: dload_1
+        58: aload         5
+        60: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+        63: aload         6
+        65: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        68: dmul
+        69: aload         6
+        71: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+        74: aload         5
+        76: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        79: dmul
+        80: dsub
+        81: dadd
+        82: dstore_1
+        83: iinc          4, 1
+        86: goto          15
+        89: dload_1
+        90: invokestatic  #50                 // Method java/lang/Math.abs:(D)D
+        93: ldc2_w        #56                 // double 2.0d
+        96: ddiv
+        97: dreturn
+      LineNumberTable:
+        line 29: 0
+        line 30: 2
+        line 31: 12
+        line 32: 21
+        line 33: 37
+        line 34: 57
+        line 31: 83
+        line 36: 89
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           37      46     5 current   Lcom/example/geometry/Point;
+           57      26     6  next   Lcom/example/geometry/Point;
+           15      74     4     i   I
+            0      98     0  this   Lcom/example/geometry/Polygon;
+            2      96     1   sum   D
+           12      86     3     n   I
+      StackMapTable: number_of_entries = 2
+        frame_type = 254 /* append */
+          offset_delta = 15
+          locals = [ double, int, int ]
+        frame_type = 250 /* chop */
+          offset_delta = 73
+
+  public double perimeter();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=5, args_size=1
+         0: dconst_0
+         1: dstore_1
+         2: aload_0
+         3: getfield      #25                 // Field vertices:Ljava/util/List;
+         6: invokeinterface #9,  1            // InterfaceMethod java/util/List.size:()I
+        11: istore_3
+        12: iconst_0
+        13: istore        4
+        15: iload         4
+        17: iload_3
+        18: if_icmpge     65
+        21: dload_1
+        22: aload_0
+        23: getfield      #25                 // Field vertices:Ljava/util/List;
+        26: iload         4
+        28: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        33: checkcast     #41                 // class com/example/geometry/Point
+        36: aload_0
+        37: getfield      #25                 // Field vertices:Ljava/util/List;
+        40: iload         4
+        42: iconst_1
+        43: iadd
+        44: iload_3
+        45: irem
+        46: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        51: checkcast     #41                 // class com/example/geometry/Point
+        54: invokevirtual #58                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        57: dadd
+        58: dstore_1
+        59: iinc          4, 1
+        62: goto          15
+        65: dload_1
+        66: dreturn
+      LineNumberTable:
+        line 41: 0
+        line 42: 2
+        line 43: 12
+        line 44: 21
+        line 43: 59
+        line 46: 65
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           15      50     4     i   I
+            0      67     0  this   Lcom/example/geometry/Polygon;
+            2      65     1 total   D
+           12      55     3     n   I
+      StackMapTable: number_of_entries = 2
+        frame_type = 254 /* append */
+          offset_delta = 15
+          locals = [ double, int, int ]
+        frame_type = 250 /* chop */
+          offset_delta = 49
+
+  public boolean isConvex();
+    descriptor: ()Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=10, args_size=1
+         0: aload_0
+         1: getfield      #25                 // Field vertices:Ljava/util/List;
+         4: invokeinterface #9,  1            // InterfaceMethod java/util/List.size:()I
+         9: istore_1
+        10: iconst_0
+        11: istore_2
+        12: iconst_0
+        13: istore_3
+        14: iload_3
+        15: iload_1
+        16: if_icmpge     169
+        19: aload_0
+        20: getfield      #25                 // Field vertices:Ljava/util/List;
+        23: iload_3
+        24: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        29: checkcast     #41                 // class com/example/geometry/Point
+        32: astore        4
+        34: aload_0
+        35: getfield      #25                 // Field vertices:Ljava/util/List;
+        38: iload_3
+        39: iconst_1
+        40: iadd
+        41: iload_1
+        42: irem
+        43: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        48: checkcast     #41                 // class com/example/geometry/Point
+        51: astore        5
+        53: aload_0
+        54: getfield      #25                 // Field vertices:Ljava/util/List;
+        57: iload_3
+        58: iconst_2
+        59: iadd
+        60: iload_1
+        61: irem
+        62: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        67: checkcast     #41                 // class com/example/geometry/Point
+        70: astore        6
+        72: aload         5
+        74: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+        77: aload         4
+        79: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+        82: dsub
+        83: aload         6
+        85: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        88: aload         5
+        90: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        93: dsub
+        94: dmul
+        95: aload         5
+        97: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       100: aload         4
+       102: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       105: dsub
+       106: aload         6
+       108: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       111: aload         5
+       113: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       116: dsub
+       117: dmul
+       118: dsub
+       119: dstore        7
+       121: dload         7
+       123: dconst_0
+       124: dcmpl
+       125: ifne          131
+       128: goto          163
+       131: dload         7
+       133: dconst_0
+       134: dcmpl
+       135: ifle          142
+       138: iconst_1
+       139: goto          143
+       142: iconst_m1
+       143: istore        9
+       145: iload_2
+       146: ifne          155
+       149: iload         9
+       151: istore_2
+       152: goto          163
+       155: iload_2
+       156: iload         9
+       158: if_icmpeq     163
+       161: iconst_0
+       162: ireturn
+       163: iinc          3, 1
+       166: goto          14
+       169: iconst_1
+       170: ireturn
+      LineNumberTable:
+        line 51: 0
+        line 52: 10
+        line 53: 12
+        line 54: 19
+        line 55: 34
+        line 56: 53
+        line 57: 72
+        line 58: 97
+        line 59: 121
+        line 60: 128
+        line 62: 131
+        line 63: 145
+        line 64: 149
+        line 65: 155
+        line 66: 161
+        line 53: 163
+        line 69: 169
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           34     129     4    p0   Lcom/example/geometry/Point;
+           53     110     5    p1   Lcom/example/geometry/Point;
+           72      91     6    p2   Lcom/example/geometry/Point;
+          121      42     7 cross   D
+          145      18     9 currentSign   I
+           14     155     3     i   I
+            0     171     0  this   Lcom/example/geometry/Polygon;
+           10     161     1     n   I
+           12     159     2  sign   I
+      StackMapTable: number_of_entries = 7
+        frame_type = 254 /* append */
+          offset_delta = 14
+          locals = [ int, int, int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 116
+          locals = [ class com/example/geometry/Polygon, int, int, int, class com/example/geometry/Point, class com/example/geometry/Point, class com/example/geometry/Point, double ]
+          stack = []
+        frame_type = 10 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 11
+          locals = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 7
+          locals = [ class com/example/geometry/Polygon, int, int, int ]
+          stack = []
+        frame_type = 250 /* chop */
+          offset_delta = 5
+
+  public boolean contains(com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=11, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: aload_0
+         3: getfield      #25                 // Field vertices:Ljava/util/List;
+         6: invokeinterface #9,  1            // InterfaceMethod java/util/List.size:()I
+        11: istore_3
+        12: iconst_0
+        13: istore        4
+        15: iload_3
+        16: iconst_1
+        17: isub
+        18: istore        5
+        20: iload         4
+        22: iload_3
+        23: if_icmpge     181
+        26: aload_0
+        27: getfield      #25                 // Field vertices:Ljava/util/List;
+        30: iload         4
+        32: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        37: checkcast     #41                 // class com/example/geometry/Point
+        40: astore        6
+        42: aload_0
+        43: getfield      #25                 // Field vertices:Ljava/util/List;
+        46: iload         5
+        48: invokeinterface #37,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        53: checkcast     #41                 // class com/example/geometry/Point
+        56: astore        7
+        58: aload         6
+        60: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        63: aload_1
+        64: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        67: dcmpl
+        68: ifle          75
+        71: iconst_1
+        72: goto          76
+        75: iconst_0
+        76: aload         7
+        78: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        81: aload_1
+        82: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+        85: dcmpl
+        86: ifle          93
+        89: iconst_1
+        90: goto          94
+        93: iconst_0
+        94: if_icmpeq     101
+        97: iconst_1
+        98: goto          102
+       101: iconst_0
+       102: istore        8
+       104: iload         8
+       106: ifeq          171
+       109: aload         7
+       111: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       114: aload         6
+       116: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       119: dsub
+       120: aload_1
+       121: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       124: aload         6
+       126: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       129: dsub
+       130: dmul
+       131: aload         7
+       133: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       136: aload         6
+       138: invokevirtual #47                 // Method com/example/geometry/Point.getY:()D
+       141: dsub
+       142: ddiv
+       143: aload         6
+       145: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       148: dadd
+       149: dstore        9
+       151: aload_1
+       152: invokevirtual #43                 // Method com/example/geometry/Point.getX:()D
+       155: dload         9
+       157: dcmpg
+       158: ifge          171
+       161: iload_2
+       162: ifne          169
+       165: iconst_1
+       166: goto          170
+       169: iconst_0
+       170: istore_2
+       171: iload         4
+       173: iinc          4, 1
+       176: istore        5
+       178: goto          20
+       181: iload_2
+       182: ireturn
+      LineNumberTable:
+        line 74: 0
+        line 75: 2
+        line 76: 12
+        line 77: 26
+        line 78: 42
+        line 79: 58
+        line 80: 104
+        line 81: 109
+        line 82: 133
+        line 83: 151
+        line 84: 161
+        line 76: 171
+        line 88: 181
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+          151      20     9 xIntersect   D
+           42     129     6    vi   Lcom/example/geometry/Point;
+           58     113     7    vj   Lcom/example/geometry/Point;
+          104      67     8 crosses   Z
+           15     166     4     i   I
+           20     161     5     j   I
+            0     183     0  this   Lcom/example/geometry/Polygon;
+            0     183     1     p   Lcom/example/geometry/Point;
+            2     181     2 inside   Z
+           12     171     3     n   I
+      StackMapTable: number_of_entries = 11
+        frame_type = 255 /* full_frame */
+          offset_delta = 20
+          locals = [ class com/example/geometry/Polygon, class com/example/geometry/Point, int, int, int, int ]
+          stack = []
+        frame_type = 253 /* append */
+          offset_delta = 54
+          locals = [ class com/example/geometry/Point, class com/example/geometry/Point ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 80 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = [ class com/example/geometry/Polygon, class com/example/geometry/Point, int, int, int, int, class com/example/geometry/Point, class com/example/geometry/Point ]
+          stack = [ int, int ]
+        frame_type = 6 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 253 /* append */
+          offset_delta = 66
+          locals = [ int, double ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = [ class com/example/geometry/Polygon, class com/example/geometry/Point, int, int, int, int ]
+          stack = []
+        frame_type = 249 /* chop */
+          offset_delta = 9
+    MethodParameters:
+      Name                           Flags
+      p
+}
+SourceFile: "Polygon.java"

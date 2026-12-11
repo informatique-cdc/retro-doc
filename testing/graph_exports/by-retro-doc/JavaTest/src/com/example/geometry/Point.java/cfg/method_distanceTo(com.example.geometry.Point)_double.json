@@ -1,0 +1,87 @@
+{
+  "scope": "method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double",
+  "method_name": "distanceTo",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double dx = str.x - this.x",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 27,
+          "line_end": 27
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:27:stmt:543f4142",
+        "normalized_text": "double dx = str.x - this.x"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "double dy = str.y - this.y",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:28:stmt:77a3e208",
+        "normalized_text": "double dy = str.y - this.y"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "return str.sqrt(dx * dx + dy * dy)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 29,
+          "line_end": 29
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:29:return:bd39d427",
+        "normalized_text": "return str.sqrt(dx * dx + dy * dy)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 5,
+    "edges_count": 4,
+    "cyclomatic_complexity": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "scope": "method:com.example.geometry.Point#quadrant():int",
+  "method_name": "quadrant",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:51:use:11f6ad8e",
+      "line": 51,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:51:use:95cb0bfd",
+      "line": 51,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:54:use:11f6ad8e",
+      "line": 54,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:55:use:95cb0bfd",
+      "line": 55,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 4,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:57:use:95cb0bfd",
+      "line": 57,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    }
+  ],
+  "edges": [],
+  "defs": {},
+  "uses": {
+    "field:com.example.geometry.Point#x:double": [
+      0,
+      2
+    ],
+    "field:com.example.geometry.Point#y:double": [
+      1,
+      3,
+      4
+    ]
+  },
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 5,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

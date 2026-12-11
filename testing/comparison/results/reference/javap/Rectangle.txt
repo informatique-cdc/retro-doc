@@ -1,0 +1,377 @@
+  Compiled from "Rectangle.java"
+public class com.example.geometry.Rectangle extends com.example.geometry.AbstractShape
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #4                          // com/example/geometry/Rectangle
+  super_class: #10                        // com/example/geometry/AbstractShape
+  interfaces: 0, fields: 3, methods: 9, attributes: 1
+Constant pool:
+   #1 = String             #2             // Rectangle
+   #2 = Utf8               Rectangle
+   #3 = Methodref          #4.#5          // com/example/geometry/Rectangle."<init>":(Ljava/lang/String;Lcom/example/geometry/Point;DD)V
+   #4 = Class              #6             // com/example/geometry/Rectangle
+   #5 = NameAndType        #7:#8          // "<init>":(Ljava/lang/String;Lcom/example/geometry/Point;DD)V
+   #6 = Utf8               com/example/geometry/Rectangle
+   #7 = Utf8               <init>
+   #8 = Utf8               (Ljava/lang/String;Lcom/example/geometry/Point;DD)V
+   #9 = Methodref          #10.#11        // com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+  #10 = Class              #12            // com/example/geometry/AbstractShape
+  #11 = NameAndType        #7:#13         // "<init>":(Ljava/lang/String;)V
+  #12 = Utf8               com/example/geometry/AbstractShape
+  #13 = Utf8               (Ljava/lang/String;)V
+  #14 = Class              #15            // java/lang/IllegalArgumentException
+  #15 = Utf8               java/lang/IllegalArgumentException
+  #16 = String             #17            // Dimensions invalides
+  #17 = Utf8               Dimensions invalides
+  #18 = Methodref          #14.#11        // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+  #19 = Fieldref           #4.#20         // com/example/geometry/Rectangle.topLeft:Lcom/example/geometry/Point;
+  #20 = NameAndType        #21:#22        // topLeft:Lcom/example/geometry/Point;
+  #21 = Utf8               topLeft
+  #22 = Utf8               Lcom/example/geometry/Point;
+  #23 = Fieldref           #4.#24         // com/example/geometry/Rectangle.width:D
+  #24 = NameAndType        #25:#26        // width:D
+  #25 = Utf8               width
+  #26 = Utf8               D
+  #27 = Fieldref           #4.#28         // com/example/geometry/Rectangle.height:D
+  #28 = NameAndType        #29:#26        // height:D
+  #29 = Utf8               height
+  #30 = Double             2.0d
+  #32 = Methodref          #33.#34        // java/lang/Math.sqrt:(D)D
+  #33 = Class              #35            // java/lang/Math
+  #34 = NameAndType        #36:#37        // sqrt:(D)D
+  #35 = Utf8               java/lang/Math
+  #36 = Utf8               sqrt
+  #37 = Utf8               (D)D
+  #38 = Methodref          #39.#40        // com/example/geometry/Point.getX:()D
+  #39 = Class              #41            // com/example/geometry/Point
+  #40 = NameAndType        #42:#43        // getX:()D
+  #41 = Utf8               com/example/geometry/Point
+  #42 = Utf8               getX
+  #43 = Utf8               ()D
+  #44 = Methodref          #39.#45        // com/example/geometry/Point.getY:()D
+  #45 = NameAndType        #46:#43        // getY:()D
+  #46 = Utf8               getY
+  #47 = Utf8               (Lcom/example/geometry/Point;DD)V
+  #48 = Utf8               Code
+  #49 = Utf8               LineNumberTable
+  #50 = Utf8               LocalVariableTable
+  #51 = Utf8               this
+  #52 = Utf8               Lcom/example/geometry/Rectangle;
+  #53 = Utf8               MethodParameters
+  #54 = Utf8               name
+  #55 = Utf8               Ljava/lang/String;
+  #56 = Utf8               StackMapTable
+  #57 = Class              #58            // java/lang/String
+  #58 = Utf8               java/lang/String
+  #59 = Utf8               getWidth
+  #60 = Utf8               getHeight
+  #61 = Utf8               area
+  #62 = Utf8               perimeter
+  #63 = Utf8               diagonal
+  #64 = Utf8               contains
+  #65 = Utf8               (Lcom/example/geometry/Point;)Z
+  #66 = Utf8               p
+  #67 = Utf8               insideX
+  #68 = Utf8               Z
+  #69 = Utf8               insideY
+  #70 = Utf8               isSquare
+  #71 = Utf8               ()Z
+  #72 = Utf8               SourceFile
+  #73 = Utf8               Rectangle.java
+{
+  private final com.example.geometry.Point topLeft;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final double width;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final double height;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.geometry.Rectangle(com.example.geometry.Point, double, double);
+    descriptor: (Lcom/example/geometry/Point;DD)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=7, locals=6, args_size=4
+         0: aload_0
+         1: ldc           #1                  // String Rectangle
+         3: aload_1
+         4: dload_2
+         5: dload         4
+         7: invokespecial #3                  // Method "<init>":(Ljava/lang/String;Lcom/example/geometry/Point;DD)V
+        10: return
+      LineNumberTable:
+        line 10: 0
+        line 11: 10
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      11     0  this   Lcom/example/geometry/Rectangle;
+            0      11     1 topLeft   Lcom/example/geometry/Point;
+            0      11     2 width   D
+            0      11     4 height   D
+    MethodParameters:
+      Name                           Flags
+      topLeft
+      width
+      height
+
+  protected com.example.geometry.Rectangle(java.lang.String, com.example.geometry.Point, double, double);
+    descriptor: (Ljava/lang/String;Lcom/example/geometry/Point;DD)V
+    flags: (0x0004) ACC_PROTECTED
+    Code:
+      stack=4, locals=7, args_size=5
+         0: aload_0
+         1: aload_1
+         2: invokespecial #9                  // Method com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+         5: dload_3
+         6: dconst_0
+         7: dcmpg
+         8: ifle          18
+        11: dload         5
+        13: dconst_0
+        14: dcmpg
+        15: ifgt          28
+        18: new           #14                 // class java/lang/IllegalArgumentException
+        21: dup
+        22: ldc           #16                 // String Dimensions invalides
+        24: invokespecial #18                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        27: athrow
+        28: aload_0
+        29: aload_2
+        30: putfield      #19                 // Field topLeft:Lcom/example/geometry/Point;
+        33: aload_0
+        34: dload_3
+        35: putfield      #23                 // Field width:D
+        38: aload_0
+        39: dload         5
+        41: putfield      #27                 // Field height:D
+        44: return
+      LineNumberTable:
+        line 14: 0
+        line 15: 5
+        line 16: 18
+        line 18: 28
+        line 19: 33
+        line 20: 38
+        line 21: 44
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      45     0  this   Lcom/example/geometry/Rectangle;
+            0      45     1  name   Ljava/lang/String;
+            0      45     2 topLeft   Lcom/example/geometry/Point;
+            0      45     3 width   D
+            0      45     5 height   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 18
+          locals = [ class com/example/geometry/Rectangle, class java/lang/String, class com/example/geometry/Point, double, double ]
+          stack = []
+        frame_type = 9 /* same */
+    MethodParameters:
+      Name                           Flags
+      name
+      topLeft
+      width
+      height
+
+  public double getWidth();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #23                 // Field width:D
+         4: dreturn
+      LineNumberTable:
+        line 24: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Rectangle;
+
+  public double getHeight();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #27                 // Field height:D
+         4: dreturn
+      LineNumberTable:
+        line 28: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Rectangle;
+
+  public double area();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #23                 // Field width:D
+         4: aload_0
+         5: getfield      #27                 // Field height:D
+         8: dmul
+         9: dreturn
+      LineNumberTable:
+        line 33: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      10     0  this   Lcom/example/geometry/Rectangle;
+
+  public double perimeter();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=1, args_size=1
+         0: ldc2_w        #30                 // double 2.0d
+         3: aload_0
+         4: getfield      #23                 // Field width:D
+         7: aload_0
+         8: getfield      #27                 // Field height:D
+        11: dadd
+        12: dmul
+        13: dreturn
+      LineNumberTable:
+        line 38: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      14     0  this   Lcom/example/geometry/Rectangle;
+
+  public double diagonal();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #23                 // Field width:D
+         4: aload_0
+         5: getfield      #23                 // Field width:D
+         8: dmul
+         9: aload_0
+        10: getfield      #27                 // Field height:D
+        13: aload_0
+        14: getfield      #27                 // Field height:D
+        17: dmul
+        18: dadd
+        19: invokestatic  #32                 // Method java/lang/Math.sqrt:(D)D
+        22: dreturn
+      LineNumberTable:
+        line 42: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      23     0  this   Lcom/example/geometry/Rectangle;
+
+  public boolean contains(com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=4, args_size=2
+         0: aload_1
+         1: invokevirtual #38                 // Method com/example/geometry/Point.getX:()D
+         4: aload_0
+         5: getfield      #19                 // Field topLeft:Lcom/example/geometry/Point;
+         8: invokevirtual #38                 // Method com/example/geometry/Point.getX:()D
+        11: dcmpl
+        12: iflt          39
+        15: aload_1
+        16: invokevirtual #38                 // Method com/example/geometry/Point.getX:()D
+        19: aload_0
+        20: getfield      #19                 // Field topLeft:Lcom/example/geometry/Point;
+        23: invokevirtual #38                 // Method com/example/geometry/Point.getX:()D
+        26: aload_0
+        27: getfield      #23                 // Field width:D
+        30: dadd
+        31: dcmpg
+        32: ifgt          39
+        35: iconst_1
+        36: goto          40
+        39: iconst_0
+        40: istore_2
+        41: aload_1
+        42: invokevirtual #44                 // Method com/example/geometry/Point.getY:()D
+        45: aload_0
+        46: getfield      #19                 // Field topLeft:Lcom/example/geometry/Point;
+        49: invokevirtual #44                 // Method com/example/geometry/Point.getY:()D
+        52: dcmpg
+        53: ifgt          80
+        56: aload_1
+        57: invokevirtual #44                 // Method com/example/geometry/Point.getY:()D
+        60: aload_0
+        61: getfield      #19                 // Field topLeft:Lcom/example/geometry/Point;
+        64: invokevirtual #44                 // Method com/example/geometry/Point.getY:()D
+        67: aload_0
+        68: getfield      #27                 // Field height:D
+        71: dsub
+        72: dcmpl
+        73: iflt          80
+        76: iconst_1
+        77: goto          81
+        80: iconst_0
+        81: istore_3
+        82: iload_2
+        83: ifeq          94
+        86: iload_3
+        87: ifeq          94
+        90: iconst_1
+        91: goto          95
+        94: iconst_0
+        95: ireturn
+      LineNumberTable:
+        line 46: 0
+        line 47: 41
+        line 48: 82
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      96     0  this   Lcom/example/geometry/Rectangle;
+            0      96     1     p   Lcom/example/geometry/Point;
+           41      55     2 insideX   Z
+           82      14     3 insideY   Z
+      StackMapTable: number_of_entries = 6
+        frame_type = 39 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 39
+          locals = [ int ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 12
+          locals = [ int ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      p
+
+  public boolean isSquare();
+    descriptor: ()Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #23                 // Field width:D
+         4: aload_0
+         5: getfield      #27                 // Field height:D
+         8: dcmpl
+         9: ifne          16
+        12: iconst_1
+        13: goto          17
+        16: iconst_0
+        17: ireturn
+      LineNumberTable:
+        line 52: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      18     0  this   Lcom/example/geometry/Rectangle;
+      StackMapTable: number_of_entries = 2
+        frame_type = 16 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+}
+SourceFile: "Rectangle.java"

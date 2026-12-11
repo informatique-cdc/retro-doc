@@ -1,0 +1,31 @@
+digraph "identity" {  
+node [shape="rect"];  
+"30064772226" [label = <&lt;operator&gt;.assignment, 31<BR/>Matrix m = new Matrix(size, size)> ]
+"30064772228" [label = <&lt;init&gt;, 31<BR/>new Matrix(size, size)> ]
+"141733920862" [label = <RETURN, 35<BR/>return m;> ]
+"30064772227" [label = <&lt;operator&gt;.alloc, 31<BR/>new Matrix(size, size)> ]
+"30064772230" [label = <&lt;operator&gt;.lessThan, 32<BR/>i &lt; size> ]
+"30064772231" [label = <&lt;operator&gt;.postIncrement, 32<BR/>i++> ]
+"30064772229" [label = <&lt;operator&gt;.assignment, 32<BR/>int i = 0> ]
+"30064772232" [label = <&lt;operator&gt;.assignment, 33<BR/>m.data[i][i] = 1.0> ]
+"30064772233" [label = <&lt;operator&gt;.indexAccess, 33<BR/>m.data[i][i]> ]
+"30064772234" [label = <&lt;operator&gt;.indexAccess, 33<BR/>m.data[i]> ]
+"30064772235" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>m.data> ]
+"55834575085" [label = <FIELD_IDENTIFIER, 33<BR/>data> ]
+"107374182508" [label = <METHOD, 30<BR/>identity> ]
+"124554051692" [label = <METHOD_RETURN, 30<BR/>com.example.math.Matrix> ]
+  "30064772226" -> "30064772228" 
+  "30064772228" -> "30064772229" 
+  "141733920862" -> "124554051692" 
+  "30064772227" -> "30064772226" 
+  "30064772230" -> "55834575085" 
+  "30064772230" -> "141733920862" 
+  "30064772231" -> "30064772230" 
+  "30064772229" -> "30064772230" 
+  "30064772232" -> "30064772231" 
+  "30064772233" -> "30064772232" 
+  "30064772234" -> "30064772233" 
+  "30064772235" -> "30064772234" 
+  "55834575085" -> "30064772235" 
+  "107374182508" -> "30064772227" 
+}

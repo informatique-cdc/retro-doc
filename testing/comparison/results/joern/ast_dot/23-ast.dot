@@ -1,0 +1,38 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182423" [label = <METHOD, 13<BR/>&lt;init&gt;> ]
+"111669149720" [label = <PARAM, 13<BR/>this> ]
+"111669149721" [label = <PARAM, 13<BR/>double x> ]
+"111669149722" [label = <PARAM, 13<BR/>double y> ]
+"25769803819" [label = <BLOCK, 13<BR/>&lt;empty&gt;> ]
+"30064771414" [label = <&lt;operator&gt;.assignment, 14<BR/>this.x = x> ]
+"30064771415" [label = <&lt;operator&gt;.fieldAccess, 14<BR/>this.x> ]
+"68719476981" [label = <IDENTIFIER, 14<BR/>this<BR/>this.x = x> ]
+"55834574915" [label = <FIELD_IDENTIFIER, 14<BR/>x> ]
+"68719476983" [label = <IDENTIFIER, 14<BR/>x<BR/>this.x = x> ]
+"30064771416" [label = <&lt;operator&gt;.assignment, 15<BR/>this.y = y> ]
+"30064771417" [label = <&lt;operator&gt;.fieldAccess, 15<BR/>this.y> ]
+"68719476982" [label = <IDENTIFIER, 15<BR/>this<BR/>this.y = y> ]
+"55834574916" [label = <FIELD_IDENTIFIER, 15<BR/>y> ]
+"68719476984" [label = <IDENTIFIER, 15<BR/>y<BR/>this.y = y> ]
+"128849018944" [label = <> ]
+"128849018945" [label = <MODIFIER, 13<BR/>PUBLIC> ]
+"124554051607" [label = <METHOD_RETURN, 13<BR/>void> ]
+  "107374182423" -> "111669149720" 
+  "107374182423" -> "111669149721" 
+  "107374182423" -> "111669149722" 
+  "107374182423" -> "25769803819" 
+  "107374182423" -> "128849018944" 
+  "107374182423" -> "128849018945" 
+  "107374182423" -> "124554051607" 
+  "25769803819" -> "30064771414" 
+  "25769803819" -> "30064771416" 
+  "30064771414" -> "30064771415" 
+  "30064771414" -> "68719476983" 
+  "30064771415" -> "68719476981" 
+  "30064771415" -> "55834574915" 
+  "30064771416" -> "30064771417" 
+  "30064771416" -> "68719476984" 
+  "30064771417" -> "68719476982" 
+  "30064771417" -> "55834574916" 
+}

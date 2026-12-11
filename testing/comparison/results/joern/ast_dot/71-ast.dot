@@ -1,0 +1,64 @@
+digraph "perimeter" {  
+node [shape="rect"];  
+"107374182471" [label = <METHOD, 40<BR/>perimeter> ]
+"111669149794" [label = <PARAM, 40<BR/>this> ]
+"25769803907" [label = <BLOCK, 40<BR/>&lt;empty&gt;> ]
+"141733920818" [label = <RETURN, 41<BR/>return a.distanceTo(b) + b.distanceTo(c) + c.di...> ]
+"30064771842" [label = <&lt;operator&gt;.addition, 41<BR/>a.distanceTo(b) + b.distanceTo(c) + c.distanceT...> ]
+"30064771843" [label = <&lt;operator&gt;.addition, 41<BR/>a.distanceTo(b) + b.distanceTo(c)> ]
+"30064771844" [label = <distanceTo, 41<BR/>this.a.distanceTo(b)> ]
+"30064771845" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.a> ]
+"68719477320" [label = <IDENTIFIER, 41<BR/>this<BR/>this.a.distanceTo(b)> ]
+"55834575005" [label = <FIELD_IDENTIFIER, 41<BR/>a> ]
+"30064771846" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.b> ]
+"68719477321" [label = <IDENTIFIER, 41<BR/>this<BR/>this.a.distanceTo(b)> ]
+"55834575006" [label = <FIELD_IDENTIFIER, 41<BR/>b> ]
+"30064771847" [label = <distanceTo, 41<BR/>this.b.distanceTo(c)> ]
+"30064771848" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.b> ]
+"68719477322" [label = <IDENTIFIER, 41<BR/>this<BR/>this.b.distanceTo(c)> ]
+"55834575007" [label = <FIELD_IDENTIFIER, 41<BR/>b> ]
+"30064771849" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.c> ]
+"68719477323" [label = <IDENTIFIER, 41<BR/>this<BR/>this.b.distanceTo(c)> ]
+"55834575008" [label = <FIELD_IDENTIFIER, 41<BR/>c> ]
+"30064771850" [label = <distanceTo, 41<BR/>this.c.distanceTo(a)> ]
+"30064771851" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.c> ]
+"68719477324" [label = <IDENTIFIER, 41<BR/>this<BR/>this.c.distanceTo(a)> ]
+"55834575009" [label = <FIELD_IDENTIFIER, 41<BR/>c> ]
+"30064771852" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.a> ]
+"68719477325" [label = <IDENTIFIER, 41<BR/>this<BR/>this.c.distanceTo(a)> ]
+"55834575010" [label = <FIELD_IDENTIFIER, 41<BR/>a> ]
+"128849019078" [label = <MODIFIER, 39<BR/>PUBLIC> ]
+"128849019079" [label = <MODIFIER, 39<BR/>VIRTUAL> ]
+"12" [label = <ANNOTATION, 39<BR/>@Override> ]
+"124554051655" [label = <METHOD_RETURN, 40<BR/>double> ]
+  "107374182471" -> "111669149794" 
+  "107374182471" -> "25769803907" 
+  "107374182471" -> "128849019078" 
+  "107374182471" -> "128849019079" 
+  "107374182471" -> "12" 
+  "107374182471" -> "124554051655" 
+  "25769803907" -> "141733920818" 
+  "141733920818" -> "30064771842" 
+  "30064771842" -> "30064771843" 
+  "30064771842" -> "30064771850" 
+  "30064771843" -> "30064771844" 
+  "30064771843" -> "30064771847" 
+  "30064771844" -> "30064771845" 
+  "30064771844" -> "30064771846" 
+  "30064771845" -> "68719477320" 
+  "30064771845" -> "55834575005" 
+  "30064771846" -> "68719477321" 
+  "30064771846" -> "55834575006" 
+  "30064771847" -> "30064771848" 
+  "30064771847" -> "30064771849" 
+  "30064771848" -> "68719477322" 
+  "30064771848" -> "55834575007" 
+  "30064771849" -> "68719477323" 
+  "30064771849" -> "55834575008" 
+  "30064771850" -> "30064771851" 
+  "30064771850" -> "30064771852" 
+  "30064771851" -> "68719477324" 
+  "30064771851" -> "55834575009" 
+  "30064771852" -> "68719477325" 
+  "30064771852" -> "55834575010" 
+}

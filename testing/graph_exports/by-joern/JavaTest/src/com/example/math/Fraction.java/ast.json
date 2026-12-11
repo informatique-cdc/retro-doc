@@ -1,0 +1,3785 @@
+{
+  "file": "src\\com\\example\\math\\Fraction.java",
+  "namespace": "com.example.math",
+  "imports": [],
+  "types": [
+    {
+      "name": "Fraction",
+      "full_name": "com.example.math.Fraction",
+      "line_start": 6,
+      "code": "public class Fraction",
+      "inherits_from": [
+        "java.lang.Object",
+        "java.lang.Comparable"
+      ],
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "numerator",
+          "type": "int",
+          "line": 8,
+          "code": "int numerator",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "denominator",
+          "type": "int",
+          "line": 9,
+          "code": "int denominator",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.math.Fraction.<init>:void(int,int)",
+          "signature": "void(int,int)",
+          "code": "public Fraction(int numerator, int denominator)",
+          "line_start": 11,
+          "line_end": 25,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 11
+            },
+            {
+              "name": "numerator",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 11
+            },
+            {
+              "name": "denominator",
+              "type": "int",
+              "index": 2,
+              "varargs": false,
+              "line": 11
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 11,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (denominator == 0)",
+                "line_number": 12,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "denominator == 0",
+                    "line_number": 12,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "denominator",
+                        "code": "denominator",
+                        "line_number": 12,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 12,
+                        "column_number": 28,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 12,
+                    "column_number": 31,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new ArithmeticException(\"Dénominateur nul\");",
+                        "line_number": 13,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new ArithmeticException(\"Dénominateur nul\")",
+                            "line_number": 13,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.ArithmeticException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj5",
+                                "code": "$obj5",
+                                "line_number": 13,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj5 = new ArithmeticException(\"Dénominateur nul\")",
+                                "line_number": 13,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj5",
+                                    "code": "$obj5",
+                                    "line_number": 13,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new ArithmeticException(\"Dénominateur nul\")",
+                                    "line_number": 13,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new ArithmeticException(\"Dénominateur nul\")",
+                                "line_number": 13,
+                                "method_full_name": "java.lang.ArithmeticException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj5",
+                                    "code": "$obj5",
+                                    "line_number": 13,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Dénominateur nul\"",
+                                    "line_number": 13,
+                                    "column_number": 43,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj5",
+                                "code": "$obj5",
+                                "line_number": 13,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (denominator < 0)",
+                "line_number": 15,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "denominator < 0",
+                    "line_number": 15,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "denominator",
+                        "code": "denominator",
+                        "line_number": 15,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 15,
+                        "column_number": 27,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 15,
+                    "column_number": 30,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "numerator = -numerator",
+                        "line_number": 16,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "numerator",
+                            "code": "numerator",
+                            "line_number": 16,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.minus",
+                            "code": "-numerator",
+                            "line_number": 16,
+                            "column_number": 25,
+                            "method_full_name": "<operator>.minus",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "numerator",
+                                "code": "numerator",
+                                "line_number": 16,
+                                "column_number": 26,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "denominator = -denominator",
+                        "line_number": 17,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "denominator",
+                            "code": "denominator",
+                            "line_number": 17,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.minus",
+                            "code": "-denominator",
+                            "line_number": 17,
+                            "column_number": 27,
+                            "method_full_name": "<operator>.minus",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "denominator",
+                                "code": "denominator",
+                                "line_number": 17,
+                                "column_number": 28,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "g",
+                "code": "int g",
+                "line_number": 19,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int g = MathUtils.gcd(numerator, denominator)",
+                "line_number": 19,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "g",
+                    "code": "g",
+                    "line_number": 19,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "gcd",
+                    "code": "MathUtils.gcd(numerator, denominator)",
+                    "line_number": 19,
+                    "column_number": 17,
+                    "method_full_name": "com.example.math.MathUtils.gcd:int(int,int)",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "MathUtils",
+                        "code": "MathUtils",
+                        "line_number": 19,
+                        "column_number": 17,
+                        "type_full_name": "com.example.math.MathUtils",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "numerator",
+                        "code": "numerator",
+                        "line_number": 19,
+                        "column_number": 31,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "denominator",
+                        "code": "denominator",
+                        "line_number": 19,
+                        "column_number": 42,
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (g == 0)",
+                "line_number": 20,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "g == 0",
+                    "line_number": 20,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "g",
+                        "code": "g",
+                        "line_number": 20,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 20,
+                        "column_number": 18,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 20,
+                    "column_number": 21,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "g = 1",
+                        "line_number": 21,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "g",
+                            "code": "g",
+                            "line_number": 21,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "1",
+                            "line_number": 21,
+                            "column_number": 17,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.numerator = numerator / g",
+                "line_number": 23,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.numerator",
+                    "line_number": 23,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 23,
+                        "column_number": 9,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "numerator",
+                        "line_number": 23,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.division",
+                    "code": "numerator / g",
+                    "line_number": 23,
+                    "column_number": 26,
+                    "method_full_name": "<operator>.division",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "numerator",
+                        "code": "numerator",
+                        "line_number": 23,
+                        "column_number": 26,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "g",
+                        "code": "g",
+                        "line_number": 23,
+                        "column_number": 38,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.denominator = denominator / g",
+                "line_number": 24,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.denominator",
+                    "line_number": 24,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 24,
+                        "column_number": 9,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "denominator",
+                        "line_number": 24,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.division",
+                    "code": "denominator / g",
+                    "line_number": 24,
+                    "column_number": 28,
+                    "method_full_name": "<operator>.division",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "denominator",
+                        "code": "denominator",
+                        "line_number": 24,
+                        "column_number": 28,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "g",
+                        "code": "g",
+                        "line_number": 24,
+                        "column_number": 42,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<init>",
+          "full_name": "com.example.math.Fraction.<init>:void(int)",
+          "signature": "void(int)",
+          "code": "public Fraction(int wholeNumber)",
+          "line_start": 27,
+          "line_end": 29,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 27
+            },
+            {
+              "name": "wholeNumber",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 27
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 27,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "this(wholeNumber, 1);",
+                "line_number": 28,
+                "column_number": 9,
+                "method_full_name": "com.example.math.Fraction.<init>:void(int,int)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 28,
+                    "column_number": 9,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "wholeNumber",
+                    "code": "wholeNumber",
+                    "line_number": 28,
+                    "column_number": 14,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "1",
+                    "line_number": 28,
+                    "column_number": 27,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getNumerator",
+          "full_name": "com.example.math.Fraction.getNumerator:int()",
+          "signature": "int()",
+          "code": "public int getNumerator()",
+          "line_start": 31,
+          "line_end": 33,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 31
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 31,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return numerator;",
+                "line_number": 32,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.numerator",
+                    "line_number": 32,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 32,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "numerator",
+                        "line_number": 32,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getDenominator",
+          "full_name": "com.example.math.Fraction.getDenominator:int()",
+          "signature": "int()",
+          "code": "public int getDenominator()",
+          "line_start": 35,
+          "line_end": 37,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 35
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 35,
+            "column_number": 33,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return denominator;",
+                "line_number": 36,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.denominator",
+                    "line_number": 36,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 36,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "denominator",
+                        "line_number": 36,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "add",
+          "full_name": "com.example.math.Fraction.add:com.example.math.Fraction(com.example.math.Fraction)",
+          "signature": "com.example.math.Fraction(com.example.math.Fraction)",
+          "code": "public Fraction add(Fraction other)",
+          "line_start": 39,
+          "line_end": 43,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Fraction",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 39
+            },
+            {
+              "name": "other",
+              "type": "com.example.math.Fraction",
+              "index": 1,
+              "varargs": false,
+              "line": 39
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 39,
+            "column_number": 41,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "num",
+                "code": "int num",
+                "line_number": 40,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int num = this.numerator * other.denominator + other.numerator * this.denominator",
+                "line_number": 40,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "num",
+                    "code": "num",
+                    "line_number": 40,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.addition",
+                    "code": "this.numerator * other.denominator + other.numerator * this.denominator",
+                    "line_number": 40,
+                    "column_number": 19,
+                    "method_full_name": "<operator>.addition",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "this.numerator * other.denominator",
+                        "line_number": 40,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 40,
+                            "column_number": 19,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 40,
+                                "column_number": 19,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 40,
+                                "column_number": 24,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "other.denominator",
+                            "line_number": 40,
+                            "column_number": 36,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "other",
+                                "code": "other",
+                                "line_number": 40,
+                                "column_number": 36,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 40,
+                                "column_number": 42,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "other.numerator * this.denominator",
+                        "line_number": 40,
+                        "column_number": 56,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "other.numerator",
+                            "line_number": 40,
+                            "column_number": 56,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "other",
+                                "code": "other",
+                                "line_number": 40,
+                                "column_number": 56,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 40,
+                                "column_number": 62,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.denominator",
+                            "line_number": 40,
+                            "column_number": 74,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 40,
+                                "column_number": 74,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 40,
+                                "column_number": 79,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "den",
+                "code": "int den",
+                "line_number": 41,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int den = this.denominator * other.denominator",
+                "line_number": 41,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "den",
+                    "code": "den",
+                    "line_number": 41,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "this.denominator * other.denominator",
+                    "line_number": 41,
+                    "column_number": 19,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.denominator",
+                        "line_number": 41,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 41,
+                            "column_number": 19,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 41,
+                            "column_number": 24,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.denominator",
+                        "line_number": 41,
+                        "column_number": 38,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 41,
+                            "column_number": 38,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 41,
+                            "column_number": 44,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return new Fraction(num, den);",
+                "line_number": 42,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Fraction(num, den)",
+                    "line_number": 42,
+                    "column_number": 16,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 42,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj0 = new Fraction(num, den)",
+                        "line_number": 42,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 42,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Fraction(num, den)",
+                            "line_number": 42,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Fraction(num, den)",
+                        "line_number": 42,
+                        "method_full_name": "com.example.math.Fraction.<init>:void(int,int)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 42,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "num",
+                            "code": "num",
+                            "line_number": 42,
+                            "column_number": 29,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "den",
+                            "code": "den",
+                            "line_number": 42,
+                            "column_number": 34,
+                            "type_full_name": "int",
+                            "order": 3,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 42,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "subtract",
+          "full_name": "com.example.math.Fraction.subtract:com.example.math.Fraction(com.example.math.Fraction)",
+          "signature": "com.example.math.Fraction(com.example.math.Fraction)",
+          "code": "public Fraction subtract(Fraction other)",
+          "line_start": 45,
+          "line_end": 47,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Fraction",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 45
+            },
+            {
+              "name": "other",
+              "type": "com.example.math.Fraction",
+              "index": 1,
+              "varargs": false,
+              "line": 45
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 45,
+            "column_number": 46,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return add(other.negate());",
+                "line_number": 46,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "add",
+                    "code": "this.add(other.negate())",
+                    "line_number": 46,
+                    "column_number": 16,
+                    "method_full_name": "com.example.math.Fraction.add:com.example.math.Fraction(com.example.math.Fraction)",
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 46,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "negate",
+                        "code": "other.negate()",
+                        "line_number": 46,
+                        "column_number": 20,
+                        "method_full_name": "com.example.math.Fraction.negate:com.example.math.Fraction()",
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 46,
+                            "column_number": 20,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "multiply",
+          "full_name": "com.example.math.Fraction.multiply:com.example.math.Fraction(com.example.math.Fraction)",
+          "signature": "com.example.math.Fraction(com.example.math.Fraction)",
+          "code": "public Fraction multiply(Fraction other)",
+          "line_start": 49,
+          "line_end": 51,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Fraction",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 49
+            },
+            {
+              "name": "other",
+              "type": "com.example.math.Fraction",
+              "index": 1,
+              "varargs": false,
+              "line": 49
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 49,
+            "column_number": 46,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return new Fraction(this.numerator * other.numerator, this.denominator * other.denominator);",
+                "line_number": 50,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+                    "line_number": 50,
+                    "column_number": 16,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj1",
+                        "code": "$obj1",
+                        "line_number": 50,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj1 = new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+                        "line_number": 50,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj1",
+                            "code": "$obj1",
+                            "line_number": 50,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+                            "line_number": 50,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+                        "line_number": 50,
+                        "method_full_name": "com.example.math.Fraction.<init>:void(int,int)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj1",
+                            "code": "$obj1",
+                            "line_number": 50,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "this.numerator * other.numerator",
+                            "line_number": 50,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.numerator",
+                                "line_number": 50,
+                                "column_number": 29,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 50,
+                                    "column_number": 29,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 50,
+                                    "column_number": 34,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "other.numerator",
+                                "line_number": 50,
+                                "column_number": 46,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "other",
+                                    "code": "other",
+                                    "line_number": 50,
+                                    "column_number": 46,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 50,
+                                    "column_number": 52,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "this.denominator * other.denominator",
+                            "line_number": 50,
+                            "column_number": 63,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "int",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.denominator",
+                                "line_number": 50,
+                                "column_number": 63,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 50,
+                                    "column_number": 63,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "denominator",
+                                    "line_number": 50,
+                                    "column_number": 68,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "other.denominator",
+                                "line_number": 50,
+                                "column_number": 82,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "other",
+                                    "code": "other",
+                                    "line_number": 50,
+                                    "column_number": 82,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "denominator",
+                                    "line_number": 50,
+                                    "column_number": 88,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj1",
+                        "code": "$obj1",
+                        "line_number": 50,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "divide",
+          "full_name": "com.example.math.Fraction.divide:com.example.math.Fraction(com.example.math.Fraction)",
+          "signature": "com.example.math.Fraction(com.example.math.Fraction)",
+          "code": "public Fraction divide(Fraction other)",
+          "line_start": 53,
+          "line_end": 58,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Fraction",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 53
+            },
+            {
+              "name": "other",
+              "type": "com.example.math.Fraction",
+              "index": 1,
+              "varargs": false,
+              "line": 53
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 53,
+            "column_number": 44,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (other.numerator == 0)",
+                "line_number": 54,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "other.numerator == 0",
+                    "line_number": 54,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.numerator",
+                        "line_number": 54,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 54,
+                            "column_number": 13,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "numerator",
+                            "line_number": 54,
+                            "column_number": 19,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 54,
+                        "column_number": 32,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 54,
+                    "column_number": 35,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new ArithmeticException(\"Division par zéro\");",
+                        "line_number": 55,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new ArithmeticException(\"Division par zéro\")",
+                            "line_number": 55,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.ArithmeticException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj2",
+                                "code": "$obj2",
+                                "line_number": 55,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj2 = new ArithmeticException(\"Division par zéro\")",
+                                "line_number": 55,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj2",
+                                    "code": "$obj2",
+                                    "line_number": 55,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new ArithmeticException(\"Division par zéro\")",
+                                    "line_number": 55,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new ArithmeticException(\"Division par zéro\")",
+                                "line_number": 55,
+                                "method_full_name": "java.lang.ArithmeticException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj2",
+                                    "code": "$obj2",
+                                    "line_number": 55,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.ArithmeticException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Division par zéro\"",
+                                    "line_number": 55,
+                                    "column_number": 43,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj2",
+                                "code": "$obj2",
+                                "line_number": 55,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.ArithmeticException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return new Fraction(this.numerator * other.denominator, this.denominator * other.numerator);",
+                "line_number": 57,
+                "column_number": 9,
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Fraction(this.numerator * other.denominator, this.denominator * other.numerator)",
+                    "line_number": 57,
+                    "column_number": 16,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj3",
+                        "code": "$obj3",
+                        "line_number": 57,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj3 = new Fraction(this.numerator * other.denominator, this.denominator * other.numerator)",
+                        "line_number": 57,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj3",
+                            "code": "$obj3",
+                            "line_number": 57,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Fraction(this.numerator * other.denominator, this.denominator * other.numerator)",
+                            "line_number": 57,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Fraction(this.numerator * other.denominator, this.denominator * other.numerator)",
+                        "line_number": 57,
+                        "method_full_name": "com.example.math.Fraction.<init>:void(int,int)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj3",
+                            "code": "$obj3",
+                            "line_number": 57,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "this.numerator * other.denominator",
+                            "line_number": 57,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.numerator",
+                                "line_number": 57,
+                                "column_number": 29,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 57,
+                                    "column_number": 29,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 57,
+                                    "column_number": 34,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "other.denominator",
+                                "line_number": 57,
+                                "column_number": 46,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "other",
+                                    "code": "other",
+                                    "line_number": 57,
+                                    "column_number": 46,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "denominator",
+                                    "line_number": 57,
+                                    "column_number": 52,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "this.denominator * other.numerator",
+                            "line_number": 57,
+                            "column_number": 65,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "int",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.denominator",
+                                "line_number": 57,
+                                "column_number": 65,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 57,
+                                    "column_number": 65,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "denominator",
+                                    "line_number": 57,
+                                    "column_number": 70,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "other.numerator",
+                                "line_number": 57,
+                                "column_number": 84,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "other",
+                                    "code": "other",
+                                    "line_number": 57,
+                                    "column_number": 84,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 57,
+                                    "column_number": 90,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj3",
+                        "code": "$obj3",
+                        "line_number": 57,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "negate",
+          "full_name": "com.example.math.Fraction.negate:com.example.math.Fraction()",
+          "signature": "com.example.math.Fraction()",
+          "code": "public Fraction negate()",
+          "line_start": 60,
+          "line_end": 62,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.math.Fraction",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 60
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 60,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return new Fraction(-numerator, denominator);",
+                "line_number": 61,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Fraction(-numerator, denominator)",
+                    "line_number": 61,
+                    "column_number": 16,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj4",
+                        "code": "$obj4",
+                        "line_number": 61,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj4 = new Fraction(-numerator, denominator)",
+                        "line_number": 61,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj4",
+                            "code": "$obj4",
+                            "line_number": 61,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Fraction(-numerator, denominator)",
+                            "line_number": 61,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Fraction(-numerator, denominator)",
+                        "line_number": 61,
+                        "method_full_name": "com.example.math.Fraction.<init>:void(int,int)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj4",
+                            "code": "$obj4",
+                            "line_number": 61,
+                            "column_number": 16,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.minus",
+                            "code": "-numerator",
+                            "line_number": 61,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.minus",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.numerator",
+                                "line_number": 61,
+                                "column_number": 30,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 61,
+                                    "column_number": 30,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 61,
+                                    "column_number": 30,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.denominator",
+                            "line_number": 61,
+                            "column_number": 41,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 61,
+                                "column_number": 41,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 61,
+                                "column_number": 41,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj4",
+                        "code": "$obj4",
+                        "line_number": 61,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "toDouble",
+          "full_name": "com.example.math.Fraction.toDouble:double()",
+          "signature": "double()",
+          "code": "public double toDouble()",
+          "line_start": 64,
+          "line_end": 66,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 64
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 64,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return (double) numerator / denominator;",
+                "line_number": 65,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.division",
+                    "code": "(double) numerator / denominator",
+                    "line_number": 65,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.division",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.cast",
+                        "code": "(double) numerator",
+                        "line_number": 65,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.cast",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "double",
+                            "line_number": 65,
+                            "column_number": 16,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 65,
+                            "column_number": 25,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 65,
+                                "column_number": 25,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 65,
+                                "column_number": 25,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.denominator",
+                        "line_number": 65,
+                        "column_number": 37,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 65,
+                            "column_number": 37,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 65,
+                            "column_number": 37,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "compareTo",
+          "full_name": "com.example.math.Fraction.compareTo:int(com.example.math.Fraction)",
+          "signature": "int(com.example.math.Fraction)",
+          "code": "public int compareTo(Fraction other)",
+          "line_start": 69,
+          "line_end": 73,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 68
+            }
+          ],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 69
+            },
+            {
+              "name": "other",
+              "type": "com.example.math.Fraction",
+              "index": 1,
+              "varargs": false,
+              "line": 69
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 69,
+            "column_number": 42,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "left",
+                "code": "long left",
+                "line_number": 70,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long left = (long) this.numerator * other.denominator",
+                "line_number": 70,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "left",
+                    "code": "left",
+                    "line_number": 70,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "(long) this.numerator * other.denominator",
+                    "line_number": 70,
+                    "column_number": 21,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "long",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.cast",
+                        "code": "(long) this.numerator",
+                        "line_number": 70,
+                        "column_number": 21,
+                        "method_full_name": "<operator>.cast",
+                        "type_full_name": "long",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "long",
+                            "line_number": 70,
+                            "column_number": 21,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 70,
+                            "column_number": 28,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 70,
+                                "column_number": 28,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 70,
+                                "column_number": 33,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.denominator",
+                        "line_number": 70,
+                        "column_number": 45,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 70,
+                            "column_number": 45,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 70,
+                            "column_number": 51,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "right",
+                "code": "long right",
+                "line_number": 71,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long right = (long) other.numerator * this.denominator",
+                "line_number": 71,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "right",
+                    "code": "right",
+                    "line_number": 71,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "(long) other.numerator * this.denominator",
+                    "line_number": 71,
+                    "column_number": 22,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "long",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.cast",
+                        "code": "(long) other.numerator",
+                        "line_number": 71,
+                        "column_number": 22,
+                        "method_full_name": "<operator>.cast",
+                        "type_full_name": "long",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "long",
+                            "line_number": 71,
+                            "column_number": 22,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "other.numerator",
+                            "line_number": 71,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "other",
+                                "code": "other",
+                                "line_number": 71,
+                                "column_number": 29,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 71,
+                                "column_number": 35,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.denominator",
+                        "line_number": 71,
+                        "column_number": 47,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 71,
+                            "column_number": 47,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 71,
+                            "column_number": 52,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return Long.compare(left, right);",
+                "line_number": 72,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "compare",
+                    "code": "Long.compare(left, right)",
+                    "line_number": 72,
+                    "column_number": 16,
+                    "method_full_name": "java.lang.Long.compare:int(long,long)",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Long",
+                        "code": "Long",
+                        "line_number": 72,
+                        "column_number": 16,
+                        "type_full_name": "java.lang.Long",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "left",
+                        "code": "left",
+                        "line_number": 72,
+                        "column_number": 29,
+                        "type_full_name": "long",
+                        "order": 2,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "right",
+                        "code": "right",
+                        "line_number": 72,
+                        "column_number": 35,
+                        "type_full_name": "long",
+                        "order": 3,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "equals",
+          "full_name": "com.example.math.Fraction.equals:boolean(java.lang.Object)",
+          "signature": "boolean(java.lang.Object)",
+          "code": "public boolean equals(Object obj)",
+          "line_start": 76,
+          "line_end": 85,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 75
+            }
+          ],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 76
+            },
+            {
+              "name": "obj",
+              "type": "java.lang.Object",
+              "index": 1,
+              "varargs": false,
+              "line": 76
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 76,
+            "column_number": 39,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (this == obj)",
+                "line_number": 77,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "this == obj",
+                    "line_number": 77,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 77,
+                        "column_number": 13,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "obj",
+                        "code": "obj",
+                        "line_number": 77,
+                        "column_number": 21,
+                        "type_full_name": "java.lang.Object",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 77,
+                    "column_number": 26,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return true;",
+                        "line_number": 78,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "true",
+                            "line_number": 78,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (!(obj instanceof Fraction))",
+                "line_number": 80,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalNot",
+                    "code": "!(obj instanceof Fraction)",
+                    "line_number": 80,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.logicalNot",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.instanceOf",
+                        "code": "obj instanceof Fraction",
+                        "line_number": 80,
+                        "column_number": 15,
+                        "method_full_name": "<operator>.instanceOf",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "obj",
+                            "code": "obj",
+                            "line_number": 80,
+                            "column_number": 15,
+                            "type_full_name": "java.lang.Object",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Fraction",
+                            "line_number": 80,
+                            "column_number": 30,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 80,
+                    "column_number": 41,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return false;",
+                        "line_number": 81,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "false",
+                            "line_number": 81,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "other",
+                "code": "Fraction other",
+                "line_number": 83,
+                "column_number": 9,
+                "type_full_name": "com.example.math.Fraction",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Fraction other = (Fraction) obj",
+                "line_number": 83,
+                "column_number": 18,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.math.Fraction",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "other",
+                    "code": "other",
+                    "line_number": 83,
+                    "column_number": 18,
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.cast",
+                    "code": "(Fraction) obj",
+                    "line_number": 83,
+                    "column_number": 26,
+                    "method_full_name": "<operator>.cast",
+                    "type_full_name": "com.example.math.Fraction",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Fraction",
+                        "line_number": 83,
+                        "column_number": 26,
+                        "type_full_name": "com.example.math.Fraction",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "obj",
+                        "code": "obj",
+                        "line_number": 83,
+                        "column_number": 37,
+                        "type_full_name": "java.lang.Object",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return numerator == other.numerator && denominator == other.denominator;",
+                "line_number": 84,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "numerator == other.numerator && denominator == other.denominator",
+                    "line_number": 84,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "numerator == other.numerator",
+                        "line_number": 84,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 84,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 84,
+                                "column_number": 16,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 84,
+                                "column_number": 16,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "other.numerator",
+                            "line_number": 84,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "other",
+                                "code": "other",
+                                "line_number": 84,
+                                "column_number": 29,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 84,
+                                "column_number": 35,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "denominator == other.denominator",
+                        "line_number": 84,
+                        "column_number": 48,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.denominator",
+                            "line_number": 84,
+                            "column_number": 48,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 84,
+                                "column_number": 48,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 84,
+                                "column_number": 48,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "other.denominator",
+                            "line_number": 84,
+                            "column_number": 63,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "other",
+                                "code": "other",
+                                "line_number": 84,
+                                "column_number": 63,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 84,
+                                "column_number": 69,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "hashCode",
+          "full_name": "com.example.math.Fraction.hashCode:int()",
+          "signature": "int()",
+          "code": "public int hashCode()",
+          "line_start": 88,
+          "line_end": 90,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 87
+            }
+          ],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 88
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 88,
+            "column_number": 27,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return 31 * numerator + denominator;",
+                "line_number": 89,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.addition",
+                    "code": "31 * numerator + denominator",
+                    "line_number": 89,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.addition",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "31 * numerator",
+                        "line_number": 89,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "31",
+                            "line_number": 89,
+                            "column_number": 16,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 89,
+                            "column_number": 21,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 89,
+                                "column_number": 21,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 89,
+                                "column_number": 21,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.denominator",
+                        "line_number": 89,
+                        "column_number": 33,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 89,
+                            "column_number": 33,
+                            "type_full_name": "com.example.math.Fraction",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "denominator",
+                            "line_number": 89,
+                            "column_number": 33,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "toString",
+          "full_name": "com.example.math.Fraction.toString:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String toString()",
+          "line_start": 93,
+          "line_end": 95,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 92
+            }
+          ],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Fraction",
+              "index": 0,
+              "varargs": false,
+              "line": 93
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 93,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return denominator == 1 ? String.valueOf(numerator) : numerator + \"/\" + denominator;",
+                "line_number": 94,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.conditional",
+                    "code": "denominator == 1 ? String.valueOf(numerator) : numerator + \"/\" + denominator",
+                    "line_number": 94,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.conditional",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "denominator == 1",
+                        "line_number": 94,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.denominator",
+                            "line_number": 94,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 94,
+                                "column_number": 16,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 94,
+                                "column_number": 16,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "1",
+                            "line_number": 94,
+                            "column_number": 31,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "valueOf",
+                        "code": "String.valueOf(numerator)",
+                        "line_number": 94,
+                        "column_number": 35,
+                        "method_full_name": "java.lang.String.valueOf:java.lang.String(int)",
+                        "type_full_name": "java.lang.String",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "String",
+                            "code": "String",
+                            "line_number": 94,
+                            "column_number": 35,
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.numerator",
+                            "line_number": 94,
+                            "column_number": 50,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 94,
+                                "column_number": 50,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "numerator",
+                                "line_number": 94,
+                                "column_number": 50,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.addition",
+                        "code": "numerator + \"/\" + denominator",
+                        "line_number": 94,
+                        "column_number": 63,
+                        "method_full_name": "<operator>.addition",
+                        "type_full_name": "java.lang.String",
+                        "order": 3,
+                        "argument_index": 3,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "numerator + \"/\"",
+                            "line_number": 94,
+                            "column_number": 63,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.numerator",
+                                "line_number": 94,
+                                "column_number": 63,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 94,
+                                    "column_number": 63,
+                                    "type_full_name": "com.example.math.Fraction",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "numerator",
+                                    "line_number": 94,
+                                    "column_number": 63,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "\"/\"",
+                                "line_number": 94,
+                                "column_number": 75,
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.denominator",
+                            "line_number": 94,
+                            "column_number": 81,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 94,
+                                "column_number": 81,
+                                "type_full_name": "com.example.math.Fraction",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "denominator",
+                                "line_number": 94,
+                                "column_number": 81,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

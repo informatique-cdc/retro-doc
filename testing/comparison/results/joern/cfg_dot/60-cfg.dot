@@ -1,0 +1,12 @@
+digraph "&lt;lambda&gt;0" {  
+node [shape="rect"];  
+"141733920813" [label = <RETURN, 45<BR/>return s.area() &gt; minArea;> ]
+"30064771759" [label = <&lt;operator&gt;.greaterThan, 45<BR/>s.area() &gt; minArea> ]
+"30064771760" [label = <area, 45<BR/>s.area()> ]
+"107374182460" [label = <METHOD, 45<BR/>&lt;lambda&gt;0> ]
+"124554051644" [label = <METHOD_RETURN, 45<BR/>boolean> ]
+  "141733920813" -> "124554051644" 
+  "30064771759" -> "141733920813" 
+  "30064771760" -> "30064771759" 
+  "107374182460" -> "30064771760" 
+}

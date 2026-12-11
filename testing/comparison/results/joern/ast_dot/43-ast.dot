@@ -1,0 +1,22 @@
+digraph "getWidth" {  
+node [shape="rect"];  
+"107374182443" [label = <METHOD, 23<BR/>getWidth> ]
+"111669149754" [label = <PARAM, 23<BR/>this> ]
+"25769803865" [label = <BLOCK, 23<BR/>&lt;empty&gt;> ]
+"141733920799" [label = <RETURN, 24<BR/>return width;> ]
+"30064771666" [label = <&lt;operator&gt;.fieldAccess, 24<BR/>this.width> ]
+"68719477184" [label = <IDENTIFIER, 24<BR/>this<BR/>return width;> ]
+"55834574967" [label = <FIELD_IDENTIFIER, 24<BR/>width> ]
+"128849018993" [label = <MODIFIER, 23<BR/>PUBLIC> ]
+"128849018994" [label = <MODIFIER, 23<BR/>VIRTUAL> ]
+"124554051627" [label = <METHOD_RETURN, 23<BR/>double> ]
+  "107374182443" -> "111669149754" 
+  "107374182443" -> "25769803865" 
+  "107374182443" -> "128849018993" 
+  "107374182443" -> "128849018994" 
+  "107374182443" -> "124554051627" 
+  "25769803865" -> "141733920799" 
+  "141733920799" -> "30064771666" 
+  "30064771666" -> "68719477184" 
+  "30064771666" -> "55834574967" 
+}

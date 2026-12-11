@@ -1,0 +1,114 @@
+{
+  "file": "JavaTest2/src/com/example/geometry/Square.java",
+  "key": "file:JavaTest2/src/com/example/geometry/Square.java",
+  "package": "com.example.geometry",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "Square",
+      "type": "class",
+      "fqn": "com.example.geometry.Square",
+      "key": "type:com.example.geometry.Square",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": "Rectangle",
+      "implements": [],
+      "fields": [],
+      "methods": [
+        {
+          "name": "getSide",
+          "owner_fqn": "com.example.geometry.Square",
+          "return_type_fqn": "double",
+          "signature_simple": "getSide()",
+          "signature_resolved": "getSide()",
+          "key": "method:com.example.geometry.Square#getSide():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return getWidth()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Square.java",
+                "line_start": 13,
+                "line_end": 13
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Square.java:13:returnstatement:2afd59f9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Square.java",
+            "line_start": 12,
+            "line_end": 15,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 12,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "inscribedCircle",
+          "owner_fqn": "com.example.geometry.Square",
+          "return_type_fqn": "com.example.geometry.Circle",
+          "signature_simple": "inscribedCircle(Point)",
+          "signature_resolved": "inscribedCircle(com.example.geometry.Point)",
+          "key": "method:com.example.geometry.Square#inscribedCircle(com.example.geometry.Point):com.example.geometry.Circle",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "center",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Circle(center, BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Square.java",
+                "line_start": 17,
+                "line_end": 17
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Square.java:17:returnstatement:5999e12f"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Square.java",
+            "line_start": 16,
+            "line_end": 20,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 16,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Square.java",
+        "line_start": 6,
+        "line_end": 20,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 6
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

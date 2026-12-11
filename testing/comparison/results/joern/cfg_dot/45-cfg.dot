@@ -1,0 +1,18 @@
+digraph "area" {  
+node [shape="rect"];  
+"141733920801" [label = <RETURN, 33<BR/>return width * height;> ]
+"30064771668" [label = <&lt;operator&gt;.multiplication, 33<BR/>width * height> ]
+"30064771669" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.width> ]
+"30064771670" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.height> ]
+"55834574969" [label = <FIELD_IDENTIFIER, 33<BR/>width> ]
+"55834574970" [label = <FIELD_IDENTIFIER, 33<BR/>height> ]
+"107374182445" [label = <METHOD, 32<BR/>area> ]
+"124554051629" [label = <METHOD_RETURN, 32<BR/>double> ]
+  "141733920801" -> "124554051629" 
+  "30064771668" -> "141733920801" 
+  "30064771669" -> "55834574970" 
+  "30064771670" -> "30064771668" 
+  "55834574969" -> "30064771669" 
+  "55834574970" -> "30064771670" 
+  "107374182445" -> "55834574969" 
+}

@@ -1,0 +1,62 @@
+digraph "multiply" {  
+node [shape="rect"];  
+"107374182486" [label = <METHOD, 49<BR/>multiply> ]
+"111669149808" [label = <PARAM, 49<BR/>this> ]
+"111669149821" [label = <PARAM, 49<BR/>Fraction other> ]
+"25769803951" [label = <BLOCK, 49<BR/>&lt;empty&gt;> ]
+"141733920833" [label = <RETURN, 50<BR/>return new Fraction(this.numerator * other.nume...> ]
+"25769803952" [label = <BLOCK, 50<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"94489280635" [label = <LOCAL, 50<BR/>$obj1: com.example.math.Fraction> ]
+"30064772034" [label = <&lt;operator&gt;.assignment, 50<BR/>$obj1 = new Fraction(this.numerator * other.num...> ]
+"68719477501" [label = <IDENTIFIER, 50<BR/>$obj1<BR/>$obj1 = new Fraction(this.numerator * other.num...> ]
+"30064772035" [label = <&lt;operator&gt;.alloc, 50<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"30064772036" [label = <&lt;init&gt;, 50<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"68719477502" [label = <IDENTIFIER, 50<BR/>$obj1<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"30064772037" [label = <&lt;operator&gt;.multiplication, 50<BR/>this.numerator * other.numerator> ]
+"30064772038" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>this.numerator> ]
+"68719477458" [label = <IDENTIFIER, 50<BR/>this<BR/>this.numerator * other.numerator> ]
+"55834575048" [label = <FIELD_IDENTIFIER, 50<BR/>numerator> ]
+"30064772039" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>other.numerator> ]
+"68719477503" [label = <IDENTIFIER, 50<BR/>other<BR/>this.numerator * other.numerator> ]
+"55834575049" [label = <FIELD_IDENTIFIER, 50<BR/>numerator> ]
+"30064772040" [label = <&lt;operator&gt;.multiplication, 50<BR/>this.denominator * other.denominator> ]
+"30064772041" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>this.denominator> ]
+"68719477459" [label = <IDENTIFIER, 50<BR/>this<BR/>this.denominator * other.denominator> ]
+"55834575050" [label = <FIELD_IDENTIFIER, 50<BR/>denominator> ]
+"30064772042" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>other.denominator> ]
+"68719477504" [label = <IDENTIFIER, 50<BR/>other<BR/>this.denominator * other.denominator> ]
+"55834575051" [label = <FIELD_IDENTIFIER, 50<BR/>denominator> ]
+"68719477505" [label = <IDENTIFIER, 50<BR/>$obj1<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"128849019115" [label = <MODIFIER, 49<BR/>PUBLIC> ]
+"128849019116" [label = <MODIFIER, 49<BR/>VIRTUAL> ]
+"124554051670" [label = <METHOD_RETURN, 49<BR/>com.example.math.Fraction> ]
+  "107374182486" -> "111669149808" 
+  "107374182486" -> "111669149821" 
+  "107374182486" -> "25769803951" 
+  "107374182486" -> "128849019115" 
+  "107374182486" -> "128849019116" 
+  "107374182486" -> "124554051670" 
+  "25769803951" -> "141733920833" 
+  "141733920833" -> "25769803952" 
+  "25769803952" -> "94489280635" 
+  "25769803952" -> "30064772034" 
+  "25769803952" -> "30064772036" 
+  "25769803952" -> "68719477505" 
+  "30064772034" -> "68719477501" 
+  "30064772034" -> "30064772035" 
+  "30064772036" -> "68719477502" 
+  "30064772036" -> "30064772037" 
+  "30064772036" -> "30064772040" 
+  "30064772037" -> "30064772038" 
+  "30064772037" -> "30064772039" 
+  "30064772038" -> "68719477458" 
+  "30064772038" -> "55834575048" 
+  "30064772039" -> "68719477503" 
+  "30064772039" -> "55834575049" 
+  "30064772040" -> "30064772041" 
+  "30064772040" -> "30064772042" 
+  "30064772041" -> "68719477459" 
+  "30064772041" -> "55834575050" 
+  "30064772042" -> "68719477504" 
+  "30064772042" -> "55834575051" 
+}

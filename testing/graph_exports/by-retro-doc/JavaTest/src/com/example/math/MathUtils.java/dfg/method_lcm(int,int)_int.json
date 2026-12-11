@@ -1,0 +1,186 @@
+{
+  "scope": "method:com.example.math.MathUtils#lcm(int,int):int",
+  "method_name": "lcm",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "a",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#lcm(int,int):int:a",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "b",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#lcm(int,int):int:b",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "a",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:54:use:86f7e437",
+      "line": 54
+    },
+    {
+      "id": 3,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:54:use:e9d71f5e",
+      "line": 54
+    },
+    {
+      "id": 4,
+      "variable": "a",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:57:use:86f7e437",
+      "line": 57
+    },
+    {
+      "id": 5,
+      "variable": "a",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:57:use:86f7e437",
+      "line": 57
+    },
+    {
+      "id": 6,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:57:use:e9d71f5e",
+      "line": 57
+    },
+    {
+      "id": 7,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:57:use:e9d71f5e",
+      "line": 57
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#lcm(int,int):int:a": [
+      0
+    ],
+    "param:method:com.example.math.MathUtils#lcm(int,int):int:b": [
+      1
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#lcm(int,int):int:0:a": [
+      2,
+      4,
+      5
+    ],
+    "local:method:com.example.math.MathUtils#lcm(int,int):int:0:b": [
+      3,
+      6,
+      7
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 6,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

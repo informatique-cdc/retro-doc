@@ -1,0 +1,613 @@
+{
+  "method": "com.example.math.MathUtils.sqrtNewton:double(double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static double sqrtNewton(double value)",
+      "line": 98,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "value",
+      "line": 99,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 99,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "value < 0",
+      "line": 99,
+      "column": 13,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "Double",
+      "line": 100,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "FIELD_IDENTIFIER",
+      "label": "NaN",
+      "line": 100,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "Double.NaN",
+      "line": 100,
+      "column": 20,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 7,
+      "type": "RETURN",
+      "label": "return Double.NaN;",
+      "line": 100,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "exit",
+      "label": "RET",
+      "line": 98,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "value",
+      "line": 102,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 102,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "value == 0",
+      "line": 102,
+      "column": 13,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 103,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "RETURN",
+      "label": "return 0;",
+      "line": 103,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 105,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "value",
+      "line": 105,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "double x = value",
+      "line": 105,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "iterations",
+      "line": 107,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 107,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "int iterations = 0",
+      "line": 107,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "previous",
+      "line": 109,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 109,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "previous = x",
+      "line": 109,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 23,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 110,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "LITERAL",
+      "label": "0.5",
+      "line": 110,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 110,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "value",
+      "line": 110,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 110,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "value / x",
+      "line": 110,
+      "column": 28,
+      "method_full_name": "<operator>.division"
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "x + value / x",
+      "line": 110,
+      "column": 24,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "0.5 * (x + value / x)",
+      "line": 110,
+      "column": 17,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "x = 0.5 * (x + value / x)",
+      "line": 110,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 32,
+      "type": "IDENTIFIER",
+      "label": "iterations",
+      "line": 111,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "iterations++",
+      "line": 111,
+      "column": 13,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 34,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 112,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 112,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "previous",
+      "line": 112,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "CALL",
+      "label": "x - previous",
+      "line": 112,
+      "column": 27,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "Math.abs(x - previous)",
+      "line": 112,
+      "column": 18,
+      "method_full_name": "java.lang.Math.abs:double(double)"
+    },
+    {
+      "id": 39,
+      "type": "TYPE_REF",
+      "label": "MathUtils",
+      "line": 112,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 40,
+      "type": "FIELD_IDENTIFIER",
+      "label": "EPSILON",
+      "line": 112,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "CALL",
+      "label": "MathUtils.EPSILON",
+      "line": 112,
+      "column": 43,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 42,
+      "type": "CALL",
+      "label": "Math.abs(x - previous) > EPSILON",
+      "line": 112,
+      "column": 18,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 43,
+      "type": "IDENTIFIER",
+      "label": "iterations",
+      "line": 112,
+      "column": 54,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "LITERAL",
+      "label": "100",
+      "line": 112,
+      "column": 67,
+      "method_full_name": null
+    },
+    {
+      "id": 45,
+      "type": "CALL",
+      "label": "iterations < 100",
+      "line": 112,
+      "column": 54,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 46,
+      "type": "CALL",
+      "label": "Math.abs(x - previous) > EPSILON && iterations < 100",
+      "line": 112,
+      "column": 18,
+      "method_full_name": "<operator>.logicalAnd"
+    },
+    {
+      "id": 47,
+      "type": "IDENTIFIER",
+      "label": "x",
+      "line": 113,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 48,
+      "type": "RETURN",
+      "label": "return x;",
+      "line": 113,
+      "column": 9,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 8
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 42,
+      "to": 46
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 20
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 8
+    }
+  ],
+  "metrics": {
+    "nodes_count": 49,
+    "edges_count": 52,
+    "cyclomatic_complexity": 5,
+    "branch_nodes": 4
+  }
+}

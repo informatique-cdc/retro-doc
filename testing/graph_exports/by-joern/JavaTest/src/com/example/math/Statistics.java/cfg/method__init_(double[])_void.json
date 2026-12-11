@@ -1,0 +1,341 @@
+{
+  "method": "com.example.math.Statistics.<init>:void(double[])",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Statistics(double... values)",
+      "line": 16,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "values",
+      "line": 17,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "null",
+      "line": 17,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "values == null",
+      "line": 17,
+      "column": 13,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "values",
+      "line": 17,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "values.length",
+      "line": 17,
+      "column": 31,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 6,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 17,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "values.length == 0",
+      "line": 17,
+      "column": 31,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "values == null || values.length == 0",
+      "line": 17,
+      "column": 13,
+      "method_full_name": "<operator>.logicalOr"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 18,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"Aucune valeur fournie\")",
+      "line": 18,
+      "column": 19,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "$obj0 = new IllegalArgumentException(\"Aucune valeur fournie\")",
+      "line": 18,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 18,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "LITERAL",
+      "label": "\"Aucune valeur fournie\"",
+      "line": 18,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"Aucune valeur fournie\")",
+      "line": 18,
+      "column": null,
+      "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 18,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalArgumentException(\"Aucune valeur fournie\");",
+      "line": 18,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "exit",
+      "label": "RET",
+      "line": 16,
+      "column": 5,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 20,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "FIELD_IDENTIFIER",
+      "label": "values",
+      "line": 20,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "this.values",
+      "line": 20,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "Arrays",
+      "line": 20,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "values",
+      "line": 20,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "IDENTIFIER",
+      "label": "values",
+      "line": 20,
+      "column": 45,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "values.length",
+      "line": 20,
+      "column": 45,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "Arrays.copyOf(values, values.length)",
+      "line": 20,
+      "column": 23,
+      "method_full_name": "java.util.Arrays.copyOf:double[](double[],int)"
+    },
+    {
+      "id": 26,
+      "type": "CALL",
+      "label": "this.values = Arrays.copyOf(values, values.length)",
+      "line": 20,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 18
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 17
+    }
+  ],
+  "metrics": {
+    "nodes_count": 27,
+    "edges_count": 28,
+    "cyclomatic_complexity": 3,
+    "branch_nodes": 2
+  }
+}

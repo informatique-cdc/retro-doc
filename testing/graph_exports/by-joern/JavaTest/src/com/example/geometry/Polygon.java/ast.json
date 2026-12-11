@@ -1,0 +1,4129 @@
+{
+  "file": "src\\com\\example\\geometry\\Polygon.java",
+  "namespace": "com.example.geometry",
+  "imports": [
+    {
+      "entity": "java.util.ArrayList",
+      "as": "ArrayList",
+      "wildcard": false,
+      "line": 3
+    },
+    {
+      "entity": "java.util.Collections",
+      "as": "Collections",
+      "wildcard": false,
+      "line": 4
+    },
+    {
+      "entity": "java.util.List",
+      "as": "List",
+      "wildcard": false,
+      "line": 5
+    }
+  ],
+  "types": [
+    {
+      "name": "Polygon",
+      "full_name": "com.example.geometry.Polygon",
+      "line_start": 10,
+      "code": "public class Polygon",
+      "inherits_from": "com.example.geometry.AbstractShape",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "vertices",
+          "type": "java.util.List",
+          "line": 12,
+          "code": "List<Point> vertices",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Polygon.<init>:void(java.util.List)",
+          "signature": "void(java.util.List)",
+          "code": "public Polygon(List<Point> vertices)",
+          "line_start": 14,
+          "line_end": 20,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 14
+            },
+            {
+              "name": "vertices",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 14
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 14,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "super(\"Polygone\");",
+                "line_number": 15,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.AbstractShape.<init>:void(java.lang.String)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 15,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.AbstractShape",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"Polygone\"",
+                    "line_number": 15,
+                    "column_number": 15,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (vertices.size() < 3)",
+                "line_number": 16,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "vertices.size() < 3",
+                    "line_number": 16,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "size",
+                        "code": "vertices.size()",
+                        "line_number": 16,
+                        "column_number": 13,
+                        "method_full_name": "java.util.List.size:int()",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "vertices",
+                            "code": "vertices",
+                            "line_number": 16,
+                            "column_number": 13,
+                            "type_full_name": "java.util.List",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "3",
+                        "line_number": 16,
+                        "column_number": 31,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 16,
+                    "column_number": 34,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalArgumentException(\"Un polygone a au moins 3 sommets\");",
+                        "line_number": 17,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalArgumentException(\"Un polygone a au moins 3 sommets\")",
+                            "line_number": 17,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj0 = new IllegalArgumentException(\"Un polygone a au moins 3 sommets\")",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalArgumentException(\"Un polygone a au moins 3 sommets\")",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalArgumentException(\"Un polygone a au moins 3 sommets\")",
+                                "line_number": 17,
+                                "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Un polygone a au moins 3 sommets\"",
+                                    "line_number": 17,
+                                    "column_number": 48,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.vertices = new ArrayList<>(vertices)",
+                "line_number": 19,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.List",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.vertices",
+                    "line_number": 19,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 19,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Polygon",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "vertices",
+                        "line_number": 19,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "new ArrayList<>(vertices)",
+                    "line_number": 19,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "java.util.ArrayList",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "new ArrayList<>(vertices)",
+                "line_number": 19,
+                "method_full_name": "java.util.ArrayList.<init>:void(java.util.Collection)",
+                "type_full_name": "void",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.vertices",
+                    "line_number": 19,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 19,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Polygon",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "vertices",
+                        "line_number": 19,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "vertices",
+                    "code": "vertices",
+                    "line_number": 19,
+                    "column_number": 41,
+                    "type_full_name": "java.util.List",
+                    "order": 2,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getVertices",
+          "full_name": "com.example.geometry.Polygon.getVertices:java.util.List()",
+          "signature": "java.util.List()",
+          "code": "public List<Point> getVertices()",
+          "line_start": 22,
+          "line_end": 24,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "java.util.List",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 22
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 22,
+            "column_number": 38,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return Collections.unmodifiableList(vertices);",
+                "line_number": 23,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "unmodifiableList",
+                    "code": "Collections.unmodifiableList(vertices)",
+                    "line_number": 23,
+                    "column_number": 16,
+                    "method_full_name": "java.util.Collections.unmodifiableList:java.util.List(java.util.List)",
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Collections",
+                        "code": "Collections",
+                        "line_number": 23,
+                        "column_number": 16,
+                        "type_full_name": "java.util.Collections",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.vertices",
+                        "line_number": 23,
+                        "column_number": 45,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "java.util.List",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 23,
+                            "column_number": 45,
+                            "type_full_name": "com.example.geometry.Polygon",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "vertices",
+                            "line_number": 23,
+                            "column_number": 45,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "area",
+          "full_name": "com.example.geometry.Polygon.area:double()",
+          "signature": "double()",
+          "code": "public double area()",
+          "line_start": 28,
+          "line_end": 37,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 27
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 28
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 28,
+            "column_number": 26,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "sum",
+                "code": "double sum",
+                "line_number": 29,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double sum = 0",
+                "line_number": 29,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "sum",
+                    "code": "sum",
+                    "line_number": 29,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 29,
+                    "column_number": 22,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "n",
+                "code": "int n",
+                "line_number": 30,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int n = vertices.size()",
+                "line_number": 30,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "n",
+                    "code": "n",
+                    "line_number": 30,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "size",
+                    "code": "this.vertices.size()",
+                    "line_number": 30,
+                    "column_number": 17,
+                    "method_full_name": "java.util.List.size:int()",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.vertices",
+                        "line_number": 30,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 30,
+                            "column_number": 17,
+                            "type_full_name": "com.example.geometry.Polygon",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "vertices",
+                            "line_number": 30,
+                            "column_number": 17,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 0; i < n; i++)",
+                "line_number": 31,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 31,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 31,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 0",
+                        "line_number": 31,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 31,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 31,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "i < n",
+                    "line_number": 31,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 31,
+                        "column_number": 25,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 31,
+                        "column_number": 29,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "i++",
+                    "line_number": 31,
+                    "column_number": 32,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 31,
+                        "column_number": 32,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 31,
+                    "column_number": 37,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "current",
+                        "code": "Point current",
+                        "line_number": 32,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point current = vertices.get(i)",
+                        "line_number": 32,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "current",
+                            "code": "current",
+                            "line_number": 32,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get(i)",
+                            "line_number": 32,
+                            "column_number": 29,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 32,
+                                "column_number": 29,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 32,
+                                    "column_number": 29,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 32,
+                                    "column_number": 29,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "i",
+                                "code": "i",
+                                "line_number": 32,
+                                "column_number": 42,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "next",
+                        "code": "Point next",
+                        "line_number": 33,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 3
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point next = vertices.get((i + 1) % n)",
+                        "line_number": 33,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "next",
+                            "code": "next",
+                            "line_number": 33,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get((i + 1) % n)",
+                            "line_number": 33,
+                            "column_number": 26,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 33,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 33,
+                                    "column_number": 26,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 33,
+                                    "column_number": 26,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.modulo",
+                                "code": "(i + 1) % n",
+                                "line_number": 33,
+                                "column_number": 39,
+                                "method_full_name": "<operator>.modulo",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "i + 1",
+                                    "line_number": 33,
+                                    "column_number": 40,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "i",
+                                        "code": "i",
+                                        "line_number": 33,
+                                        "column_number": 40,
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "1",
+                                        "line_number": 33,
+                                        "column_number": 44,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "n",
+                                    "code": "n",
+                                    "line_number": 33,
+                                    "column_number": 49,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignmentPlus",
+                        "code": "sum += current.getX() * next.getY() - next.getX() * current.getY()",
+                        "line_number": 34,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignmentPlus",
+                        "type_full_name": "double",
+                        "order": 5,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "sum",
+                            "code": "sum",
+                            "line_number": 34,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "current.getX() * next.getY() - next.getX() * current.getY()",
+                            "line_number": 34,
+                            "column_number": 20,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.multiplication",
+                                "code": "current.getX() * next.getY()",
+                                "line_number": 34,
+                                "column_number": 20,
+                                "method_full_name": "<operator>.multiplication",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getX",
+                                    "code": "current.getX()",
+                                    "line_number": 34,
+                                    "column_number": 20,
+                                    "method_full_name": "com.example.geometry.Point.getX:double()",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "current",
+                                        "code": "current",
+                                        "line_number": 34,
+                                        "column_number": 20,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "next.getY()",
+                                    "line_number": 34,
+                                    "column_number": 37,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "next",
+                                        "code": "next",
+                                        "line_number": 34,
+                                        "column_number": 37,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.multiplication",
+                                "code": "next.getX() * current.getY()",
+                                "line_number": 34,
+                                "column_number": 51,
+                                "method_full_name": "<operator>.multiplication",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getX",
+                                    "code": "next.getX()",
+                                    "line_number": 34,
+                                    "column_number": 51,
+                                    "method_full_name": "com.example.geometry.Point.getX:double()",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "next",
+                                        "code": "next",
+                                        "line_number": 34,
+                                        "column_number": 51,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "current.getY()",
+                                    "line_number": 34,
+                                    "column_number": 65,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "current",
+                                        "code": "current",
+                                        "line_number": 34,
+                                        "column_number": 65,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return Math.abs(sum) / 2.0;",
+                "line_number": 36,
+                "column_number": 9,
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.division",
+                    "code": "Math.abs(sum) / 2.0",
+                    "line_number": 36,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.division",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "abs",
+                        "code": "Math.abs(sum)",
+                        "line_number": 36,
+                        "column_number": 16,
+                        "method_full_name": "java.lang.Math.abs:double(double)",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "Math",
+                            "code": "Math",
+                            "line_number": 36,
+                            "column_number": 16,
+                            "type_full_name": "java.lang.Math",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "sum",
+                            "code": "sum",
+                            "line_number": 36,
+                            "column_number": 25,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "2.0",
+                        "line_number": 36,
+                        "column_number": 32,
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "perimeter",
+          "full_name": "com.example.geometry.Polygon.perimeter:double()",
+          "signature": "double()",
+          "code": "public double perimeter()",
+          "line_start": 40,
+          "line_end": 47,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 39
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 40
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 40,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "total",
+                "code": "double total",
+                "line_number": 41,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double total = 0",
+                "line_number": 41,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "total",
+                    "code": "total",
+                    "line_number": 41,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 41,
+                    "column_number": 24,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "n",
+                "code": "int n",
+                "line_number": 42,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int n = vertices.size()",
+                "line_number": 42,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "n",
+                    "code": "n",
+                    "line_number": 42,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "size",
+                    "code": "this.vertices.size()",
+                    "line_number": 42,
+                    "column_number": 17,
+                    "method_full_name": "java.util.List.size:int()",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.vertices",
+                        "line_number": 42,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 42,
+                            "column_number": 17,
+                            "type_full_name": "com.example.geometry.Polygon",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "vertices",
+                            "line_number": 42,
+                            "column_number": 17,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 0; i < n; i++)",
+                "line_number": 43,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 43,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 43,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 0",
+                        "line_number": 43,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 43,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 43,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "i < n",
+                    "line_number": 43,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 43,
+                        "column_number": 25,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 43,
+                        "column_number": 29,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "i++",
+                    "line_number": 43,
+                    "column_number": 32,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 43,
+                        "column_number": 32,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 43,
+                    "column_number": 37,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignmentPlus",
+                        "code": "total += vertices.get(i).distanceTo(vertices.get((i + 1) % n))",
+                        "line_number": 44,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignmentPlus",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "total",
+                            "code": "total",
+                            "line_number": 44,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "distanceTo",
+                            "code": "this.vertices.get(i).distanceTo(vertices.get((i + 1) % n))",
+                            "line_number": 44,
+                            "column_number": 22,
+                            "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "get",
+                                "code": "this.vertices.get(i)",
+                                "line_number": 44,
+                                "column_number": 22,
+                                "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.vertices",
+                                    "line_number": 44,
+                                    "column_number": 22,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "java.util.List",
+                                    "order": 1,
+                                    "argument_index": 0,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 44,
+                                        "column_number": 22,
+                                        "type_full_name": "com.example.geometry.Polygon",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "vertices",
+                                        "line_number": 44,
+                                        "column_number": 22,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "i",
+                                    "code": "i",
+                                    "line_number": 44,
+                                    "column_number": 35,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "get",
+                                "code": "this.vertices.get((i + 1) % n)",
+                                "line_number": 44,
+                                "column_number": 49,
+                                "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.vertices",
+                                    "line_number": 44,
+                                    "column_number": 49,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "java.util.List",
+                                    "order": 1,
+                                    "argument_index": 0,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 44,
+                                        "column_number": 49,
+                                        "type_full_name": "com.example.geometry.Polygon",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "vertices",
+                                        "line_number": 44,
+                                        "column_number": 49,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.modulo",
+                                    "code": "(i + 1) % n",
+                                    "line_number": 44,
+                                    "column_number": 62,
+                                    "method_full_name": "<operator>.modulo",
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "<operator>.addition",
+                                        "code": "i + 1",
+                                        "line_number": 44,
+                                        "column_number": 63,
+                                        "method_full_name": "<operator>.addition",
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "i",
+                                            "code": "i",
+                                            "line_number": 44,
+                                            "column_number": 63,
+                                            "type_full_name": "int",
+                                            "order": 1,
+                                            "argument_index": 1
+                                          },
+                                          {
+                                            "kind": "LITERAL",
+                                            "code": "1",
+                                            "line_number": 44,
+                                            "column_number": 67,
+                                            "type_full_name": "int",
+                                            "order": 2,
+                                            "argument_index": 2
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "n",
+                                        "code": "n",
+                                        "line_number": 44,
+                                        "column_number": 72,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return total;",
+                "line_number": 46,
+                "column_number": 9,
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "total",
+                    "code": "total",
+                    "line_number": 46,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "isConvex",
+          "full_name": "com.example.geometry.Polygon.isConvex:boolean()",
+          "signature": "boolean()",
+          "code": "public boolean isConvex()",
+          "line_start": 50,
+          "line_end": 70,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 50
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 50,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "n",
+                "code": "int n",
+                "line_number": 51,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int n = vertices.size()",
+                "line_number": 51,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "n",
+                    "code": "n",
+                    "line_number": 51,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "size",
+                    "code": "this.vertices.size()",
+                    "line_number": 51,
+                    "column_number": 17,
+                    "method_full_name": "java.util.List.size:int()",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.vertices",
+                        "line_number": 51,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 51,
+                            "column_number": 17,
+                            "type_full_name": "com.example.geometry.Polygon",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "vertices",
+                            "line_number": 51,
+                            "column_number": 17,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "sign",
+                "code": "int sign",
+                "line_number": 52,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int sign = 0",
+                "line_number": 52,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "sign",
+                    "code": "sign",
+                    "line_number": 52,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 52,
+                    "column_number": 20,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 0; i < n; i++)",
+                "line_number": 53,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 53,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 53,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 0",
+                        "line_number": 53,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 53,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 53,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "i < n",
+                    "line_number": 53,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 53,
+                        "column_number": 25,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 53,
+                        "column_number": 29,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "i++",
+                    "line_number": 53,
+                    "column_number": 32,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 53,
+                        "column_number": 32,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 53,
+                    "column_number": 37,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "p0",
+                        "code": "Point p0",
+                        "line_number": 54,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point p0 = vertices.get(i)",
+                        "line_number": 54,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "p0",
+                            "code": "p0",
+                            "line_number": 54,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get(i)",
+                            "line_number": 54,
+                            "column_number": 24,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 54,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 54,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 54,
+                                    "column_number": 24,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "i",
+                                "code": "i",
+                                "line_number": 54,
+                                "column_number": 37,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "p1",
+                        "code": "Point p1",
+                        "line_number": 55,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 3
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point p1 = vertices.get((i + 1) % n)",
+                        "line_number": 55,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "p1",
+                            "code": "p1",
+                            "line_number": 55,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get((i + 1) % n)",
+                            "line_number": 55,
+                            "column_number": 24,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 55,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 55,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 55,
+                                    "column_number": 24,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.modulo",
+                                "code": "(i + 1) % n",
+                                "line_number": 55,
+                                "column_number": 37,
+                                "method_full_name": "<operator>.modulo",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "i + 1",
+                                    "line_number": 55,
+                                    "column_number": 38,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "i",
+                                        "code": "i",
+                                        "line_number": 55,
+                                        "column_number": 38,
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "1",
+                                        "line_number": 55,
+                                        "column_number": 42,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "n",
+                                    "code": "n",
+                                    "line_number": 55,
+                                    "column_number": 47,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "p2",
+                        "code": "Point p2",
+                        "line_number": 56,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 5
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point p2 = vertices.get((i + 2) % n)",
+                        "line_number": 56,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 6,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "p2",
+                            "code": "p2",
+                            "line_number": 56,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get((i + 2) % n)",
+                            "line_number": 56,
+                            "column_number": 24,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 56,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 56,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 56,
+                                    "column_number": 24,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.modulo",
+                                "code": "(i + 2) % n",
+                                "line_number": 56,
+                                "column_number": 37,
+                                "method_full_name": "<operator>.modulo",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "i + 2",
+                                    "line_number": 56,
+                                    "column_number": 38,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "i",
+                                        "code": "i",
+                                        "line_number": 56,
+                                        "column_number": 38,
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "2",
+                                        "line_number": 56,
+                                        "column_number": 42,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "n",
+                                    "code": "n",
+                                    "line_number": 56,
+                                    "column_number": 47,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "cross",
+                        "code": "double cross",
+                        "line_number": 57,
+                        "column_number": 13,
+                        "type_full_name": "double",
+                        "order": 7
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "double cross = (p1.getX() - p0.getX()) * (p2.getY() - p1.getY()) - (p1.getY() - p0.getY()) * (p2.getX() - p1.getX())",
+                        "line_number": 57,
+                        "column_number": 20,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "double",
+                        "order": 8,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "cross",
+                            "code": "cross",
+                            "line_number": 57,
+                            "column_number": 20,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "(p1.getX() - p0.getX()) * (p2.getY() - p1.getY()) - (p1.getY() - p0.getY()) * (p2.getX() - p1.getX())",
+                            "line_number": 57,
+                            "column_number": 28,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.multiplication",
+                                "code": "(p1.getX() - p0.getX()) * (p2.getY() - p1.getY())",
+                                "line_number": 57,
+                                "column_number": 28,
+                                "method_full_name": "<operator>.multiplication",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.subtraction",
+                                    "code": "p1.getX() - p0.getX()",
+                                    "line_number": 57,
+                                    "column_number": 29,
+                                    "method_full_name": "<operator>.subtraction",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "p1.getX()",
+                                        "line_number": 57,
+                                        "column_number": 29,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p1",
+                                            "code": "p1",
+                                            "line_number": 57,
+                                            "column_number": 29,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "p0.getX()",
+                                        "line_number": 57,
+                                        "column_number": 41,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p0",
+                                            "code": "p0",
+                                            "line_number": 57,
+                                            "column_number": 41,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.subtraction",
+                                    "code": "p2.getY() - p1.getY()",
+                                    "line_number": 57,
+                                    "column_number": 55,
+                                    "method_full_name": "<operator>.subtraction",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getY",
+                                        "code": "p2.getY()",
+                                        "line_number": 57,
+                                        "column_number": 55,
+                                        "method_full_name": "com.example.geometry.Point.getY:double()",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p2",
+                                            "code": "p2",
+                                            "line_number": 57,
+                                            "column_number": 55,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getY",
+                                        "code": "p1.getY()",
+                                        "line_number": 57,
+                                        "column_number": 67,
+                                        "method_full_name": "com.example.geometry.Point.getY:double()",
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p1",
+                                            "code": "p1",
+                                            "line_number": 57,
+                                            "column_number": 67,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.multiplication",
+                                "code": "(p1.getY() - p0.getY()) * (p2.getX() - p1.getX())",
+                                "line_number": 58,
+                                "column_number": 23,
+                                "method_full_name": "<operator>.multiplication",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.subtraction",
+                                    "code": "p1.getY() - p0.getY()",
+                                    "line_number": 58,
+                                    "column_number": 24,
+                                    "method_full_name": "<operator>.subtraction",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getY",
+                                        "code": "p1.getY()",
+                                        "line_number": 58,
+                                        "column_number": 24,
+                                        "method_full_name": "com.example.geometry.Point.getY:double()",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p1",
+                                            "code": "p1",
+                                            "line_number": 58,
+                                            "column_number": 24,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getY",
+                                        "code": "p0.getY()",
+                                        "line_number": 58,
+                                        "column_number": 36,
+                                        "method_full_name": "com.example.geometry.Point.getY:double()",
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p0",
+                                            "code": "p0",
+                                            "line_number": 58,
+                                            "column_number": 36,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.subtraction",
+                                    "code": "p2.getX() - p1.getX()",
+                                    "line_number": 58,
+                                    "column_number": 50,
+                                    "method_full_name": "<operator>.subtraction",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "p2.getX()",
+                                        "line_number": 58,
+                                        "column_number": 50,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p2",
+                                            "code": "p2",
+                                            "line_number": 58,
+                                            "column_number": 50,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "p1.getX()",
+                                        "line_number": 58,
+                                        "column_number": 62,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p1",
+                                            "code": "p1",
+                                            "line_number": 58,
+                                            "column_number": 62,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (cross == 0)",
+                        "line_number": 59,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 9,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.equals",
+                            "code": "cross == 0",
+                            "line_number": 59,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.equals",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "cross",
+                                "code": "cross",
+                                "line_number": 59,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "0",
+                                "line_number": 59,
+                                "column_number": 26,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 59,
+                            "column_number": 29,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "continue;",
+                                "line_number": 60,
+                                "column_number": 17,
+                                "control_structure_type": "CONTINUE",
+                                "order": 1,
+                                "argument_index": -1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "currentSign",
+                        "code": "int currentSign",
+                        "line_number": 62,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 10
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int currentSign = cross > 0 ? 1 : -1",
+                        "line_number": 62,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 11,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "currentSign",
+                            "code": "currentSign",
+                            "line_number": 62,
+                            "column_number": 17,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.conditional",
+                            "code": "cross > 0 ? 1 : -1",
+                            "line_number": 62,
+                            "column_number": 31,
+                            "method_full_name": "<operator>.conditional",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.greaterThan",
+                                "code": "cross > 0",
+                                "line_number": 62,
+                                "column_number": 31,
+                                "method_full_name": "<operator>.greaterThan",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "cross",
+                                    "code": "cross",
+                                    "line_number": 62,
+                                    "column_number": 31,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "0",
+                                    "line_number": 62,
+                                    "column_number": 39,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "1",
+                                "line_number": 62,
+                                "column_number": 43,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.minus",
+                                "code": "-1",
+                                "line_number": 62,
+                                "column_number": 47,
+                                "method_full_name": "<operator>.minus",
+                                "type_full_name": "int",
+                                "order": 3,
+                                "argument_index": 3,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "1",
+                                    "line_number": 62,
+                                    "column_number": 48,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (sign == 0)",
+                        "line_number": 63,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 12,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.equals",
+                            "code": "sign == 0",
+                            "line_number": 63,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.equals",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "sign",
+                                "code": "sign",
+                                "line_number": 63,
+                                "column_number": 17,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "0",
+                                "line_number": 63,
+                                "column_number": 25,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 63,
+                            "column_number": 28,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "sign = currentSign",
+                                "line_number": 64,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "sign",
+                                    "code": "sign",
+                                    "line_number": 64,
+                                    "column_number": 17,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "currentSign",
+                                    "code": "currentSign",
+                                    "line_number": 64,
+                                    "column_number": 24,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 65,
+                            "column_number": 20,
+                            "type_full_name": "ANY",
+                            "order": 3,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "if (sign != currentSign)",
+                                "line_number": 65,
+                                "column_number": 20,
+                                "control_structure_type": "IF",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.notEquals",
+                                    "code": "sign != currentSign",
+                                    "line_number": 65,
+                                    "column_number": 24,
+                                    "method_full_name": "<operator>.notEquals",
+                                    "type_full_name": "boolean",
+                                    "order": 1,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "sign",
+                                        "code": "sign",
+                                        "line_number": 65,
+                                        "column_number": 24,
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "currentSign",
+                                        "code": "currentSign",
+                                        "line_number": 65,
+                                        "column_number": 32,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "BLOCK",
+                                    "line_number": 65,
+                                    "column_number": 45,
+                                    "order": 2,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "RETURN",
+                                        "code": "return false;",
+                                        "line_number": 66,
+                                        "column_number": 17,
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "LITERAL",
+                                            "code": "false",
+                                            "line_number": 66,
+                                            "column_number": 24,
+                                            "type_full_name": "boolean",
+                                            "order": 1,
+                                            "argument_index": 1
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return true;",
+                "line_number": 69,
+                "column_number": 9,
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "LITERAL",
+                    "code": "true",
+                    "line_number": 69,
+                    "column_number": 16,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "contains",
+          "full_name": "com.example.geometry.Polygon.contains:boolean(com.example.geometry.Point)",
+          "signature": "boolean(com.example.geometry.Point)",
+          "code": "public boolean contains(Point p)",
+          "line_start": 73,
+          "line_end": 89,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Polygon",
+              "index": 0,
+              "varargs": false,
+              "line": 73
+            },
+            {
+              "name": "p",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 73
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 73,
+            "column_number": 38,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "inside",
+                "code": "boolean inside",
+                "line_number": 74,
+                "column_number": 9,
+                "type_full_name": "boolean",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "boolean inside = false",
+                "line_number": 74,
+                "column_number": 17,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "boolean",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "inside",
+                    "code": "inside",
+                    "line_number": 74,
+                    "column_number": 17,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "false",
+                    "line_number": 74,
+                    "column_number": 26,
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "n",
+                "code": "int n",
+                "line_number": 75,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int n = vertices.size()",
+                "line_number": 75,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "n",
+                    "code": "n",
+                    "line_number": 75,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "size",
+                    "code": "this.vertices.size()",
+                    "line_number": 75,
+                    "column_number": 17,
+                    "method_full_name": "java.util.List.size:int()",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.vertices",
+                        "line_number": 75,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 75,
+                            "column_number": 17,
+                            "type_full_name": "com.example.geometry.Polygon",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "vertices",
+                            "line_number": 75,
+                            "column_number": 17,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 0, j = n - 1; i < n; j = i++)",
+                "line_number": 76,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 76,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 76,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "j",
+                        "code": "int j",
+                        "line_number": 76,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 2
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 0",
+                        "line_number": 76,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 76,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 76,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int j = n - 1",
+                        "line_number": 76,
+                        "column_number": 25,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "j",
+                            "code": "j",
+                            "line_number": 76,
+                            "column_number": 25,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "n - 1",
+                            "line_number": 76,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "n",
+                                "code": "n",
+                                "line_number": 76,
+                                "column_number": 29,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "1",
+                                "line_number": 76,
+                                "column_number": 33,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "i < n",
+                    "line_number": 76,
+                    "column_number": 36,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 76,
+                        "column_number": 36,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 76,
+                        "column_number": 40,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.assignment",
+                    "code": "j = i++",
+                    "line_number": 76,
+                    "column_number": 43,
+                    "method_full_name": "<operator>.assignment",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "j",
+                        "code": "j",
+                        "line_number": 76,
+                        "column_number": 43,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.postIncrement",
+                        "code": "i++",
+                        "line_number": 76,
+                        "column_number": 47,
+                        "method_full_name": "<operator>.postIncrement",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 76,
+                            "column_number": 47,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 76,
+                    "column_number": 52,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "vi",
+                        "code": "Point vi",
+                        "line_number": 77,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point vi = vertices.get(i)",
+                        "line_number": 77,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "vi",
+                            "code": "vi",
+                            "line_number": 77,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get(i)",
+                            "line_number": 77,
+                            "column_number": 24,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 77,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 77,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 77,
+                                    "column_number": 24,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "i",
+                                "code": "i",
+                                "line_number": 77,
+                                "column_number": 37,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "vj",
+                        "code": "Point vj",
+                        "line_number": 78,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 3
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "Point vj = vertices.get(j)",
+                        "line_number": 78,
+                        "column_number": 19,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "vj",
+                            "code": "vj",
+                            "line_number": 78,
+                            "column_number": 19,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "get",
+                            "code": "this.vertices.get(j)",
+                            "line_number": 78,
+                            "column_number": 24,
+                            "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.vertices",
+                                "line_number": 78,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.util.List",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 78,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Polygon",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "vertices",
+                                    "line_number": 78,
+                                    "column_number": 24,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "j",
+                                "code": "j",
+                                "line_number": 78,
+                                "column_number": 37,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LOCAL",
+                        "name": "crosses",
+                        "code": "boolean crosses",
+                        "line_number": 79,
+                        "column_number": 13,
+                        "type_full_name": "boolean",
+                        "order": 5
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "boolean crosses = (vi.getY() > p.getY()) != (vj.getY() > p.getY())",
+                        "line_number": 79,
+                        "column_number": 21,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "boolean",
+                        "order": 6,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "crosses",
+                            "code": "crosses",
+                            "line_number": 79,
+                            "column_number": 21,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.notEquals",
+                            "code": "(vi.getY() > p.getY()) != (vj.getY() > p.getY())",
+                            "line_number": 79,
+                            "column_number": 31,
+                            "method_full_name": "<operator>.notEquals",
+                            "type_full_name": "boolean",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.greaterThan",
+                                "code": "vi.getY() > p.getY()",
+                                "line_number": 79,
+                                "column_number": 32,
+                                "method_full_name": "<operator>.greaterThan",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "vi.getY()",
+                                    "line_number": 79,
+                                    "column_number": 32,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "vi",
+                                        "code": "vi",
+                                        "line_number": 79,
+                                        "column_number": 32,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "p.getY()",
+                                    "line_number": 79,
+                                    "column_number": 44,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "p",
+                                        "code": "p",
+                                        "line_number": 79,
+                                        "column_number": 44,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.greaterThan",
+                                "code": "vj.getY() > p.getY()",
+                                "line_number": 79,
+                                "column_number": 58,
+                                "method_full_name": "<operator>.greaterThan",
+                                "type_full_name": "boolean",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "vj.getY()",
+                                    "line_number": 79,
+                                    "column_number": 58,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "vj",
+                                        "code": "vj",
+                                        "line_number": 79,
+                                        "column_number": 58,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getY",
+                                    "code": "p.getY()",
+                                    "line_number": 79,
+                                    "column_number": 70,
+                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "p",
+                                        "code": "p",
+                                        "line_number": 79,
+                                        "column_number": 70,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (crosses)",
+                        "line_number": 80,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 7,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "crosses",
+                            "code": "crosses",
+                            "line_number": 80,
+                            "column_number": 17,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 80,
+                            "column_number": 26,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "xIntersect",
+                                "code": "double xIntersect",
+                                "line_number": 81,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "double xIntersect = (vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY()) + vi.getX()",
+                                "line_number": 81,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "xIntersect",
+                                    "code": "xIntersect",
+                                    "line_number": 81,
+                                    "column_number": 24,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY()) + vi.getX()",
+                                    "line_number": 81,
+                                    "column_number": 37,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "<operator>.division",
+                                        "code": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY())",
+                                        "line_number": 81,
+                                        "column_number": 37,
+                                        "method_full_name": "<operator>.division",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<operator>.multiplication",
+                                            "code": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY())",
+                                            "line_number": 81,
+                                            "column_number": 37,
+                                            "method_full_name": "<operator>.multiplication",
+                                            "type_full_name": "double",
+                                            "order": 1,
+                                            "argument_index": 1,
+                                            "children": [
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.subtraction",
+                                                "code": "vj.getX() - vi.getX()",
+                                                "line_number": 81,
+                                                "column_number": 38,
+                                                "method_full_name": "<operator>.subtraction",
+                                                "type_full_name": "double",
+                                                "order": 1,
+                                                "argument_index": 1,
+                                                "children": [
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "getX",
+                                                    "code": "vj.getX()",
+                                                    "line_number": 81,
+                                                    "column_number": 38,
+                                                    "method_full_name": "com.example.geometry.Point.getX:double()",
+                                                    "type_full_name": "double",
+                                                    "order": 1,
+                                                    "argument_index": 1,
+                                                    "children": [
+                                                      {
+                                                        "kind": "IDENTIFIER",
+                                                        "name": "vj",
+                                                        "code": "vj",
+                                                        "line_number": 81,
+                                                        "column_number": 38,
+                                                        "type_full_name": "com.example.geometry.Point",
+                                                        "order": 1,
+                                                        "argument_index": 0
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "getX",
+                                                    "code": "vi.getX()",
+                                                    "line_number": 81,
+                                                    "column_number": 50,
+                                                    "method_full_name": "com.example.geometry.Point.getX:double()",
+                                                    "type_full_name": "double",
+                                                    "order": 2,
+                                                    "argument_index": 2,
+                                                    "children": [
+                                                      {
+                                                        "kind": "IDENTIFIER",
+                                                        "name": "vi",
+                                                        "code": "vi",
+                                                        "line_number": 81,
+                                                        "column_number": 50,
+                                                        "type_full_name": "com.example.geometry.Point",
+                                                        "order": 1,
+                                                        "argument_index": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.subtraction",
+                                                "code": "p.getY() - vi.getY()",
+                                                "line_number": 81,
+                                                "column_number": 64,
+                                                "method_full_name": "<operator>.subtraction",
+                                                "type_full_name": "double",
+                                                "order": 2,
+                                                "argument_index": 2,
+                                                "children": [
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "getY",
+                                                    "code": "p.getY()",
+                                                    "line_number": 81,
+                                                    "column_number": 64,
+                                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                                    "type_full_name": "double",
+                                                    "order": 1,
+                                                    "argument_index": 1,
+                                                    "children": [
+                                                      {
+                                                        "kind": "IDENTIFIER",
+                                                        "name": "p",
+                                                        "code": "p",
+                                                        "line_number": 81,
+                                                        "column_number": 64,
+                                                        "type_full_name": "com.example.geometry.Point",
+                                                        "order": 1,
+                                                        "argument_index": 0
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "getY",
+                                                    "code": "vi.getY()",
+                                                    "line_number": 81,
+                                                    "column_number": 75,
+                                                    "method_full_name": "com.example.geometry.Point.getY:double()",
+                                                    "type_full_name": "double",
+                                                    "order": 2,
+                                                    "argument_index": 2,
+                                                    "children": [
+                                                      {
+                                                        "kind": "IDENTIFIER",
+                                                        "name": "vi",
+                                                        "code": "vi",
+                                                        "line_number": 81,
+                                                        "column_number": 75,
+                                                        "type_full_name": "com.example.geometry.Point",
+                                                        "order": 1,
+                                                        "argument_index": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<operator>.subtraction",
+                                            "code": "vj.getY() - vi.getY()",
+                                            "line_number": 82,
+                                            "column_number": 28,
+                                            "method_full_name": "<operator>.subtraction",
+                                            "type_full_name": "double",
+                                            "order": 2,
+                                            "argument_index": 2,
+                                            "children": [
+                                              {
+                                                "kind": "CALL",
+                                                "name": "getY",
+                                                "code": "vj.getY()",
+                                                "line_number": 82,
+                                                "column_number": 28,
+                                                "method_full_name": "com.example.geometry.Point.getY:double()",
+                                                "type_full_name": "double",
+                                                "order": 1,
+                                                "argument_index": 1,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "vj",
+                                                    "code": "vj",
+                                                    "line_number": 82,
+                                                    "column_number": 28,
+                                                    "type_full_name": "com.example.geometry.Point",
+                                                    "order": 1,
+                                                    "argument_index": 0
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "kind": "CALL",
+                                                "name": "getY",
+                                                "code": "vi.getY()",
+                                                "line_number": 82,
+                                                "column_number": 40,
+                                                "method_full_name": "com.example.geometry.Point.getY:double()",
+                                                "type_full_name": "double",
+                                                "order": 2,
+                                                "argument_index": 2,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "vi",
+                                                    "code": "vi",
+                                                    "line_number": 82,
+                                                    "column_number": 40,
+                                                    "type_full_name": "com.example.geometry.Point",
+                                                    "order": 1,
+                                                    "argument_index": 0
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "vi.getX()",
+                                        "line_number": 82,
+                                        "column_number": 53,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "vi",
+                                            "code": "vi",
+                                            "line_number": 82,
+                                            "column_number": 53,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "if (p.getX() < xIntersect)",
+                                "line_number": 83,
+                                "column_number": 17,
+                                "control_structure_type": "IF",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.lessThan",
+                                    "code": "p.getX() < xIntersect",
+                                    "line_number": 83,
+                                    "column_number": 21,
+                                    "method_full_name": "<operator>.lessThan",
+                                    "type_full_name": "boolean",
+                                    "order": 1,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "getX",
+                                        "code": "p.getX()",
+                                        "line_number": 83,
+                                        "column_number": 21,
+                                        "method_full_name": "com.example.geometry.Point.getX:double()",
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "p",
+                                            "code": "p",
+                                            "line_number": 83,
+                                            "column_number": 21,
+                                            "type_full_name": "com.example.geometry.Point",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "xIntersect",
+                                        "code": "xIntersect",
+                                        "line_number": 83,
+                                        "column_number": 32,
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "BLOCK",
+                                    "line_number": 83,
+                                    "column_number": 44,
+                                    "order": 2,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "<operator>.assignment",
+                                        "code": "inside = !inside",
+                                        "line_number": 84,
+                                        "column_number": 21,
+                                        "method_full_name": "<operator>.assignment",
+                                        "type_full_name": "boolean",
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "inside",
+                                            "code": "inside",
+                                            "line_number": 84,
+                                            "column_number": 21,
+                                            "type_full_name": "boolean",
+                                            "order": 1,
+                                            "argument_index": 1
+                                          },
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<operator>.logicalNot",
+                                            "code": "!inside",
+                                            "line_number": 84,
+                                            "column_number": 30,
+                                            "method_full_name": "<operator>.logicalNot",
+                                            "type_full_name": "boolean",
+                                            "order": 2,
+                                            "argument_index": 2,
+                                            "children": [
+                                              {
+                                                "kind": "IDENTIFIER",
+                                                "name": "inside",
+                                                "code": "inside",
+                                                "line_number": 84,
+                                                "column_number": 31,
+                                                "type_full_name": "boolean",
+                                                "order": 1,
+                                                "argument_index": 1
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return inside;",
+                "line_number": 88,
+                "column_number": 9,
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "inside",
+                    "code": "inside",
+                    "line_number": 88,
+                    "column_number": 16,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

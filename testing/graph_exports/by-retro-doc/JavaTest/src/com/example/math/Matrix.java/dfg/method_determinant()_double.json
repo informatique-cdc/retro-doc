@@ -1,0 +1,415 @@
+{
+  "scope": "method:com.example.math.Matrix#determinant():double",
+  "method_name": "determinant",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 94,
+        "line_end": 94
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:94:use:6c30d261",
+      "line": 94,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 94,
+        "line_end": 94
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:94:use:136d18f2",
+      "line": 94,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 97,
+        "line_end": 97
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:97:use:6c30d261",
+      "line": 97,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 3,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 98,
+        "line_end": 98
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:98:use:a17c9aaa",
+      "line": 98,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 4,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 100,
+        "line_end": 100
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:100:use:6c30d261",
+      "line": 100,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 5,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:101:use:a17c9aaa",
+      "line": 101,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 6,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:101:use:a17c9aaa",
+      "line": 101,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 7,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:101:use:a17c9aaa",
+      "line": 101,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 8,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:101:use:a17c9aaa",
+      "line": 101,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 9,
+      "variable": "det",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 103,
+        "line_end": 103
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:103:def:7a8efafd",
+      "line": 103,
+      "type_simple": "double"
+    },
+    {
+      "id": 10,
+      "variable": "col",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:col",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 104,
+        "line_end": 104
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:104:use:58590a8e",
+      "line": 104
+    },
+    {
+      "id": 11,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 104,
+        "line_end": 104
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:104:use:136d18f2",
+      "line": 104,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 12,
+      "variable": "sign",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:105:def:20f76e5c",
+      "line": 105,
+      "type_simple": "double"
+    },
+    {
+      "id": 13,
+      "variable": "col",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:col",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:105:use:58590a8e",
+      "line": 105
+    },
+    {
+      "id": 14,
+      "variable": "sign",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:106:use:81e9209e",
+      "line": 106
+    },
+    {
+      "id": 15,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:106:use:a17c9aaa",
+      "line": 106,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 16,
+      "variable": "col",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:col",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:106:use:58590a8e",
+      "line": 106
+    },
+    {
+      "id": 17,
+      "variable": "det",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:106:write:67ff710b",
+      "line": 106
+    },
+    {
+      "id": 18,
+      "variable": "det",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 108,
+        "line_end": 108
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:108:use:67ff710b",
+      "line": 108
+    }
+  ],
+  "edges": [
+    {
+      "from": 12,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:sign",
+      "confidence": 1.0
+    },
+    {
+      "from": 13,
+      "to": 12,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:sign",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "confidence": 1.0
+    },
+    {
+      "from": 15,
+      "to": 17,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "confidence": 1.0
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "confidence": 1.0
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Matrix#determinant():double:0:det",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.math.Matrix#determinant():double:0:det": [
+      9,
+      17
+    ],
+    "local:method:com.example.math.Matrix#determinant():double:0:sign": [
+      12
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Matrix#rows:int": [
+      0,
+      2,
+      4
+    ],
+    "field:com.example.math.Matrix#cols:int": [
+      1,
+      11
+    ],
+    "field:com.example.math.Matrix#data:double[][]": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      15
+    ],
+    "local:method:com.example.math.Matrix#determinant():double:0:col": [
+      10,
+      13,
+      16
+    ],
+    "local:method:com.example.math.Matrix#determinant():double:0:sign": [
+      14
+    ],
+    "local:method:com.example.math.Matrix#determinant():double:0:det": [
+      18
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 16,
+    "writes_count": 1,
+    "variables_count": 6
+  }
+}

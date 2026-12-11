@@ -1,0 +1,12 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771375" [label = <&lt;init&gt;, 18<BR/>this(Point.ORIGIN, radius);> ]
+"30064771376" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>Point.ORIGIN> ]
+"55834574897" [label = <FIELD_IDENTIFIER, 18<BR/>ORIGIN> ]
+"107374182416" [label = <METHOD, 17<BR/>&lt;init&gt;> ]
+"124554051600" [label = <METHOD_RETURN, 17<BR/>void> ]
+  "30064771375" -> "124554051600" 
+  "30064771376" -> "30064771375" 
+  "55834574897" -> "30064771376" 
+  "107374182416" -> "55834574897" 
+}

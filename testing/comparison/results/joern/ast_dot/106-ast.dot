@@ -1,0 +1,90 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182506" [label = <METHOD, 12<BR/>&lt;init&gt;> ]
+"111669149849" [label = <PARAM, 12<BR/>this> ]
+"111669149852" [label = <PARAM, 12<BR/>int rows> ]
+"111669149853" [label = <PARAM, 12<BR/>int cols> ]
+"25769804002" [label = <BLOCK, 12<BR/>&lt;empty&gt;> ]
+"47244640340" [label = <CONTROL_STRUCTURE, 13<BR/>IF<BR/>if (rows &lt;= 0 || cols &lt;= 0)> ]
+"30064772199" [label = <&lt;operator&gt;.logicalOr, 13<BR/>rows &lt;= 0 || cols &lt;= 0> ]
+"30064772200" [label = <&lt;operator&gt;.lessEqualsThan, 13<BR/>rows &lt;= 0> ]
+"68719477667" [label = <IDENTIFIER, 13<BR/>rows<BR/>rows &lt;= 0> ]
+"90194313482" [label = <LITERAL, 13<BR/>0<BR/>rows &lt;= 0> ]
+"30064772201" [label = <&lt;operator&gt;.lessEqualsThan, 13<BR/>cols &lt;= 0> ]
+"68719477668" [label = <IDENTIFIER, 13<BR/>cols<BR/>cols &lt;= 0> ]
+"90194313483" [label = <LITERAL, 13<BR/>0<BR/>cols &lt;= 0> ]
+"25769804003" [label = <BLOCK, 13<BR/>&lt;empty&gt;> ]
+"47244640341" [label = <CONTROL_STRUCTURE, 14<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Dimensions ...> ]
+"25769804004" [label = <BLOCK, 14<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"94489280658" [label = <LOCAL, 14<BR/>$obj3: java.lang.IllegalArgumentException> ]
+"30064772202" [label = <&lt;operator&gt;.assignment, 14<BR/>$obj3 = new IllegalArgumentException(&quot;Dimension...> ]
+"68719477669" [label = <IDENTIFIER, 14<BR/>$obj3<BR/>$obj3 = new IllegalArgumentException(&quot;Dimension...> ]
+"30064772203" [label = <&lt;operator&gt;.alloc, 14<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"30064772204" [label = <&lt;init&gt;, 14<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"68719477670" [label = <IDENTIFIER, 14<BR/>$obj3<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"90194313484" [label = <LITERAL, 14<BR/>&quot;Dimensions invalides&quot;<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"68719477671" [label = <IDENTIFIER, 14<BR/>$obj3<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"30064772205" [label = <&lt;operator&gt;.assignment, 16<BR/>this.rows = rows> ]
+"30064772206" [label = <&lt;operator&gt;.fieldAccess, 16<BR/>this.rows> ]
+"68719477661" [label = <IDENTIFIER, 16<BR/>this<BR/>this.rows = rows> ]
+"55834575079" [label = <FIELD_IDENTIFIER, 16<BR/>rows> ]
+"68719477672" [label = <IDENTIFIER, 16<BR/>rows<BR/>this.rows = rows> ]
+"30064772207" [label = <&lt;operator&gt;.assignment, 17<BR/>this.cols = cols> ]
+"30064772208" [label = <&lt;operator&gt;.fieldAccess, 17<BR/>this.cols> ]
+"68719477662" [label = <IDENTIFIER, 17<BR/>this<BR/>this.cols = cols> ]
+"55834575080" [label = <FIELD_IDENTIFIER, 17<BR/>cols> ]
+"68719477673" [label = <IDENTIFIER, 17<BR/>cols<BR/>this.cols = cols> ]
+"30064772209" [label = <&lt;operator&gt;.assignment, 18<BR/>this.data = new double[rows][cols]> ]
+"30064772210" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>this.data> ]
+"68719477663" [label = <IDENTIFIER, 18<BR/>this<BR/>this.data = new double[rows][cols]> ]
+"55834575081" [label = <FIELD_IDENTIFIER, 18<BR/>data> ]
+"30064772211" [label = <&lt;operator&gt;.alloc, 18<BR/>new double[rows][cols]> ]
+"68719477674" [label = <IDENTIFIER, 18<BR/>rows<BR/>new double[rows][cols]> ]
+"68719477675" [label = <IDENTIFIER, 18<BR/>cols<BR/>new double[rows][cols]> ]
+"128849019166" [label = <> ]
+"128849019167" [label = <MODIFIER, 12<BR/>PUBLIC> ]
+"124554051690" [label = <METHOD_RETURN, 12<BR/>void> ]
+  "107374182506" -> "111669149849" 
+  "107374182506" -> "111669149852" 
+  "107374182506" -> "111669149853" 
+  "107374182506" -> "25769804002" 
+  "107374182506" -> "128849019166" 
+  "107374182506" -> "128849019167" 
+  "107374182506" -> "124554051690" 
+  "25769804002" -> "47244640340" 
+  "25769804002" -> "30064772205" 
+  "25769804002" -> "30064772207" 
+  "25769804002" -> "30064772209" 
+  "47244640340" -> "30064772199" 
+  "47244640340" -> "25769804003" 
+  "30064772199" -> "30064772200" 
+  "30064772199" -> "30064772201" 
+  "30064772200" -> "68719477667" 
+  "30064772200" -> "90194313482" 
+  "30064772201" -> "68719477668" 
+  "30064772201" -> "90194313483" 
+  "25769804003" -> "47244640341" 
+  "47244640341" -> "25769804004" 
+  "25769804004" -> "94489280658" 
+  "25769804004" -> "30064772202" 
+  "25769804004" -> "30064772204" 
+  "25769804004" -> "68719477671" 
+  "30064772202" -> "68719477669" 
+  "30064772202" -> "30064772203" 
+  "30064772204" -> "68719477670" 
+  "30064772204" -> "90194313484" 
+  "30064772205" -> "30064772206" 
+  "30064772205" -> "68719477672" 
+  "30064772206" -> "68719477661" 
+  "30064772206" -> "55834575079" 
+  "30064772207" -> "30064772208" 
+  "30064772207" -> "68719477673" 
+  "30064772208" -> "68719477662" 
+  "30064772208" -> "55834575080" 
+  "30064772209" -> "30064772210" 
+  "30064772209" -> "30064772211" 
+  "30064772210" -> "68719477663" 
+  "30064772210" -> "55834575081" 
+  "30064772211" -> "68719477674" 
+  "30064772211" -> "68719477675" 
+}

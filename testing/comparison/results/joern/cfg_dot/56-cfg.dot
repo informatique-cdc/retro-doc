@@ -1,0 +1,33 @@
+digraph "largest" {  
+node [shape="rect"];  
+"30064771723" [label = <&lt;operator&gt;.assignment, 28<BR/>Shape best = shapes.get(0)> ]
+"30064771725" [label = <&lt;operator&gt;.assignment, 29<BR/>shapes> ]
+"141733920809" [label = <RETURN, 34<BR/>return best;> ]
+"30064771722" [label = <isEmpty, 25<BR/>shapes.isEmpty()> ]
+"30064771724" [label = <get, 28<BR/>shapes.get(0)> ]
+"30064771726" [label = <iterator, 29<BR/>shapes> ]
+"30064771727" [label = <hasNext, 29<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"141733920808" [label = <RETURN, 26<BR/>return null;> ]
+"30064771728" [label = <&lt;operator&gt;.assignment, 29<BR/>&lt;empty&gt;> ]
+"30064771729" [label = <next, 29<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"30064771730" [label = <isLargerThan, 30<BR/>s.isLargerThan(best)> ]
+"30064771731" [label = <&lt;operator&gt;.assignment, 31<BR/>best = s> ]
+"107374182456" [label = <METHOD, 24<BR/>largest> ]
+"124554051640" [label = <METHOD_RETURN, 24<BR/>com.example.geometry.Shape> ]
+  "30064771723" -> "30064771726" 
+  "30064771725" -> "30064771727" 
+  "141733920809" -> "124554051640" 
+  "30064771722" -> "141733920808" 
+  "30064771722" -> "30064771724" 
+  "30064771724" -> "30064771723" 
+  "30064771726" -> "30064771725" 
+  "30064771727" -> "30064771729" 
+  "30064771727" -> "141733920809" 
+  "141733920808" -> "124554051640" 
+  "30064771728" -> "30064771730" 
+  "30064771729" -> "30064771728" 
+  "30064771730" -> "30064771727" 
+  "30064771730" -> "30064771731" 
+  "30064771731" -> "30064771727" 
+  "107374182456" -> "30064771722" 
+}

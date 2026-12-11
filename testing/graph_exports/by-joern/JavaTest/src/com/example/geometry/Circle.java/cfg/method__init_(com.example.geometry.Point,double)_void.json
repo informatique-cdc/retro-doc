@@ -1,0 +1,325 @@
+{
+  "method": "com.example.geometry.Circle.<init>:void(com.example.geometry.Point,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Circle(Point center, double radius)",
+      "line": 8,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 9,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "\"Cercle\"",
+      "line": 9,
+      "column": 15,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "super(\"Cercle\");",
+      "line": 9,
+      "column": 9,
+      "method_full_name": "com.example.geometry.AbstractShape.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "radius",
+      "line": 10,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 10,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "radius <= 0",
+      "line": 10,
+      "column": 13,
+      "method_full_name": "<operator>.lessEqualsThan"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 11,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+      "line": 11,
+      "column": 19,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "$obj0 = new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+      "line": 11,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 11,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "\"Le rayon doit être strictement positif\"",
+      "line": 11,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+      "line": 11,
+      "column": null,
+      "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 11,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalArgumentException(\"Le rayon doit être strictement positif\");",
+      "line": 11,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "exit",
+      "label": "RET",
+      "line": 8,
+      "column": 5,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 13,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "FIELD_IDENTIFIER",
+      "label": "center",
+      "line": 13,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "this.center",
+      "line": 13,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "center",
+      "line": 13,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "this.center = center",
+      "line": 13,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 14,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "FIELD_IDENTIFIER",
+      "label": "radius",
+      "line": 14,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "this.radius",
+      "line": 14,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "radius",
+      "line": 14,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "this.radius = radius",
+      "line": 14,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 16
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 15
+    }
+  ],
+  "metrics": {
+    "nodes_count": 26,
+    "edges_count": 26,
+    "cyclomatic_complexity": 2,
+    "branch_nodes": 1
+  }
+}

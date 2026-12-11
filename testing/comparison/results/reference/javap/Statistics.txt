@@ -1,0 +1,746 @@
+  Compiled from "Statistics.java"
+public class com.example.math.Statistics
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #21                         // com/example/math/Statistics
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 9, attributes: 2
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Class              #8            // java/lang/IllegalArgumentException
+    #8 = Utf8               java/lang/IllegalArgumentException
+    #9 = String             #10           // Aucune valeur fournie
+   #10 = Utf8               Aucune valeur fournie
+   #11 = Methodref          #7.#12        // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+   #12 = NameAndType        #5:#13        // "<init>":(Ljava/lang/String;)V
+   #13 = Utf8               (Ljava/lang/String;)V
+   #14 = Methodref          #15.#16       // java/util/Arrays.copyOf:([DI)[D
+   #15 = Class              #17           // java/util/Arrays
+   #16 = NameAndType        #18:#19       // copyOf:([DI)[D
+   #17 = Utf8               java/util/Arrays
+   #18 = Utf8               copyOf
+   #19 = Utf8               ([DI)[D
+   #20 = Fieldref           #21.#22       // com/example/math/Statistics.values:[D
+   #21 = Class              #23           // com/example/math/Statistics
+   #22 = NameAndType        #24:#25       // values:[D
+   #23 = Utf8               com/example/math/Statistics
+   #24 = Utf8               values
+   #25 = Utf8               [D
+   #26 = Methodref          #21.#27       // com/example/math/Statistics.bubbleSort:([D)V
+   #27 = NameAndType        #28:#29       // bubbleSort:([D)V
+   #28 = Utf8               bubbleSort
+   #29 = Utf8               ([D)V
+   #30 = Double             2.0d
+   #32 = Methodref          #21.#33       // com/example/math/Statistics.mean:()D
+   #33 = NameAndType        #34:#35       // mean:()D
+   #34 = Utf8               mean
+   #35 = Utf8               ()D
+   #36 = Methodref          #21.#37       // com/example/math/Statistics.variance:()D
+   #37 = NameAndType        #38:#35       // variance:()D
+   #38 = Utf8               variance
+   #39 = Methodref          #40.#41       // com/example/math/MathUtils.sqrtNewton:(D)D
+   #40 = Class              #42           // com/example/math/MathUtils
+   #41 = NameAndType        #43:#44       // sqrtNewton:(D)D
+   #42 = Utf8               com/example/math/MathUtils
+   #43 = Utf8               sqrtNewton
+   #44 = Utf8               (D)D
+   #45 = Class              #46           // java/util/HashMap
+   #46 = Utf8               java/util/HashMap
+   #47 = Methodref          #45.#3        // java/util/HashMap."<init>":()V
+   #48 = Methodref          #49.#50       // java/lang/Double.valueOf:(D)Ljava/lang/Double;
+   #49 = Class              #51           // java/lang/Double
+   #50 = NameAndType        #52:#53       // valueOf:(D)Ljava/lang/Double;
+   #51 = Utf8               java/lang/Double
+   #52 = Utf8               valueOf
+   #53 = Utf8               (D)Ljava/lang/Double;
+   #54 = Methodref          #55.#56       // java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+   #55 = Class              #57           // java/lang/Integer
+   #56 = NameAndType        #52:#58       // valueOf:(I)Ljava/lang/Integer;
+   #57 = Utf8               java/lang/Integer
+   #58 = Utf8               (I)Ljava/lang/Integer;
+   #59 = InterfaceMethodref #60.#61       // java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+   #60 = Class              #62           // java/util/Map
+   #61 = NameAndType        #63:#64       // getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+   #62 = Utf8               java/util/Map
+   #63 = Utf8               getOrDefault
+   #64 = Utf8               (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+   #65 = Methodref          #55.#66       // java/lang/Integer.intValue:()I
+   #66 = NameAndType        #67:#68       // intValue:()I
+   #67 = Utf8               intValue
+   #68 = Utf8               ()I
+   #69 = InterfaceMethodref #60.#70       // java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+   #70 = NameAndType        #71:#64       // put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+   #71 = Utf8               put
+   #72 = Class              #73           // java/util/ArrayList
+   #73 = Utf8               java/util/ArrayList
+   #74 = Methodref          #72.#3        // java/util/ArrayList."<init>":()V
+   #75 = InterfaceMethodref #60.#76       // java/util/Map.entrySet:()Ljava/util/Set;
+   #76 = NameAndType        #77:#78       // entrySet:()Ljava/util/Set;
+   #77 = Utf8               entrySet
+   #78 = Utf8               ()Ljava/util/Set;
+   #79 = InterfaceMethodref #80.#81       // java/util/Set.iterator:()Ljava/util/Iterator;
+   #80 = Class              #82           // java/util/Set
+   #81 = NameAndType        #83:#84       // iterator:()Ljava/util/Iterator;
+   #82 = Utf8               java/util/Set
+   #83 = Utf8               iterator
+   #84 = Utf8               ()Ljava/util/Iterator;
+   #85 = InterfaceMethodref #86.#87       // java/util/Iterator.hasNext:()Z
+   #86 = Class              #88           // java/util/Iterator
+   #87 = NameAndType        #89:#90       // hasNext:()Z
+   #88 = Utf8               java/util/Iterator
+   #89 = Utf8               hasNext
+   #90 = Utf8               ()Z
+   #91 = InterfaceMethodref #86.#92       // java/util/Iterator.next:()Ljava/lang/Object;
+   #92 = NameAndType        #93:#94       // next:()Ljava/lang/Object;
+   #93 = Utf8               next
+   #94 = Utf8               ()Ljava/lang/Object;
+   #95 = Class              #96           // java/util/Map$Entry
+   #96 = Utf8               java/util/Map$Entry
+   #97 = InterfaceMethodref #95.#98       // java/util/Map$Entry.getValue:()Ljava/lang/Object;
+   #98 = NameAndType        #99:#94       // getValue:()Ljava/lang/Object;
+   #99 = Utf8               getValue
+  #100 = InterfaceMethodref #95.#101      // java/util/Map$Entry.getKey:()Ljava/lang/Object;
+  #101 = NameAndType        #102:#94      // getKey:()Ljava/lang/Object;
+  #102 = Utf8               getKey
+  #103 = InterfaceMethodref #104.#105     // java/util/List.add:(Ljava/lang/Object;)Z
+  #104 = Class              #106          // java/util/List
+  #105 = NameAndType        #107:#108     // add:(Ljava/lang/Object;)Z
+  #106 = Utf8               java/util/List
+  #107 = Utf8               add
+  #108 = Utf8               (Ljava/lang/Object;)Z
+  #109 = Utf8               Code
+  #110 = Utf8               LineNumberTable
+  #111 = Utf8               LocalVariableTable
+  #112 = Utf8               this
+  #113 = Utf8               Lcom/example/math/Statistics;
+  #114 = Utf8               StackMapTable
+  #115 = Class              #25           // "[D"
+  #116 = Utf8               MethodParameters
+  #117 = Utf8               v
+  #118 = Utf8               D
+  #119 = Utf8               sum
+  #120 = Utf8               median
+  #121 = Utf8               sorted
+  #122 = Utf8               middle
+  #123 = Utf8               I
+  #124 = Utf8               diff
+  #125 = Utf8               m
+  #126 = Utf8               acc
+  #127 = Utf8               standardDeviation
+  #128 = Utf8               min
+  #129 = Utf8               i
+  #130 = Utf8               result
+  #131 = Utf8               max
+  #132 = Utf8               modes
+  #133 = Utf8               ()Ljava/util/List;
+  #134 = Utf8               c
+  #135 = Utf8               entry
+  #136 = Utf8               Ljava/util/Map$Entry;
+  #137 = Utf8               counts
+  #138 = Utf8               Ljava/util/Map;
+  #139 = Utf8               bestCount
+  #140 = Utf8               Ljava/util/List;
+  #141 = Utf8               LocalVariableTypeTable
+  #142 = Utf8               Ljava/util/Map$Entry<Ljava/lang/Double;Ljava/lang/Integer;>;
+  #143 = Utf8               Ljava/util/Map<Ljava/lang/Double;Ljava/lang/Integer;>;
+  #144 = Utf8               Ljava/util/List<Ljava/lang/Double;>;
+  #145 = Utf8               Signature
+  #146 = Utf8               ()Ljava/util/List<Ljava/lang/Double;>;
+  #147 = Utf8               tmp
+  #148 = Utf8               j
+  #149 = Utf8               swapped
+  #150 = Utf8               Z
+  #151 = Utf8               array
+  #152 = Utf8               n
+  #153 = Utf8               SourceFile
+  #154 = Utf8               Statistics.java
+  #155 = Utf8               InnerClasses
+  #156 = Utf8               Entry
+{
+  private final double[] values;
+    descriptor: [D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.math.Statistics(double...);
+    descriptor: ([D)V
+    flags: (0x0081) ACC_PUBLIC, ACC_VARARGS
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_1
+         5: ifnull        13
+         8: aload_1
+         9: arraylength
+        10: ifne          23
+        13: new           #7                  // class java/lang/IllegalArgumentException
+        16: dup
+        17: ldc           #9                  // String Aucune valeur fournie
+        19: invokespecial #11                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        22: athrow
+        23: aload_0
+        24: aload_1
+        25: aload_1
+        26: arraylength
+        27: invokestatic  #14                 // Method java/util/Arrays.copyOf:([DI)[D
+        30: putfield      #20                 // Field values:[D
+        33: return
+      LineNumberTable:
+        line 16: 0
+        line 17: 4
+        line 18: 13
+        line 20: 23
+        line 21: 33
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      34     0  this   Lcom/example/math/Statistics;
+            0      34     1 values   [D
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 13
+          locals = [ class com/example/math/Statistics, class "[D" ]
+          stack = []
+        frame_type = 9 /* same */
+    MethodParameters:
+      Name                           Flags
+      values
+
+  public double mean();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=8, args_size=1
+         0: dconst_0
+         1: dstore_1
+         2: aload_0
+         3: getfield      #20                 // Field values:[D
+         6: astore_3
+         7: aload_3
+         8: arraylength
+         9: istore        4
+        11: iconst_0
+        12: istore        5
+        14: iload         5
+        16: iload         4
+        18: if_icmpge     38
+        21: aload_3
+        22: iload         5
+        24: daload
+        25: dstore        6
+        27: dload_1
+        28: dload         6
+        30: dadd
+        31: dstore_1
+        32: iinc          5, 1
+        35: goto          14
+        38: dload_1
+        39: aload_0
+        40: getfield      #20                 // Field values:[D
+        43: arraylength
+        44: i2d
+        45: ddiv
+        46: dreturn
+      LineNumberTable:
+        line 24: 0
+        line 25: 2
+        line 26: 27
+        line 25: 32
+        line 28: 38
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           27       5     6     v   D
+            0      47     0  this   Lcom/example/math/Statistics;
+            2      45     1   sum   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 14
+          locals = [ class com/example/math/Statistics, double, class "[D", int, int ]
+          stack = []
+        frame_type = 248 /* chop */
+          offset_delta = 23
+
+  public double median();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=3, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field values:[D
+         4: aload_0
+         5: getfield      #20                 // Field values:[D
+         8: arraylength
+         9: invokestatic  #14                 // Method java/util/Arrays.copyOf:([DI)[D
+        12: astore_1
+        13: aload_1
+        14: invokestatic  #26                 // Method bubbleSort:([D)V
+        17: aload_1
+        18: arraylength
+        19: iconst_2
+        20: idiv
+        21: istore_2
+        22: aload_1
+        23: arraylength
+        24: iconst_2
+        25: irem
+        26: ifne          43
+        29: aload_1
+        30: iload_2
+        31: iconst_1
+        32: isub
+        33: daload
+        34: aload_1
+        35: iload_2
+        36: daload
+        37: dadd
+        38: ldc2_w        #30                 // double 2.0d
+        41: ddiv
+        42: dreturn
+        43: aload_1
+        44: iload_2
+        45: daload
+        46: dreturn
+      LineNumberTable:
+        line 32: 0
+        line 33: 13
+        line 34: 17
+        line 35: 22
+        line 36: 29
+        line 38: 43
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      47     0  this   Lcom/example/math/Statistics;
+           13      34     1 sorted   [D
+           22      25     2 middle   I
+      StackMapTable: number_of_entries = 1
+        frame_type = 253 /* append */
+          offset_delta = 43
+          locals = [ class "[D", int ]
+
+  public double variance();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=12, args_size=1
+         0: aload_0
+         1: invokevirtual #32                 // Method mean:()D
+         4: dstore_1
+         5: dconst_0
+         6: dstore_3
+         7: aload_0
+         8: getfield      #20                 // Field values:[D
+        11: astore        5
+        13: aload         5
+        15: arraylength
+        16: istore        6
+        18: iconst_0
+        19: istore        7
+        21: iload         7
+        23: iload         6
+        25: if_icmpge     55
+        28: aload         5
+        30: iload         7
+        32: daload
+        33: dstore        8
+        35: dload         8
+        37: dload_1
+        38: dsub
+        39: dstore        10
+        41: dload_3
+        42: dload         10
+        44: dload         10
+        46: dmul
+        47: dadd
+        48: dstore_3
+        49: iinc          7, 1
+        52: goto          21
+        55: dload_3
+        56: aload_0
+        57: getfield      #20                 // Field values:[D
+        60: arraylength
+        61: i2d
+        62: ddiv
+        63: dreturn
+      LineNumberTable:
+        line 43: 0
+        line 44: 5
+        line 45: 7
+        line 46: 35
+        line 47: 41
+        line 45: 49
+        line 49: 55
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           41       8    10  diff   D
+           35      14     8     v   D
+            0      64     0  this   Lcom/example/math/Statistics;
+            5      59     1     m   D
+            7      57     3   acc   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 21
+          locals = [ class com/example/math/Statistics, double, double, class "[D", int, int ]
+          stack = []
+        frame_type = 248 /* chop */
+          offset_delta = 33
+
+  public double standardDeviation();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokevirtual #36                 // Method variance:()D
+         4: invokestatic  #39                 // Method com/example/math/MathUtils.sqrtNewton:(D)D
+         7: dreturn
+      LineNumberTable:
+        line 53: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       8     0  this   Lcom/example/math/Statistics;
+
+  public double min();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=4, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field values:[D
+         4: iconst_0
+         5: daload
+         6: dstore_1
+         7: iconst_1
+         8: istore_3
+         9: iload_3
+        10: aload_0
+        11: getfield      #20                 // Field values:[D
+        14: arraylength
+        15: if_icmpge     42
+        18: aload_0
+        19: getfield      #20                 // Field values:[D
+        22: iload_3
+        23: daload
+        24: dload_1
+        25: dcmpg
+        26: ifge          36
+        29: aload_0
+        30: getfield      #20                 // Field values:[D
+        33: iload_3
+        34: daload
+        35: dstore_1
+        36: iinc          3, 1
+        39: goto          9
+        42: dload_1
+        43: dreturn
+      LineNumberTable:
+        line 57: 0
+        line 58: 7
+        line 59: 18
+        line 60: 29
+        line 58: 36
+        line 63: 42
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            9      33     3     i   I
+            0      44     0  this   Lcom/example/math/Statistics;
+            7      37     1 result   D
+      StackMapTable: number_of_entries = 3
+        frame_type = 253 /* append */
+          offset_delta = 9
+          locals = [ double, int ]
+        frame_type = 26 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+
+  public double max();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=4, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field values:[D
+         4: iconst_0
+         5: daload
+         6: dstore_1
+         7: iconst_1
+         8: istore_3
+         9: iload_3
+        10: aload_0
+        11: getfield      #20                 // Field values:[D
+        14: arraylength
+        15: if_icmpge     42
+        18: aload_0
+        19: getfield      #20                 // Field values:[D
+        22: iload_3
+        23: daload
+        24: dload_1
+        25: dcmpl
+        26: ifle          36
+        29: aload_0
+        30: getfield      #20                 // Field values:[D
+        33: iload_3
+        34: daload
+        35: dstore_1
+        36: iinc          3, 1
+        39: goto          9
+        42: dload_1
+        43: dreturn
+      LineNumberTable:
+        line 67: 0
+        line 68: 7
+        line 69: 9
+        line 70: 18
+        line 71: 29
+        line 73: 36
+        line 75: 42
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      44     0  this   Lcom/example/math/Statistics;
+            7      37     1 result   D
+            9      35     3     i   I
+      StackMapTable: number_of_entries = 3
+        frame_type = 253 /* append */
+          offset_delta = 9
+          locals = [ double, int ]
+        frame_type = 26 /* same */
+        frame_type = 5 /* same */
+
+  public java.util.List<java.lang.Double> modes();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=9, args_size=1
+         0: new           #45                 // class java/util/HashMap
+         3: dup
+         4: invokespecial #47                 // Method java/util/HashMap."<init>":()V
+         7: astore_1
+         8: iconst_0
+         9: istore_2
+        10: aload_0
+        11: getfield      #20                 // Field values:[D
+        14: astore_3
+        15: aload_3
+        16: arraylength
+        17: istore        4
+        19: iconst_0
+        20: istore        5
+        22: iload         5
+        24: iload         4
+        26: if_icmpge     92
+        29: aload_3
+        30: iload         5
+        32: daload
+        33: dstore        6
+        35: aload_1
+        36: dload         6
+        38: invokestatic  #48                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+        41: iconst_0
+        42: invokestatic  #54                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+        45: invokeinterface #59,  3           // InterfaceMethod java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        50: checkcast     #55                 // class java/lang/Integer
+        53: invokevirtual #65                 // Method java/lang/Integer.intValue:()I
+        56: iconst_1
+        57: iadd
+        58: istore        8
+        60: aload_1
+        61: dload         6
+        63: invokestatic  #48                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+        66: iload         8
+        68: invokestatic  #54                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+        71: invokeinterface #69,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        76: pop
+        77: iload         8
+        79: iload_2
+        80: if_icmple     86
+        83: iload         8
+        85: istore_2
+        86: iinc          5, 1
+        89: goto          22
+        92: new           #72                 // class java/util/ArrayList
+        95: dup
+        96: invokespecial #74                 // Method java/util/ArrayList."<init>":()V
+        99: astore_3
+       100: aload_1
+       101: invokeinterface #75,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+       106: invokeinterface #79,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       111: astore        4
+       113: aload         4
+       115: invokeinterface #85,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+       120: ifeq          172
+       123: aload         4
+       125: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       130: checkcast     #95                 // class java/util/Map$Entry
+       133: astore        5
+       135: aload         5
+       137: invokeinterface #97,  1           // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+       142: checkcast     #55                 // class java/lang/Integer
+       145: invokevirtual #65                 // Method java/lang/Integer.intValue:()I
+       148: iload_2
+       149: if_icmpne     169
+       152: aload_3
+       153: aload         5
+       155: invokeinterface #100,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+       160: checkcast     #49                 // class java/lang/Double
+       163: invokeinterface #103,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       168: pop
+       169: goto          113
+       172: aload_3
+       173: areturn
+      LineNumberTable:
+        line 80: 0
+        line 81: 8
+        line 82: 10
+        line 83: 35
+        line 84: 60
+        line 85: 77
+        line 86: 83
+        line 82: 86
+        line 89: 92
+        line 90: 100
+        line 91: 135
+        line 92: 152
+        line 94: 169
+        line 95: 172
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           60      26     8     c   I
+           35      51     6     v   D
+          135      34     5 entry   Ljava/util/Map$Entry;
+            0     174     0  this   Lcom/example/math/Statistics;
+            8     166     1 counts   Ljava/util/Map;
+           10     164     2 bestCount   I
+          100      74     3 result   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+          135      34     5 entry   Ljava/util/Map$Entry<Ljava/lang/Double;Ljava/lang/Integer;>;
+            8     166     1 counts   Ljava/util/Map<Ljava/lang/Double;Ljava/lang/Integer;>;
+          100      74     3 result   Ljava/util/List<Ljava/lang/Double;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 255 /* full_frame */
+          offset_delta = 22
+          locals = [ class com/example/math/Statistics, class java/util/Map, int, class "[D", int, int ]
+          stack = []
+        frame_type = 63 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 5
+        frame_type = 253 /* append */
+          offset_delta = 20
+          locals = [ class java/util/List, class java/util/Iterator ]
+        frame_type = 55 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 2
+    Signature: #146                         // ()Ljava/util/List<Ljava/lang/Double;>;
+
+  private static void bubbleSort(double[]);
+    descriptor: ([D)V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=5, locals=7, args_size=1
+         0: aload_0
+         1: arraylength
+         2: istore_1
+         3: iconst_0
+         4: istore_2
+         5: iload_2
+         6: iload_1
+         7: iconst_1
+         8: isub
+         9: if_icmpge     86
+        12: iconst_0
+        13: istore_3
+        14: iconst_0
+        15: istore        4
+        17: iload         4
+        19: iload_1
+        20: iconst_1
+        21: isub
+        22: iload_2
+        23: isub
+        24: if_icmpge     73
+        27: aload_0
+        28: iload         4
+        30: daload
+        31: aload_0
+        32: iload         4
+        34: iconst_1
+        35: iadd
+        36: daload
+        37: dcmpl
+        38: ifle          67
+        41: aload_0
+        42: iload         4
+        44: daload
+        45: dstore        5
+        47: aload_0
+        48: iload         4
+        50: aload_0
+        51: iload         4
+        53: iconst_1
+        54: iadd
+        55: daload
+        56: dastore
+        57: aload_0
+        58: iload         4
+        60: iconst_1
+        61: iadd
+        62: dload         5
+        64: dastore
+        65: iconst_1
+        66: istore_3
+        67: iinc          4, 1
+        70: goto          17
+        73: iload_3
+        74: ifne          80
+        77: goto          86
+        80: iinc          2, 1
+        83: goto          5
+        86: return
+      LineNumberTable:
+        line 100: 0
+        line 101: 3
+        line 102: 12
+        line 103: 14
+        line 104: 27
+        line 105: 41
+        line 106: 47
+        line 107: 57
+        line 108: 65
+        line 103: 67
+        line 111: 73
+        line 112: 77
+        line 101: 80
+        line 115: 86
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           47      20     5   tmp   D
+           17      56     4     j   I
+           14      66     3 swapped   Z
+            5      81     2     i   I
+            0      87     0 array   [D
+            3      84     1     n   I
+      StackMapTable: number_of_entries = 6
+        frame_type = 253 /* append */
+          offset_delta = 5
+          locals = [ int, int ]
+        frame_type = 253 /* append */
+          offset_delta = 11
+          locals = [ int, int ]
+        frame_type = 49 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+        frame_type = 250 /* chop */
+          offset_delta = 6
+        frame_type = 250 /* chop */
+          offset_delta = 5
+    MethodParameters:
+      Name                           Flags
+      array
+}
+SourceFile: "Statistics.java"
+InnerClasses:
+  public static #156= #95 of #60;         // Entry=class java/util/Map$Entry of class java/util/Map

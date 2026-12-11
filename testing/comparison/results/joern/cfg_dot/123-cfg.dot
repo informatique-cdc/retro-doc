@@ -1,0 +1,93 @@
+digraph "apply" {  
+node [shape="rect"];  
+"141733920878" [label = <RETURN, 51<BR/>return result;> ]
+"68719477881" [label = <IDENTIFIER, 26<BR/>this<BR/>switch(this)> ]
+"30064772457" [label = <&lt;operator&gt;.fieldAccess, 27<BR/>Operation.ADD> ]
+"30064772460" [label = <&lt;operator&gt;.fieldAccess, 30<BR/>Operation.SUBTRACT> ]
+"30064772463" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>Operation.MULTIPLY> ]
+"30064772466" [label = <&lt;operator&gt;.fieldAccess, 36<BR/>Operation.DIVIDE> ]
+"30064772473" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>Operation.MODULO> ]
+"30064772476" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>Operation.POWER> ]
+"176093659164" [label = <TYPE_REF, 27<BR/>Operation> ]
+"55834575142" [label = <FIELD_IDENTIFIER, 27<BR/>ADD> ]
+"30064772458" [label = <&lt;operator&gt;.assignment, 28<BR/>result = a + b> ]
+"176093659165" [label = <TYPE_REF, 30<BR/>Operation> ]
+"55834575143" [label = <FIELD_IDENTIFIER, 30<BR/>SUBTRACT> ]
+"30064772461" [label = <&lt;operator&gt;.assignment, 31<BR/>result = a - b> ]
+"176093659166" [label = <TYPE_REF, 33<BR/>Operation> ]
+"55834575144" [label = <FIELD_IDENTIFIER, 33<BR/>MULTIPLY> ]
+"30064772464" [label = <&lt;operator&gt;.assignment, 34<BR/>result = a * b> ]
+"176093659167" [label = <TYPE_REF, 36<BR/>Operation> ]
+"55834575145" [label = <FIELD_IDENTIFIER, 36<BR/>DIVIDE> ]
+"30064772471" [label = <&lt;operator&gt;.assignment, 40<BR/>result = a / b> ]
+"176093659168" [label = <TYPE_REF, 42<BR/>Operation> ]
+"55834575146" [label = <FIELD_IDENTIFIER, 42<BR/>MODULO> ]
+"30064772474" [label = <&lt;operator&gt;.assignment, 43<BR/>result = a % b> ]
+"176093659169" [label = <TYPE_REF, 45<BR/>Operation> ]
+"55834575147" [label = <FIELD_IDENTIFIER, 45<BR/>POWER> ]
+"30064772477" [label = <&lt;operator&gt;.assignment, 46<BR/>result = Math.pow(a, b)> ]
+"30064772459" [label = <&lt;operator&gt;.addition, 28<BR/>a + b> ]
+"30064772462" [label = <&lt;operator&gt;.subtraction, 31<BR/>a - b> ]
+"30064772465" [label = <&lt;operator&gt;.multiplication, 34<BR/>a * b> ]
+"30064772467" [label = <&lt;operator&gt;.equals, 37<BR/>b == 0> ]
+"30064772472" [label = <&lt;operator&gt;.division, 40<BR/>a / b> ]
+"30064772475" [label = <&lt;operator&gt;.modulo, 43<BR/>a % b> ]
+"30064772478" [label = <pow, 46<BR/>Math.pow(a, b)> ]
+"30064772479" [label = <&lt;operator&gt;.assignment, 49<BR/>$obj1 = new IllegalStateException(&quot;Op&eacute;ration in...> ]
+"30064772481" [label = <&lt;init&gt;, 49<BR/>new IllegalStateException(&quot;Op&eacute;ration inconnue :...> ]
+"30064772480" [label = <&lt;operator&gt;.alloc, 49<BR/>new IllegalStateException(&quot;Op&eacute;ration inconnue :...> ]
+"30064772482" [label = <&lt;operator&gt;.addition, 49<BR/>&quot;Op&eacute;ration inconnue : &quot; + this> ]
+"30064772468" [label = <&lt;operator&gt;.assignment, 38<BR/>$obj0 = new ArithmeticException(&quot;Division par z...> ]
+"30064772470" [label = <&lt;init&gt;, 38<BR/>new ArithmeticException(&quot;Division par z&eacute;ro&quot;)> ]
+"30064772469" [label = <&lt;operator&gt;.alloc, 38<BR/>new ArithmeticException(&quot;Division par z&eacute;ro&quot;)> ]
+"107374182523" [label = <METHOD, 24<BR/>apply> ]
+"124554051707" [label = <METHOD_RETURN, 24<BR/>double> ]
+  "141733920878" -> "124554051707" 
+  "68719477881" -> "176093659164" 
+  "68719477881" -> "176093659165" 
+  "68719477881" -> "176093659166" 
+  "68719477881" -> "176093659167" 
+  "68719477881" -> "176093659168" 
+  "68719477881" -> "176093659169" 
+  "68719477881" -> "30064772480" 
+  "30064772457" -> "30064772459" 
+  "30064772460" -> "30064772462" 
+  "30064772463" -> "30064772465" 
+  "30064772466" -> "30064772467" 
+  "30064772473" -> "30064772475" 
+  "30064772476" -> "30064772478" 
+  "176093659164" -> "55834575142" 
+  "55834575142" -> "30064772457" 
+  "30064772458" -> "141733920878" 
+  "176093659165" -> "55834575143" 
+  "55834575143" -> "30064772460" 
+  "30064772461" -> "141733920878" 
+  "176093659166" -> "55834575144" 
+  "55834575144" -> "30064772463" 
+  "30064772464" -> "141733920878" 
+  "176093659167" -> "55834575145" 
+  "55834575145" -> "30064772466" 
+  "30064772471" -> "141733920878" 
+  "176093659168" -> "55834575146" 
+  "55834575146" -> "30064772473" 
+  "30064772474" -> "141733920878" 
+  "176093659169" -> "55834575147" 
+  "55834575147" -> "30064772476" 
+  "30064772477" -> "141733920878" 
+  "30064772459" -> "30064772458" 
+  "30064772462" -> "30064772461" 
+  "30064772465" -> "30064772464" 
+  "30064772467" -> "30064772469" 
+  "30064772467" -> "30064772472" 
+  "30064772472" -> "30064772471" 
+  "30064772475" -> "30064772474" 
+  "30064772478" -> "30064772477" 
+  "30064772479" -> "30064772482" 
+  "30064772481" -> "124554051707" 
+  "30064772480" -> "30064772479" 
+  "30064772482" -> "30064772481" 
+  "30064772468" -> "30064772470" 
+  "30064772470" -> "124554051707" 
+  "30064772469" -> "30064772468" 
+  "107374182523" -> "68719477881" 
+}

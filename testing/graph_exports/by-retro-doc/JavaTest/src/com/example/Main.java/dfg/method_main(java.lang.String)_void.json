@@ -1,0 +1,29 @@
+{
+  "scope": "method:com.example.Main#main(java.lang.String):void",
+  "method_name": "main",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "args",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.Main#main(java.lang.String):void:args",
+      "var_kind": "param",
+      "type_simple": "String[]",
+      "type_fqn": "java.lang.String"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.Main#main(java.lang.String):void:args": [
+      0
+    ]
+  },
+  "uses": {},
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

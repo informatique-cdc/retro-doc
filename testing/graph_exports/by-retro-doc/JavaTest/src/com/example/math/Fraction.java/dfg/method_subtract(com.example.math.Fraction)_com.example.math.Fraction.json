@@ -1,0 +1,29 @@
+{
+  "scope": "method:com.example.math.Fraction#subtract(com.example.math.Fraction):com.example.math.Fraction",
+  "method_name": "subtract",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "other",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Fraction#subtract(com.example.math.Fraction):com.example.math.Fraction:other",
+      "var_kind": "param",
+      "type_simple": "Fraction",
+      "type_fqn": "com.example.math.Fraction"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.math.Fraction#subtract(com.example.math.Fraction):com.example.math.Fraction:other": [
+      0
+    ]
+  },
+  "uses": {},
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

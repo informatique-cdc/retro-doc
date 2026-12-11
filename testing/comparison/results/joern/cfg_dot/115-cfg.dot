@@ -1,0 +1,62 @@
+digraph "transpose" {  
+node [shape="rect"];  
+"30064772306" [label = <&lt;operator&gt;.assignment, 83<BR/>Matrix result = new Matrix(cols, rows)> ]
+"30064772308" [label = <&lt;init&gt;, 83<BR/>new Matrix(cols, rows)> ]
+"141733920868" [label = <RETURN, 89<BR/>return result;> ]
+"30064772307" [label = <&lt;operator&gt;.alloc, 83<BR/>new Matrix(cols, rows)> ]
+"30064772309" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>this.cols> ]
+"30064772310" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>this.rows> ]
+"30064772312" [label = <&lt;operator&gt;.lessThan, 84<BR/>i &lt; rows> ]
+"30064772314" [label = <&lt;operator&gt;.postIncrement, 84<BR/>i++> ]
+"55834575107" [label = <FIELD_IDENTIFIER, 83<BR/>cols> ]
+"55834575108" [label = <FIELD_IDENTIFIER, 83<BR/>rows> ]
+"30064772311" [label = <&lt;operator&gt;.assignment, 84<BR/>int i = 0> ]
+"30064772313" [label = <&lt;operator&gt;.fieldAccess, 84<BR/>this.rows> ]
+"55834575109" [label = <FIELD_IDENTIFIER, 84<BR/>rows> ]
+"30064772316" [label = <&lt;operator&gt;.lessThan, 85<BR/>j &lt; cols> ]
+"30064772318" [label = <&lt;operator&gt;.postIncrement, 85<BR/>j++> ]
+"30064772315" [label = <&lt;operator&gt;.assignment, 85<BR/>int j = 0> ]
+"30064772317" [label = <&lt;operator&gt;.fieldAccess, 85<BR/>this.cols> ]
+"30064772319" [label = <&lt;operator&gt;.assignment, 86<BR/>result.data[j][i] = data[i][j]> ]
+"55834575110" [label = <FIELD_IDENTIFIER, 85<BR/>cols> ]
+"30064772320" [label = <&lt;operator&gt;.indexAccess, 86<BR/>result.data[j][i]> ]
+"30064772323" [label = <&lt;operator&gt;.indexAccess, 86<BR/>data[i][j]> ]
+"30064772321" [label = <&lt;operator&gt;.indexAccess, 86<BR/>result.data[j]> ]
+"30064772324" [label = <&lt;operator&gt;.indexAccess, 86<BR/>data[i]> ]
+"30064772322" [label = <&lt;operator&gt;.fieldAccess, 86<BR/>result.data> ]
+"30064772325" [label = <&lt;operator&gt;.fieldAccess, 86<BR/>this.data> ]
+"55834575111" [label = <FIELD_IDENTIFIER, 86<BR/>data> ]
+"55834575112" [label = <FIELD_IDENTIFIER, 86<BR/>data> ]
+"107374182515" [label = <METHOD, 82<BR/>transpose> ]
+"124554051699" [label = <METHOD_RETURN, 82<BR/>com.example.math.Matrix> ]
+  "30064772306" -> "55834575107" 
+  "30064772308" -> "30064772311" 
+  "141733920868" -> "124554051699" 
+  "30064772307" -> "30064772306" 
+  "30064772309" -> "55834575108" 
+  "30064772310" -> "30064772308" 
+  "30064772312" -> "30064772315" 
+  "30064772312" -> "141733920868" 
+  "30064772314" -> "55834575109" 
+  "55834575107" -> "30064772309" 
+  "55834575108" -> "30064772310" 
+  "30064772311" -> "55834575109" 
+  "30064772313" -> "30064772312" 
+  "55834575109" -> "30064772313" 
+  "30064772316" -> "55834575111" 
+  "30064772316" -> "30064772314" 
+  "30064772318" -> "55834575110" 
+  "30064772315" -> "55834575110" 
+  "30064772317" -> "30064772316" 
+  "30064772319" -> "30064772318" 
+  "55834575110" -> "30064772317" 
+  "30064772320" -> "55834575112" 
+  "30064772323" -> "30064772319" 
+  "30064772321" -> "30064772320" 
+  "30064772324" -> "30064772323" 
+  "30064772322" -> "30064772321" 
+  "30064772325" -> "30064772324" 
+  "55834575111" -> "30064772322" 
+  "55834575112" -> "30064772325" 
+  "107374182515" -> "30064772307" 
+}

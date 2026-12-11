@@ -1,0 +1,141 @@
+{
+  "method": "com.example.math.Matrix.set:void(int,int,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public void set(int i, int j, double value)",
+      "line": 50,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 51,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "FIELD_IDENTIFIER",
+      "label": "data",
+      "line": 51,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "this.data",
+      "line": 51,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 51,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "data[i]",
+      "line": 51,
+      "column": 9,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 51,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "data[i][j]",
+      "line": 51,
+      "column": 9,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "value",
+      "line": 51,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "data[i][j] = value",
+      "line": 51,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "exit",
+      "label": "RET",
+      "line": 50,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    }
+  ],
+  "metrics": {
+    "nodes_count": 11,
+    "edges_count": 10,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

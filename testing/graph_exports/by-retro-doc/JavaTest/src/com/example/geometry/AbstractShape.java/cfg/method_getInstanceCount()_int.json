@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.AbstractShape#getInstanceCount():int",
+  "method_name": "getInstanceCount",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return instanceCount",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/AbstractShape.java",
+          "line_start": 23,
+          "line_end": 23
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/AbstractShape.java:23:return:ddf66943",
+        "normalized_text": "return instanceCount"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

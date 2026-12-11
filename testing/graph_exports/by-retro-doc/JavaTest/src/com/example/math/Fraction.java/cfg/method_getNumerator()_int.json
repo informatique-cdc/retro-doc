@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.math.Fraction#getNumerator():int",
+  "method_name": "getNumerator",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return numerator",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Fraction.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:32:return:5fc985db",
+        "normalized_text": "return numerator"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

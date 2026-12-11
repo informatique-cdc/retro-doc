@@ -1,0 +1,170 @@
+{
+  "scope": "method:com.example.math.Fraction#equals(java.lang.Object):boolean",
+  "method_name": "equals",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "obj",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Fraction#equals(java.lang.Object):boolean:obj",
+      "var_kind": "param",
+      "type_simple": "Object",
+      "type_fqn": "java.lang.Object"
+    },
+    {
+      "id": 1,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 77,
+        "line_end": 77
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:77:use:9b5c0b85",
+      "line": 77
+    },
+    {
+      "id": 2,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 80,
+        "line_end": 80
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:80:use:9b5c0b85",
+      "line": 80
+    },
+    {
+      "id": 3,
+      "variable": "other",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:other",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 83,
+        "line_end": 83
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:83:def:7d0c6e5c",
+      "line": 83,
+      "type_simple": "Fraction"
+    },
+    {
+      "id": 4,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 83,
+        "line_end": 83
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:83:use:9b5c0b85",
+      "line": 83
+    },
+    {
+      "id": 5,
+      "variable": "numerator",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Fraction#numerator:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:84:use:36a3278a",
+      "line": 84,
+      "owner_fqn": "com.example.math.Fraction",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 6,
+      "variable": "denominator",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Fraction#denominator:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:84:use:daffbbff",
+      "line": 84,
+      "owner_fqn": "com.example.math.Fraction",
+      "type_simple": "int",
+      "type_fqn": "int"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:other",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.Fraction#equals(java.lang.Object):boolean:obj": [
+      0
+    ],
+    "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:other": [
+      3
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.Fraction#equals(java.lang.Object):boolean:0:obj": [
+      1,
+      2,
+      4
+    ],
+    "field:com.example.math.Fraction#numerator:int": [
+      5
+    ],
+    "field:com.example.math.Fraction#denominator:int": [
+      6
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 5,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

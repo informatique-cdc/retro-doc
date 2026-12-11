@@ -1,0 +1,38 @@
+digraph "midpoint" {  
+node [shape="rect"];  
+"141733920783" [label = <RETURN, 37<BR/>return new Point((x + other.x) / 2, (y + other....> ]
+"30064771439" [label = <&lt;operator&gt;.assignment, 37<BR/>$obj1 = new Point((x + other.x) / 2, (y + other...> ]
+"30064771441" [label = <&lt;init&gt;, 37<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"30064771440" [label = <&lt;operator&gt;.alloc, 37<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"30064771442" [label = <&lt;operator&gt;.division, 37<BR/>(x + other.x) / 2> ]
+"30064771446" [label = <&lt;operator&gt;.division, 37<BR/>(y + other.y) / 2> ]
+"30064771443" [label = <&lt;operator&gt;.addition, 37<BR/>x + other.x> ]
+"30064771447" [label = <&lt;operator&gt;.addition, 37<BR/>y + other.y> ]
+"30064771444" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>this.x> ]
+"30064771445" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>other.x> ]
+"30064771448" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>this.y> ]
+"30064771449" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>other.y> ]
+"55834574925" [label = <FIELD_IDENTIFIER, 37<BR/>x> ]
+"55834574926" [label = <FIELD_IDENTIFIER, 37<BR/>x> ]
+"55834574927" [label = <FIELD_IDENTIFIER, 37<BR/>y> ]
+"55834574928" [label = <FIELD_IDENTIFIER, 37<BR/>y> ]
+"107374182428" [label = <METHOD, 36<BR/>midpoint> ]
+"124554051612" [label = <METHOD_RETURN, 36<BR/>com.example.geometry.Point> ]
+  "141733920783" -> "124554051612" 
+  "30064771439" -> "55834574925" 
+  "30064771441" -> "141733920783" 
+  "30064771440" -> "30064771439" 
+  "30064771442" -> "55834574927" 
+  "30064771446" -> "30064771441" 
+  "30064771443" -> "30064771442" 
+  "30064771447" -> "30064771446" 
+  "30064771444" -> "55834574926" 
+  "30064771445" -> "30064771443" 
+  "30064771448" -> "55834574928" 
+  "30064771449" -> "30064771447" 
+  "55834574925" -> "30064771444" 
+  "55834574926" -> "30064771445" 
+  "55834574927" -> "30064771448" 
+  "55834574928" -> "30064771449" 
+  "107374182428" -> "30064771440" 
+}

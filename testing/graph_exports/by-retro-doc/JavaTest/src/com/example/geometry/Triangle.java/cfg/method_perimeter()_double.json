@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Triangle#perimeter():double",
+  "method_name": "perimeter",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return str.distanceTo(b) + str.distanceTo(c) + str.distanceTo(a)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 41,
+          "line_end": 41
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:41:return:1b32ad29",
+        "normalized_text": "return str.distanceTo(b) + str.distanceTo(c) + str.distanceTo(a)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

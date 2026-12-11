@@ -1,0 +1,451 @@
+{
+  "scope": "method:com.example.geometry.Point#rotate(double):com.example.geometry.Point",
+  "method_name": "rotate",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "angle",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:angle",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "cos",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:42:def:94ff81e4",
+      "line": 42,
+      "type_simple": "double"
+    },
+    {
+      "id": 2,
+      "variable": "angle",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:angle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:42:use:11a9215e",
+      "line": 42
+    },
+    {
+      "id": 3,
+      "variable": "sin",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 43,
+        "line_end": 43
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:43:def:464104ca",
+      "line": 43,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "angle",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:angle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 43,
+        "line_end": 43
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:43:use:11a9215e",
+      "line": 43
+    },
+    {
+      "id": 5,
+      "variable": "newX",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:def:20b8055c",
+      "line": 44,
+      "type_simple": "double"
+    },
+    {
+      "id": 6,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:use:11f6ad8e",
+      "line": 44,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 7,
+      "variable": "cos",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:use:5bcc2c4d",
+      "line": 44
+    },
+    {
+      "id": 8,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:use:95cb0bfd",
+      "line": 44,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 9,
+      "variable": "sin",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:use:7d14c04a",
+      "line": 44
+    },
+    {
+      "id": 10,
+      "variable": "newY",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:def:236ef721",
+      "line": 45,
+      "type_simple": "double"
+    },
+    {
+      "id": 11,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:use:11f6ad8e",
+      "line": 45,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 12,
+      "variable": "sin",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:use:7d14c04a",
+      "line": 45
+    },
+    {
+      "id": 13,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:use:95cb0bfd",
+      "line": 45,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 14,
+      "variable": "cos",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:use:5bcc2c4d",
+      "line": 45
+    },
+    {
+      "id": 15,
+      "variable": "newX",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 46,
+        "line_end": 46
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:46:use:4d6926b9",
+      "line": 46
+    },
+    {
+      "id": 16,
+      "variable": "newY",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 46,
+        "line_end": 46
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:46:use:44512f49",
+      "line": 46
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:angle",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:angle",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 16,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 10,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "confidence": 1.0
+    },
+    {
+      "from": 13,
+      "to": 10,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 10,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:angle": [
+      0
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos": [
+      1
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin": [
+      3
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX": [
+      5
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY": [
+      10
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:angle": [
+      2,
+      4
+    ],
+    "field:com.example.geometry.Point#x:double": [
+      6,
+      11
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:cos": [
+      7,
+      14
+    ],
+    "field:com.example.geometry.Point#y:double": [
+      8,
+      13
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:sin": [
+      9,
+      12
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newX": [
+      15
+    ],
+    "local:method:com.example.geometry.Point#rotate(double):com.example.geometry.Point:0:newY": [
+      16
+    ]
+  },
+  "metrics": {
+    "defs_count": 5,
+    "uses_count": 12,
+    "writes_count": 0,
+    "variables_count": 7
+  }
+}

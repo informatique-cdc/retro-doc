@@ -1,0 +1,597 @@
+  Compiled from "Fraction.java"
+public class com.example.math.Fraction extends java.lang.Object implements java.lang.Comparable<com.example.math.Fraction>
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #21                         // com/example/math/Fraction
+  super_class: #2                         // java/lang/Object
+  interfaces: 1, fields: 2, methods: 15, attributes: 4
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Class              #8            // java/lang/ArithmeticException
+    #8 = Utf8               java/lang/ArithmeticException
+    #9 = String             #10           // Dénominateur nul
+   #10 = Utf8               Dénominateur nul
+   #11 = Methodref          #7.#12        // java/lang/ArithmeticException."<init>":(Ljava/lang/String;)V
+   #12 = NameAndType        #5:#13        // "<init>":(Ljava/lang/String;)V
+   #13 = Utf8               (Ljava/lang/String;)V
+   #14 = Methodref          #15.#16       // com/example/math/MathUtils.gcd:(II)I
+   #15 = Class              #17           // com/example/math/MathUtils
+   #16 = NameAndType        #18:#19       // gcd:(II)I
+   #17 = Utf8               com/example/math/MathUtils
+   #18 = Utf8               gcd
+   #19 = Utf8               (II)I
+   #20 = Fieldref           #21.#22       // com/example/math/Fraction.numerator:I
+   #21 = Class              #23           // com/example/math/Fraction
+   #22 = NameAndType        #24:#25       // numerator:I
+   #23 = Utf8               com/example/math/Fraction
+   #24 = Utf8               numerator
+   #25 = Utf8               I
+   #26 = Fieldref           #21.#27       // com/example/math/Fraction.denominator:I
+   #27 = NameAndType        #28:#25       // denominator:I
+   #28 = Utf8               denominator
+   #29 = Methodref          #21.#30       // com/example/math/Fraction."<init>":(II)V
+   #30 = NameAndType        #5:#31        // "<init>":(II)V
+   #31 = Utf8               (II)V
+   #32 = Methodref          #21.#33       // com/example/math/Fraction.negate:()Lcom/example/math/Fraction;
+   #33 = NameAndType        #34:#35       // negate:()Lcom/example/math/Fraction;
+   #34 = Utf8               negate
+   #35 = Utf8               ()Lcom/example/math/Fraction;
+   #36 = Methodref          #21.#37       // com/example/math/Fraction.add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+   #37 = NameAndType        #38:#39       // add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+   #38 = Utf8               add
+   #39 = Utf8               (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+   #40 = String             #41           // Division par zéro
+   #41 = Utf8               Division par zéro
+   #42 = Methodref          #43.#44       // java/lang/Long.compare:(JJ)I
+   #43 = Class              #45           // java/lang/Long
+   #44 = NameAndType        #46:#47       // compare:(JJ)I
+   #45 = Utf8               java/lang/Long
+   #46 = Utf8               compare
+   #47 = Utf8               (JJ)I
+   #48 = Methodref          #49.#50       // java/lang/String.valueOf:(I)Ljava/lang/String;
+   #49 = Class              #51           // java/lang/String
+   #50 = NameAndType        #52:#53       // valueOf:(I)Ljava/lang/String;
+   #51 = Utf8               java/lang/String
+   #52 = Utf8               valueOf
+   #53 = Utf8               (I)Ljava/lang/String;
+   #54 = InvokeDynamic      #0:#55        // #0:makeConcatWithConstants:(II)Ljava/lang/String;
+   #55 = NameAndType        #56:#57       // makeConcatWithConstants:(II)Ljava/lang/String;
+   #56 = Utf8               makeConcatWithConstants
+   #57 = Utf8               (II)Ljava/lang/String;
+   #58 = Methodref          #21.#59       // com/example/math/Fraction.compareTo:(Lcom/example/math/Fraction;)I
+   #59 = NameAndType        #60:#61       // compareTo:(Lcom/example/math/Fraction;)I
+   #60 = Utf8               compareTo
+   #61 = Utf8               (Lcom/example/math/Fraction;)I
+   #62 = Class              #63           // java/lang/Comparable
+   #63 = Utf8               java/lang/Comparable
+   #64 = Utf8               Code
+   #65 = Utf8               LineNumberTable
+   #66 = Utf8               LocalVariableTable
+   #67 = Utf8               this
+   #68 = Utf8               Lcom/example/math/Fraction;
+   #69 = Utf8               g
+   #70 = Utf8               StackMapTable
+   #71 = Utf8               MethodParameters
+   #72 = Utf8               (I)V
+   #73 = Utf8               wholeNumber
+   #74 = Utf8               getNumerator
+   #75 = Utf8               ()I
+   #76 = Utf8               getDenominator
+   #77 = Utf8               other
+   #78 = Utf8               num
+   #79 = Utf8               den
+   #80 = Utf8               subtract
+   #81 = Utf8               multiply
+   #82 = Utf8               divide
+   #83 = Utf8               toDouble
+   #84 = Utf8               ()D
+   #85 = Utf8               left
+   #86 = Utf8               J
+   #87 = Utf8               right
+   #88 = Utf8               equals
+   #89 = Utf8               (Ljava/lang/Object;)Z
+   #90 = Utf8               obj
+   #91 = Utf8               Ljava/lang/Object;
+   #92 = Utf8               hashCode
+   #93 = Utf8               toString
+   #94 = Utf8               ()Ljava/lang/String;
+   #95 = Utf8               (Ljava/lang/Object;)I
+   #96 = Utf8               Signature
+   #97 = Utf8               Ljava/lang/Object;Ljava/lang/Comparable<Lcom/example/math/Fraction;>;
+   #98 = Utf8               SourceFile
+   #99 = Utf8               Fraction.java
+  #100 = Utf8               BootstrapMethods
+  #101 = String             #102          // \u0001/\u0001
+  #102 = Utf8               \u0001/\u0001
+  #103 = MethodHandle       6:#104        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #104 = Methodref          #105.#106     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #105 = Class              #107          // java/lang/invoke/StringConcatFactory
+  #106 = NameAndType        #56:#108      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #107 = Utf8               java/lang/invoke/StringConcatFactory
+  #108 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #109 = Utf8               InnerClasses
+  #110 = Class              #111          // java/lang/invoke/MethodHandles$Lookup
+  #111 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #112 = Class              #113          // java/lang/invoke/MethodHandles
+  #113 = Utf8               java/lang/invoke/MethodHandles
+  #114 = Utf8               Lookup
+{
+  private final int numerator;
+    descriptor: I
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final int denominator;
+    descriptor: I
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.math.Fraction(int, int);
+    descriptor: (II)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=4, args_size=3
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: iload_2
+         5: ifne          18
+         8: new           #7                  // class java/lang/ArithmeticException
+        11: dup
+        12: ldc           #9                  // String Dénominateur nul
+        14: invokespecial #11                 // Method java/lang/ArithmeticException."<init>":(Ljava/lang/String;)V
+        17: athrow
+        18: iload_2
+        19: ifge          28
+        22: iload_1
+        23: ineg
+        24: istore_1
+        25: iload_2
+        26: ineg
+        27: istore_2
+        28: iload_1
+        29: iload_2
+        30: invokestatic  #14                 // Method com/example/math/MathUtils.gcd:(II)I
+        33: istore_3
+        34: iload_3
+        35: ifne          40
+        38: iconst_1
+        39: istore_3
+        40: aload_0
+        41: iload_1
+        42: iload_3
+        43: idiv
+        44: putfield      #20                 // Field numerator:I
+        47: aload_0
+        48: iload_2
+        49: iload_3
+        50: idiv
+        51: putfield      #26                 // Field denominator:I
+        54: return
+      LineNumberTable:
+        line 11: 0
+        line 12: 4
+        line 13: 8
+        line 15: 18
+        line 16: 22
+        line 17: 25
+        line 19: 28
+        line 20: 34
+        line 21: 38
+        line 23: 40
+        line 24: 47
+        line 25: 54
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      55     0  this   Lcom/example/math/Fraction;
+            0      55     1 numerator   I
+            0      55     2 denominator   I
+           34      21     3     g   I
+      StackMapTable: number_of_entries = 3
+        frame_type = 255 /* full_frame */
+          offset_delta = 18
+          locals = [ class com/example/math/Fraction, int, int ]
+          stack = []
+        frame_type = 9 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 11
+          locals = [ int ]
+    MethodParameters:
+      Name                           Flags
+      numerator
+      denominator
+
+  public com.example.math.Fraction(int);
+    descriptor: (I)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: iload_1
+         2: iconst_1
+         3: invokespecial #29                 // Method "<init>":(II)V
+         6: return
+      LineNumberTable:
+        line 28: 0
+        line 29: 6
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       7     0  this   Lcom/example/math/Fraction;
+            0       7     1 wholeNumber   I
+    MethodParameters:
+      Name                           Flags
+      wholeNumber
+
+  public int getNumerator();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field numerator:I
+         4: ireturn
+      LineNumberTable:
+        line 32: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/math/Fraction;
+
+  public int getDenominator();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #26                 // Field denominator:I
+         4: ireturn
+      LineNumberTable:
+        line 36: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/math/Fraction;
+
+  public com.example.math.Fraction add(com.example.math.Fraction);
+    descriptor: (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=4, args_size=2
+         0: aload_0
+         1: getfield      #20                 // Field numerator:I
+         4: aload_1
+         5: getfield      #26                 // Field denominator:I
+         8: imul
+         9: aload_1
+        10: getfield      #20                 // Field numerator:I
+        13: aload_0
+        14: getfield      #26                 // Field denominator:I
+        17: imul
+        18: iadd
+        19: istore_2
+        20: aload_0
+        21: getfield      #26                 // Field denominator:I
+        24: aload_1
+        25: getfield      #26                 // Field denominator:I
+        28: imul
+        29: istore_3
+        30: new           #21                 // class com/example/math/Fraction
+        33: dup
+        34: iload_2
+        35: iload_3
+        36: invokespecial #29                 // Method "<init>":(II)V
+        39: areturn
+      LineNumberTable:
+        line 40: 0
+        line 41: 20
+        line 42: 30
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      40     0  this   Lcom/example/math/Fraction;
+            0      40     1 other   Lcom/example/math/Fraction;
+           20      20     2   num   I
+           30      10     3   den   I
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.math.Fraction subtract(com.example.math.Fraction);
+    descriptor: (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: invokevirtual #32                 // Method negate:()Lcom/example/math/Fraction;
+         5: invokevirtual #36                 // Method add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+         8: areturn
+      LineNumberTable:
+        line 46: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       9     0  this   Lcom/example/math/Fraction;
+            0       9     1 other   Lcom/example/math/Fraction;
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.math.Fraction multiply(com.example.math.Fraction);
+    descriptor: (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=2, args_size=2
+         0: new           #21                 // class com/example/math/Fraction
+         3: dup
+         4: aload_0
+         5: getfield      #20                 // Field numerator:I
+         8: aload_1
+         9: getfield      #20                 // Field numerator:I
+        12: imul
+        13: aload_0
+        14: getfield      #26                 // Field denominator:I
+        17: aload_1
+        18: getfield      #26                 // Field denominator:I
+        21: imul
+        22: invokespecial #29                 // Method "<init>":(II)V
+        25: areturn
+      LineNumberTable:
+        line 50: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      26     0  this   Lcom/example/math/Fraction;
+            0      26     1 other   Lcom/example/math/Fraction;
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.math.Fraction divide(com.example.math.Fraction);
+    descriptor: (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=2, args_size=2
+         0: aload_1
+         1: getfield      #20                 // Field numerator:I
+         4: ifne          17
+         7: new           #7                  // class java/lang/ArithmeticException
+        10: dup
+        11: ldc           #40                 // String Division par zéro
+        13: invokespecial #11                 // Method java/lang/ArithmeticException."<init>":(Ljava/lang/String;)V
+        16: athrow
+        17: new           #21                 // class com/example/math/Fraction
+        20: dup
+        21: aload_0
+        22: getfield      #20                 // Field numerator:I
+        25: aload_1
+        26: getfield      #26                 // Field denominator:I
+        29: imul
+        30: aload_0
+        31: getfield      #26                 // Field denominator:I
+        34: aload_1
+        35: getfield      #20                 // Field numerator:I
+        38: imul
+        39: invokespecial #29                 // Method "<init>":(II)V
+        42: areturn
+      LineNumberTable:
+        line 54: 0
+        line 55: 7
+        line 57: 17
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      43     0  this   Lcom/example/math/Fraction;
+            0      43     1 other   Lcom/example/math/Fraction;
+      StackMapTable: number_of_entries = 1
+        frame_type = 17 /* same */
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public com.example.math.Fraction negate();
+    descriptor: ()Lcom/example/math/Fraction;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: new           #21                 // class com/example/math/Fraction
+         3: dup
+         4: aload_0
+         5: getfield      #20                 // Field numerator:I
+         8: ineg
+         9: aload_0
+        10: getfield      #26                 // Field denominator:I
+        13: invokespecial #29                 // Method "<init>":(II)V
+        16: areturn
+      LineNumberTable:
+        line 61: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      17     0  this   Lcom/example/math/Fraction;
+
+  public double toDouble();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field numerator:I
+         4: i2d
+         5: aload_0
+         6: getfield      #26                 // Field denominator:I
+         9: i2d
+        10: ddiv
+        11: dreturn
+      LineNumberTable:
+        line 65: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      12     0  this   Lcom/example/math/Fraction;
+
+  public int compareTo(com.example.math.Fraction);
+    descriptor: (Lcom/example/math/Fraction;)I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=6, args_size=2
+         0: aload_0
+         1: getfield      #20                 // Field numerator:I
+         4: i2l
+         5: aload_1
+         6: getfield      #26                 // Field denominator:I
+         9: i2l
+        10: lmul
+        11: lstore_2
+        12: aload_1
+        13: getfield      #20                 // Field numerator:I
+        16: i2l
+        17: aload_0
+        18: getfield      #26                 // Field denominator:I
+        21: i2l
+        22: lmul
+        23: lstore        4
+        25: lload_2
+        26: lload         4
+        28: invokestatic  #42                 // Method java/lang/Long.compare:(JJ)I
+        31: ireturn
+      LineNumberTable:
+        line 70: 0
+        line 71: 12
+        line 72: 25
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      32     0  this   Lcom/example/math/Fraction;
+            0      32     1 other   Lcom/example/math/Fraction;
+           12      20     2  left   J
+           25       7     4 right   J
+    MethodParameters:
+      Name                           Flags
+      other
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=3, args_size=2
+         0: aload_0
+         1: aload_1
+         2: if_acmpne     7
+         5: iconst_1
+         6: ireturn
+         7: aload_1
+         8: instanceof    #21                 // class com/example/math/Fraction
+        11: ifne          16
+        14: iconst_0
+        15: ireturn
+        16: aload_1
+        17: checkcast     #21                 // class com/example/math/Fraction
+        20: astore_2
+        21: aload_0
+        22: getfield      #20                 // Field numerator:I
+        25: aload_2
+        26: getfield      #20                 // Field numerator:I
+        29: if_icmpne     47
+        32: aload_0
+        33: getfield      #26                 // Field denominator:I
+        36: aload_2
+        37: getfield      #26                 // Field denominator:I
+        40: if_icmpne     47
+        43: iconst_1
+        44: goto          48
+        47: iconst_0
+        48: ireturn
+      LineNumberTable:
+        line 77: 0
+        line 78: 5
+        line 80: 7
+        line 81: 14
+        line 83: 16
+        line 84: 21
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      49     0  this   Lcom/example/math/Fraction;
+            0      49     1   obj   Ljava/lang/Object;
+           21      28     2 other   Lcom/example/math/Fraction;
+      StackMapTable: number_of_entries = 4
+        frame_type = 7 /* same */
+        frame_type = 8 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 30
+          locals = [ class com/example/math/Fraction ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      obj
+
+  public int hashCode();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: bipush        31
+         2: aload_0
+         3: getfield      #20                 // Field numerator:I
+         6: imul
+         7: aload_0
+         8: getfield      #26                 // Field denominator:I
+        11: iadd
+        12: ireturn
+      LineNumberTable:
+        line 89: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      13     0  this   Lcom/example/math/Fraction;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #26                 // Field denominator:I
+         4: iconst_1
+         5: if_icmpne     18
+         8: aload_0
+         9: getfield      #20                 // Field numerator:I
+        12: invokestatic  #48                 // Method java/lang/String.valueOf:(I)Ljava/lang/String;
+        15: goto          31
+        18: aload_0
+        19: getfield      #20                 // Field numerator:I
+        22: aload_0
+        23: getfield      #26                 // Field denominator:I
+        26: invokedynamic #54,  0             // InvokeDynamic #0:makeConcatWithConstants:(II)Ljava/lang/String;
+        31: areturn
+      LineNumberTable:
+        line 94: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      32     0  this   Lcom/example/math/Fraction;
+      StackMapTable: number_of_entries = 2
+        frame_type = 18 /* same */
+        frame_type = 76 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+
+  public int compareTo(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)I
+    flags: (0x1041) ACC_PUBLIC, ACC_BRIDGE, ACC_SYNTHETIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: checkcast     #21                 // class com/example/math/Fraction
+         5: invokevirtual #58                 // Method compareTo:(Lcom/example/math/Fraction;)I
+         8: ireturn
+      LineNumberTable:
+        line 6: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       9     0  this   Lcom/example/math/Fraction;
+    MethodParameters:
+      Name                           Flags
+      other                          synthetic
+}
+Signature: #97                          // Ljava/lang/Object;Ljava/lang/Comparable<Lcom/example/math/Fraction;>;
+SourceFile: "Fraction.java"
+BootstrapMethods:
+  0: #103 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #101 \u0001/\u0001
+InnerClasses:
+  public static final #114= #110 of #112; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

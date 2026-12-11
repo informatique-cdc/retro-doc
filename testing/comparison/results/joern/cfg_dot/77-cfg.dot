@@ -1,0 +1,12 @@
+digraph "getEvaluationCount" {  
+node [shape="rect"];  
+"141733920826" [label = <RETURN, 55<BR/>return evaluationCount;> ]
+"30064771991" [label = <&lt;operator&gt;.fieldAccess, 55<BR/>this.evaluationCount> ]
+"55834575036" [label = <FIELD_IDENTIFIER, 55<BR/>evaluationCount> ]
+"107374182477" [label = <METHOD, 54<BR/>getEvaluationCount> ]
+"124554051661" [label = <METHOD_RETURN, 54<BR/>int> ]
+  "141733920826" -> "124554051661" 
+  "30064771991" -> "141733920826" 
+  "55834575036" -> "30064771991" 
+  "107374182477" -> "55834575036" 
+}

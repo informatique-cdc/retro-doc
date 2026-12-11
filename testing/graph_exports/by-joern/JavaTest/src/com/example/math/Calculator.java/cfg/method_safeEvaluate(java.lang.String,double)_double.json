@@ -1,0 +1,437 @@
+{
+  "method": "com.example.math.Calculator.safeEvaluate:double(java.lang.String,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public double safeEvaluate(String expression, double defaultValue)",
+      "line": 40,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 41,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "defaultValue",
+      "line": 41,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "double result = defaultValue",
+      "line": 41,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 43,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 43,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "expression",
+      "line": 43,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "this.evaluateRpn(expression)",
+      "line": 43,
+      "column": 22,
+      "method_full_name": "com.example.math.Calculator.evaluateRpn:double(java.lang.String)"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "result = evaluateRpn(expression)",
+      "line": 43,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 45,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 45,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 45,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "\"Erreur arithmétique : \"",
+      "line": 45,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 45,
+      "column": 59,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "e.getMessage()",
+      "line": 45,
+      "column": 59,
+      "method_full_name": "java.lang.ArithmeticException.getMessage:java.lang.String()"
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "\"Erreur arithmétique : \" + e.getMessage()",
+      "line": 45,
+      "column": 32,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "System.out.println(\"Erreur arithmétique : \" + e.getMessage())",
+      "line": 45,
+      "column": 13,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 49,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 49,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 49,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 20,
+      "type": "LITERAL",
+      "label": "\"Évaluation terminée pour : \"",
+      "line": 49,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "expression",
+      "line": 49,
+      "column": 64,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "\"Évaluation terminée pour : \" + expression",
+      "line": 49,
+      "column": 32,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "System.out.println(\"Évaluation terminée pour : \" + expression)",
+      "line": 49,
+      "column": 13,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 51,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "RETURN",
+      "label": "return result;",
+      "line": 51,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "exit",
+      "label": "RET",
+      "line": 40,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 47,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 47,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 47,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 30,
+      "type": "LITERAL",
+      "label": "\"Expression invalide : \"",
+      "line": 47,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 47,
+      "column": 59,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "e.getMessage()",
+      "line": 47,
+      "column": 59,
+      "method_full_name": "java.lang.RuntimeException.getMessage:java.lang.String()"
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "\"Expression invalide : \" + e.getMessage()",
+      "line": 47,
+      "column": 32,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "System.out.println(\"Expression invalide : \" + e.getMessage())",
+      "line": 47,
+      "column": 13,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 27
+    },
+    {
+      "from": 8,
+      "to": 17
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 17
+    }
+  ],
+  "metrics": {
+    "nodes_count": 35,
+    "edges_count": 36,
+    "cyclomatic_complexity": 3,
+    "branch_nodes": 1
+  }
+}

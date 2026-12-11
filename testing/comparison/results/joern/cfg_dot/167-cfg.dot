@@ -1,0 +1,6 @@
+digraph "&lt;operator&gt;.logicalAnd" {  
+node [shape="rect"];  
+"107374182567" [label = <> ]
+"124554051751" [label = <> ]
+  "107374182567" -> "124554051751" 
+}

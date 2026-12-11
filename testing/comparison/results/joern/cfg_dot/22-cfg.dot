@@ -1,0 +1,49 @@
+digraph "intersects" {  
+node [shape="rect"];  
+"30064771400" [label = <&lt;operator&gt;.assignment, 44<BR/>double distance = center.distanceTo(other.center)> ]
+"141733920778" [label = <RETURN, 45<BR/>return distance &lt;= this.radius + other.radius &amp;...> ]
+"30064771401" [label = <distanceTo, 44<BR/>this.center.distanceTo(other.center)> ]
+"30064771404" [label = <&lt;operator&gt;.logicalAnd, 45<BR/>distance &lt;= this.radius + other.radius &amp;&amp; dista...> ]
+"30064771402" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.center> ]
+"30064771403" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>other.center> ]
+"30064771405" [label = <&lt;operator&gt;.lessEqualsThan, 45<BR/>distance &lt;= this.radius + other.radius> ]
+"30064771409" [label = <&lt;operator&gt;.greaterEqualsThan, 46<BR/>distance &gt;= Math.abs(this.radius - other.radius)> ]
+"55834574909" [label = <FIELD_IDENTIFIER, 44<BR/>center> ]
+"55834574910" [label = <FIELD_IDENTIFIER, 44<BR/>center> ]
+"30064771406" [label = <&lt;operator&gt;.addition, 45<BR/>this.radius + other.radius> ]
+"30064771410" [label = <abs, 46<BR/>Math.abs(this.radius - other.radius)> ]
+"30064771407" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>this.radius> ]
+"30064771408" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>other.radius> ]
+"30064771411" [label = <&lt;operator&gt;.subtraction, 46<BR/>this.radius - other.radius> ]
+"55834574911" [label = <FIELD_IDENTIFIER, 45<BR/>radius> ]
+"55834574912" [label = <FIELD_IDENTIFIER, 45<BR/>radius> ]
+"30064771412" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.radius> ]
+"30064771413" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>other.radius> ]
+"55834574913" [label = <FIELD_IDENTIFIER, 46<BR/>radius> ]
+"55834574914" [label = <FIELD_IDENTIFIER, 46<BR/>radius> ]
+"107374182422" [label = <METHOD, 43<BR/>intersects> ]
+"124554051606" [label = <METHOD_RETURN, 43<BR/>boolean> ]
+  "30064771400" -> "55834574911" 
+  "141733920778" -> "124554051606" 
+  "30064771401" -> "30064771400" 
+  "30064771404" -> "141733920778" 
+  "30064771402" -> "55834574910" 
+  "30064771403" -> "30064771401" 
+  "30064771405" -> "30064771404" 
+  "30064771405" -> "55834574913" 
+  "30064771409" -> "30064771404" 
+  "55834574909" -> "30064771402" 
+  "55834574910" -> "30064771403" 
+  "30064771406" -> "30064771405" 
+  "30064771410" -> "30064771409" 
+  "30064771407" -> "55834574912" 
+  "30064771408" -> "30064771406" 
+  "30064771411" -> "30064771410" 
+  "55834574911" -> "30064771407" 
+  "55834574912" -> "30064771408" 
+  "30064771412" -> "55834574914" 
+  "30064771413" -> "30064771411" 
+  "55834574913" -> "30064771412" 
+  "55834574914" -> "30064771413" 
+  "107374182422" -> "55834574909" 
+}

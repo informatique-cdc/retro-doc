@@ -1,0 +1,51 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064772005" [label = <&lt;operator&gt;.assignment, 19<BR/>int g = MathUtils.gcd(numerator, denominator)> ]
+"30064772009" [label = <&lt;operator&gt;.assignment, 23<BR/>this.numerator = numerator / g> ]
+"30064772012" [label = <&lt;operator&gt;.assignment, 24<BR/>this.denominator = denominator / g> ]
+"30064771996" [label = <&lt;operator&gt;.equals, 12<BR/>denominator == 0> ]
+"30064772000" [label = <&lt;operator&gt;.lessThan, 15<BR/>denominator &lt; 0> ]
+"30064772006" [label = <gcd, 19<BR/>MathUtils.gcd(numerator, denominator)> ]
+"30064772007" [label = <&lt;operator&gt;.equals, 20<BR/>g == 0> ]
+"30064772010" [label = <&lt;operator&gt;.fieldAccess, 23<BR/>this.numerator> ]
+"30064772011" [label = <&lt;operator&gt;.division, 23<BR/>numerator / g> ]
+"30064772013" [label = <&lt;operator&gt;.fieldAccess, 24<BR/>this.denominator> ]
+"30064772014" [label = <&lt;operator&gt;.division, 24<BR/>denominator / g> ]
+"30064772001" [label = <&lt;operator&gt;.assignment, 16<BR/>numerator = -numerator> ]
+"30064772003" [label = <&lt;operator&gt;.assignment, 17<BR/>denominator = -denominator> ]
+"30064772008" [label = <&lt;operator&gt;.assignment, 21<BR/>g = 1> ]
+"55834575038" [label = <FIELD_IDENTIFIER, 23<BR/>numerator> ]
+"55834575039" [label = <FIELD_IDENTIFIER, 24<BR/>denominator> ]
+"30064772002" [label = <&lt;operator&gt;.minus, 16<BR/>-numerator> ]
+"30064772004" [label = <&lt;operator&gt;.minus, 17<BR/>-denominator> ]
+"30064771997" [label = <&lt;operator&gt;.assignment, 13<BR/>$obj5 = new ArithmeticException(&quot;D&eacute;nominateur n...> ]
+"30064771999" [label = <&lt;init&gt;, 13<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"30064771998" [label = <&lt;operator&gt;.alloc, 13<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"107374182480" [label = <METHOD, 11<BR/>&lt;init&gt;> ]
+"124554051664" [label = <METHOD_RETURN, 11<BR/>void> ]
+  "30064772005" -> "30064772007" 
+  "30064772009" -> "55834575039" 
+  "30064772012" -> "124554051664" 
+  "30064771996" -> "30064771998" 
+  "30064771996" -> "30064772000" 
+  "30064772000" -> "30064772002" 
+  "30064772000" -> "30064772006" 
+  "30064772006" -> "30064772005" 
+  "30064772007" -> "30064772008" 
+  "30064772007" -> "55834575038" 
+  "30064772010" -> "30064772011" 
+  "30064772011" -> "30064772009" 
+  "30064772013" -> "30064772014" 
+  "30064772014" -> "30064772012" 
+  "30064772001" -> "30064772004" 
+  "30064772003" -> "30064772006" 
+  "30064772008" -> "55834575038" 
+  "55834575038" -> "30064772010" 
+  "55834575039" -> "30064772013" 
+  "30064772002" -> "30064772001" 
+  "30064772004" -> "30064772003" 
+  "30064771997" -> "30064771999" 
+  "30064771999" -> "124554051664" 
+  "30064771998" -> "30064771997" 
+  "107374182480" -> "30064771996" 
+}

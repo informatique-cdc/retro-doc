@@ -1,0 +1,92 @@
+digraph "equals" {  
+node [shape="rect"];  
+"107374182491" [label = <METHOD, 76<BR/>equals> ]
+"111669149811" [label = <PARAM, 76<BR/>this> ]
+"111669149826" [label = <PARAM, 76<BR/>Object obj> ]
+"25769803961" [label = <BLOCK, 76<BR/>&lt;empty&gt;> ]
+"47244640316" [label = <CONTROL_STRUCTURE, 77<BR/>IF<BR/>if (this == obj)> ]
+"30064772078" [label = <&lt;operator&gt;.equals, 77<BR/>this == obj> ]
+"68719477464" [label = <IDENTIFIER, 77<BR/>this<BR/>this == obj> ]
+"68719477529" [label = <IDENTIFIER, 77<BR/>obj<BR/>this == obj> ]
+"25769803962" [label = <BLOCK, 77<BR/>&lt;empty&gt;> ]
+"141733920838" [label = <RETURN, 78<BR/>return true;> ]
+"90194313434" [label = <LITERAL, 78<BR/>true<BR/>return true;> ]
+"47244640317" [label = <CONTROL_STRUCTURE, 80<BR/>IF<BR/>if (!(obj instanceof Fraction))> ]
+"30064772079" [label = <&lt;operator&gt;.logicalNot, 80<BR/>!(obj instanceof Fraction)> ]
+"30064772080" [label = <&lt;operator&gt;.instanceOf, 80<BR/>obj instanceof Fraction> ]
+"68719477530" [label = <IDENTIFIER, 80<BR/>obj<BR/>obj instanceof Fraction> ]
+"176093659159" [label = <TYPE_REF, 80<BR/>Fraction> ]
+"25769803963" [label = <BLOCK, 80<BR/>&lt;empty&gt;> ]
+"141733920839" [label = <RETURN, 81<BR/>return false;> ]
+"90194313435" [label = <LITERAL, 81<BR/>false<BR/>return false;> ]
+"94489280641" [label = <LOCAL, 83<BR/>Fraction other: com.example.math.Fraction> ]
+"30064772081" [label = <&lt;operator&gt;.assignment, 83<BR/>Fraction other = (Fraction) obj> ]
+"68719477531" [label = <IDENTIFIER, 83<BR/>other<BR/>Fraction other = (Fraction) obj> ]
+"30064772082" [label = <&lt;operator&gt;.cast, 83<BR/>(Fraction) obj> ]
+"176093659160" [label = <TYPE_REF, 83<BR/>Fraction> ]
+"68719477532" [label = <IDENTIFIER, 83<BR/>obj<BR/>(Fraction) obj> ]
+"141733920840" [label = <RETURN, 84<BR/>return numerator == other.numerator &amp;&amp; denomina...> ]
+"30064772083" [label = <&lt;operator&gt;.logicalAnd, 84<BR/>numerator == other.numerator &amp;&amp; denominator == ...> ]
+"30064772084" [label = <&lt;operator&gt;.equals, 84<BR/>numerator == other.numerator> ]
+"30064772085" [label = <&lt;operator&gt;.fieldAccess, 84<BR/>this.numerator> ]
+"68719477533" [label = <IDENTIFIER, 84<BR/>this<BR/>numerator == other.numerator> ]
+"55834575065" [label = <FIELD_IDENTIFIER, 84<BR/>numerator> ]
+"30064772086" [label = <&lt;operator&gt;.fieldAccess, 84<BR/>other.numerator> ]
+"68719477534" [label = <IDENTIFIER, 84<BR/>other<BR/>numerator == other.numerator> ]
+"55834575066" [label = <FIELD_IDENTIFIER, 84<BR/>numerator> ]
+"30064772087" [label = <&lt;operator&gt;.equals, 84<BR/>denominator == other.denominator> ]
+"30064772088" [label = <&lt;operator&gt;.fieldAccess, 84<BR/>this.denominator> ]
+"68719477535" [label = <IDENTIFIER, 84<BR/>this<BR/>denominator == other.denominator> ]
+"55834575067" [label = <FIELD_IDENTIFIER, 84<BR/>denominator> ]
+"30064772089" [label = <&lt;operator&gt;.fieldAccess, 84<BR/>other.denominator> ]
+"68719477536" [label = <IDENTIFIER, 84<BR/>other<BR/>denominator == other.denominator> ]
+"55834575068" [label = <FIELD_IDENTIFIER, 84<BR/>denominator> ]
+"128849019125" [label = <MODIFIER, 75<BR/>PUBLIC> ]
+"128849019126" [label = <MODIFIER, 75<BR/>VIRTUAL> ]
+"14" [label = <ANNOTATION, 75<BR/>@Override> ]
+"124554051675" [label = <METHOD_RETURN, 76<BR/>boolean> ]
+  "107374182491" -> "111669149811" 
+  "107374182491" -> "111669149826" 
+  "107374182491" -> "25769803961" 
+  "107374182491" -> "128849019125" 
+  "107374182491" -> "128849019126" 
+  "107374182491" -> "14" 
+  "107374182491" -> "124554051675" 
+  "25769803961" -> "47244640316" 
+  "25769803961" -> "47244640317" 
+  "25769803961" -> "94489280641" 
+  "25769803961" -> "30064772081" 
+  "25769803961" -> "141733920840" 
+  "47244640316" -> "30064772078" 
+  "47244640316" -> "25769803962" 
+  "30064772078" -> "68719477464" 
+  "30064772078" -> "68719477529" 
+  "25769803962" -> "141733920838" 
+  "141733920838" -> "90194313434" 
+  "47244640317" -> "30064772079" 
+  "47244640317" -> "25769803963" 
+  "30064772079" -> "30064772080" 
+  "30064772080" -> "68719477530" 
+  "30064772080" -> "176093659159" 
+  "25769803963" -> "141733920839" 
+  "141733920839" -> "90194313435" 
+  "30064772081" -> "68719477531" 
+  "30064772081" -> "30064772082" 
+  "30064772082" -> "176093659160" 
+  "30064772082" -> "68719477532" 
+  "141733920840" -> "30064772083" 
+  "30064772083" -> "30064772084" 
+  "30064772083" -> "30064772087" 
+  "30064772084" -> "30064772085" 
+  "30064772084" -> "30064772086" 
+  "30064772085" -> "68719477533" 
+  "30064772085" -> "55834575065" 
+  "30064772086" -> "68719477534" 
+  "30064772086" -> "55834575066" 
+  "30064772087" -> "30064772088" 
+  "30064772087" -> "30064772089" 
+  "30064772088" -> "68719477535" 
+  "30064772088" -> "55834575067" 
+  "30064772089" -> "68719477536" 
+  "30064772089" -> "55834575068" 
+}

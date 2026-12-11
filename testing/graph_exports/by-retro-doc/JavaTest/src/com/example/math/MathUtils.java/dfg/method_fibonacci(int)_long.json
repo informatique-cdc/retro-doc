@@ -1,0 +1,335 @@
+{
+  "scope": "method:com.example.math.MathUtils#fibonacci(int):long",
+  "method_name": "fibonacci",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "n",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#fibonacci(int):long:n",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 27,
+        "line_end": 27
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:27:use:d1854cae",
+      "line": 27
+    },
+    {
+      "id": 2,
+      "variable": "previous",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 30,
+        "line_end": 30
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:30:def:55fd2440",
+      "line": 30,
+      "type_simple": "long"
+    },
+    {
+      "id": 3,
+      "variable": "current",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 31,
+        "line_end": 31
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:31:def:1677c627",
+      "line": 31,
+      "type_simple": "long"
+    },
+    {
+      "id": 4,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:32:use:042dc451",
+      "line": 32
+    },
+    {
+      "id": 5,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:32:use:d1854cae",
+      "line": 32
+    },
+    {
+      "id": 6,
+      "variable": "next",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:33:def:cfe6b4a7",
+      "line": 33,
+      "type_simple": "long"
+    },
+    {
+      "id": 7,
+      "variable": "previous",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:33:use:355f28f2",
+      "line": 33
+    },
+    {
+      "id": 8,
+      "variable": "current",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:33:use:405ab5d2",
+      "line": 33
+    },
+    {
+      "id": 9,
+      "variable": "current",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:34:use:405ab5d2",
+      "line": 34
+    },
+    {
+      "id": 10,
+      "variable": "previous",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:34:write:355f28f2",
+      "line": 34
+    },
+    {
+      "id": 11,
+      "variable": "next",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:35:use:edee9402",
+      "line": 35
+    },
+    {
+      "id": 12,
+      "variable": "current",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:35:write:405ab5d2",
+      "line": 35
+    },
+    {
+      "id": 13,
+      "variable": "current",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:37:use:405ab5d2",
+      "line": 37
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#fibonacci(int):long:n": [
+      0
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous": [
+      2,
+      10
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current": [
+      3,
+      12
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next": [
+      6
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:n": [
+      1,
+      5
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:i": [
+      4
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:previous": [
+      7
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:current": [
+      8,
+      9,
+      13
+    ],
+    "local:method:com.example.math.MathUtils#fibonacci(int):long:0:next": [
+      11
+    ]
+  },
+  "metrics": {
+    "defs_count": 6,
+    "uses_count": 8,
+    "writes_count": 2,
+    "variables_count": 5
+  }
+}

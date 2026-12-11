@@ -1,0 +1,29 @@
+{
+  "scope": "method:com.example.geometry.Shape#isLargerThan(com.example.geometry.Shape):boolean",
+  "method_name": "isLargerThan",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "other",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Shape#isLargerThan(com.example.geometry.Shape):boolean:other",
+      "var_kind": "param",
+      "type_simple": "Shape",
+      "type_fqn": "com.example.geometry.Shape"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.geometry.Shape#isLargerThan(com.example.geometry.Shape):boolean:other": [
+      0
+    ]
+  },
+  "uses": {},
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

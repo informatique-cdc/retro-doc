@@ -1,0 +1,638 @@
+{
+  "file": "src\\com\\example\\geometry\\AbstractShape.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "AbstractShape",
+      "full_name": "com.example.geometry.AbstractShape",
+      "line_start": 6,
+      "code": "public abstract class AbstractShape",
+      "inherits_from": [
+        "java.lang.Object",
+        "com.example.geometry.Shape"
+      ],
+      "modifiers": [
+        "abstract",
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "instanceCount",
+          "type": "int",
+          "line": 8,
+          "code": "int instanceCount",
+          "modifiers": [
+            "private",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "name",
+          "type": "java.lang.String",
+          "line": 10,
+          "code": "String name",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.AbstractShape.<init>:void(java.lang.String)",
+          "signature": "void(java.lang.String)",
+          "code": "protected AbstractShape(String name)",
+          "line_start": 12,
+          "line_end": 15,
+          "modifiers": [
+            "constructor",
+            "protected"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.AbstractShape",
+              "index": 0,
+              "varargs": false,
+              "line": 12
+            },
+            {
+              "name": "name",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 12
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 12,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.name = name",
+                "line_number": 13,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.lang.String",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.name",
+                    "line_number": 13,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 13,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "name",
+                        "line_number": 13,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "name",
+                    "code": "name",
+                    "line_number": 13,
+                    "column_number": 21,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.postIncrement",
+                "code": "instanceCount++",
+                "line_number": 14,
+                "column_number": 9,
+                "method_full_name": "<operator>.postIncrement",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "AbstractShape.instanceCount",
+                    "line_number": 14,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "AbstractShape",
+                        "line_number": 14,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "instanceCount",
+                        "line_number": 14,
+                        "column_number": 9,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getName",
+          "full_name": "com.example.geometry.AbstractShape.getName:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String getName()",
+          "line_start": 18,
+          "line_end": 20,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 17
+            }
+          ],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.AbstractShape",
+              "index": 0,
+              "varargs": false,
+              "line": 18
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 18,
+            "column_number": 29,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return name;",
+                "line_number": 19,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.name",
+                    "line_number": 19,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 19,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "name",
+                        "line_number": 19,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getInstanceCount",
+          "full_name": "com.example.geometry.AbstractShape.getInstanceCount:int()",
+          "signature": "int()",
+          "code": "public static int getInstanceCount()",
+          "line_start": 22,
+          "line_end": 24,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 22,
+            "column_number": 42,
+            "order": 1,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return instanceCount;",
+                "line_number": 23,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "AbstractShape.instanceCount",
+                    "line_number": 23,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "AbstractShape",
+                        "line_number": 23,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "instanceCount",
+                        "line_number": 23,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "describe",
+          "full_name": "com.example.geometry.AbstractShape.describe:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String describe()",
+          "line_start": 27,
+          "line_end": 29,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.AbstractShape",
+              "index": 0,
+              "varargs": false,
+              "line": 27
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 27,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return String.format(\"%s [aire=%.2f, périmètre=%.2f]\", name, area(), perimeter());",
+                "line_number": 28,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "format",
+                    "code": "String.format(\"%s [aire=%.2f, périmètre=%.2f]\", name, area(), perimeter())",
+                    "line_number": 28,
+                    "column_number": 16,
+                    "method_full_name": "java.lang.String.format:java.lang.String(java.lang.String,java.lang.Object[])",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "String",
+                        "code": "String",
+                        "line_number": 28,
+                        "column_number": 16,
+                        "type_full_name": "java.lang.String",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "\"%s [aire=%.2f, périmètre=%.2f]\"",
+                        "line_number": 28,
+                        "column_number": 30,
+                        "type_full_name": "java.lang.String",
+                        "order": 2,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.arrayInitializer",
+                        "code": "<operator>.arrayInitializer",
+                        "line_number": 28,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.arrayInitializer",
+                        "type_full_name": "java.lang.Object[]",
+                        "order": 3,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.name",
+                            "line_number": 28,
+                            "column_number": 64,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 28,
+                                "column_number": 64,
+                                "type_full_name": "com.example.geometry.AbstractShape",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "name",
+                                "line_number": 28,
+                                "column_number": 64,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "area",
+                            "code": "this.area()",
+                            "line_number": 28,
+                            "column_number": 70,
+                            "method_full_name": "com.example.geometry.AbstractShape.area:double()",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 28,
+                                "column_number": 70,
+                                "type_full_name": "com.example.geometry.AbstractShape",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "perimeter",
+                            "code": "this.perimeter()",
+                            "line_number": 28,
+                            "column_number": 78,
+                            "method_full_name": "com.example.geometry.AbstractShape.perimeter:double()",
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 3,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 28,
+                                "column_number": 78,
+                                "type_full_name": "com.example.geometry.AbstractShape",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "toString",
+          "full_name": "com.example.geometry.AbstractShape.toString:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String toString()",
+          "line_start": 32,
+          "line_end": 34,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 31
+            }
+          ],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.AbstractShape",
+              "index": 0,
+              "varargs": false,
+              "line": 32
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 32,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return describe();",
+                "line_number": 33,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "describe",
+                    "code": "this.describe()",
+                    "line_number": 33,
+                    "column_number": 16,
+                    "method_full_name": "com.example.geometry.AbstractShape.describe:java.lang.String()",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 33,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<clinit>",
+          "full_name": "com.example.geometry.AbstractShape.<clinit>:void()",
+          "signature": "void()",
+          "code": "<clinit>",
+          "line_start": 6,
+          "line_end": 35,
+          "modifiers": [
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 1,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int AbstractShape.instanceCount = 0",
+                "line_number": 8,
+                "column_number": 24,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "AbstractShape.instanceCount",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "AbstractShape",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.geometry.AbstractShape",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "instanceCount",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 8,
+                    "column_number": 40,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

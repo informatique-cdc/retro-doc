@@ -1,0 +1,56 @@
+digraph "sqrtNewton" {  
+node [shape="rect"];  
+"30064772164" [label = <&lt;operator&gt;.assignment, 105<BR/>double x = value> ]
+"30064772165" [label = <&lt;operator&gt;.assignment, 107<BR/>int iterations = 0> ]
+"141733920858" [label = <RETURN, 113<BR/>return x;> ]
+"30064772161" [label = <&lt;operator&gt;.lessThan, 99<BR/>value &lt; 0> ]
+"30064772163" [label = <&lt;operator&gt;.equals, 102<BR/>value == 0> ]
+"30064772172" [label = <&lt;operator&gt;.logicalAnd, 112<BR/>Math.abs(x - previous) &gt; EPSILON &amp;&amp; iterations ...> ]
+"141733920856" [label = <RETURN, 100<BR/>return Double.NaN;> ]
+"141733920857" [label = <RETURN, 103<BR/>return 0;> ]
+"30064772166" [label = <&lt;operator&gt;.assignment, 109<BR/>previous = x> ]
+"30064772167" [label = <&lt;operator&gt;.assignment, 110<BR/>x = 0.5 * (x + value / x)> ]
+"30064772171" [label = <&lt;operator&gt;.postIncrement, 111<BR/>iterations++> ]
+"30064772173" [label = <&lt;operator&gt;.greaterThan, 112<BR/>Math.abs(x - previous) &gt; EPSILON> ]
+"30064772177" [label = <&lt;operator&gt;.lessThan, 112<BR/>iterations &lt; 100> ]
+"30064772162" [label = <&lt;operator&gt;.fieldAccess, 100<BR/>Double.NaN> ]
+"30064772168" [label = <&lt;operator&gt;.multiplication, 110<BR/>0.5 * (x + value / x)> ]
+"30064772174" [label = <abs, 112<BR/>Math.abs(x - previous)> ]
+"30064772176" [label = <&lt;operator&gt;.fieldAccess, 112<BR/>MathUtils.EPSILON> ]
+"55834575075" [label = <FIELD_IDENTIFIER, 100<BR/>NaN> ]
+"30064772169" [label = <&lt;operator&gt;.addition, 110<BR/>x + value / x> ]
+"30064772175" [label = <&lt;operator&gt;.subtraction, 112<BR/>x - previous> ]
+"176093659161" [label = <TYPE_REF, 112<BR/>MathUtils> ]
+"55834575076" [label = <FIELD_IDENTIFIER, 112<BR/>EPSILON> ]
+"30064772170" [label = <&lt;operator&gt;.division, 110<BR/>value / x> ]
+"107374182501" [label = <METHOD, 98<BR/>sqrtNewton> ]
+"124554051685" [label = <METHOD_RETURN, 98<BR/>double> ]
+  "30064772164" -> "30064772165" 
+  "30064772165" -> "30064772166" 
+  "141733920858" -> "124554051685" 
+  "30064772161" -> "55834575075" 
+  "30064772161" -> "30064772163" 
+  "30064772163" -> "141733920857" 
+  "30064772163" -> "30064772164" 
+  "30064772172" -> "30064772166" 
+  "30064772172" -> "141733920858" 
+  "141733920856" -> "124554051685" 
+  "141733920857" -> "124554051685" 
+  "30064772166" -> "30064772170" 
+  "30064772167" -> "30064772171" 
+  "30064772171" -> "30064772175" 
+  "30064772173" -> "30064772172" 
+  "30064772173" -> "30064772177" 
+  "30064772177" -> "30064772172" 
+  "30064772162" -> "141733920856" 
+  "30064772168" -> "30064772167" 
+  "30064772174" -> "176093659161" 
+  "30064772176" -> "30064772173" 
+  "55834575075" -> "30064772162" 
+  "30064772169" -> "30064772168" 
+  "30064772175" -> "30064772174" 
+  "176093659161" -> "55834575076" 
+  "55834575076" -> "30064772176" 
+  "30064772170" -> "30064772169" 
+  "107374182501" -> "30064772161" 
+}

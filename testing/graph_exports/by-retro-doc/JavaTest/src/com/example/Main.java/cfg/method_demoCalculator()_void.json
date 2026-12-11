@@ -1,0 +1,173 @@
+{
+  "scope": "method:com.example.Main#demoCalculator():void",
+  "method_name": "demoCalculator",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.println(\"\"\\n=== Calculatrice RPN ===\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 93,
+          "line_end": 93
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:93:stmt:cebc31d7",
+        "normalized_text": "str.println(\"\"\\n=== Calculatrice RPN ===\"\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "Calculator calc = new Calculator()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 94,
+          "line_end": 94
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:94:stmt:0396d2ff",
+        "normalized_text": "Calculator calc = new Calculator()"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "String expressions = ArrayInitializer",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 95,
+          "line_end": 95
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:95:stmt:d528267c",
+        "normalized_text": "String expressions = ArrayInitializer"
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 96,
+          "line_end": 96
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:96:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "double result = str.safeEvaluate(expr, str.NaN)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 97,
+          "line_end": 97
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:97:stmt:a2ab9e64",
+        "normalized_text": "double result = str.safeEvaluate(expr, str.NaN)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "str.println(expr + \"\" => \"\" + result)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 98,
+          "line_end": 98
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:98:stmt:ae2639ea",
+        "normalized_text": "str.println(expr + \"\" => \"\" + result)"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "str.println(\"\"Évaluations réussies : \"\" + str.getEvaluationCount())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 100,
+          "line_end": 100
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:100:stmt:61634388",
+        "normalized_text": "str.println(\"\"Évaluations réussies : \"\" + str.getEvaluationCount())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "label": "true"
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "label": "loop"
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 9,
+    "edges_count": 10,
+    "cyclomatic_complexity": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "method:com.example.geometry.Triangle#centroid():com.example.geometry.Point",
+  "method_name": "centroid",
+  "nodes": [],
+  "edges": [],
+  "defs": {},
+  "uses": {},
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 0
+  }
+}

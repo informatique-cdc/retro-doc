@@ -1,0 +1,20 @@
+digraph "getSide" {  
+node [shape="rect"];  
+"107374182462" [label = <METHOD, 12<BR/>getSide> ]
+"111669149775" [label = <PARAM, 12<BR/>this> ]
+"25769803895" [label = <BLOCK, 12<BR/>&lt;empty&gt;> ]
+"141733920814" [label = <RETURN, 13<BR/>return getWidth();> ]
+"30064771762" [label = <getWidth, 13<BR/>this.getWidth()> ]
+"68719477265" [label = <IDENTIFIER, 13<BR/>this<BR/>this.getWidth()> ]
+"128849019041" [label = <MODIFIER, 12<BR/>PUBLIC> ]
+"128849019042" [label = <MODIFIER, 12<BR/>VIRTUAL> ]
+"124554051646" [label = <METHOD_RETURN, 12<BR/>double> ]
+  "107374182462" -> "111669149775" 
+  "107374182462" -> "25769803895" 
+  "107374182462" -> "128849019041" 
+  "107374182462" -> "128849019042" 
+  "107374182462" -> "124554051646" 
+  "25769803895" -> "141733920814" 
+  "141733920814" -> "30064771762" 
+  "30064771762" -> "68719477265" 
+}

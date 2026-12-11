@@ -1,0 +1,24 @@
+digraph "hashCode" {  
+node [shape="rect"];  
+"141733920791" [label = <RETURN, 75<BR/>return Double.hashCode(x) * 31 + Double.hashCod...> ]
+"30064771496" [label = <&lt;operator&gt;.addition, 75<BR/>Double.hashCode(x) * 31 + Double.hashCode(y)> ]
+"30064771497" [label = <&lt;operator&gt;.multiplication, 75<BR/>Double.hashCode(x) * 31> ]
+"30064771500" [label = <hashCode, 75<BR/>Double.hashCode(y)> ]
+"30064771498" [label = <hashCode, 75<BR/>Double.hashCode(x)> ]
+"30064771501" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>this.y> ]
+"30064771499" [label = <&lt;operator&gt;.fieldAccess, 75<BR/>this.x> ]
+"55834574943" [label = <FIELD_IDENTIFIER, 75<BR/>y> ]
+"55834574942" [label = <FIELD_IDENTIFIER, 75<BR/>x> ]
+"107374182432" [label = <METHOD, 74<BR/>hashCode> ]
+"124554051616" [label = <METHOD_RETURN, 74<BR/>int> ]
+  "141733920791" -> "124554051616" 
+  "30064771496" -> "141733920791" 
+  "30064771497" -> "55834574943" 
+  "30064771500" -> "30064771496" 
+  "30064771498" -> "30064771497" 
+  "30064771501" -> "30064771500" 
+  "30064771499" -> "30064771498" 
+  "55834574943" -> "30064771501" 
+  "55834574942" -> "30064771499" 
+  "107374182432" -> "55834574942" 
+}

@@ -1,0 +1,26 @@
+digraph "subtract" {  
+node [shape="rect"];  
+"107374182485" [label = <METHOD, 45<BR/>subtract> ]
+"111669149807" [label = <PARAM, 45<BR/>this> ]
+"111669149820" [label = <PARAM, 45<BR/>Fraction other> ]
+"25769803950" [label = <BLOCK, 45<BR/>&lt;empty&gt;> ]
+"141733920832" [label = <RETURN, 46<BR/>return add(other.negate());> ]
+"30064772032" [label = <add, 46<BR/>this.add(other.negate())> ]
+"68719477457" [label = <IDENTIFIER, 46<BR/>this<BR/>this.add(other.negate())> ]
+"30064772033" [label = <negate, 46<BR/>other.negate()> ]
+"68719477500" [label = <IDENTIFIER, 46<BR/>other<BR/>other.negate()> ]
+"128849019113" [label = <MODIFIER, 45<BR/>PUBLIC> ]
+"128849019114" [label = <MODIFIER, 45<BR/>VIRTUAL> ]
+"124554051669" [label = <METHOD_RETURN, 45<BR/>com.example.math.Fraction> ]
+  "107374182485" -> "111669149807" 
+  "107374182485" -> "111669149820" 
+  "107374182485" -> "25769803950" 
+  "107374182485" -> "128849019113" 
+  "107374182485" -> "128849019114" 
+  "107374182485" -> "124554051669" 
+  "25769803950" -> "141733920832" 
+  "141733920832" -> "30064772032" 
+  "30064772032" -> "68719477457" 
+  "30064772032" -> "30064772033" 
+  "30064772033" -> "68719477500" 
+}

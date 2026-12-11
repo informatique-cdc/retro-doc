@@ -1,0 +1,122 @@
+digraph "area" {  
+node [shape="rect"];  
+"107374182470" [label = <METHOD, 30<BR/>area> ]
+"111669149783" [label = <PARAM, 30<BR/>this> ]
+"25769803906" [label = <BLOCK, 30<BR/>&lt;empty&gt;> ]
+"94489280603" [label = <LOCAL, 32<BR/>double s: double> ]
+"30064771820" [label = <&lt;operator&gt;.assignment, 32<BR/>double s = perimeter() / 2> ]
+"68719477302" [label = <IDENTIFIER, 32<BR/>s<BR/>double s = perimeter() / 2> ]
+"30064771821" [label = <&lt;operator&gt;.division, 32<BR/>perimeter() / 2> ]
+"30064771822" [label = <perimeter, 32<BR/>this.perimeter()> ]
+"68719477277" [label = <IDENTIFIER, 32<BR/>this<BR/>this.perimeter()> ]
+"90194313403" [label = <LITERAL, 32<BR/>2<BR/>perimeter() / 2> ]
+"94489280604" [label = <LOCAL, 33<BR/>double ab: double> ]
+"30064771823" [label = <&lt;operator&gt;.assignment, 33<BR/>double ab = a.distanceTo(b)> ]
+"68719477303" [label = <IDENTIFIER, 33<BR/>ab<BR/>double ab = a.distanceTo(b)> ]
+"30064771824" [label = <distanceTo, 33<BR/>this.a.distanceTo(b)> ]
+"30064771825" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.a> ]
+"68719477304" [label = <IDENTIFIER, 33<BR/>this<BR/>this.a.distanceTo(b)> ]
+"55834574999" [label = <FIELD_IDENTIFIER, 33<BR/>a> ]
+"30064771826" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.b> ]
+"68719477305" [label = <IDENTIFIER, 33<BR/>this<BR/>this.a.distanceTo(b)> ]
+"55834575000" [label = <FIELD_IDENTIFIER, 33<BR/>b> ]
+"94489280605" [label = <LOCAL, 34<BR/>double bc: double> ]
+"30064771827" [label = <&lt;operator&gt;.assignment, 34<BR/>double bc = b.distanceTo(c)> ]
+"68719477306" [label = <IDENTIFIER, 34<BR/>bc<BR/>double bc = b.distanceTo(c)> ]
+"30064771828" [label = <distanceTo, 34<BR/>this.b.distanceTo(c)> ]
+"30064771829" [label = <&lt;operator&gt;.fieldAccess, 34<BR/>this.b> ]
+"68719477307" [label = <IDENTIFIER, 34<BR/>this<BR/>this.b.distanceTo(c)> ]
+"55834575001" [label = <FIELD_IDENTIFIER, 34<BR/>b> ]
+"30064771830" [label = <&lt;operator&gt;.fieldAccess, 34<BR/>this.c> ]
+"68719477308" [label = <IDENTIFIER, 34<BR/>this<BR/>this.b.distanceTo(c)> ]
+"55834575002" [label = <FIELD_IDENTIFIER, 34<BR/>c> ]
+"94489280606" [label = <LOCAL, 35<BR/>double ca: double> ]
+"30064771831" [label = <&lt;operator&gt;.assignment, 35<BR/>double ca = c.distanceTo(a)> ]
+"68719477309" [label = <IDENTIFIER, 35<BR/>ca<BR/>double ca = c.distanceTo(a)> ]
+"30064771832" [label = <distanceTo, 35<BR/>this.c.distanceTo(a)> ]
+"30064771833" [label = <&lt;operator&gt;.fieldAccess, 35<BR/>this.c> ]
+"68719477310" [label = <IDENTIFIER, 35<BR/>this<BR/>this.c.distanceTo(a)> ]
+"55834575003" [label = <FIELD_IDENTIFIER, 35<BR/>c> ]
+"30064771834" [label = <&lt;operator&gt;.fieldAccess, 35<BR/>this.a> ]
+"68719477311" [label = <IDENTIFIER, 35<BR/>this<BR/>this.c.distanceTo(a)> ]
+"55834575004" [label = <FIELD_IDENTIFIER, 35<BR/>a> ]
+"141733920817" [label = <RETURN, 36<BR/>return Math.sqrt(s * (s - ab) * (s - bc) * (s -...> ]
+"30064771835" [label = <sqrt, 36<BR/>Math.sqrt(s * (s - ab) * (s - bc) * (s - ca))> ]
+"68719477312" [label = <IDENTIFIER, 36<BR/>Math<BR/>Math.sqrt(s * (s - ab) * (s - bc) * (s - ca))> ]
+"30064771836" [label = <&lt;operator&gt;.multiplication, 36<BR/>s * (s - ab) * (s - bc) * (s - ca)> ]
+"30064771837" [label = <&lt;operator&gt;.multiplication, 36<BR/>s * (s - ab) * (s - bc)> ]
+"30064771838" [label = <&lt;operator&gt;.multiplication, 36<BR/>s * (s - ab)> ]
+"68719477313" [label = <IDENTIFIER, 36<BR/>s<BR/>s * (s - ab)> ]
+"30064771839" [label = <&lt;operator&gt;.subtraction, 36<BR/>s - ab> ]
+"68719477314" [label = <IDENTIFIER, 36<BR/>s<BR/>s - ab> ]
+"68719477315" [label = <IDENTIFIER, 36<BR/>ab<BR/>s - ab> ]
+"30064771840" [label = <&lt;operator&gt;.subtraction, 36<BR/>s - bc> ]
+"68719477316" [label = <IDENTIFIER, 36<BR/>s<BR/>s - bc> ]
+"68719477317" [label = <IDENTIFIER, 36<BR/>bc<BR/>s - bc> ]
+"30064771841" [label = <&lt;operator&gt;.subtraction, 36<BR/>s - ca> ]
+"68719477318" [label = <IDENTIFIER, 36<BR/>s<BR/>s - ca> ]
+"68719477319" [label = <IDENTIFIER, 36<BR/>ca<BR/>s - ca> ]
+"128849019076" [label = <MODIFIER, 29<BR/>PUBLIC> ]
+"128849019077" [label = <MODIFIER, 29<BR/>VIRTUAL> ]
+"11" [label = <ANNOTATION, 29<BR/>@Override> ]
+"124554051654" [label = <METHOD_RETURN, 30<BR/>double> ]
+  "107374182470" -> "111669149783" 
+  "107374182470" -> "25769803906" 
+  "107374182470" -> "128849019076" 
+  "107374182470" -> "128849019077" 
+  "107374182470" -> "11" 
+  "107374182470" -> "124554051654" 
+  "25769803906" -> "94489280603" 
+  "25769803906" -> "30064771820" 
+  "25769803906" -> "94489280604" 
+  "25769803906" -> "30064771823" 
+  "25769803906" -> "94489280605" 
+  "25769803906" -> "30064771827" 
+  "25769803906" -> "94489280606" 
+  "25769803906" -> "30064771831" 
+  "25769803906" -> "141733920817" 
+  "30064771820" -> "68719477302" 
+  "30064771820" -> "30064771821" 
+  "30064771821" -> "30064771822" 
+  "30064771821" -> "90194313403" 
+  "30064771822" -> "68719477277" 
+  "30064771823" -> "68719477303" 
+  "30064771823" -> "30064771824" 
+  "30064771824" -> "30064771825" 
+  "30064771824" -> "30064771826" 
+  "30064771825" -> "68719477304" 
+  "30064771825" -> "55834574999" 
+  "30064771826" -> "68719477305" 
+  "30064771826" -> "55834575000" 
+  "30064771827" -> "68719477306" 
+  "30064771827" -> "30064771828" 
+  "30064771828" -> "30064771829" 
+  "30064771828" -> "30064771830" 
+  "30064771829" -> "68719477307" 
+  "30064771829" -> "55834575001" 
+  "30064771830" -> "68719477308" 
+  "30064771830" -> "55834575002" 
+  "30064771831" -> "68719477309" 
+  "30064771831" -> "30064771832" 
+  "30064771832" -> "30064771833" 
+  "30064771832" -> "30064771834" 
+  "30064771833" -> "68719477310" 
+  "30064771833" -> "55834575003" 
+  "30064771834" -> "68719477311" 
+  "30064771834" -> "55834575004" 
+  "141733920817" -> "30064771835" 
+  "30064771835" -> "68719477312" 
+  "30064771835" -> "30064771836" 
+  "30064771836" -> "30064771837" 
+  "30064771836" -> "30064771841" 
+  "30064771837" -> "30064771838" 
+  "30064771837" -> "30064771840" 
+  "30064771838" -> "68719477313" 
+  "30064771838" -> "30064771839" 
+  "30064771839" -> "68719477314" 
+  "30064771839" -> "68719477315" 
+  "30064771840" -> "68719477316" 
+  "30064771840" -> "68719477317" 
+  "30064771841" -> "68719477318" 
+  "30064771841" -> "68719477319" 
+}

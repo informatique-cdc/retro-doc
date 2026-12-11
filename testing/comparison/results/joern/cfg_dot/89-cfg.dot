@@ -1,0 +1,22 @@
+digraph "toDouble" {  
+node [shape="rect"];  
+"141733920836" [label = <RETURN, 65<BR/>return (double) numerator / denominator;> ]
+"30064772063" [label = <&lt;operator&gt;.division, 65<BR/>(double) numerator / denominator> ]
+"30064772064" [label = <&lt;operator&gt;.cast, 65<BR/>(double) numerator> ]
+"30064772066" [label = <&lt;operator&gt;.fieldAccess, 65<BR/>this.denominator> ]
+"176093659156" [label = <TYPE_REF, 65<BR/>double> ]
+"30064772065" [label = <&lt;operator&gt;.fieldAccess, 65<BR/>this.numerator> ]
+"55834575060" [label = <FIELD_IDENTIFIER, 65<BR/>denominator> ]
+"55834575059" [label = <FIELD_IDENTIFIER, 65<BR/>numerator> ]
+"107374182489" [label = <METHOD, 64<BR/>toDouble> ]
+"124554051673" [label = <METHOD_RETURN, 64<BR/>double> ]
+  "141733920836" -> "124554051673" 
+  "30064772063" -> "141733920836" 
+  "30064772064" -> "55834575060" 
+  "30064772066" -> "30064772063" 
+  "176093659156" -> "55834575059" 
+  "30064772065" -> "30064772064" 
+  "55834575060" -> "30064772066" 
+  "55834575059" -> "30064772065" 
+  "107374182489" -> "176093659156" 
+}

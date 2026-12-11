@@ -1,0 +1,44 @@
+digraph "inscribedCircle" {  
+node [shape="rect"];  
+"107374182463" [label = <METHOD, 16<BR/>inscribedCircle> ]
+"111669149776" [label = <PARAM, 16<BR/>this> ]
+"111669149780" [label = <PARAM, 16<BR/>Point center> ]
+"25769803896" [label = <BLOCK, 16<BR/>&lt;empty&gt;> ]
+"141733920815" [label = <RETURN, 17<BR/>return new Circle(center, getSide() / 2);> ]
+"25769803897" [label = <BLOCK, 17<BR/>new Circle(center, getSide() / 2)> ]
+"94489280600" [label = <LOCAL, 17<BR/>$obj0: com.example.geometry.Circle> ]
+"30064771763" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new Circle(center, getSide() / 2)> ]
+"68719477271" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>$obj0 = new Circle(center, getSide() / 2)> ]
+"30064771764" [label = <&lt;operator&gt;.alloc, 17<BR/>new Circle(center, getSide() / 2)> ]
+"30064771765" [label = <&lt;init&gt;, 17<BR/>new Circle(center, getSide() / 2)> ]
+"68719477272" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new Circle(center, getSide() / 2)> ]
+"68719477273" [label = <IDENTIFIER, 17<BR/>center<BR/>new Circle(center, getSide() / 2)> ]
+"30064771766" [label = <&lt;operator&gt;.division, 17<BR/>getSide() / 2> ]
+"30064771767" [label = <getSide, 17<BR/>this.getSide()> ]
+"68719477266" [label = <IDENTIFIER, 17<BR/>this<BR/>this.getSide()> ]
+"90194313393" [label = <LITERAL, 17<BR/>2<BR/>getSide() / 2> ]
+"68719477274" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new Circle(center, getSide() / 2)> ]
+"128849019043" [label = <MODIFIER, 16<BR/>PUBLIC> ]
+"128849019044" [label = <MODIFIER, 16<BR/>VIRTUAL> ]
+"124554051647" [label = <METHOD_RETURN, 16<BR/>com.example.geometry.Circle> ]
+  "107374182463" -> "111669149776" 
+  "107374182463" -> "111669149780" 
+  "107374182463" -> "25769803896" 
+  "107374182463" -> "128849019043" 
+  "107374182463" -> "128849019044" 
+  "107374182463" -> "124554051647" 
+  "25769803896" -> "141733920815" 
+  "141733920815" -> "25769803897" 
+  "25769803897" -> "94489280600" 
+  "25769803897" -> "30064771763" 
+  "25769803897" -> "30064771765" 
+  "25769803897" -> "68719477274" 
+  "30064771763" -> "68719477271" 
+  "30064771763" -> "30064771764" 
+  "30064771765" -> "68719477272" 
+  "30064771765" -> "68719477273" 
+  "30064771765" -> "30064771766" 
+  "30064771766" -> "30064771767" 
+  "30064771766" -> "90194313393" 
+  "30064771767" -> "68719477266" 
+}

@@ -1,0 +1,163 @@
+{
+  "scope": "method:com.example.geometry.Polygon#perimeter():double",
+  "method_name": "perimeter",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "total",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:total",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 41,
+        "line_end": 41
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:41:def:85add593",
+      "line": 41,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "n",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:42:def:80e4b9d3",
+      "line": 42,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 43,
+        "line_end": 43
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:43:use:042dc451",
+      "line": 43
+    },
+    {
+      "id": 3,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 43,
+        "line_end": 43
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:43:use:d1854cae",
+      "line": 43
+    },
+    {
+      "id": 4,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:44:use:042dc451",
+      "line": 44
+    },
+    {
+      "id": 5,
+      "variable": "total",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:total",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:44:write:5a537e20",
+      "line": 44
+    },
+    {
+      "id": 6,
+      "variable": "total",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:total",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 46,
+        "line_end": 46
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:46:use:5a537e20",
+      "line": 46
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:total",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#perimeter():double:0:total",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Polygon#perimeter():double:0:total": [
+      0,
+      5
+    ],
+    "local:method:com.example.geometry.Polygon#perimeter():double:0:n": [
+      1
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Polygon#perimeter():double:0:i": [
+      2,
+      4
+    ],
+    "local:method:com.example.geometry.Polygon#perimeter():double:0:n": [
+      3
+    ],
+    "local:method:com.example.geometry.Polygon#perimeter():double:0:total": [
+      6
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 4,
+    "writes_count": 1,
+    "variables_count": 3
+  }
+}

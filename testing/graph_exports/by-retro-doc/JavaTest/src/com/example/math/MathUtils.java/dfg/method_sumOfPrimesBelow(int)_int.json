@@ -1,0 +1,173 @@
+{
+  "scope": "method:com.example.math.MathUtils#sumOfPrimesBelow(int):int",
+  "method_name": "sumOfPrimesBelow",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "limit",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:limit",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "sum",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 118,
+        "line_end": 118
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:118:def:4f9c40c6",
+      "line": 118,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 119,
+        "line_end": 119
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:119:use:042dc451",
+      "line": 119
+    },
+    {
+      "id": 3,
+      "variable": "limit",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:limit",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 119,
+        "line_end": 119
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:119:use:e4d68c5a",
+      "line": 119
+    },
+    {
+      "id": 4,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 120,
+        "line_end": 120
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:120:use:042dc451",
+      "line": 120
+    },
+    {
+      "id": 5,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 123,
+        "line_end": 123
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:123:use:042dc451",
+      "line": 123
+    },
+    {
+      "id": 6,
+      "variable": "sum",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 123,
+        "line_end": 123
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:123:write:e9dff355",
+      "line": 123
+    },
+    {
+      "id": 7,
+      "variable": "sum",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 125,
+        "line_end": 125
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:125:use:e9dff355",
+      "line": 125
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:limit",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:limit": [
+      0
+    ],
+    "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum": [
+      1,
+      6
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:i": [
+      2,
+      4,
+      5
+    ],
+    "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:limit": [
+      3
+    ],
+    "local:method:com.example.math.MathUtils#sumOfPrimesBelow(int):int:0:sum": [
+      7
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 5,
+    "writes_count": 1,
+    "variables_count": 3
+  }
+}

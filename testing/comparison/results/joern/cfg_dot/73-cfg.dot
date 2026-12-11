@@ -1,0 +1,96 @@
+digraph "isRightTriangle" {  
+node [shape="rect"];  
+"30064771883" [label = <&lt;operator&gt;.assignment, 63<BR/>double[] sides = { a.distanceTo(b), b.distanceT...> ]
+"30064771894" [label = <&lt;operator&gt;.assignment, 65<BR/>int maxIndex = 0> ]
+"30064771903" [label = <&lt;operator&gt;.assignment, 71<BR/>double hyp = sides[maxIndex]> ]
+"30064771905" [label = <&lt;operator&gt;.assignment, 72<BR/>double sumSquares = 0> ]
+"141733920822" [label = <RETURN, 78<BR/>return Math.abs(hyp * hyp - sumSquares) &lt; 1e-6;> ]
+"30064771884" [label = <&lt;operator&gt;.arrayInitializer, 63<BR/>{ a.distanceTo(b), b.distanceTo(c), c.distanceT...> ]
+"30064771896" [label = <&lt;operator&gt;.lessThan, 66<BR/>i &lt; sides.length> ]
+"30064771898" [label = <&lt;operator&gt;.postIncrement, 66<BR/>i++> ]
+"30064771904" [label = <&lt;operator&gt;.indexAccess, 71<BR/>sides[maxIndex]> ]
+"30064771907" [label = <&lt;operator&gt;.lessThan, 73<BR/>i &lt; sides.length> ]
+"30064771909" [label = <&lt;operator&gt;.postIncrement, 73<BR/>i++> ]
+"30064771915" [label = <&lt;operator&gt;.lessThan, 78<BR/>Math.abs(hyp * hyp - sumSquares) &lt; 1e-6> ]
+"30064771885" [label = <distanceTo, 63<BR/>this.a.distanceTo(b)> ]
+"30064771888" [label = <distanceTo, 63<BR/>this.b.distanceTo(c)> ]
+"30064771891" [label = <distanceTo, 63<BR/>this.c.distanceTo(a)> ]
+"30064771895" [label = <&lt;operator&gt;.assignment, 66<BR/>int i = 1> ]
+"30064771897" [label = <&lt;operator&gt;.sizeOf, 66<BR/>sides.length> ]
+"30064771906" [label = <&lt;operator&gt;.assignment, 73<BR/>int i = 0> ]
+"30064771908" [label = <&lt;operator&gt;.sizeOf, 73<BR/>sides.length> ]
+"30064771916" [label = <abs, 78<BR/>Math.abs(hyp * hyp - sumSquares)> ]
+"30064771886" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.a> ]
+"30064771887" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.b> ]
+"30064771889" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.b> ]
+"30064771890" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.c> ]
+"30064771892" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.c> ]
+"30064771893" [label = <&lt;operator&gt;.fieldAccess, 63<BR/>this.a> ]
+"30064771899" [label = <&lt;operator&gt;.greaterThan, 67<BR/>sides[i] &gt; sides[maxIndex]> ]
+"30064771910" [label = <&lt;operator&gt;.notEquals, 74<BR/>i != maxIndex> ]
+"30064771917" [label = <&lt;operator&gt;.subtraction, 78<BR/>hyp * hyp - sumSquares> ]
+"55834575020" [label = <FIELD_IDENTIFIER, 63<BR/>a> ]
+"55834575021" [label = <FIELD_IDENTIFIER, 63<BR/>b> ]
+"55834575022" [label = <FIELD_IDENTIFIER, 63<BR/>b> ]
+"55834575023" [label = <FIELD_IDENTIFIER, 63<BR/>c> ]
+"55834575024" [label = <FIELD_IDENTIFIER, 63<BR/>c> ]
+"55834575025" [label = <FIELD_IDENTIFIER, 63<BR/>a> ]
+"30064771900" [label = <&lt;operator&gt;.indexAccess, 67<BR/>sides[i]> ]
+"30064771901" [label = <&lt;operator&gt;.indexAccess, 67<BR/>sides[maxIndex]> ]
+"30064771902" [label = <&lt;operator&gt;.assignment, 68<BR/>maxIndex = i> ]
+"30064771911" [label = <&lt;operator&gt;.assignmentPlus, 75<BR/>sumSquares += sides[i] * sides[i]> ]
+"30064771918" [label = <&lt;operator&gt;.multiplication, 78<BR/>hyp * hyp> ]
+"30064771912" [label = <&lt;operator&gt;.multiplication, 75<BR/>sides[i] * sides[i]> ]
+"30064771913" [label = <&lt;operator&gt;.indexAccess, 75<BR/>sides[i]> ]
+"30064771914" [label = <&lt;operator&gt;.indexAccess, 75<BR/>sides[i]> ]
+"107374182473" [label = <METHOD, 62<BR/>isRightTriangle> ]
+"124554051657" [label = <METHOD_RETURN, 62<BR/>boolean> ]
+  "30064771883" -> "30064771894" 
+  "30064771894" -> "30064771895" 
+  "30064771903" -> "30064771905" 
+  "30064771905" -> "30064771906" 
+  "141733920822" -> "124554051657" 
+  "30064771884" -> "30064771883" 
+  "30064771896" -> "30064771900" 
+  "30064771896" -> "30064771904" 
+  "30064771898" -> "30064771897" 
+  "30064771904" -> "30064771903" 
+  "30064771907" -> "30064771910" 
+  "30064771907" -> "30064771918" 
+  "30064771909" -> "30064771908" 
+  "30064771915" -> "141733920822" 
+  "30064771885" -> "55834575022" 
+  "30064771888" -> "55834575024" 
+  "30064771891" -> "30064771884" 
+  "30064771895" -> "30064771897" 
+  "30064771897" -> "30064771896" 
+  "30064771906" -> "30064771908" 
+  "30064771908" -> "30064771907" 
+  "30064771916" -> "30064771915" 
+  "30064771886" -> "55834575021" 
+  "30064771887" -> "30064771885" 
+  "30064771889" -> "55834575023" 
+  "30064771890" -> "30064771888" 
+  "30064771892" -> "55834575025" 
+  "30064771893" -> "30064771891" 
+  "30064771899" -> "30064771902" 
+  "30064771899" -> "30064771898" 
+  "30064771910" -> "30064771913" 
+  "30064771910" -> "30064771909" 
+  "30064771917" -> "30064771916" 
+  "55834575020" -> "30064771886" 
+  "55834575021" -> "30064771887" 
+  "55834575022" -> "30064771889" 
+  "55834575023" -> "30064771890" 
+  "55834575024" -> "30064771892" 
+  "55834575025" -> "30064771893" 
+  "30064771900" -> "30064771901" 
+  "30064771901" -> "30064771899" 
+  "30064771902" -> "30064771898" 
+  "30064771911" -> "30064771909" 
+  "30064771918" -> "30064771917" 
+  "30064771912" -> "30064771911" 
+  "30064771913" -> "30064771914" 
+  "30064771914" -> "30064771912" 
+  "107374182473" -> "55834575020" 
+}

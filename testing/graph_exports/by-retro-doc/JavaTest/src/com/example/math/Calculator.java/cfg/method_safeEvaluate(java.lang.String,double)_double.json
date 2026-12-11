@@ -1,0 +1,199 @@
+{
+  "scope": "method:com.example.math.Calculator#safeEvaluate(java.lang.String,double):double",
+  "method_name": "safeEvaluate",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double result = defaultValue",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 41,
+          "line_end": 41
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:41:stmt:71df6aef",
+        "normalized_text": "double result = defaultValue"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "result = evaluateRpn(expression)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:43:stmt:525ea6ab",
+        "normalized_text": "result = evaluateRpn(expression)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "catch (ArithmeticException)",
+      "metadata": {
+        "normalized_text": "catch (ArithmeticException)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "str.println(\"\"Erreur arithmétique : \"\" + str.getMessage())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:45:stmt:fd1f3455",
+        "normalized_text": "str.println(\"\"Erreur arithmétique : \"\" + str.getMessage())"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "catch (IllegalArgumentException | IllegalStateException)",
+      "metadata": {
+        "normalized_text": "catch (IllegalArgumentException | IllegalStateException)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "str.println(\"\"Expression invalide : \"\" + str.getMessage())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 47,
+          "line_end": 47
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:47:stmt:98d46c55",
+        "normalized_text": "str.println(\"\"Expression invalide : \"\" + str.getMessage())"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "finally",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 42,
+          "line_end": 42
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:42:finally:8f4e3e3c",
+        "normalized_text": "finally"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "str.println(\"\"Évaluation terminée pour : \"\" + expression)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 49,
+          "line_end": 49
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:49:stmt:c8b844b7",
+        "normalized_text": "str.println(\"\"Évaluation terminée pour : \"\" + expression)"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "return result",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 51,
+          "line_end": 51
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:51:return:81fbf5a9",
+        "normalized_text": "return result"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": "exception"
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "label": "exception"
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 11,
+    "edges_count": 12,
+    "cyclomatic_complexity": 3
+  }
+}

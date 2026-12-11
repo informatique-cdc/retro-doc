@@ -1,0 +1,62 @@
+digraph "totalArea" {  
+node [shape="rect"];  
+"107374182455" [label = <METHOD, 16<BR/>totalArea> ]
+"111669149769" [label = <PARAM, 16<BR/>List&lt;? extends Shape&gt; shapes> ]
+"25769803877" [label = <BLOCK, 16<BR/>&lt;empty&gt;> ]
+"94489280586" [label = <LOCAL, 17<BR/>double total: double> ]
+"30064771714" [label = <&lt;operator&gt;.assignment, 17<BR/>double total = 0> ]
+"68719477213" [label = <IDENTIFIER, 17<BR/>total<BR/>double total = 0> ]
+"90194313385" [label = <LITERAL, 17<BR/>0<BR/>double total = 0> ]
+"94489280587" [label = <LOCAL, 18<BR/>$iterLocal0: java.util.Iterator> ]
+"30064771715" [label = <&lt;operator&gt;.assignment, 18<BR/>shapes> ]
+"68719477214" [label = <IDENTIFIER, 18<BR/>$iterLocal0<BR/>shapes> ]
+"30064771716" [label = <iterator, 18<BR/>shapes> ]
+"68719477215" [label = <IDENTIFIER, 18<BR/>shapes> ]
+"47244640282" [label = <CONTROL_STRUCTURE, 18<BR/>WHILE<BR/>FOR> ]
+"30064771717" [label = <hasNext, 18<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"68719477216" [label = <IDENTIFIER, 18<BR/>$iterLocal0<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"25769803878" [label = <BLOCK, 18<BR/>&lt;empty&gt;> ]
+"94489280588" [label = <LOCAL, 18<BR/>s: com.example.geometry.Shape> ]
+"30064771718" [label = <&lt;operator&gt;.assignment, 18<BR/>&lt;empty&gt;> ]
+"68719477217" [label = <IDENTIFIER, 18<BR/>s<BR/>&lt;empty&gt;> ]
+"30064771719" [label = <next, 18<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"68719477218" [label = <IDENTIFIER, 18<BR/>$iterLocal0<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"30064771720" [label = <&lt;operator&gt;.assignmentPlus, 19<BR/>total += s.area()> ]
+"68719477219" [label = <IDENTIFIER, 19<BR/>total<BR/>total += s.area()> ]
+"30064771721" [label = <area, 19<BR/>s.area()> ]
+"68719477220" [label = <IDENTIFIER, 19<BR/>s<BR/>s.area()> ]
+"141733920807" [label = <RETURN, 21<BR/>return total;> ]
+"68719477221" [label = <IDENTIFIER, 21<BR/>total<BR/>return total;> ]
+"128849019023" [label = <MODIFIER, 16<BR/>PUBLIC> ]
+"128849019024" [label = <MODIFIER, 16<BR/>STATIC> ]
+"124554051639" [label = <METHOD_RETURN, 16<BR/>double> ]
+  "107374182455" -> "111669149769" 
+  "107374182455" -> "25769803877" 
+  "107374182455" -> "128849019023" 
+  "107374182455" -> "128849019024" 
+  "107374182455" -> "124554051639" 
+  "25769803877" -> "94489280586" 
+  "25769803877" -> "30064771714" 
+  "25769803877" -> "94489280587" 
+  "25769803877" -> "30064771715" 
+  "25769803877" -> "47244640282" 
+  "25769803877" -> "141733920807" 
+  "30064771714" -> "68719477213" 
+  "30064771714" -> "90194313385" 
+  "30064771715" -> "68719477214" 
+  "30064771715" -> "30064771716" 
+  "30064771716" -> "68719477215" 
+  "47244640282" -> "30064771717" 
+  "47244640282" -> "25769803878" 
+  "30064771717" -> "68719477216" 
+  "25769803878" -> "94489280588" 
+  "25769803878" -> "30064771718" 
+  "25769803878" -> "30064771720" 
+  "30064771718" -> "68719477217" 
+  "30064771718" -> "30064771719" 
+  "30064771719" -> "68719477218" 
+  "30064771720" -> "68719477219" 
+  "30064771720" -> "30064771721" 
+  "30064771721" -> "68719477220" 
+  "141733920807" -> "68719477221" 
+}

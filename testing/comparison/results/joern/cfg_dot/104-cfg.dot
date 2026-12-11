@@ -1,0 +1,20 @@
+digraph "almostEqual" {  
+node [shape="rect"];  
+"141733920861" [label = <RETURN, 134<BR/>return Math.abs(a - b) &lt; EPSILON;> ]
+"30064772189" [label = <&lt;operator&gt;.lessThan, 134<BR/>Math.abs(a - b) &lt; EPSILON> ]
+"30064772190" [label = <abs, 134<BR/>Math.abs(a - b)> ]
+"30064772192" [label = <&lt;operator&gt;.fieldAccess, 134<BR/>MathUtils.EPSILON> ]
+"30064772191" [label = <&lt;operator&gt;.subtraction, 134<BR/>a - b> ]
+"176093659162" [label = <TYPE_REF, 134<BR/>MathUtils> ]
+"55834575077" [label = <FIELD_IDENTIFIER, 134<BR/>EPSILON> ]
+"107374182504" [label = <METHOD, 133<BR/>almostEqual> ]
+"124554051688" [label = <METHOD_RETURN, 133<BR/>boolean> ]
+  "141733920861" -> "124554051688" 
+  "30064772189" -> "141733920861" 
+  "30064772190" -> "176093659162" 
+  "30064772192" -> "30064772189" 
+  "30064772191" -> "30064772190" 
+  "176093659162" -> "55834575077" 
+  "55834575077" -> "30064772192" 
+  "107374182504" -> "30064772191" 
+}

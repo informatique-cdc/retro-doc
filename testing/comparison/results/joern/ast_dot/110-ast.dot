@@ -1,0 +1,22 @@
+digraph "getCols" {  
+node [shape="rect"];  
+"107374182510" [label = <METHOD, 42<BR/>getCols> ]
+"111669149856" [label = <PARAM, 42<BR/>this> ]
+"25769804014" [label = <BLOCK, 42<BR/>&lt;empty&gt;> ]
+"141733920864" [label = <RETURN, 43<BR/>return cols;> ]
+"30064772237" [label = <&lt;operator&gt;.fieldAccess, 43<BR/>this.cols> ]
+"68719477703" [label = <IDENTIFIER, 43<BR/>this<BR/>return cols;> ]
+"55834575087" [label = <FIELD_IDENTIFIER, 43<BR/>cols> ]
+"128849019174" [label = <MODIFIER, 42<BR/>PUBLIC> ]
+"128849019175" [label = <MODIFIER, 42<BR/>VIRTUAL> ]
+"124554051694" [label = <METHOD_RETURN, 42<BR/>int> ]
+  "107374182510" -> "111669149856" 
+  "107374182510" -> "25769804014" 
+  "107374182510" -> "128849019174" 
+  "107374182510" -> "128849019175" 
+  "107374182510" -> "124554051694" 
+  "25769804014" -> "141733920864" 
+  "141733920864" -> "30064772237" 
+  "30064772237" -> "68719477703" 
+  "30064772237" -> "55834575087" 
+}

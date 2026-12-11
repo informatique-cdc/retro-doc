@@ -1,0 +1,30 @@
+digraph "factorial" {  
+node [shape="rect"];  
+"141733920844" [label = <RETURN, 22<BR/>return n * factorial(n - 1);> ]
+"30064772103" [label = <&lt;operator&gt;.lessThan, 16<BR/>n &lt; 0> ]
+"30064772108" [label = <&lt;operator&gt;.lessEqualsThan, 19<BR/>n &lt;= 1> ]
+"30064772109" [label = <&lt;operator&gt;.multiplication, 22<BR/>n * factorial(n - 1)> ]
+"141733920843" [label = <RETURN, 20<BR/>return 1;> ]
+"30064772110" [label = <factorial, 22<BR/>factorial(n - 1)> ]
+"30064772111" [label = <&lt;operator&gt;.subtraction, 22<BR/>n - 1> ]
+"30064772104" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new IllegalArgumentException(&quot;n doit &ecirc;t...> ]
+"30064772106" [label = <&lt;init&gt;, 17<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"30064772105" [label = <&lt;operator&gt;.alloc, 17<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"30064772107" [label = <&lt;operator&gt;.addition, 17<BR/>&quot;n doit &ecirc;tre positif : &quot; + n> ]
+"107374182495" [label = <METHOD, 15<BR/>factorial> ]
+"124554051679" [label = <METHOD_RETURN, 15<BR/>long> ]
+  "141733920844" -> "124554051679" 
+  "30064772103" -> "30064772105" 
+  "30064772103" -> "30064772108" 
+  "30064772108" -> "141733920843" 
+  "30064772108" -> "30064772111" 
+  "30064772109" -> "141733920844" 
+  "141733920843" -> "124554051679" 
+  "30064772110" -> "30064772109" 
+  "30064772111" -> "30064772110" 
+  "30064772104" -> "30064772107" 
+  "30064772106" -> "124554051679" 
+  "30064772105" -> "30064772104" 
+  "30064772107" -> "30064772106" 
+  "107374182495" -> "30064772103" 
+}

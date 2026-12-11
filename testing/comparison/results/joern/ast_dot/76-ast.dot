@@ -1,0 +1,102 @@
+digraph "safeEvaluate" {  
+node [shape="rect"];  
+"107374182476" [label = <METHOD, 40<BR/>safeEvaluate> ]
+"111669149798" [label = <PARAM, 40<BR/>this> ]
+"111669149801" [label = <PARAM, 40<BR/>String expression> ]
+"111669149802" [label = <PARAM, 40<BR/>double defaultValue> ]
+"25769803930" [label = <BLOCK, 40<BR/>&lt;empty&gt;> ]
+"94489280629" [label = <LOCAL, 41<BR/>double result: double> ]
+"30064771977" [label = <&lt;operator&gt;.assignment, 41<BR/>double result = defaultValue> ]
+"68719477439" [label = <IDENTIFIER, 41<BR/>result<BR/>double result = defaultValue> ]
+"68719477440" [label = <IDENTIFIER, 41<BR/>defaultValue<BR/>double result = defaultValue> ]
+"47244640304" [label = <CONTROL_STRUCTURE, 42<BR/>TRY<BR/>try> ]
+"25769803931" [label = <BLOCK, 42<BR/>try> ]
+"30064771978" [label = <&lt;operator&gt;.assignment, 43<BR/>result = evaluateRpn(expression)> ]
+"68719477441" [label = <IDENTIFIER, 43<BR/>result<BR/>result = evaluateRpn(expression)> ]
+"30064771979" [label = <evaluateRpn, 43<BR/>this.evaluateRpn(expression)> ]
+"68719477401" [label = <IDENTIFIER, 43<BR/>this<BR/>this.evaluateRpn(expression)> ]
+"68719477442" [label = <IDENTIFIER, 43<BR/>expression<BR/>this.evaluateRpn(expression)> ]
+"47244640305" [label = <CONTROL_STRUCTURE, 44<BR/>CATCH<BR/>catch> ]
+"25769803932" [label = <BLOCK, 44<BR/>&lt;empty&gt;> ]
+"30064771980" [label = <println, 45<BR/>System.out.println(&quot;Erreur arithm&eacute;tique : &quot; + e...> ]
+"30064771981" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>System.out> ]
+"68719477443" [label = <IDENTIFIER, 45<BR/>System<BR/>System.out.println(&quot;Erreur arithm&eacute;tique : &quot; + e...> ]
+"55834575033" [label = <FIELD_IDENTIFIER, 45<BR/>out> ]
+"30064771982" [label = <&lt;operator&gt;.addition, 45<BR/>&quot;Erreur arithm&eacute;tique : &quot; + e.getMessage()> ]
+"90194313420" [label = <LITERAL, 45<BR/>&quot;Erreur arithm&eacute;tique : &quot;<BR/>&quot;Erreur arithm&eacute;tique : &quot; + e.getMessage()> ]
+"30064771983" [label = <getMessage, 45<BR/>e.getMessage()> ]
+"68719477444" [label = <IDENTIFIER, 45<BR/>e<BR/>e.getMessage()> ]
+"47244640306" [label = <CONTROL_STRUCTURE, 46<BR/>CATCH<BR/>catch> ]
+"25769803933" [label = <BLOCK, 46<BR/>&lt;empty&gt;> ]
+"30064771984" [label = <println, 47<BR/>System.out.println(&quot;Expression invalide : &quot; + e...> ]
+"30064771985" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>System.out> ]
+"68719477445" [label = <IDENTIFIER, 47<BR/>System<BR/>System.out.println(&quot;Expression invalide : &quot; + e...> ]
+"55834575034" [label = <FIELD_IDENTIFIER, 47<BR/>out> ]
+"30064771986" [label = <&lt;operator&gt;.addition, 47<BR/>&quot;Expression invalide : &quot; + e.getMessage()> ]
+"90194313421" [label = <LITERAL, 47<BR/>&quot;Expression invalide : &quot;<BR/>&quot;Expression invalide : &quot; + e.getMessage()> ]
+"30064771987" [label = <getMessage, 47<BR/>e.getMessage()> ]
+"68719477446" [label = <IDENTIFIER, 47<BR/>e<BR/>e.getMessage()> ]
+"47244640307" [label = <CONTROL_STRUCTURE, 48<BR/>FINALLY<BR/>finally> ]
+"25769803934" [label = <BLOCK, 48<BR/>finally> ]
+"30064771988" [label = <println, 49<BR/>System.out.println(&quot;&Eacute;valuation termin&eacute;e pour : ...> ]
+"30064771989" [label = <&lt;operator&gt;.fieldAccess, 49<BR/>System.out> ]
+"68719477447" [label = <IDENTIFIER, 49<BR/>System<BR/>System.out.println(&quot;&Eacute;valuation termin&eacute;e pour : ...> ]
+"55834575035" [label = <FIELD_IDENTIFIER, 49<BR/>out> ]
+"30064771990" [label = <&lt;operator&gt;.addition, 49<BR/>&quot;&Eacute;valuation termin&eacute;e pour : &quot; + expression> ]
+"90194313422" [label = <LITERAL, 49<BR/>&quot;&Eacute;valuation termin&eacute;e pour : &quot;<BR/>&quot;&Eacute;valuation termin&eacute;e pour : &quot; + expression> ]
+"68719477448" [label = <IDENTIFIER, 49<BR/>expression<BR/>&quot;&Eacute;valuation termin&eacute;e pour : &quot; + expression> ]
+"141733920825" [label = <RETURN, 51<BR/>return result;> ]
+"68719477449" [label = <IDENTIFIER, 51<BR/>result<BR/>return result;> ]
+"128849019090" [label = <MODIFIER, 40<BR/>PUBLIC> ]
+"128849019091" [label = <MODIFIER, 40<BR/>VIRTUAL> ]
+"124554051660" [label = <METHOD_RETURN, 40<BR/>double> ]
+  "107374182476" -> "111669149798" 
+  "107374182476" -> "111669149801" 
+  "107374182476" -> "111669149802" 
+  "107374182476" -> "25769803930" 
+  "107374182476" -> "128849019090" 
+  "107374182476" -> "128849019091" 
+  "107374182476" -> "124554051660" 
+  "25769803930" -> "94489280629" 
+  "25769803930" -> "30064771977" 
+  "25769803930" -> "47244640304" 
+  "25769803930" -> "141733920825" 
+  "30064771977" -> "68719477439" 
+  "30064771977" -> "68719477440" 
+  "47244640304" -> "25769803931" 
+  "47244640304" -> "47244640305" 
+  "47244640304" -> "47244640306" 
+  "47244640304" -> "47244640307" 
+  "25769803931" -> "30064771978" 
+  "30064771978" -> "68719477441" 
+  "30064771978" -> "30064771979" 
+  "30064771979" -> "68719477401" 
+  "30064771979" -> "68719477442" 
+  "47244640305" -> "25769803932" 
+  "25769803932" -> "30064771980" 
+  "30064771980" -> "30064771981" 
+  "30064771980" -> "30064771982" 
+  "30064771981" -> "68719477443" 
+  "30064771981" -> "55834575033" 
+  "30064771982" -> "90194313420" 
+  "30064771982" -> "30064771983" 
+  "30064771983" -> "68719477444" 
+  "47244640306" -> "25769803933" 
+  "25769803933" -> "30064771984" 
+  "30064771984" -> "30064771985" 
+  "30064771984" -> "30064771986" 
+  "30064771985" -> "68719477445" 
+  "30064771985" -> "55834575034" 
+  "30064771986" -> "90194313421" 
+  "30064771986" -> "30064771987" 
+  "30064771987" -> "68719477446" 
+  "47244640307" -> "25769803934" 
+  "25769803934" -> "30064771988" 
+  "30064771988" -> "30064771989" 
+  "30064771988" -> "30064771990" 
+  "30064771989" -> "68719477447" 
+  "30064771989" -> "55834575035" 
+  "30064771990" -> "90194313422" 
+  "30064771990" -> "68719477448" 
+  "141733920825" -> "68719477449" 
+}

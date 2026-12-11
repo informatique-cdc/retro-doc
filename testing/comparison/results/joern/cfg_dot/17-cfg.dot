@@ -1,0 +1,12 @@
+digraph "getCenter" {  
+node [shape="rect"];  
+"141733920773" [label = <RETURN, 22<BR/>return center;> ]
+"30064771385" [label = <&lt;operator&gt;.fieldAccess, 22<BR/>this.center> ]
+"55834574900" [label = <FIELD_IDENTIFIER, 22<BR/>center> ]
+"107374182417" [label = <METHOD, 21<BR/>getCenter> ]
+"124554051601" [label = <METHOD_RETURN, 21<BR/>com.example.geometry.Point> ]
+  "141733920773" -> "124554051601" 
+  "30064771385" -> "141733920773" 
+  "55834574900" -> "30064771385" 
+  "107374182417" -> "55834574900" 
+}

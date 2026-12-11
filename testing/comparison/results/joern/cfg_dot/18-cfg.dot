@@ -1,0 +1,12 @@
+digraph "getRadius" {  
+node [shape="rect"];  
+"141733920774" [label = <RETURN, 26<BR/>return radius;> ]
+"30064771386" [label = <&lt;operator&gt;.fieldAccess, 26<BR/>this.radius> ]
+"55834574901" [label = <FIELD_IDENTIFIER, 26<BR/>radius> ]
+"107374182418" [label = <METHOD, 25<BR/>getRadius> ]
+"124554051602" [label = <METHOD_RETURN, 25<BR/>double> ]
+  "141733920774" -> "124554051602" 
+  "30064771386" -> "141733920774" 
+  "55834574901" -> "30064771386" 
+  "107374182418" -> "55834574901" 
+}

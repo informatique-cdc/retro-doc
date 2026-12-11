@@ -1,0 +1,637 @@
+{
+  "method": "com.example.Main.buildRegularPolygon:com.example.geometry.Polygon(int,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "private static Polygon buildRegularPolygon(int sides, double radius)",
+      "line": 126,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "points",
+      "line": 127,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "sides",
+      "line": 127,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "new Point[sides]",
+      "line": 127,
+      "column": 26,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "Point[] points = new Point[sides]",
+      "line": 127,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "step",
+      "line": 128,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 128,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 128,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "FIELD_IDENTIFIER",
+      "label": "PI",
+      "line": 128,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "Math.PI",
+      "line": 128,
+      "column": 27,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "2 * Math.PI",
+      "line": 128,
+      "column": 23,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 11,
+      "type": "IDENTIFIER",
+      "label": "sides",
+      "line": 128,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "2 * Math.PI / sides",
+      "line": 128,
+      "column": 23,
+      "method_full_name": "<operator>.division"
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "double step = 2 * Math.PI / sides",
+      "line": 128,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 129,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 129,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "int i = 0",
+      "line": 129,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 129,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "sides",
+      "line": 129,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "i < sides",
+      "line": 129,
+      "column": 25,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "points",
+      "line": 130,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 130,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "points[i]",
+      "line": 130,
+      "column": 13,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 23,
+      "type": "IDENTIFIER",
+      "label": "$obj7",
+      "line": 130,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "new Point(radius, 0)",
+      "line": 130,
+      "column": 25,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "$obj7 = new Point(radius, 0)",
+      "line": 130,
+      "column": 25,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "$obj7",
+      "line": 130,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "IDENTIFIER",
+      "label": "radius",
+      "line": 130,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 130,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "new Point(radius, 0)",
+      "line": 130,
+      "column": null,
+      "method_full_name": "com.example.geometry.Point.<init>:void(double,double)"
+    },
+    {
+      "id": 30,
+      "type": "IDENTIFIER",
+      "label": "$obj7",
+      "line": 130,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "BLOCK",
+      "label": "new Point(radius, 0)",
+      "line": 130,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 130,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "step",
+      "line": 130,
+      "column": 57,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "i * step",
+      "line": 130,
+      "column": 53,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "new Point(radius, 0).rotate(i * step)",
+      "line": 130,
+      "column": 25,
+      "method_full_name": "com.example.geometry.Point.rotate:com.example.geometry.Point(double)"
+    },
+    {
+      "id": 36,
+      "type": "CALL",
+      "label": "points[i] = new Point(radius, 0).rotate(i * step)",
+      "line": 130,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 37,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 129,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "i++",
+      "line": 129,
+      "column": 36,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 39,
+      "type": "IDENTIFIER",
+      "label": "$obj8",
+      "line": 132,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 40,
+      "type": "CALL",
+      "label": "new Polygon(Arrays.asList(points))",
+      "line": 132,
+      "column": 16,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 41,
+      "type": "CALL",
+      "label": "$obj8 = new Polygon(Arrays.asList(points))",
+      "line": 132,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "$obj8",
+      "line": 132,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "IDENTIFIER",
+      "label": "Arrays",
+      "line": 132,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "IDENTIFIER",
+      "label": "points",
+      "line": 132,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 45,
+      "type": "CALL",
+      "label": "<operator>.arrayInitializer",
+      "line": 132,
+      "column": 28,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 46,
+      "type": "CALL",
+      "label": "Arrays.asList(points)",
+      "line": 132,
+      "column": 28,
+      "method_full_name": "java.util.Arrays.asList:java.util.List(java.lang.Object[])"
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "new Polygon(Arrays.asList(points))",
+      "line": 132,
+      "column": null,
+      "method_full_name": "com.example.geometry.Polygon.<init>:void(java.util.List)"
+    },
+    {
+      "id": 48,
+      "type": "IDENTIFIER",
+      "label": "$obj8",
+      "line": 132,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "BLOCK",
+      "label": "new Polygon(Arrays.asList(points))",
+      "line": 132,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "RETURN",
+      "label": "return new Polygon(Arrays.asList(points));",
+      "line": 132,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 51,
+      "type": "exit",
+      "label": "RET",
+      "line": 126,
+      "column": 20,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 39
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 17
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    }
+  ],
+  "metrics": {
+    "nodes_count": 52,
+    "edges_count": 52,
+    "cyclomatic_complexity": 2,
+    "branch_nodes": 1
+  }
+}

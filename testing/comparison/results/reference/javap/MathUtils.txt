@@ -1,0 +1,656 @@
+  Compiled from "MathUtils.java"
+public final class com.example.math.MathUtils
+  minor version: 0
+  major version: 65
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #17                         // com/example/math/MathUtils
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 11, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Class              #8            // java/lang/IllegalArgumentException
+    #8 = Utf8               java/lang/IllegalArgumentException
+    #9 = InvokeDynamic      #0:#10        // #0:makeConcatWithConstants:(I)Ljava/lang/String;
+   #10 = NameAndType        #11:#12       // makeConcatWithConstants:(I)Ljava/lang/String;
+   #11 = Utf8               makeConcatWithConstants
+   #12 = Utf8               (I)Ljava/lang/String;
+   #13 = Methodref          #7.#14        // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+   #14 = NameAndType        #5:#15        // "<init>":(Ljava/lang/String;)V
+   #15 = Utf8               (Ljava/lang/String;)V
+   #16 = Methodref          #17.#18       // com/example/math/MathUtils.factorial:(I)J
+   #17 = Class              #19           // com/example/math/MathUtils
+   #18 = NameAndType        #20:#21       // factorial:(I)J
+   #19 = Utf8               com/example/math/MathUtils
+   #20 = Utf8               factorial
+   #21 = Utf8               (I)J
+   #22 = Methodref          #23.#24       // java/lang/Math.abs:(I)I
+   #23 = Class              #25           // java/lang/Math
+   #24 = NameAndType        #26:#27       // abs:(I)I
+   #25 = Utf8               java/lang/Math
+   #26 = Utf8               abs
+   #27 = Utf8               (I)I
+   #28 = Methodref          #17.#29       // com/example/math/MathUtils.gcd:(II)I
+   #29 = NameAndType        #30:#31       // gcd:(II)I
+   #30 = Utf8               gcd
+   #31 = Utf8               (II)I
+   #32 = String             #33           // exposant négatif
+   #33 = Utf8               exposant négatif
+   #34 = Class              #35           // java/lang/Double
+   #35 = Utf8               java/lang/Double
+   #36 = Double             NaNd
+   #38 = Double             0.5d
+   #40 = Methodref          #23.#41       // java/lang/Math.abs:(D)D
+   #41 = NameAndType        #26:#42       // abs:(D)D
+   #42 = Utf8               (D)D
+   #43 = Double             1.0E-9d
+   #45 = Methodref          #17.#46       // com/example/math/MathUtils.isPrime:(I)Z
+   #46 = NameAndType        #47:#48       // isPrime:(I)Z
+   #47 = Utf8               isPrime
+   #48 = Utf8               (I)Z
+   #49 = Utf8               EPSILON
+   #50 = Utf8               D
+   #51 = Utf8               ConstantValue
+   #52 = Utf8               Code
+   #53 = Utf8               LineNumberTable
+   #54 = Utf8               LocalVariableTable
+   #55 = Utf8               this
+   #56 = Utf8               Lcom/example/math/MathUtils;
+   #57 = Utf8               n
+   #58 = Utf8               I
+   #59 = Utf8               StackMapTable
+   #60 = Utf8               MethodParameters
+   #61 = Utf8               fibonacci
+   #62 = Utf8               next
+   #63 = Utf8               J
+   #64 = Utf8               i
+   #65 = Utf8               previous
+   #66 = Utf8               current
+   #67 = Utf8               temp
+   #68 = Utf8               a
+   #69 = Utf8               b
+   #70 = Utf8               lcm
+   #71 = Utf8               power
+   #72 = Utf8               (JI)J
+   #73 = Utf8               base
+   #74 = Utf8               exponent
+   #75 = Utf8               result
+   #76 = Utf8               e
+   #77 = Utf8               sqrtNewton
+   #78 = Utf8               value
+   #79 = Utf8               x
+   #80 = Utf8               iterations
+   #81 = Utf8               sumOfPrimesBelow
+   #82 = Utf8               limit
+   #83 = Utf8               sum
+   #84 = Utf8               clamp
+   #85 = Utf8               (DDD)D
+   #86 = Utf8               min
+   #87 = Utf8               max
+   #88 = Utf8               almostEqual
+   #89 = Utf8               (DD)Z
+   #90 = Utf8               SourceFile
+   #91 = Utf8               MathUtils.java
+   #92 = Utf8               BootstrapMethods
+   #93 = String             #94           // n doit être positif : \u0001
+   #94 = Utf8               n doit être positif : \u0001
+   #95 = MethodHandle       6:#96         // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #96 = Methodref          #97.#98       // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #97 = Class              #99           // java/lang/invoke/StringConcatFactory
+   #98 = NameAndType        #11:#100      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #99 = Utf8               java/lang/invoke/StringConcatFactory
+  #100 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #101 = Utf8               InnerClasses
+  #102 = Class              #103          // java/lang/invoke/MethodHandles$Lookup
+  #103 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #104 = Class              #105          // java/lang/invoke/MethodHandles
+  #105 = Utf8               java/lang/invoke/MethodHandles
+  #106 = Utf8               Lookup
+{
+  public static final double EPSILON;
+    descriptor: D
+    flags: (0x0019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL
+    ConstantValue: double 1.0E-9d
+
+  private com.example.math.MathUtils();
+    descriptor: ()V
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 10: 0
+        line 12: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/math/MathUtils;
+
+  public static long factorial(int);
+    descriptor: (I)J
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: iload_0
+         1: ifge          18
+         4: new           #7                  // class java/lang/IllegalArgumentException
+         7: dup
+         8: iload_0
+         9: invokedynamic #9,  0              // InvokeDynamic #0:makeConcatWithConstants:(I)Ljava/lang/String;
+        14: invokespecial #13                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        17: athrow
+        18: iload_0
+        19: iconst_1
+        20: if_icmpgt     25
+        23: lconst_1
+        24: lreturn
+        25: iload_0
+        26: i2l
+        27: iload_0
+        28: iconst_1
+        29: isub
+        30: invokestatic  #16                 // Method factorial:(I)J
+        33: lmul
+        34: lreturn
+      LineNumberTable:
+        line 16: 0
+        line 17: 4
+        line 19: 18
+        line 20: 23
+        line 22: 25
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      35     0     n   I
+      StackMapTable: number_of_entries = 2
+        frame_type = 18 /* same */
+        frame_type = 6 /* same */
+    MethodParameters:
+      Name                           Flags
+      n
+
+  public static long fibonacci(int);
+    descriptor: (I)J
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=8, args_size=1
+         0: iload_0
+         1: ifgt          6
+         4: lconst_0
+         5: lreturn
+         6: lconst_0
+         7: lstore_1
+         8: lconst_1
+         9: lstore_3
+        10: iconst_2
+        11: istore        5
+        13: iload         5
+        15: iload_0
+        16: if_icmpgt     35
+        19: lload_1
+        20: lload_3
+        21: ladd
+        22: lstore        6
+        24: lload_3
+        25: lstore_1
+        26: lload         6
+        28: lstore_3
+        29: iinc          5, 1
+        32: goto          13
+        35: lload_3
+        36: lreturn
+      LineNumberTable:
+        line 27: 0
+        line 28: 4
+        line 30: 6
+        line 31: 8
+        line 32: 10
+        line 33: 19
+        line 34: 24
+        line 35: 26
+        line 32: 29
+        line 37: 35
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           24       5     6  next   J
+           13      22     5     i   I
+            0      37     0     n   I
+            8      29     1 previous   J
+           10      27     3 current   J
+      StackMapTable: number_of_entries = 3
+        frame_type = 6 /* same */
+        frame_type = 254 /* append */
+          offset_delta = 6
+          locals = [ long, long, int ]
+        frame_type = 250 /* chop */
+          offset_delta = 21
+    MethodParameters:
+      Name                           Flags
+      n
+
+  public static int gcd(int, int);
+    descriptor: (II)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=3, args_size=2
+         0: iload_0
+         1: invokestatic  #22                 // Method java/lang/Math.abs:(I)I
+         4: istore_0
+         5: iload_1
+         6: invokestatic  #22                 // Method java/lang/Math.abs:(I)I
+         9: istore_1
+        10: iload_1
+        11: ifeq          25
+        14: iload_1
+        15: istore_2
+        16: iload_0
+        17: iload_1
+        18: irem
+        19: istore_1
+        20: iload_2
+        21: istore_0
+        22: goto          10
+        25: iload_0
+        26: ireturn
+      LineNumberTable:
+        line 42: 0
+        line 43: 5
+        line 44: 10
+        line 45: 14
+        line 46: 16
+        line 47: 20
+        line 48: 22
+        line 49: 25
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           16       6     2  temp   I
+            0      27     0     a   I
+            0      27     1     b   I
+      StackMapTable: number_of_entries = 2
+        frame_type = 10 /* same */
+        frame_type = 14 /* same */
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+
+  public static int lcm(int, int);
+    descriptor: (II)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: iload_0
+         1: ifeq          8
+         4: iload_1
+         5: ifne          10
+         8: iconst_0
+         9: ireturn
+        10: iload_0
+        11: iload_0
+        12: iload_1
+        13: invokestatic  #28                 // Method gcd:(II)I
+        16: idiv
+        17: iload_1
+        18: imul
+        19: invokestatic  #22                 // Method java/lang/Math.abs:(I)I
+        22: ireturn
+      LineNumberTable:
+        line 54: 0
+        line 55: 8
+        line 57: 10
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      23     0     a   I
+            0      23     1     b   I
+      StackMapTable: number_of_entries = 2
+        frame_type = 8 /* same */
+        frame_type = 1 /* same */
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+
+  public static boolean isPrime(int);
+    descriptor: (I)Z
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: iload_0
+         1: iconst_2
+         2: if_icmpge     7
+         5: iconst_0
+         6: ireturn
+         7: iload_0
+         8: iconst_2
+         9: if_icmpne     14
+        12: iconst_1
+        13: ireturn
+        14: iload_0
+        15: iconst_2
+        16: irem
+        17: ifne          22
+        20: iconst_0
+        21: ireturn
+        22: iconst_3
+        23: istore_1
+        24: iload_1
+        25: iload_1
+        26: imul
+        27: iload_0
+        28: if_icmpgt     45
+        31: iload_0
+        32: iload_1
+        33: irem
+        34: ifne          39
+        37: iconst_0
+        38: ireturn
+        39: iinc          1, 2
+        42: goto          24
+        45: iconst_1
+        46: ireturn
+      LineNumberTable:
+        line 62: 0
+        line 63: 5
+        line 65: 7
+        line 66: 12
+        line 68: 14
+        line 69: 20
+        line 71: 22
+        line 72: 31
+        line 73: 37
+        line 71: 39
+        line 76: 45
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           24      21     1     i   I
+            0      47     0     n   I
+      StackMapTable: number_of_entries = 6
+        frame_type = 7 /* same */
+        frame_type = 6 /* same */
+        frame_type = 7 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 1
+          locals = [ int ]
+        frame_type = 14 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+    MethodParameters:
+      Name                           Flags
+      n
+
+  public static long power(long, int);
+    descriptor: (JI)J
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=8, args_size=2
+         0: iload_2
+         1: ifge          14
+         4: new           #7                  // class java/lang/IllegalArgumentException
+         7: dup
+         8: ldc           #32                 // String exposant négatif
+        10: invokespecial #13                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        13: athrow
+        14: lconst_1
+        15: lstore_3
+        16: lload_0
+        17: lstore        5
+        19: iload_2
+        20: istore        7
+        22: iload         7
+        24: ifle          56
+        27: iload         7
+        29: iconst_1
+        30: iand
+        31: iconst_1
+        32: if_icmpne     40
+        35: lload_3
+        36: lload         5
+        38: lmul
+        39: lstore_3
+        40: lload         5
+        42: lload         5
+        44: lmul
+        45: lstore        5
+        47: iload         7
+        49: iconst_1
+        50: ishr
+        51: istore        7
+        53: goto          22
+        56: lload_3
+        57: lreturn
+      LineNumberTable:
+        line 81: 0
+        line 82: 4
+        line 84: 14
+        line 85: 16
+        line 86: 19
+        line 87: 22
+        line 88: 27
+        line 89: 35
+        line 91: 40
+        line 92: 47
+        line 94: 56
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      58     0  base   J
+            0      58     2 exponent   I
+           16      42     3 result   J
+           19      39     5     b   J
+           22      36     7     e   I
+      StackMapTable: number_of_entries = 4
+        frame_type = 14 /* same */
+        frame_type = 254 /* append */
+          offset_delta = 7
+          locals = [ long, long, int ]
+        frame_type = 17 /* same */
+        frame_type = 15 /* same */
+    MethodParameters:
+      Name                           Flags
+      base
+      exponent
+
+  public static double sqrtNewton(double);
+    descriptor: (D)D
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=8, locals=7, args_size=1
+         0: dload_0
+         1: dconst_0
+         2: dcmpg
+         3: ifge          10
+         6: ldc2_w        #36                 // double NaNd
+         9: dreturn
+        10: dload_0
+        11: dconst_0
+        12: dcmpl
+        13: ifne          18
+        16: dconst_0
+        17: dreturn
+        18: dload_0
+        19: dstore_2
+        20: iconst_0
+        21: istore        6
+        23: dload_2
+        24: dstore        4
+        26: ldc2_w        #38                 // double 0.5d
+        29: dload_2
+        30: dload_0
+        31: dload_2
+        32: ddiv
+        33: dadd
+        34: dmul
+        35: dstore_2
+        36: iinc          6, 1
+        39: dload_2
+        40: dload         4
+        42: dsub
+        43: invokestatic  #40                 // Method java/lang/Math.abs:(D)D
+        46: ldc2_w        #43                 // double 1.0E-9d
+        49: dcmpl
+        50: ifle          60
+        53: iload         6
+        55: bipush        100
+        57: if_icmplt     23
+        60: dload_2
+        61: dreturn
+      LineNumberTable:
+        line 99: 0
+        line 100: 6
+        line 102: 10
+        line 103: 16
+        line 105: 18
+        line 107: 20
+        line 109: 23
+        line 110: 26
+        line 111: 36
+        line 112: 39
+        line 113: 60
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      62     0 value   D
+           20      42     2     x   D
+           26      36     4 previous   D
+           23      39     6 iterations   I
+      StackMapTable: number_of_entries = 4
+        frame_type = 10 /* same */
+        frame_type = 7 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 4
+          locals = [ double, double, top, top, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 36
+          locals = [ double, double, double, int ]
+          stack = []
+    MethodParameters:
+      Name                           Flags
+      value
+
+  public static int sumOfPrimesBelow(int);
+    descriptor: (I)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=3, args_size=1
+         0: iconst_0
+         1: istore_1
+         2: iconst_0
+         3: istore_2
+         4: iload_2
+         5: iload_0
+         6: if_icmpge     29
+         9: iload_2
+        10: invokestatic  #45                 // Method isPrime:(I)Z
+        13: ifne          19
+        16: goto          23
+        19: iload_1
+        20: iload_2
+        21: iadd
+        22: istore_1
+        23: iinc          2, 1
+        26: goto          4
+        29: iload_1
+        30: ireturn
+      LineNumberTable:
+        line 118: 0
+        line 119: 2
+        line 120: 9
+        line 121: 16
+        line 123: 19
+        line 119: 23
+        line 125: 29
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      25     2     i   I
+            0      31     0 limit   I
+            2      29     1   sum   I
+      StackMapTable: number_of_entries = 4
+        frame_type = 253 /* append */
+          offset_delta = 4
+          locals = [ int, int ]
+        frame_type = 14 /* same */
+        frame_type = 3 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+    MethodParameters:
+      Name                           Flags
+      limit
+
+  public static double clamp(double, double, double);
+    descriptor: (DDD)D
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=6, args_size=3
+         0: dload_0
+         1: dload_2
+         2: dcmpg
+         3: ifge          10
+         6: dload_2
+         7: goto          23
+        10: dload_0
+        11: dload         4
+        13: dcmpl
+        14: ifle          22
+        17: dload         4
+        19: goto          23
+        22: dload_0
+        23: dreturn
+      LineNumberTable:
+        line 130: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      24     0 value   D
+            0      24     2   min   D
+            0      24     4   max   D
+      StackMapTable: number_of_entries = 3
+        frame_type = 10 /* same */
+        frame_type = 11 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ double ]
+    MethodParameters:
+      Name                           Flags
+      value
+      min
+      max
+
+  public static boolean almostEqual(double, double);
+    descriptor: (DD)Z
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=4, args_size=2
+         0: dload_0
+         1: dload_2
+         2: dsub
+         3: invokestatic  #40                 // Method java/lang/Math.abs:(D)D
+         6: ldc2_w        #43                 // double 1.0E-9d
+         9: dcmpg
+        10: ifge          17
+        13: iconst_1
+        14: goto          18
+        17: iconst_0
+        18: ireturn
+      LineNumberTable:
+        line 134: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      19     0     a   D
+            0      19     2     b   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 17 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+}
+SourceFile: "MathUtils.java"
+BootstrapMethods:
+  0: #95 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #93 n doit être positif : \u0001
+InnerClasses:
+  public static final #106= #102 of #104; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

@@ -1,0 +1,302 @@
+{
+  "scope": "method:com.example.math.Statistics#modes():java.util.List",
+  "method_name": "modes",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "counts",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:counts",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 80,
+        "line_end": 80
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:80:def:2515bba5",
+      "line": 80,
+      "type_simple": "Map"
+    },
+    {
+      "id": 1,
+      "variable": "bestCount",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 81,
+        "line_end": 81
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:81:def:f2dac074",
+      "line": 81,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "c",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 83,
+        "line_end": 83
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:83:def:82289170",
+      "line": 83,
+      "type_simple": "int"
+    },
+    {
+      "id": 3,
+      "variable": "v",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:v",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 83,
+        "line_end": 83
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:83:use:7a38d8cb",
+      "line": 83
+    },
+    {
+      "id": 4,
+      "variable": "v",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:v",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:84:use:7a38d8cb",
+      "line": 84
+    },
+    {
+      "id": 5,
+      "variable": "c",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:84:use:84a51684",
+      "line": 84
+    },
+    {
+      "id": 6,
+      "variable": "c",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 85,
+        "line_end": 85
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:85:use:84a51684",
+      "line": 85
+    },
+    {
+      "id": 7,
+      "variable": "bestCount",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 85,
+        "line_end": 85
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:85:use:67295c4b",
+      "line": 85
+    },
+    {
+      "id": 8,
+      "variable": "c",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 86,
+        "line_end": 86
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:86:use:84a51684",
+      "line": 86
+    },
+    {
+      "id": 9,
+      "variable": "bestCount",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 86,
+        "line_end": 86
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:86:write:67295c4b",
+      "line": 86
+    },
+    {
+      "id": 10,
+      "variable": "result",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 89,
+        "line_end": 89
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:89:def:294fa9ee",
+      "line": 89,
+      "type_simple": "List"
+    },
+    {
+      "id": 11,
+      "variable": "bestCount",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 91,
+        "line_end": 91
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:91:use:67295c4b",
+      "line": 91
+    },
+    {
+      "id": 12,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 95,
+        "line_end": 95
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:95:use:37a5301a",
+      "line": 95
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:c",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#modes():java.util.List:0:result",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:counts": [
+      0
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount": [
+      1,
+      9
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:c": [
+      2
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:result": [
+      10
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:v": [
+      3,
+      4
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:c": [
+      5,
+      6,
+      8
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:bestCount": [
+      7,
+      11
+    ],
+    "local:method:com.example.math.Statistics#modes():java.util.List:0:result": [
+      12
+    ]
+  },
+  "metrics": {
+    "defs_count": 5,
+    "uses_count": 8,
+    "writes_count": 1,
+    "variables_count": 5
+  }
+}

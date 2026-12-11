@@ -1,0 +1,88 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"30064771771" [label = <&lt;operator&gt;.assignment, 6<BR/>Triangle$Kind.EQUILATERAL = EQUILATERAL> ]
+"30064771774" [label = <&lt;init&gt;, 6<BR/>com.example.geometry.Triangle$Kind(&quot;EQUILATERAL...> ]
+"30064771776" [label = <&lt;operator&gt;.assignment, 6<BR/>Triangle$Kind.ISOSCELES = ISOSCELES> ]
+"30064771779" [label = <&lt;init&gt;, 6<BR/>com.example.geometry.Triangle$Kind(&quot;ISOSCELES&quot;, 1)> ]
+"30064771781" [label = <&lt;operator&gt;.assignment, 6<BR/>Triangle$Kind.SCALENE = SCALENE> ]
+"30064771784" [label = <&lt;init&gt;, 6<BR/>com.example.geometry.Triangle$Kind(&quot;SCALENE&quot;, 2)> ]
+"30064771786" [label = <&lt;operator&gt;.assignment, 5<BR/>$VALUES = {EQUILATERAL, ISOSCELES, SCALENE}> ]
+"30064771772" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.EQUILATERAL> ]
+"30064771773" [label = <&lt;operator&gt;.alloc, 6<BR/>EQUILATERAL> ]
+"30064771775" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.EQUILATERAL> ]
+"30064771777" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.ISOSCELES> ]
+"30064771778" [label = <&lt;operator&gt;.alloc, 6<BR/>ISOSCELES> ]
+"30064771780" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.ISOSCELES> ]
+"30064771782" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.SCALENE> ]
+"30064771783" [label = <&lt;operator&gt;.alloc, 6<BR/>SCALENE> ]
+"30064771785" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.SCALENE> ]
+"30064771787" [label = <&lt;operator&gt;.fieldAccess, 5<BR/>Triangle$Kind.$VALUES> ]
+"30064771788" [label = <&lt;operator&gt;.arrayInitializer, 5<BR/>{EQUILATERAL, ISOSCELES, SCALENE}> ]
+"176093659146" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574986" [label = <FIELD_IDENTIFIER, 6<BR/>EQUILATERAL> ]
+"176093659147" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574987" [label = <FIELD_IDENTIFIER, 6<BR/>EQUILATERAL> ]
+"176093659148" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574988" [label = <FIELD_IDENTIFIER, 6<BR/>ISOSCELES> ]
+"176093659149" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574989" [label = <FIELD_IDENTIFIER, 6<BR/>ISOSCELES> ]
+"176093659150" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574990" [label = <FIELD_IDENTIFIER, 6<BR/>SCALENE> ]
+"176093659151" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574991" [label = <FIELD_IDENTIFIER, 6<BR/>SCALENE> ]
+"176093659152" [label = <TYPE_REF, 5<BR/>Triangle$Kind> ]
+"55834574992" [label = <FIELD_IDENTIFIER, 5<BR/>$VALUES> ]
+"30064771789" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.EQUILATERAL> ]
+"30064771790" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.ISOSCELES> ]
+"30064771791" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Triangle$Kind.SCALENE> ]
+"176093659153" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574993" [label = <FIELD_IDENTIFIER, 6<BR/>EQUILATERAL> ]
+"176093659154" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574994" [label = <FIELD_IDENTIFIER, 6<BR/>ISOSCELES> ]
+"176093659155" [label = <TYPE_REF, 6<BR/>Triangle$Kind> ]
+"55834574995" [label = <FIELD_IDENTIFIER, 6<BR/>SCALENE> ]
+"107374182467" [label = <METHOD, 5<BR/>&lt;clinit&gt;> ]
+"124554051651" [label = <METHOD_RETURN, 5<BR/>void> ]
+  "30064771771" -> "176093659147" 
+  "30064771774" -> "176093659148" 
+  "30064771776" -> "176093659149" 
+  "30064771779" -> "176093659150" 
+  "30064771781" -> "176093659151" 
+  "30064771784" -> "176093659152" 
+  "30064771786" -> "124554051651" 
+  "30064771772" -> "30064771773" 
+  "30064771773" -> "30064771771" 
+  "30064771775" -> "30064771774" 
+  "30064771777" -> "30064771778" 
+  "30064771778" -> "30064771776" 
+  "30064771780" -> "30064771779" 
+  "30064771782" -> "30064771783" 
+  "30064771783" -> "30064771781" 
+  "30064771785" -> "30064771784" 
+  "30064771787" -> "176093659153" 
+  "30064771788" -> "30064771786" 
+  "176093659146" -> "55834574986" 
+  "55834574986" -> "30064771772" 
+  "176093659147" -> "55834574987" 
+  "55834574987" -> "30064771775" 
+  "176093659148" -> "55834574988" 
+  "55834574988" -> "30064771777" 
+  "176093659149" -> "55834574989" 
+  "55834574989" -> "30064771780" 
+  "176093659150" -> "55834574990" 
+  "55834574990" -> "30064771782" 
+  "176093659151" -> "55834574991" 
+  "55834574991" -> "30064771785" 
+  "176093659152" -> "55834574992" 
+  "55834574992" -> "30064771787" 
+  "30064771789" -> "176093659154" 
+  "30064771790" -> "176093659155" 
+  "30064771791" -> "30064771788" 
+  "176093659153" -> "55834574993" 
+  "55834574993" -> "30064771789" 
+  "176093659154" -> "55834574994" 
+  "55834574994" -> "30064771790" 
+  "176093659155" -> "55834574995" 
+  "55834574995" -> "30064771791" 
+  "107374182467" -> "176093659146" 
+}

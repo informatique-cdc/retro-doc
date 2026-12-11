@@ -1,0 +1,333 @@
+{
+  "file": "JavaTest2/src/com/example/geometry/Circle.java",
+  "key": "file:JavaTest2/src/com/example/geometry/Circle.java",
+  "package": "com.example.geometry",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "Circle",
+      "type": "class",
+      "fqn": "com.example.geometry.Circle",
+      "key": "type:com.example.geometry.Circle",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": "AbstractShape",
+      "implements": [],
+      "fields": [
+        {
+          "name": "center",
+          "type": "Point",
+          "type_simple": "Point",
+          "type_fqn": "com.example.geometry.Point",
+          "owner_fqn": "com.example.geometry.Circle",
+          "key": "field:com.example.geometry.Circle#center:com.example.geometry.Point",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 5,
+            "line_end": 5,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 5,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "radius",
+          "type": "double",
+          "type_simple": "double",
+          "type_fqn": "double",
+          "owner_fqn": "com.example.geometry.Circle",
+          "key": "field:com.example.geometry.Circle#radius:double",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 6,
+            "line_end": 6,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 6,
+          "confidence": 0.5,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getCenter",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "com.example.geometry.Point",
+          "signature_simple": "getCenter()",
+          "signature_resolved": "getCenter()",
+          "key": "method:com.example.geometry.Circle#getCenter():com.example.geometry.Point",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return center",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 22,
+                "line_end": 22
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:22:returnstatement:94800d35"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 21,
+            "line_end": 24,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 21,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "getRadius",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "double",
+          "signature_simple": "getRadius()",
+          "signature_resolved": "getRadius()",
+          "key": "method:com.example.geometry.Circle#getRadius():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return radius",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 26,
+                "line_end": 26
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:26:returnstatement:66712a18"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 25,
+            "line_end": 29,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 25,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "area",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "double",
+          "signature_simple": "area()",
+          "signature_resolved": "area()",
+          "key": "method:com.example.geometry.Circle#area():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 31,
+                "line_end": 31
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:31:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 30,
+            "line_end": 34,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 30,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "perimeter",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "double",
+          "signature_simple": "perimeter()",
+          "signature_resolved": "perimeter()",
+          "key": "method:com.example.geometry.Circle#perimeter():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:36:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 35,
+            "line_end": 38,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 35,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "contains",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "boolean",
+          "signature_simple": "contains(Point)",
+          "signature_resolved": "contains(com.example.geometry.Point)",
+          "key": "method:com.example.geometry.Circle#contains(com.example.geometry.Point):boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "p",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 40,
+                "line_end": 40
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:40:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 39,
+            "line_end": 42,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 39,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "intersects",
+          "owner_fqn": "com.example.geometry.Circle",
+          "return_type_fqn": "boolean",
+          "signature_simple": "intersects(Circle)",
+          "signature_resolved": "intersects(com.example.geometry.Circle)",
+          "key": "method:com.example.geometry.Circle#intersects(com.example.geometry.Circle):boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Circle",
+              "type_simple": "Circle",
+              "type_fqn": "com.example.geometry.Circle",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double distance = center.distanceTo(other.center)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 44,
+                "line_end": 44
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:44:localvardecl:0a9eb518"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Circle.java",
+                "line_start": 45,
+                "line_end": 45
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:45:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Circle.java",
+            "line_start": 43,
+            "line_end": 49,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 43,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Circle.java",
+        "line_start": 3,
+        "line_end": 49,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 3
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

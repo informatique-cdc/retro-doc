@@ -1,0 +1,627 @@
+  Compiled from "Triangle.java"
+public class com.example.geometry.Triangle extends com.example.geometry.AbstractShape
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #10                         // com/example/geometry/Triangle
+  super_class: #4                         // com/example/geometry/AbstractShape
+  interfaces: 0, fields: 3, methods: 7, attributes: 3
+Constant pool:
+    #1 = String             #2            // Triangle
+    #2 = Utf8               Triangle
+    #3 = Methodref          #4.#5         // com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+    #4 = Class              #6            // com/example/geometry/AbstractShape
+    #5 = NameAndType        #7:#8         // "<init>":(Ljava/lang/String;)V
+    #6 = Utf8               com/example/geometry/AbstractShape
+    #7 = Utf8               <init>
+    #8 = Utf8               (Ljava/lang/String;)V
+    #9 = Methodref          #10.#11       // com/example/geometry/Triangle.isDegenerate:(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)Z
+   #10 = Class              #12           // com/example/geometry/Triangle
+   #11 = NameAndType        #13:#14       // isDegenerate:(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)Z
+   #12 = Utf8               com/example/geometry/Triangle
+   #13 = Utf8               isDegenerate
+   #14 = Utf8               (Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)Z
+   #15 = Class              #16           // java/lang/IllegalArgumentException
+   #16 = Utf8               java/lang/IllegalArgumentException
+   #17 = String             #18           // Les trois points sont alignés
+   #18 = Utf8               Les trois points sont alignés
+   #19 = Methodref          #15.#5        // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+   #20 = Fieldref           #10.#21       // com/example/geometry/Triangle.a:Lcom/example/geometry/Point;
+   #21 = NameAndType        #22:#23       // a:Lcom/example/geometry/Point;
+   #22 = Utf8               a
+   #23 = Utf8               Lcom/example/geometry/Point;
+   #24 = Fieldref           #10.#25       // com/example/geometry/Triangle.b:Lcom/example/geometry/Point;
+   #25 = NameAndType        #26:#23       // b:Lcom/example/geometry/Point;
+   #26 = Utf8               b
+   #27 = Fieldref           #10.#28       // com/example/geometry/Triangle.c:Lcom/example/geometry/Point;
+   #28 = NameAndType        #29:#23       // c:Lcom/example/geometry/Point;
+   #29 = Utf8               c
+   #30 = Methodref          #31.#32       // com/example/geometry/Point.getX:()D
+   #31 = Class              #33           // com/example/geometry/Point
+   #32 = NameAndType        #34:#35       // getX:()D
+   #33 = Utf8               com/example/geometry/Point
+   #34 = Utf8               getX
+   #35 = Utf8               ()D
+   #36 = Methodref          #31.#37       // com/example/geometry/Point.getY:()D
+   #37 = NameAndType        #38:#35       // getY:()D
+   #38 = Utf8               getY
+   #39 = Methodref          #40.#41       // java/lang/Math.abs:(D)D
+   #40 = Class              #42           // java/lang/Math
+   #41 = NameAndType        #43:#44       // abs:(D)D
+   #42 = Utf8               java/lang/Math
+   #43 = Utf8               abs
+   #44 = Utf8               (D)D
+   #45 = Double             1.0E-9d
+   #47 = Methodref          #10.#48       // com/example/geometry/Triangle.perimeter:()D
+   #48 = NameAndType        #49:#35       // perimeter:()D
+   #49 = Utf8               perimeter
+   #50 = Double             2.0d
+   #52 = Methodref          #31.#53       // com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+   #53 = NameAndType        #54:#55       // distanceTo:(Lcom/example/geometry/Point;)D
+   #54 = Utf8               distanceTo
+   #55 = Utf8               (Lcom/example/geometry/Point;)D
+   #56 = Methodref          #40.#57       // java/lang/Math.sqrt:(D)D
+   #57 = NameAndType        #58:#44       // sqrt:(D)D
+   #58 = Utf8               sqrt
+   #59 = Fieldref           #60.#61       // com/example/geometry/Triangle$Kind.EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+   #60 = Class              #62           // com/example/geometry/Triangle$Kind
+   #61 = NameAndType        #63:#64       // EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+   #62 = Utf8               com/example/geometry/Triangle$Kind
+   #63 = Utf8               EQUILATERAL
+   #64 = Utf8               Lcom/example/geometry/Triangle$Kind;
+   #65 = Fieldref           #60.#66       // com/example/geometry/Triangle$Kind.ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+   #66 = NameAndType        #67:#64       // ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+   #67 = Utf8               ISOSCELES
+   #68 = Fieldref           #60.#69       // com/example/geometry/Triangle$Kind.SCALENE:Lcom/example/geometry/Triangle$Kind;
+   #69 = NameAndType        #70:#64       // SCALENE:Lcom/example/geometry/Triangle$Kind;
+   #70 = Utf8               SCALENE
+   #71 = Double             1.0E-6d
+   #73 = Double             3.0d
+   #75 = Methodref          #31.#76       // com/example/geometry/Point."<init>":(DD)V
+   #76 = NameAndType        #7:#77        // "<init>":(DD)V
+   #77 = Utf8               (DD)V
+   #78 = Utf8               (Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+   #79 = Utf8               Code
+   #80 = Utf8               LineNumberTable
+   #81 = Utf8               LocalVariableTable
+   #82 = Utf8               this
+   #83 = Utf8               Lcom/example/geometry/Triangle;
+   #84 = Utf8               StackMapTable
+   #85 = Utf8               MethodParameters
+   #86 = Utf8               cross
+   #87 = Utf8               D
+   #88 = Utf8               area
+   #89 = Utf8               s
+   #90 = Utf8               ab
+   #91 = Utf8               bc
+   #92 = Utf8               ca
+   #93 = Utf8               classify
+   #94 = Utf8               ()Lcom/example/geometry/Triangle$Kind;
+   #95 = Utf8               abEqBc
+   #96 = Utf8               Z
+   #97 = Utf8               bcEqCa
+   #98 = Utf8               caEqAb
+   #99 = Utf8               isRightTriangle
+  #100 = Utf8               ()Z
+  #101 = Utf8               i
+  #102 = Utf8               I
+  #103 = Utf8               sides
+  #104 = Utf8               [D
+  #105 = Utf8               maxIndex
+  #106 = Utf8               hyp
+  #107 = Utf8               sumSquares
+  #108 = Class              #104          // "[D"
+  #109 = Utf8               centroid
+  #110 = Utf8               ()Lcom/example/geometry/Point;
+  #111 = Utf8               SourceFile
+  #112 = Utf8               Triangle.java
+  #113 = Utf8               NestMembers
+  #114 = Utf8               InnerClasses
+  #115 = Utf8               Kind
+{
+  private final com.example.geometry.Point a;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final com.example.geometry.Point b;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final com.example.geometry.Point c;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.geometry.Triangle(com.example.geometry.Point, com.example.geometry.Point, com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=4, args_size=4
+         0: aload_0
+         1: ldc           #1                  // String Triangle
+         3: invokespecial #3                  // Method com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+         6: aload_1
+         7: aload_2
+         8: aload_3
+         9: invokestatic  #9                  // Method isDegenerate:(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)Z
+        12: ifeq          25
+        15: new           #15                 // class java/lang/IllegalArgumentException
+        18: dup
+        19: ldc           #17                 // String Les trois points sont alignés
+        21: invokespecial #19                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        24: athrow
+        25: aload_0
+        26: aload_1
+        27: putfield      #20                 // Field a:Lcom/example/geometry/Point;
+        30: aload_0
+        31: aload_2
+        32: putfield      #24                 // Field b:Lcom/example/geometry/Point;
+        35: aload_0
+        36: aload_3
+        37: putfield      #27                 // Field c:Lcom/example/geometry/Point;
+        40: return
+      LineNumberTable:
+        line 14: 0
+        line 15: 6
+        line 16: 15
+        line 18: 25
+        line 19: 30
+        line 20: 35
+        line 21: 40
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      41     0  this   Lcom/example/geometry/Triangle;
+            0      41     1     a   Lcom/example/geometry/Point;
+            0      41     2     b   Lcom/example/geometry/Point;
+            0      41     3     c   Lcom/example/geometry/Point;
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 25
+          locals = [ class com/example/geometry/Triangle, class com/example/geometry/Point, class com/example/geometry/Point, class com/example/geometry/Point ]
+          stack = []
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+      c
+
+  private static boolean isDegenerate(com.example.geometry.Point, com.example.geometry.Point, com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)Z
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=8, locals=5, args_size=3
+         0: aload_1
+         1: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+         4: aload_0
+         5: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+         8: dsub
+         9: aload_2
+        10: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        13: aload_0
+        14: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        17: dsub
+        18: dmul
+        19: aload_1
+        20: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        23: aload_0
+        24: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        27: dsub
+        28: aload_2
+        29: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+        32: aload_0
+        33: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+        36: dsub
+        37: dmul
+        38: dsub
+        39: dstore_3
+        40: dload_3
+        41: invokestatic  #39                 // Method java/lang/Math.abs:(D)D
+        44: ldc2_w        #45                 // double 1.0E-9d
+        47: dcmpg
+        48: ifge          55
+        51: iconst_1
+        52: goto          56
+        55: iconst_0
+        56: ireturn
+      LineNumberTable:
+        line 24: 0
+        line 25: 20
+        line 26: 40
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      57     0     a   Lcom/example/geometry/Point;
+            0      57     1     b   Lcom/example/geometry/Point;
+            0      57     2     c   Lcom/example/geometry/Point;
+           40      17     3 cross   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 252 /* append */
+          offset_delta = 55
+          locals = [ double ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+      c
+
+  public double area();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=9, args_size=1
+         0: aload_0
+         1: invokevirtual #47                 // Method perimeter:()D
+         4: ldc2_w        #50                 // double 2.0d
+         7: ddiv
+         8: dstore_1
+         9: aload_0
+        10: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        13: aload_0
+        14: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        17: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        20: dstore_3
+        21: aload_0
+        22: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        25: aload_0
+        26: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        29: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        32: dstore        5
+        34: aload_0
+        35: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        38: aload_0
+        39: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        42: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        45: dstore        7
+        47: dload_1
+        48: dload_1
+        49: dload_3
+        50: dsub
+        51: dmul
+        52: dload_1
+        53: dload         5
+        55: dsub
+        56: dmul
+        57: dload_1
+        58: dload         7
+        60: dsub
+        61: dmul
+        62: invokestatic  #56                 // Method java/lang/Math.sqrt:(D)D
+        65: dreturn
+      LineNumberTable:
+        line 32: 0
+        line 33: 9
+        line 34: 21
+        line 35: 34
+        line 36: 47
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      66     0  this   Lcom/example/geometry/Triangle;
+            9      57     1     s   D
+           21      45     3    ab   D
+           34      32     5    bc   D
+           47      19     7    ca   D
+
+  public double perimeter();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+         4: aload_0
+         5: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+         8: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        11: aload_0
+        12: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        15: aload_0
+        16: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        19: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        22: dadd
+        23: aload_0
+        24: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        27: aload_0
+        28: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        31: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        34: dadd
+        35: dreturn
+      LineNumberTable:
+        line 41: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      36     0  this   Lcom/example/geometry/Triangle;
+
+  public com.example.geometry.Triangle$Kind classify();
+    descriptor: ()Lcom/example/geometry/Triangle$Kind;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=10, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+         4: aload_0
+         5: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+         8: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        11: dstore_1
+        12: aload_0
+        13: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        16: aload_0
+        17: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        20: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        23: dstore_3
+        24: aload_0
+        25: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        28: aload_0
+        29: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        32: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        35: dstore        5
+        37: dload_1
+        38: dload_3
+        39: dsub
+        40: invokestatic  #39                 // Method java/lang/Math.abs:(D)D
+        43: ldc2_w        #45                 // double 1.0E-9d
+        46: dcmpg
+        47: ifge          54
+        50: iconst_1
+        51: goto          55
+        54: iconst_0
+        55: istore        7
+        57: dload_3
+        58: dload         5
+        60: dsub
+        61: invokestatic  #39                 // Method java/lang/Math.abs:(D)D
+        64: ldc2_w        #45                 // double 1.0E-9d
+        67: dcmpg
+        68: ifge          75
+        71: iconst_1
+        72: goto          76
+        75: iconst_0
+        76: istore        8
+        78: dload         5
+        80: dload_1
+        81: dsub
+        82: invokestatic  #39                 // Method java/lang/Math.abs:(D)D
+        85: ldc2_w        #45                 // double 1.0E-9d
+        88: dcmpg
+        89: ifge          96
+        92: iconst_1
+        93: goto          97
+        96: iconst_0
+        97: istore        9
+        99: iload         7
+       101: ifeq          113
+       104: iload         8
+       106: ifeq          113
+       109: getstatic     #59                 // Field com/example/geometry/Triangle$Kind.EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+       112: areturn
+       113: iload         7
+       115: ifne          128
+       118: iload         8
+       120: ifne          128
+       123: iload         9
+       125: ifeq          132
+       128: getstatic     #65                 // Field com/example/geometry/Triangle$Kind.ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+       131: areturn
+       132: getstatic     #68                 // Field com/example/geometry/Triangle$Kind.SCALENE:Lcom/example/geometry/Triangle$Kind;
+       135: areturn
+      LineNumberTable:
+        line 45: 0
+        line 46: 12
+        line 47: 24
+        line 48: 37
+        line 49: 57
+        line 50: 78
+        line 52: 99
+        line 53: 109
+        line 54: 113
+        line 55: 128
+        line 57: 132
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     136     0  this   Lcom/example/geometry/Triangle;
+           12     124     1    ab   D
+           24     112     3    bc   D
+           37      99     5    ca   D
+           57      79     7 abEqBc   Z
+           78      58     8 bcEqCa   Z
+           99      37     9 caEqAb   Z
+      StackMapTable: number_of_entries = 9
+        frame_type = 254 /* append */
+          offset_delta = 54
+          locals = [ double, double, double ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 19
+          locals = [ int ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 19
+          locals = [ int ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 15
+          locals = [ int ]
+        frame_type = 14 /* same */
+        frame_type = 3 /* same */
+
+  public boolean isRightTriangle();
+    descriptor: ()Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=8, args_size=1
+         0: iconst_3
+         1: newarray       double
+         3: dup
+         4: iconst_0
+         5: aload_0
+         6: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+         9: aload_0
+        10: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        13: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        16: dastore
+        17: dup
+        18: iconst_1
+        19: aload_0
+        20: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        23: aload_0
+        24: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        27: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        30: dastore
+        31: dup
+        32: iconst_2
+        33: aload_0
+        34: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        37: aload_0
+        38: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        41: invokevirtual #52                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        44: dastore
+        45: astore_1
+        46: iconst_0
+        47: istore_2
+        48: iconst_1
+        49: istore_3
+        50: iload_3
+        51: aload_1
+        52: arraylength
+        53: if_icmpge     74
+        56: aload_1
+        57: iload_3
+        58: daload
+        59: aload_1
+        60: iload_2
+        61: daload
+        62: dcmpl
+        63: ifle          68
+        66: iload_3
+        67: istore_2
+        68: iinc          3, 1
+        71: goto          50
+        74: aload_1
+        75: iload_2
+        76: daload
+        77: dstore_3
+        78: dconst_0
+        79: dstore        5
+        81: iconst_0
+        82: istore        7
+        84: iload         7
+        86: aload_1
+        87: arraylength
+        88: if_icmpge     117
+        91: iload         7
+        93: iload_2
+        94: if_icmpeq     111
+        97: dload         5
+        99: aload_1
+       100: iload         7
+       102: daload
+       103: aload_1
+       104: iload         7
+       106: daload
+       107: dmul
+       108: dadd
+       109: dstore        5
+       111: iinc          7, 1
+       114: goto          84
+       117: dload_3
+       118: dload_3
+       119: dmul
+       120: dload         5
+       122: dsub
+       123: invokestatic  #39                 // Method java/lang/Math.abs:(D)D
+       126: ldc2_w        #71                 // double 1.0E-6d
+       129: dcmpg
+       130: ifge          137
+       133: iconst_1
+       134: goto          138
+       137: iconst_0
+       138: ireturn
+      LineNumberTable:
+        line 63: 0
+        line 65: 46
+        line 66: 48
+        line 67: 56
+        line 68: 66
+        line 66: 68
+        line 71: 74
+        line 72: 78
+        line 73: 81
+        line 74: 91
+        line 75: 97
+        line 73: 111
+        line 78: 117
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           50      24     3     i   I
+           84      33     7     i   I
+            0     139     0  this   Lcom/example/geometry/Triangle;
+           46      93     1 sides   [D
+           48      91     2 maxIndex   I
+           78      61     3   hyp   D
+           81      58     5 sumSquares   D
+      StackMapTable: number_of_entries = 8
+        frame_type = 254 /* append */
+          offset_delta = 50
+          locals = [ class "[D", int, int ]
+        frame_type = 17 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+        frame_type = 254 /* append */
+          offset_delta = 9
+          locals = [ double, double, int ]
+        frame_type = 26 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+        frame_type = 19 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+
+  public com.example.geometry.Point centroid();
+    descriptor: ()Lcom/example/geometry/Point;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=1, args_size=1
+         0: new           #31                 // class com/example/geometry/Point
+         3: dup
+         4: aload_0
+         5: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+         8: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+        11: aload_0
+        12: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        15: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+        18: dadd
+        19: aload_0
+        20: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        23: invokevirtual #30                 // Method com/example/geometry/Point.getX:()D
+        26: dadd
+        27: ldc2_w        #73                 // double 3.0d
+        30: ddiv
+        31: aload_0
+        32: getfield      #20                 // Field a:Lcom/example/geometry/Point;
+        35: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        38: aload_0
+        39: getfield      #24                 // Field b:Lcom/example/geometry/Point;
+        42: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        45: dadd
+        46: aload_0
+        47: getfield      #27                 // Field c:Lcom/example/geometry/Point;
+        50: invokevirtual #36                 // Method com/example/geometry/Point.getY:()D
+        53: dadd
+        54: ldc2_w        #73                 // double 3.0d
+        57: ddiv
+        58: invokespecial #75                 // Method com/example/geometry/Point."<init>":(DD)V
+        61: areturn
+      LineNumberTable:
+        line 82: 0
+        line 83: 35
+        line 82: 61
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      62     0  this   Lcom/example/geometry/Triangle;
+}
+SourceFile: "Triangle.java"
+NestMembers:
+  com/example/geometry/Triangle$Kind
+InnerClasses:
+  public static final #115= #60 of #10;   // Kind=class com/example/geometry/Triangle$Kind of class com/example/geometry/Triangle

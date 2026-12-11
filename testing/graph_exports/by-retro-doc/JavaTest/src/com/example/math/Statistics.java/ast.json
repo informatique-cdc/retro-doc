@@ -1,0 +1,667 @@
+{
+  "file": "JavaTest2/src/com/example/math/Statistics.java",
+  "key": "file:JavaTest2/src/com/example/math/Statistics.java",
+  "package": "com.example.math",
+  "imports": [
+    {
+      "path": "java.util.ArrayList",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.Arrays",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.HashMap",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.List",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.Map",
+      "static": false,
+      "wildcard": false
+    }
+  ],
+  "import_map": {
+    "ArrayList": "java.util.ArrayList",
+    "Arrays": "java.util.Arrays",
+    "HashMap": "java.util.HashMap",
+    "List": "java.util.List",
+    "Map": "java.util.Map"
+  },
+  "classes": [
+    {
+      "name": "Statistics",
+      "type": "class",
+      "fqn": "com.example.math.Statistics",
+      "key": "type:com.example.math.Statistics",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [],
+      "fields": [
+        {
+          "name": "values",
+          "type": "double[]",
+          "type_simple": "double[]",
+          "type_fqn": "double[]",
+          "owner_fqn": "com.example.math.Statistics",
+          "key": "field:com.example.math.Statistics#values:double[]",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 14,
+            "line_end": 14,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 14,
+          "confidence": 0.5,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "mean",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "mean()",
+          "signature_resolved": "mean()",
+          "key": "method:com.example.math.Statistics#mean():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sum = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 24,
+                "line_end": 24
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:24:localvardecl:3eeca2a0"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sum = v",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 26,
+                "line_end": 26
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:26:assignment:6f779043"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 28,
+                "line_end": 28
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:28:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 23,
+            "line_end": 30,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 23,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "median",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "median()",
+          "signature_resolved": "median()",
+          "key": "method:com.example.math.Statistics#median():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sorted = Arrays.copyOf(values, values.length)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 32,
+                "line_end": 32
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:32:localvardecl:d4975f8b"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "bubbleSort(sorted)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:33:methodinvocation:a40ba742"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int middle = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:34:localvardecl:dab5b344"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:36:returnstatement:87c6a67e"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return sorted",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 38,
+                "line_end": 38
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:38:returnstatement:d387cfcf"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 31,
+            "line_end": 41,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 31,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "variance",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "variance()",
+          "signature_resolved": "variance()",
+          "key": "method:com.example.math.Statistics#variance():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double m = mean()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 43,
+                "line_end": 43
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:43:localvardecl:28f17bd4"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double acc = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 44,
+                "line_end": 44
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:44:localvardecl:a558f3f0"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double diff = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 46,
+                "line_end": 46
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:46:localvardecl:6e68d257"
+            },
+            {
+              "kind": "Assignment",
+              "text": "acc = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 47,
+                "line_end": 47
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:47:assignment:c129fd4b"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 49,
+                "line_end": 49
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:49:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 42,
+            "line_end": 51,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 42,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "standardDeviation",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "standardDeviation()",
+          "signature_resolved": "standardDeviation()",
+          "key": "method:com.example.math.Statistics#standardDeviation():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return MathUtils.sqrtNewton(variance())",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 53,
+                "line_end": 53
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:53:returnstatement:e6ec10dd"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 52,
+            "line_end": 55,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 52,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "min",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "min()",
+          "signature_resolved": "min()",
+          "key": "method:com.example.math.Statistics#min():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double result = values",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:57:localvardecl:c9fac0dc"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result = values",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 60,
+                "line_end": 60
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:60:assignment:8a4f2e72"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 63,
+                "line_end": 63
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:63:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 56,
+            "line_end": 65,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 56,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "max",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "double",
+          "signature_simple": "max()",
+          "signature_resolved": "max()",
+          "key": "method:com.example.math.Statistics#max():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double result = values",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 67,
+                "line_end": 67
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:67:localvardecl:c9fac0dc"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int i = 1",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 68,
+                "line_end": 68
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:68:localvardecl:8954bd6e"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result = values",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 71,
+                "line_end": 71
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:71:assignment:8a4f2e72"
+            },
+            {
+              "kind": "Expression",
+              "text": "i",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 73,
+                "line_end": 73
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:73:expression:042dc451"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 75,
+                "line_end": 75
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:75:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 66,
+            "line_end": 78,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 66,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "modes",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "java.util.List",
+          "signature_simple": "modes()",
+          "signature_resolved": "modes()",
+          "key": "method:com.example.math.Statistics#modes():java.util.List",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Map counts = new HashMap()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 80,
+                "line_end": 80
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:80:localvardecl:bbee17bd"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int bestCount = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 81,
+                "line_end": 81
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:81:localvardecl:12f02125"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int c = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 83,
+                "line_end": 83
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:83:localvardecl:541f3009"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "counts.put(v, c)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 84,
+                "line_end": 84
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:84:methodinvocation:5c04735c"
+            },
+            {
+              "kind": "Assignment",
+              "text": "bestCount = c",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 86,
+                "line_end": 86
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:86:assignment:cbb0009d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "List result = new ArrayList()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 89,
+                "line_end": 89
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:89:localvardecl:ff06affb"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "result.add(entry.getKey())",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 92,
+                "line_end": 92
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:92:methodinvocation:e3b022fd"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 95,
+                "line_end": 95
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:95:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 79,
+            "line_end": 98,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 79,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "bubbleSort",
+          "owner_fqn": "com.example.math.Statistics",
+          "return_type_fqn": "void",
+          "signature_simple": "bubbleSort(double[])",
+          "signature_resolved": "bubbleSort(double[])",
+          "key": "method:com.example.math.Statistics#bubbleSort(double[]):void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [
+            {
+              "name": "array",
+              "type": "double[]",
+              "type_simple": "double[]",
+              "type_fqn": "double[]",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "int n = array.length",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 100,
+                "line_end": 100
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:100:localvardecl:e27c8863"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean swapped = false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 102,
+                "line_end": 102
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:102:localvardecl:783f797d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double tmp = array",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 105,
+                "line_end": 105
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:105:localvardecl:f40c4c27"
+            },
+            {
+              "kind": "Assignment",
+              "text": "array = array",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 106,
+                "line_end": 106
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:106:assignment:64f33070"
+            },
+            {
+              "kind": "Assignment",
+              "text": "array = tmp",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 107,
+                "line_end": 107
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:107:assignment:f08551e0"
+            },
+            {
+              "kind": "Assignment",
+              "text": "swapped = true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Statistics.java",
+                "line_start": 108,
+                "line_end": 108
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:108:assignment:ce98a2b4"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Statistics.java",
+            "line_start": 99,
+            "line_end": 117,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 99,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 12,
+        "line_end": 117,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 12
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

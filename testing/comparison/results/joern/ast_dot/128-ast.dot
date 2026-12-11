@@ -1,0 +1,74 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182528" [label = <METHOD, 16<BR/>&lt;init&gt;> ]
+"111669149886" [label = <PARAM, 16<BR/>this> ]
+"111669149887" [label = <PARAM, 16<BR/>double... values> ]
+"25769804085" [label = <BLOCK, 16<BR/>&lt;empty&gt;> ]
+"47244640387" [label = <CONTROL_STRUCTURE, 17<BR/>IF<BR/>if (values == null || values.length == 0)> ]
+"30064772536" [label = <&lt;operator&gt;.logicalOr, 17<BR/>values == null || values.length == 0> ]
+"30064772537" [label = <&lt;operator&gt;.equals, 17<BR/>values == null> ]
+"68719477931" [label = <IDENTIFIER, 17<BR/>values<BR/>values == null> ]
+"90194313561" [label = <LITERAL, 17<BR/>null<BR/>values == null> ]
+"30064772538" [label = <&lt;operator&gt;.equals, 17<BR/>values.length == 0> ]
+"30064772539" [label = <&lt;operator&gt;.sizeOf, 17<BR/>values.length> ]
+"68719477932" [label = <IDENTIFIER, 17<BR/>values<BR/>values.length> ]
+"90194313562" [label = <LITERAL, 17<BR/>0<BR/>values.length == 0> ]
+"25769804086" [label = <BLOCK, 17<BR/>&lt;empty&gt;> ]
+"47244640388" [label = <CONTROL_STRUCTURE, 18<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Aucune vale...> ]
+"25769804087" [label = <BLOCK, 18<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"94489280698" [label = <LOCAL, 18<BR/>$obj0: java.lang.IllegalArgumentException> ]
+"30064772540" [label = <&lt;operator&gt;.assignment, 18<BR/>$obj0 = new IllegalArgumentException(&quot;Aucune va...> ]
+"68719477933" [label = <IDENTIFIER, 18<BR/>$obj0<BR/>$obj0 = new IllegalArgumentException(&quot;Aucune va...> ]
+"30064772541" [label = <&lt;operator&gt;.alloc, 18<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"30064772542" [label = <&lt;init&gt;, 18<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"68719477934" [label = <IDENTIFIER, 18<BR/>$obj0<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"90194313563" [label = <LITERAL, 18<BR/>&quot;Aucune valeur fournie&quot;<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"68719477935" [label = <IDENTIFIER, 18<BR/>$obj0<BR/>new IllegalArgumentException(&quot;Aucune valeur fou...> ]
+"30064772543" [label = <&lt;operator&gt;.assignment, 20<BR/>this.values = Arrays.copyOf(values, values.length)> ]
+"30064772544" [label = <&lt;operator&gt;.fieldAccess, 20<BR/>this.values> ]
+"68719477930" [label = <IDENTIFIER, 20<BR/>this<BR/>this.values = Arrays.copyOf(values, values.length)> ]
+"55834575168" [label = <FIELD_IDENTIFIER, 20<BR/>values> ]
+"30064772545" [label = <copyOf, 20<BR/>Arrays.copyOf(values, values.length)> ]
+"68719477936" [label = <IDENTIFIER, 20<BR/>Arrays<BR/>Arrays.copyOf(values, values.length)> ]
+"68719477937" [label = <IDENTIFIER, 20<BR/>values<BR/>Arrays.copyOf(values, values.length)> ]
+"30064772546" [label = <&lt;operator&gt;.sizeOf, 20<BR/>values.length> ]
+"68719477938" [label = <IDENTIFIER, 20<BR/>values<BR/>values.length> ]
+"128849019235" [label = <> ]
+"128849019236" [label = <MODIFIER, 16<BR/>PUBLIC> ]
+"124554051712" [label = <METHOD_RETURN, 16<BR/>void> ]
+  "107374182528" -> "111669149886" 
+  "107374182528" -> "111669149887" 
+  "107374182528" -> "25769804085" 
+  "107374182528" -> "128849019235" 
+  "107374182528" -> "128849019236" 
+  "107374182528" -> "124554051712" 
+  "25769804085" -> "47244640387" 
+  "25769804085" -> "30064772543" 
+  "47244640387" -> "30064772536" 
+  "47244640387" -> "25769804086" 
+  "30064772536" -> "30064772537" 
+  "30064772536" -> "30064772538" 
+  "30064772537" -> "68719477931" 
+  "30064772537" -> "90194313561" 
+  "30064772538" -> "30064772539" 
+  "30064772538" -> "90194313562" 
+  "30064772539" -> "68719477932" 
+  "25769804086" -> "47244640388" 
+  "47244640388" -> "25769804087" 
+  "25769804087" -> "94489280698" 
+  "25769804087" -> "30064772540" 
+  "25769804087" -> "30064772542" 
+  "25769804087" -> "68719477935" 
+  "30064772540" -> "68719477933" 
+  "30064772540" -> "30064772541" 
+  "30064772542" -> "68719477934" 
+  "30064772542" -> "90194313563" 
+  "30064772543" -> "30064772544" 
+  "30064772543" -> "30064772545" 
+  "30064772544" -> "68719477930" 
+  "30064772544" -> "55834575168" 
+  "30064772545" -> "68719477936" 
+  "30064772545" -> "68719477937" 
+  "30064772545" -> "30064772546" 
+  "30064772546" -> "68719477938" 
+}

@@ -1,0 +1,154 @@
+{
+  "scope": "method:com.example.math.Statistics#variance():double",
+  "method_name": "variance",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double m = mean()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:43:stmt:28f17bd4",
+        "normalized_text": "double m = mean()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "double acc = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:44:stmt:3945e03c",
+        "normalized_text": "double acc = \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:45:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "double diff = v - m",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 46,
+          "line_end": 46
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:46:stmt:50b84dad",
+        "normalized_text": "double diff = v - m"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "acc = diff * diff",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 47,
+          "line_end": 47
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:47:stmt:ad7cb82f",
+        "normalized_text": "acc = diff * diff"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return acc / str.length",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 49,
+          "line_end": 49
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:49:return:0a500af3",
+        "normalized_text": "return acc / str.length"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 9,
+    "cyclomatic_complexity": 3
+  }
+}

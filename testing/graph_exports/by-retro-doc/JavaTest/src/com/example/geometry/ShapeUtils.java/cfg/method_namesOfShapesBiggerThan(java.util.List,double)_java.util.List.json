@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List",
+  "method_name": "namesOfShapesBiggerThan",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return str.stream()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:44:return:d2b2c75a",
+        "normalized_text": "return str.stream()"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

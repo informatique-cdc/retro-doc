@@ -1,0 +1,245 @@
+{
+  "scope": "method:com.example.math.MathUtils#isPrime(int):boolean",
+  "method_name": "isPrime",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (n < \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 62,
+          "line_end": 62
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:62:if:f83aa382",
+        "normalized_text": "if (n < \"2\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 63,
+          "line_end": 63
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:63:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (n == \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 65,
+          "line_end": 65
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:65:if:dc6696a4",
+        "normalized_text": "if (n == \"2\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 66,
+          "line_end": 66
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:66:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    },
+    {
+      "id": 6,
+      "type": "branch",
+      "label": "if (n % \"2\" == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 68,
+          "line_end": 68
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:68:if:50a7d636",
+        "normalized_text": "if (n % \"2\" == \"0\")"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 69,
+          "line_end": 69
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:69:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 8,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 71,
+          "line_end": 71
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:71:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 9,
+      "type": "branch",
+      "label": "if (n % i == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 72,
+          "line_end": 72
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:72:if:fa76ad24",
+        "normalized_text": "if (n % i == \"0\")"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 73,
+          "line_end": 73
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:73:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 76,
+          "line_end": 76
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:76:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": "true"
+    },
+    {
+      "from": 8,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 8,
+      "label": "loop"
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 12,
+    "edges_count": 16,
+    "cyclomatic_complexity": 6
+  }
+}

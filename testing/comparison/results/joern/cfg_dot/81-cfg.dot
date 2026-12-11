@@ -1,0 +1,8 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771995" [label = <&lt;init&gt;, 28<BR/>this(wholeNumber, 1);> ]
+"107374182481" [label = <METHOD, 27<BR/>&lt;init&gt;> ]
+"124554051665" [label = <METHOD_RETURN, 27<BR/>void> ]
+  "30064771995" -> "124554051665" 
+  "107374182481" -> "30064771995" 
+}

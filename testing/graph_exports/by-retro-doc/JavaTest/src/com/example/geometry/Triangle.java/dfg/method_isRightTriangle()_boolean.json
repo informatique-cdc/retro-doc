@@ -1,0 +1,435 @@
+{
+  "scope": "method:com.example.geometry.Triangle#isRightTriangle():boolean",
+  "method_name": "isRightTriangle",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "sides",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 63,
+        "line_end": 63
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:63:def:c29a493d",
+      "line": 63,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "maxIndex",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 65,
+        "line_end": 65
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:65:def:9cc890d5",
+      "line": 65,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 66,
+        "line_end": 66
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:66:use:042dc451",
+      "line": 66
+    },
+    {
+      "id": 3,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 67,
+        "line_end": 67
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:67:use:36df3bff",
+      "line": 67
+    },
+    {
+      "id": 4,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 67,
+        "line_end": 67
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:67:use:36df3bff",
+      "line": 67
+    },
+    {
+      "id": 5,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 68,
+        "line_end": 68
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:68:use:042dc451",
+      "line": 68
+    },
+    {
+      "id": 6,
+      "variable": "maxIndex",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 68,
+        "line_end": 68
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:68:write:fe7d6019",
+      "line": 68
+    },
+    {
+      "id": 7,
+      "variable": "hyp",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 71,
+        "line_end": 71
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:71:def:188fdc0d",
+      "line": 71,
+      "type_simple": "double"
+    },
+    {
+      "id": 8,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 71,
+        "line_end": 71
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:71:use:36df3bff",
+      "line": 71
+    },
+    {
+      "id": 9,
+      "variable": "sumSquares",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 72,
+        "line_end": 72
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:72:def:22830b62",
+      "line": 72,
+      "type_simple": "double"
+    },
+    {
+      "id": 10,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 73,
+        "line_end": 73
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:73:use:042dc451",
+      "line": 73
+    },
+    {
+      "id": 11,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:74:use:042dc451",
+      "line": 74
+    },
+    {
+      "id": 12,
+      "variable": "maxIndex",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:74:use:fe7d6019",
+      "line": 74
+    },
+    {
+      "id": 13,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:75:use:36df3bff",
+      "line": 75
+    },
+    {
+      "id": 14,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:75:use:36df3bff",
+      "line": 75
+    },
+    {
+      "id": 15,
+      "variable": "sumSquares",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:75:write:a4c3dcb4",
+      "line": 75
+    },
+    {
+      "id": 16,
+      "variable": "hyp",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:78:use:6c6f3b8d",
+      "line": 78
+    },
+    {
+      "id": 17,
+      "variable": "hyp",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:78:use:6c6f3b8d",
+      "line": 78
+    },
+    {
+      "id": 18,
+      "variable": "sumSquares",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:78:use:a4c3dcb4",
+      "line": 78
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 16,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 17,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp",
+      "confidence": 1.0
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "confidence": 1.0
+    },
+    {
+      "from": 15,
+      "to": 18,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides": [
+      0
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex": [
+      1,
+      6
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp": [
+      7
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares": [
+      9,
+      15
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:i": [
+      2,
+      5,
+      10,
+      11
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sides": [
+      3,
+      4,
+      8,
+      13,
+      14
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:maxIndex": [
+      12
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:hyp": [
+      16,
+      17
+    ],
+    "local:method:com.example.geometry.Triangle#isRightTriangle():boolean:0:sumSquares": [
+      18
+    ]
+  },
+  "metrics": {
+    "defs_count": 6,
+    "uses_count": 13,
+    "writes_count": 2,
+    "variables_count": 5
+  }
+}

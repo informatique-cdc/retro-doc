@@ -1,0 +1,22 @@
+digraph "getEvaluationCount" {  
+node [shape="rect"];  
+"107374182477" [label = <METHOD, 54<BR/>getEvaluationCount> ]
+"111669149803" [label = <PARAM, 54<BR/>this> ]
+"25769803935" [label = <BLOCK, 54<BR/>&lt;empty&gt;> ]
+"141733920826" [label = <RETURN, 55<BR/>return evaluationCount;> ]
+"30064771991" [label = <&lt;operator&gt;.fieldAccess, 55<BR/>this.evaluationCount> ]
+"68719477450" [label = <IDENTIFIER, 55<BR/>this<BR/>return evaluationCount;> ]
+"55834575036" [label = <FIELD_IDENTIFIER, 55<BR/>evaluationCount> ]
+"128849019092" [label = <MODIFIER, 54<BR/>PUBLIC> ]
+"128849019093" [label = <MODIFIER, 54<BR/>VIRTUAL> ]
+"124554051661" [label = <METHOD_RETURN, 54<BR/>int> ]
+  "107374182477" -> "111669149803" 
+  "107374182477" -> "25769803935" 
+  "107374182477" -> "128849019092" 
+  "107374182477" -> "128849019093" 
+  "107374182477" -> "124554051661" 
+  "25769803935" -> "141733920826" 
+  "141733920826" -> "30064771991" 
+  "30064771991" -> "68719477450" 
+  "30064771991" -> "55834575036" 
+}

@@ -1,0 +1,82 @@
+digraph "isDegenerate" {  
+node [shape="rect"];  
+"107374182469" [label = <METHOD, 23<BR/>isDegenerate> ]
+"111669149791" [label = <PARAM, 23<BR/>Point a> ]
+"111669149792" [label = <PARAM, 23<BR/>Point b> ]
+"111669149793" [label = <PARAM, 23<BR/>Point c> ]
+"25769803905" [label = <BLOCK, 23<BR/>&lt;empty&gt;> ]
+"94489280602" [label = <LOCAL, 24<BR/>double cross: double> ]
+"30064771802" [label = <&lt;operator&gt;.assignment, 24<BR/>double cross = (b.getX() - a.getX()) * (c.getY(...> ]
+"68719477291" [label = <IDENTIFIER, 24<BR/>cross<BR/>double cross = (b.getX() - a.getX()) * (c.getY(...> ]
+"30064771803" [label = <&lt;operator&gt;.subtraction, 24<BR/>(b.getX() - a.getX()) * (c.getY() - a.getY()) -...> ]
+"30064771804" [label = <&lt;operator&gt;.multiplication, 24<BR/>(b.getX() - a.getX()) * (c.getY() - a.getY())> ]
+"30064771805" [label = <&lt;operator&gt;.subtraction, 24<BR/>b.getX() - a.getX()> ]
+"30064771806" [label = <getX, 24<BR/>b.getX()> ]
+"68719477292" [label = <IDENTIFIER, 24<BR/>b<BR/>b.getX()> ]
+"30064771807" [label = <getX, 24<BR/>a.getX()> ]
+"68719477293" [label = <IDENTIFIER, 24<BR/>a<BR/>a.getX()> ]
+"30064771808" [label = <&lt;operator&gt;.subtraction, 24<BR/>c.getY() - a.getY()> ]
+"30064771809" [label = <getY, 24<BR/>c.getY()> ]
+"68719477294" [label = <IDENTIFIER, 24<BR/>c<BR/>c.getY()> ]
+"30064771810" [label = <getY, 24<BR/>a.getY()> ]
+"68719477295" [label = <IDENTIFIER, 24<BR/>a<BR/>a.getY()> ]
+"30064771811" [label = <&lt;operator&gt;.multiplication, 25<BR/>(b.getY() - a.getY()) * (c.getX() - a.getX())> ]
+"30064771812" [label = <&lt;operator&gt;.subtraction, 25<BR/>b.getY() - a.getY()> ]
+"30064771813" [label = <getY, 25<BR/>b.getY()> ]
+"68719477296" [label = <IDENTIFIER, 25<BR/>b<BR/>b.getY()> ]
+"30064771814" [label = <getY, 25<BR/>a.getY()> ]
+"68719477297" [label = <IDENTIFIER, 25<BR/>a<BR/>a.getY()> ]
+"30064771815" [label = <&lt;operator&gt;.subtraction, 25<BR/>c.getX() - a.getX()> ]
+"30064771816" [label = <getX, 25<BR/>c.getX()> ]
+"68719477298" [label = <IDENTIFIER, 25<BR/>c<BR/>c.getX()> ]
+"30064771817" [label = <getX, 25<BR/>a.getX()> ]
+"68719477299" [label = <IDENTIFIER, 25<BR/>a<BR/>a.getX()> ]
+"141733920816" [label = <RETURN, 26<BR/>return Math.abs(cross) &lt; 1e-9;> ]
+"30064771818" [label = <&lt;operator&gt;.lessThan, 26<BR/>Math.abs(cross) &lt; 1e-9> ]
+"30064771819" [label = <abs, 26<BR/>Math.abs(cross)> ]
+"68719477300" [label = <IDENTIFIER, 26<BR/>Math<BR/>Math.abs(cross)> ]
+"68719477301" [label = <IDENTIFIER, 26<BR/>cross<BR/>Math.abs(cross)> ]
+"90194313402" [label = <LITERAL, 26<BR/>1e-9<BR/>Math.abs(cross) &lt; 1e-9> ]
+"128849019074" [label = <MODIFIER, 23<BR/>PRIVATE> ]
+"128849019075" [label = <MODIFIER, 23<BR/>STATIC> ]
+"124554051653" [label = <METHOD_RETURN, 23<BR/>boolean> ]
+  "107374182469" -> "111669149791" 
+  "107374182469" -> "111669149792" 
+  "107374182469" -> "111669149793" 
+  "107374182469" -> "25769803905" 
+  "107374182469" -> "128849019074" 
+  "107374182469" -> "128849019075" 
+  "107374182469" -> "124554051653" 
+  "25769803905" -> "94489280602" 
+  "25769803905" -> "30064771802" 
+  "25769803905" -> "141733920816" 
+  "30064771802" -> "68719477291" 
+  "30064771802" -> "30064771803" 
+  "30064771803" -> "30064771804" 
+  "30064771803" -> "30064771811" 
+  "30064771804" -> "30064771805" 
+  "30064771804" -> "30064771808" 
+  "30064771805" -> "30064771806" 
+  "30064771805" -> "30064771807" 
+  "30064771806" -> "68719477292" 
+  "30064771807" -> "68719477293" 
+  "30064771808" -> "30064771809" 
+  "30064771808" -> "30064771810" 
+  "30064771809" -> "68719477294" 
+  "30064771810" -> "68719477295" 
+  "30064771811" -> "30064771812" 
+  "30064771811" -> "30064771815" 
+  "30064771812" -> "30064771813" 
+  "30064771812" -> "30064771814" 
+  "30064771813" -> "68719477296" 
+  "30064771814" -> "68719477297" 
+  "30064771815" -> "30064771816" 
+  "30064771815" -> "30064771817" 
+  "30064771816" -> "68719477298" 
+  "30064771817" -> "68719477299" 
+  "141733920816" -> "30064771818" 
+  "30064771818" -> "30064771819" 
+  "30064771818" -> "90194313402" 
+  "30064771819" -> "68719477300" 
+  "30064771819" -> "68719477301" 
+}

@@ -1,0 +1,218 @@
+{
+  "file": "src\\com\\example\\geometry\\Shape.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "Shape",
+      "full_name": "com.example.geometry.Shape",
+      "line_start": 6,
+      "code": "public interface Shape",
+      "inherits_from": "java.lang.Object",
+      "modifiers": [
+        "abstract",
+        "public"
+      ],
+      "annotations": [],
+      "members": [],
+      "methods": [
+        {
+          "name": "area",
+          "full_name": "com.example.geometry.Shape.area:double()",
+          "signature": "double()",
+          "code": "abstract double area()",
+          "line_start": 8,
+          "line_end": 8,
+          "modifiers": [
+            "abstract",
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Shape",
+              "index": 0,
+              "varargs": false,
+              "line": 8
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "perimeter",
+          "full_name": "com.example.geometry.Shape.perimeter:double()",
+          "signature": "double()",
+          "code": "abstract double perimeter()",
+          "line_start": 10,
+          "line_end": 10,
+          "modifiers": [
+            "abstract",
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Shape",
+              "index": 0,
+              "varargs": false,
+              "line": 10
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "getName",
+          "full_name": "com.example.geometry.Shape.getName:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "abstract String getName()",
+          "line_start": 12,
+          "line_end": 12,
+          "modifiers": [
+            "abstract",
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Shape",
+              "index": 0,
+              "varargs": false,
+              "line": 12
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "isLargerThan",
+          "full_name": "com.example.geometry.Shape.isLargerThan:boolean(com.example.geometry.Shape)",
+          "signature": "boolean(com.example.geometry.Shape)",
+          "code": "boolean isLargerThan(Shape other)",
+          "line_start": 15,
+          "line_end": 17,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Shape",
+              "index": 0,
+              "varargs": false,
+              "line": 15
+            },
+            {
+              "name": "other",
+              "type": "com.example.geometry.Shape",
+              "index": 1,
+              "varargs": false,
+              "line": 15
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 15,
+            "column_number": 47,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return this.area() > other.area();",
+                "line_number": 16,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.greaterThan",
+                    "code": "this.area() > other.area()",
+                    "line_number": 16,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.greaterThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "area",
+                        "code": "this.area()",
+                        "line_number": 16,
+                        "column_number": 16,
+                        "method_full_name": "com.example.geometry.Shape.area:double()",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 16,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "area",
+                        "code": "other.area()",
+                        "line_number": 16,
+                        "column_number": 30,
+                        "method_full_name": "com.example.geometry.Shape.area:double()",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 16,
+                            "column_number": 30,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

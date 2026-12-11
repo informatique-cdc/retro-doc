@@ -1,0 +1,125 @@
+{
+  "scope": "method:com.example.geometry.Point#rotate(double):com.example.geometry.Point",
+  "method_name": "rotate",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double cos = str.cos(angle)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 42,
+          "line_end": 42
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:42:stmt:86bddbec",
+        "normalized_text": "double cos = str.cos(angle)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "double sin = str.sin(angle)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:43:stmt:80019485",
+        "normalized_text": "double sin = str.sin(angle)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "double newX = x * cos - y * sin",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:44:stmt:7d10004a",
+        "normalized_text": "double newX = x * cos - y * sin"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "double newY = x * sin + y * cos",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:45:stmt:95725e97",
+        "normalized_text": "double newY = x * sin + y * cos"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return new Point(newX, newY)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 46,
+          "line_end": 46
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:46:return:3870ef23",
+        "normalized_text": "return new Point(newX, newY)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 6,
+    "cyclomatic_complexity": 1
+  }
+}

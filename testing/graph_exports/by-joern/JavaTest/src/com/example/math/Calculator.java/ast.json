@@ -1,0 +1,2013 @@
+{
+  "file": "src\\com\\example\\math\\Calculator.java",
+  "namespace": "com.example.math",
+  "imports": [
+    {
+      "entity": "java.util.ArrayDeque",
+      "as": "ArrayDeque",
+      "wildcard": false,
+      "line": 3
+    },
+    {
+      "entity": "java.util.Deque",
+      "as": "Deque",
+      "wildcard": false,
+      "line": 4
+    }
+  ],
+  "types": [
+    {
+      "name": "Calculator",
+      "full_name": "com.example.math.Calculator",
+      "line_start": 10,
+      "code": "public class Calculator",
+      "inherits_from": "java.lang.Object",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "evaluationCount",
+          "type": "int",
+          "line": 12,
+          "code": "int evaluationCount",
+          "modifiers": [
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "evaluateRpn",
+          "full_name": "com.example.math.Calculator.evaluateRpn:double(java.lang.String)",
+          "signature": "double(java.lang.String)",
+          "code": "public double evaluateRpn(String expression)",
+          "line_start": 14,
+          "line_end": 37,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Calculator",
+              "index": 0,
+              "varargs": false,
+              "line": 14
+            },
+            {
+              "name": "expression",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 14
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 14,
+            "column_number": 50,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "stack",
+                "code": "Deque<Double> stack",
+                "line_number": 15,
+                "column_number": 9,
+                "type_full_name": "java.util.Deque",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Deque stack = new ArrayDeque<>()",
+                "line_number": 15,
+                "column_number": 23,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.Deque",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "stack",
+                    "code": "stack",
+                    "line_number": 15,
+                    "column_number": 23,
+                    "type_full_name": "java.util.Deque",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "new ArrayDeque<>()",
+                    "line_number": 15,
+                    "column_number": 31,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "java.util.ArrayDeque",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "new ArrayDeque<>()",
+                "line_number": 15,
+                "method_full_name": "java.util.ArrayDeque.<init>:void()",
+                "type_full_name": "void",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "stack",
+                    "code": "stack",
+                    "line_number": 15,
+                    "column_number": 23,
+                    "type_full_name": "java.util.Deque",
+                    "order": 1,
+                    "argument_index": 0
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "tokens",
+                "code": "String[] tokens",
+                "line_number": 16,
+                "column_number": 9,
+                "type_full_name": "java.lang.String[]",
+                "order": 4
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "String[] tokens = expression.trim().split(\"\\\\s+\")",
+                "line_number": 16,
+                "column_number": 18,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.lang.String[]",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "tokens",
+                    "code": "tokens",
+                    "line_number": 16,
+                    "column_number": 18,
+                    "type_full_name": "java.lang.String[]",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "split",
+                    "code": "expression.trim().split(\"\\\\s+\")",
+                    "line_number": 16,
+                    "column_number": 27,
+                    "method_full_name": "java.lang.String.split:java.lang.String[](java.lang.String)",
+                    "type_full_name": "java.lang.String[]",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "trim",
+                        "code": "expression.trim()",
+                        "line_number": 16,
+                        "column_number": 27,
+                        "method_full_name": "java.lang.String.trim:java.lang.String()",
+                        "type_full_name": "java.lang.String",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "expression",
+                            "code": "expression",
+                            "line_number": 16,
+                            "column_number": 27,
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "\"\\\\s+\"",
+                        "line_number": 16,
+                        "column_number": 51,
+                        "type_full_name": "java.lang.String",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (String token : tokens) {\n    if (isNumber(token)) {\n        stack.push(Double.parseDouble(token));\n    } else {\n        if (stack.size() < 2) {\n            throw new IllegalStateException(\"Expression invalide près de : \" + token);\n        }\n        double right = stack.pop();\n        double left = stack.pop();\n        Operation op = Operation.fromSymbol(token);\n        stack.push(op.apply(left, right));\n    }\n}",
+                "line_number": 18,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "LOCAL",
+                    "name": "$idx0",
+                    "code": "$idx0",
+                    "line_number": 18,
+                    "type_full_name": "int",
+                    "order": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.assignment",
+                    "code": "int $idx0 = 0",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.assignment",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "$idx0 < tokens.length",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.sizeOf",
+                        "code": "tokens.length",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.sizeOf",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "tokens",
+                            "code": "tokens",
+                            "line_number": 18,
+                            "column_number": 9,
+                            "type_full_name": "java.lang.String[]",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "$idx0++",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$idx0",
+                        "code": "$idx0",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 18,
+                    "column_number": 37,
+                    "order": 5,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "token",
+                        "code": "token",
+                        "line_number": 18,
+                        "type_full_name": "java.lang.String",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "java.lang.String",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "token",
+                            "code": "token",
+                            "line_number": 18,
+                            "column_number": 9,
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.indexAccess",
+                            "line_number": 18,
+                            "column_number": 9,
+                            "method_full_name": "<operator>.indexAccess",
+                            "type_full_name": "java.lang.String",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "tokens",
+                                "code": "tokens",
+                                "line_number": 18,
+                                "column_number": 9,
+                                "type_full_name": "java.lang.String[]",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$idx0",
+                                "code": "$idx0",
+                                "line_number": 18,
+                                "column_number": 9,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (isNumber(token))",
+                        "line_number": 19,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "isNumber",
+                            "code": "isNumber(token)",
+                            "line_number": 19,
+                            "column_number": 17,
+                            "method_full_name": "com.example.math.Calculator.isNumber:boolean(java.lang.String)",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "token",
+                                "code": "token",
+                                "line_number": 19,
+                                "column_number": 26,
+                                "type_full_name": "java.lang.String",
+                                "order": 1,
+                                "argument_index": 1
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 19,
+                            "column_number": 34,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "push",
+                                "code": "stack.push(Double.parseDouble(token))",
+                                "line_number": 20,
+                                "column_number": 17,
+                                "method_full_name": "java.util.Deque.push:void(java.lang.Object)",
+                                "type_full_name": "void",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "stack",
+                                    "code": "stack",
+                                    "line_number": 20,
+                                    "column_number": 17,
+                                    "type_full_name": "java.util.Deque",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "parseDouble",
+                                    "code": "Double.parseDouble(token)",
+                                    "line_number": 20,
+                                    "column_number": 28,
+                                    "method_full_name": "java.lang.Double.parseDouble:double(java.lang.String)",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "Double",
+                                        "code": "Double",
+                                        "line_number": 20,
+                                        "column_number": 28,
+                                        "type_full_name": "java.lang.Double",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "token",
+                                        "code": "token",
+                                        "line_number": 20,
+                                        "column_number": 47,
+                                        "type_full_name": "java.lang.String",
+                                        "order": 2,
+                                        "argument_index": 1
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 21,
+                            "column_number": 20,
+                            "type_full_name": "ANY",
+                            "order": 3,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "if (stack.size() < 2)",
+                                "line_number": 22,
+                                "column_number": 17,
+                                "control_structure_type": "IF",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.lessThan",
+                                    "code": "stack.size() < 2",
+                                    "line_number": 22,
+                                    "column_number": 21,
+                                    "method_full_name": "<operator>.lessThan",
+                                    "type_full_name": "boolean",
+                                    "order": 1,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "size",
+                                        "code": "stack.size()",
+                                        "line_number": 22,
+                                        "column_number": 21,
+                                        "method_full_name": "java.util.Deque.size:int()",
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": 1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "stack",
+                                            "code": "stack",
+                                            "line_number": 22,
+                                            "column_number": 21,
+                                            "type_full_name": "java.util.Deque",
+                                            "order": 1,
+                                            "argument_index": 0
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "2",
+                                        "line_number": 22,
+                                        "column_number": 36,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "BLOCK",
+                                    "line_number": 22,
+                                    "column_number": 39,
+                                    "order": 2,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CONTROL_STRUCTURE",
+                                        "code": "throw new IllegalStateException(\"Expression invalide près de : \" + token);",
+                                        "line_number": 23,
+                                        "column_number": 21,
+                                        "control_structure_type": "THROW",
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "BLOCK",
+                                            "code": "new IllegalStateException(\"Expression invalide près de : \" + token)",
+                                            "line_number": 23,
+                                            "column_number": 27,
+                                            "type_full_name": "java.lang.IllegalStateException",
+                                            "order": 1,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "LOCAL",
+                                                "name": "$obj0",
+                                                "code": "$obj0",
+                                                "line_number": 23,
+                                                "column_number": 27,
+                                                "type_full_name": "java.lang.IllegalStateException",
+                                                "order": 1
+                                              },
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.assignment",
+                                                "code": "$obj0 = new IllegalStateException(\"Expression invalide près de : \" + token)",
+                                                "line_number": 23,
+                                                "column_number": 27,
+                                                "method_full_name": "<operator>.assignment",
+                                                "type_full_name": "java.lang.IllegalStateException",
+                                                "order": 2,
+                                                "argument_index": -1,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "$obj0",
+                                                    "code": "$obj0",
+                                                    "line_number": 23,
+                                                    "column_number": 27,
+                                                    "type_full_name": "java.lang.IllegalStateException",
+                                                    "order": 1,
+                                                    "argument_index": 1
+                                                  },
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "<operator>.alloc",
+                                                    "code": "new IllegalStateException(\"Expression invalide près de : \" + token)",
+                                                    "line_number": 23,
+                                                    "column_number": 27,
+                                                    "method_full_name": "<operator>.alloc",
+                                                    "type_full_name": "java.lang.IllegalStateException",
+                                                    "order": 2,
+                                                    "argument_index": 2
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<init>",
+                                                "code": "new IllegalStateException(\"Expression invalide près de : \" + token)",
+                                                "line_number": 23,
+                                                "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)",
+                                                "type_full_name": "void",
+                                                "order": 3,
+                                                "argument_index": -1,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "$obj0",
+                                                    "code": "$obj0",
+                                                    "line_number": 23,
+                                                    "column_number": 27,
+                                                    "type_full_name": "java.lang.IllegalStateException",
+                                                    "order": 1,
+                                                    "argument_index": 0
+                                                  },
+                                                  {
+                                                    "kind": "CALL",
+                                                    "name": "<operator>.addition",
+                                                    "code": "\"Expression invalide près de : \" + token",
+                                                    "line_number": 23,
+                                                    "column_number": 53,
+                                                    "method_full_name": "<operator>.addition",
+                                                    "type_full_name": "java.lang.String",
+                                                    "order": 2,
+                                                    "argument_index": 1,
+                                                    "children": [
+                                                      {
+                                                        "kind": "LITERAL",
+                                                        "code": "\"Expression invalide près de : \"",
+                                                        "line_number": 23,
+                                                        "column_number": 53,
+                                                        "type_full_name": "java.lang.String",
+                                                        "order": 1,
+                                                        "argument_index": 1
+                                                      },
+                                                      {
+                                                        "kind": "IDENTIFIER",
+                                                        "name": "token",
+                                                        "code": "token",
+                                                        "line_number": 23,
+                                                        "column_number": 88,
+                                                        "type_full_name": "java.lang.String",
+                                                        "order": 2,
+                                                        "argument_index": 2
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "kind": "IDENTIFIER",
+                                                "name": "$obj0",
+                                                "code": "$obj0",
+                                                "line_number": 23,
+                                                "column_number": 27,
+                                                "type_full_name": "java.lang.IllegalStateException",
+                                                "order": 4,
+                                                "argument_index": 1
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LOCAL",
+                                "name": "right",
+                                "code": "double right",
+                                "line_number": 25,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 2
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "double right = stack.pop()",
+                                "line_number": 25,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "double",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "right",
+                                    "code": "right",
+                                    "line_number": 25,
+                                    "column_number": 24,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "pop",
+                                    "code": "stack.pop()",
+                                    "line_number": 25,
+                                    "column_number": 32,
+                                    "method_full_name": "java.util.Deque.pop:java.lang.Object()",
+                                    "type_full_name": "java.lang.Double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "stack",
+                                        "code": "stack",
+                                        "line_number": 25,
+                                        "column_number": 32,
+                                        "type_full_name": "java.util.Deque",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LOCAL",
+                                "name": "left",
+                                "code": "double left",
+                                "line_number": 26,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 4
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "double left = stack.pop()",
+                                "line_number": 26,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "double",
+                                "order": 5,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "left",
+                                    "code": "left",
+                                    "line_number": 26,
+                                    "column_number": 24,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "pop",
+                                    "code": "stack.pop()",
+                                    "line_number": 26,
+                                    "column_number": 31,
+                                    "method_full_name": "java.util.Deque.pop:java.lang.Object()",
+                                    "type_full_name": "java.lang.Double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "stack",
+                                        "code": "stack",
+                                        "line_number": 26,
+                                        "column_number": 31,
+                                        "type_full_name": "java.util.Deque",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LOCAL",
+                                "name": "op",
+                                "code": "Operation op",
+                                "line_number": 27,
+                                "column_number": 17,
+                                "type_full_name": "com.example.math.Operation",
+                                "order": 6
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "Operation op = Operation.fromSymbol(token)",
+                                "line_number": 27,
+                                "column_number": 27,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "com.example.math.Operation",
+                                "order": 7,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "op",
+                                    "code": "op",
+                                    "line_number": 27,
+                                    "column_number": 27,
+                                    "type_full_name": "com.example.math.Operation",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "fromSymbol",
+                                    "code": "Operation.fromSymbol(token)",
+                                    "line_number": 27,
+                                    "column_number": 32,
+                                    "method_full_name": "com.example.math.Operation.fromSymbol:com.example.math.Operation(java.lang.String)",
+                                    "type_full_name": "com.example.math.Operation",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "Operation",
+                                        "code": "Operation",
+                                        "line_number": 27,
+                                        "column_number": 32,
+                                        "type_full_name": "com.example.math.Operation",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "token",
+                                        "code": "token",
+                                        "line_number": 27,
+                                        "column_number": 53,
+                                        "type_full_name": "java.lang.String",
+                                        "order": 2,
+                                        "argument_index": 1
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "push",
+                                "code": "stack.push(op.apply(left, right))",
+                                "line_number": 28,
+                                "column_number": 17,
+                                "method_full_name": "java.util.Deque.push:void(java.lang.Object)",
+                                "type_full_name": "void",
+                                "order": 8,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "stack",
+                                    "code": "stack",
+                                    "line_number": 28,
+                                    "column_number": 17,
+                                    "type_full_name": "java.util.Deque",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "apply",
+                                    "code": "op.apply(left, right)",
+                                    "line_number": 28,
+                                    "column_number": 28,
+                                    "method_full_name": "com.example.math.Operation.apply:double(double,double)",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "op",
+                                        "code": "op",
+                                        "line_number": 28,
+                                        "column_number": 28,
+                                        "type_full_name": "com.example.math.Operation",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "left",
+                                        "code": "left",
+                                        "line_number": 28,
+                                        "column_number": 37,
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "right",
+                                        "code": "right",
+                                        "line_number": 28,
+                                        "column_number": 43,
+                                        "type_full_name": "double",
+                                        "order": 3,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (stack.size() != 1)",
+                "line_number": 32,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.notEquals",
+                    "code": "stack.size() != 1",
+                    "line_number": 32,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.notEquals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "size",
+                        "code": "stack.size()",
+                        "line_number": 32,
+                        "column_number": 13,
+                        "method_full_name": "java.util.Deque.size:int()",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "stack",
+                            "code": "stack",
+                            "line_number": 32,
+                            "column_number": 13,
+                            "type_full_name": "java.util.Deque",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "1",
+                        "line_number": 32,
+                        "column_number": 29,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 32,
+                    "column_number": 32,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalStateException(\"Expression mal formée\");",
+                        "line_number": 33,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalStateException(\"Expression mal formée\")",
+                            "line_number": 33,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalStateException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 33,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj1 = new IllegalStateException(\"Expression mal formée\")",
+                                "line_number": 33,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 33,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalStateException(\"Expression mal formée\")",
+                                    "line_number": 33,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalStateException(\"Expression mal formée\")",
+                                "line_number": 33,
+                                "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 33,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalStateException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Expression mal formée\"",
+                                    "line_number": 33,
+                                    "column_number": 45,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 33,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalStateException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.postIncrement",
+                "code": "evaluationCount++",
+                "line_number": 35,
+                "column_number": 9,
+                "method_full_name": "<operator>.postIncrement",
+                "type_full_name": "int",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.evaluationCount",
+                    "line_number": 35,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 35,
+                        "column_number": 9,
+                        "type_full_name": "com.example.math.Calculator",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "evaluationCount",
+                        "line_number": 35,
+                        "column_number": 9,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return stack.pop();",
+                "line_number": 36,
+                "column_number": 9,
+                "order": 9,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "pop",
+                    "code": "stack.pop()",
+                    "line_number": 36,
+                    "column_number": 16,
+                    "method_full_name": "java.util.Deque.pop:java.lang.Object()",
+                    "type_full_name": "java.lang.Double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "stack",
+                        "code": "stack",
+                        "line_number": 36,
+                        "column_number": 16,
+                        "type_full_name": "java.util.Deque",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "safeEvaluate",
+          "full_name": "com.example.math.Calculator.safeEvaluate:double(java.lang.String,double)",
+          "signature": "double(java.lang.String,double)",
+          "code": "public double safeEvaluate(String expression, double defaultValue)",
+          "line_start": 40,
+          "line_end": 52,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Calculator",
+              "index": 0,
+              "varargs": false,
+              "line": 40
+            },
+            {
+              "name": "expression",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 40
+            },
+            {
+              "name": "defaultValue",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 40
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 40,
+            "column_number": 72,
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "result",
+                "code": "double result",
+                "line_number": 41,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double result = defaultValue",
+                "line_number": 41,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "result",
+                    "code": "result",
+                    "line_number": 41,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "defaultValue",
+                    "code": "defaultValue",
+                    "line_number": 41,
+                    "column_number": 25,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "try",
+                "line_number": 42,
+                "column_number": 9,
+                "control_structure_type": "TRY",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "try",
+                    "line_number": 42,
+                    "column_number": 13,
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "result = evaluateRpn(expression)",
+                        "line_number": 43,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "result",
+                            "code": "result",
+                            "line_number": 43,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "evaluateRpn",
+                            "code": "this.evaluateRpn(expression)",
+                            "line_number": 43,
+                            "column_number": 22,
+                            "method_full_name": "com.example.math.Calculator.evaluateRpn:double(java.lang.String)",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 43,
+                                "column_number": 22,
+                                "type_full_name": "com.example.math.Calculator",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "expression",
+                                "code": "expression",
+                                "line_number": 43,
+                                "column_number": 34,
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CONTROL_STRUCTURE",
+                    "code": "catch",
+                    "line_number": 44,
+                    "column_number": 11,
+                    "control_structure_type": "CATCH",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 44,
+                        "column_number": 41,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "println",
+                            "code": "System.out.println(\"Erreur arithmétique : \" + e.getMessage())",
+                            "line_number": 45,
+                            "column_number": 13,
+                            "method_full_name": "java.io.PrintStream.println:void(java.lang.String)",
+                            "type_full_name": "void",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "System.out",
+                                "line_number": 45,
+                                "column_number": 13,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.io.PrintStream",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "System",
+                                    "code": "System",
+                                    "line_number": 45,
+                                    "column_number": 13,
+                                    "type_full_name": "java.lang.System",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "out",
+                                    "line_number": 45,
+                                    "column_number": 20,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "\"Erreur arithmétique : \" + e.getMessage()",
+                                "line_number": 45,
+                                "column_number": 32,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Erreur arithmétique : \"",
+                                    "line_number": 45,
+                                    "column_number": 32,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getMessage",
+                                    "code": "e.getMessage()",
+                                    "line_number": 45,
+                                    "column_number": 59,
+                                    "method_full_name": "java.lang.ArithmeticException.getMessage:java.lang.String()",
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "e",
+                                        "code": "e",
+                                        "line_number": 45,
+                                        "column_number": 59,
+                                        "type_full_name": "java.lang.ArithmeticException",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CONTROL_STRUCTURE",
+                    "code": "catch",
+                    "line_number": 46,
+                    "column_number": 11,
+                    "control_structure_type": "CATCH",
+                    "order": 3,
+                    "argument_index": 3,
+                    "children": [
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 46,
+                        "column_number": 70,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "println",
+                            "code": "System.out.println(\"Expression invalide : \" + e.getMessage())",
+                            "line_number": 47,
+                            "column_number": 13,
+                            "method_full_name": "java.io.PrintStream.println:void(java.lang.String)",
+                            "type_full_name": "void",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "System.out",
+                                "line_number": 47,
+                                "column_number": 13,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.io.PrintStream",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "System",
+                                    "code": "System",
+                                    "line_number": 47,
+                                    "column_number": 13,
+                                    "type_full_name": "java.lang.System",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "out",
+                                    "line_number": 47,
+                                    "column_number": 20,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "\"Expression invalide : \" + e.getMessage()",
+                                "line_number": 47,
+                                "column_number": 32,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Expression invalide : \"",
+                                    "line_number": 47,
+                                    "column_number": 32,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "getMessage",
+                                    "code": "e.getMessage()",
+                                    "line_number": 47,
+                                    "column_number": 59,
+                                    "method_full_name": "java.lang.RuntimeException.getMessage:java.lang.String()",
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "e",
+                                        "code": "e",
+                                        "line_number": 47,
+                                        "column_number": 59,
+                                        "type_full_name": "java.lang.RuntimeException",
+                                        "order": 1,
+                                        "argument_index": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CONTROL_STRUCTURE",
+                    "code": "finally",
+                    "line_number": 48,
+                    "column_number": 19,
+                    "control_structure_type": "FINALLY",
+                    "order": 4,
+                    "argument_index": 4,
+                    "children": [
+                      {
+                        "kind": "BLOCK",
+                        "code": "finally",
+                        "line_number": 48,
+                        "column_number": 19,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "println",
+                            "code": "System.out.println(\"Évaluation terminée pour : \" + expression)",
+                            "line_number": 49,
+                            "column_number": 13,
+                            "method_full_name": "java.io.PrintStream.println:void(java.lang.String)",
+                            "type_full_name": "void",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "System.out",
+                                "line_number": 49,
+                                "column_number": 13,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "java.io.PrintStream",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "System",
+                                    "code": "System",
+                                    "line_number": 49,
+                                    "column_number": 13,
+                                    "type_full_name": "java.lang.System",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "out",
+                                    "line_number": 49,
+                                    "column_number": 20,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "\"Évaluation terminée pour : \" + expression",
+                                "line_number": 49,
+                                "column_number": 32,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Évaluation terminée pour : \"",
+                                    "line_number": 49,
+                                    "column_number": 32,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "expression",
+                                    "code": "expression",
+                                    "line_number": 49,
+                                    "column_number": 64,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return result;",
+                "line_number": 51,
+                "column_number": 9,
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "result",
+                    "code": "result",
+                    "line_number": 51,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getEvaluationCount",
+          "full_name": "com.example.math.Calculator.getEvaluationCount:int()",
+          "signature": "int()",
+          "code": "public int getEvaluationCount()",
+          "line_start": 54,
+          "line_end": 56,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Calculator",
+              "index": 0,
+              "varargs": false,
+              "line": 54
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 54,
+            "column_number": 37,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return evaluationCount;",
+                "line_number": 55,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.evaluationCount",
+                    "line_number": 55,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 55,
+                        "column_number": 16,
+                        "type_full_name": "com.example.math.Calculator",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "evaluationCount",
+                        "line_number": 55,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "isNumber",
+          "full_name": "com.example.math.Calculator.isNumber:boolean(java.lang.String)",
+          "signature": "boolean(java.lang.String)",
+          "code": "private static boolean isNumber(String token)",
+          "line_start": 58,
+          "line_end": 65,
+          "modifiers": [
+            "private",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "token",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 58
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 58,
+            "column_number": 51,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "try",
+                "line_number": 59,
+                "column_number": 9,
+                "control_structure_type": "TRY",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "try",
+                    "line_number": 59,
+                    "column_number": 13,
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "parseDouble",
+                        "code": "Double.parseDouble(token)",
+                        "line_number": 60,
+                        "column_number": 13,
+                        "method_full_name": "java.lang.Double.parseDouble:double(java.lang.String)",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "Double",
+                            "code": "Double",
+                            "line_number": 60,
+                            "column_number": 13,
+                            "type_full_name": "java.lang.Double",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "token",
+                            "code": "token",
+                            "line_number": 60,
+                            "column_number": 32,
+                            "type_full_name": "java.lang.String",
+                            "order": 2,
+                            "argument_index": 1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "RETURN",
+                        "code": "return true;",
+                        "line_number": 61,
+                        "column_number": 13,
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "true",
+                            "line_number": 61,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CONTROL_STRUCTURE",
+                    "code": "catch",
+                    "line_number": 62,
+                    "column_number": 11,
+                    "control_structure_type": "CATCH",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "BLOCK",
+                        "line_number": 62,
+                        "column_number": 43,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "RETURN",
+                            "code": "return false;",
+                            "line_number": 63,
+                            "column_number": 13,
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LITERAL",
+                                "code": "false",
+                                "line_number": 63,
+                                "column_number": 20,
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<init>",
+          "full_name": "com.example.math.Calculator.<init>:void()",
+          "signature": "void()",
+          "code": "<empty>",
+          "line_start": 10,
+          "line_end": null,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.Calculator",
+              "index": 0,
+              "varargs": false,
+              "line": 10
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 10,
+            "column_number": 1,
+            "type_full_name": "ANY",
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int this.evaluationCount = 0",
+                "line_number": 12,
+                "column_number": 17,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.evaluationCount",
+                    "line_number": 12,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.Calculator",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "evaluationCount",
+                        "line_number": 12,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 12,
+                    "column_number": 35,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

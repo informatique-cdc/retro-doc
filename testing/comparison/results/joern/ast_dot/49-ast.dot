@@ -1,0 +1,30 @@
+digraph "isSquare" {  
+node [shape="rect"];  
+"107374182449" [label = <METHOD, 51<BR/>isSquare> ]
+"111669149761" [label = <PARAM, 51<BR/>this> ]
+"25769803871" [label = <BLOCK, 51<BR/>&lt;empty&gt;> ]
+"141733920805" [label = <RETURN, 52<BR/>return width == height;> ]
+"30064771708" [label = <&lt;operator&gt;.equals, 52<BR/>width == height> ]
+"30064771709" [label = <&lt;operator&gt;.fieldAccess, 52<BR/>this.width> ]
+"68719477209" [label = <IDENTIFIER, 52<BR/>this<BR/>width == height> ]
+"55834574983" [label = <FIELD_IDENTIFIER, 52<BR/>width> ]
+"30064771710" [label = <&lt;operator&gt;.fieldAccess, 52<BR/>this.height> ]
+"68719477210" [label = <IDENTIFIER, 52<BR/>this<BR/>width == height> ]
+"55834574984" [label = <FIELD_IDENTIFIER, 52<BR/>height> ]
+"128849019005" [label = <MODIFIER, 51<BR/>PUBLIC> ]
+"128849019006" [label = <MODIFIER, 51<BR/>VIRTUAL> ]
+"124554051633" [label = <METHOD_RETURN, 51<BR/>boolean> ]
+  "107374182449" -> "111669149761" 
+  "107374182449" -> "25769803871" 
+  "107374182449" -> "128849019005" 
+  "107374182449" -> "128849019006" 
+  "107374182449" -> "124554051633" 
+  "25769803871" -> "141733920805" 
+  "141733920805" -> "30064771708" 
+  "30064771708" -> "30064771709" 
+  "30064771708" -> "30064771710" 
+  "30064771709" -> "68719477209" 
+  "30064771709" -> "55834574983" 
+  "30064771710" -> "68719477210" 
+  "30064771710" -> "55834574984" 
+}

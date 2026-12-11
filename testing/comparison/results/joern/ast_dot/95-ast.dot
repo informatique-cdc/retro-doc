@@ -1,0 +1,76 @@
+digraph "factorial" {  
+node [shape="rect"];  
+"107374182495" [label = <METHOD, 15<BR/>factorial> ]
+"111669149830" [label = <PARAM, 15<BR/>int n> ]
+"25769803967" [label = <BLOCK, 15<BR/>&lt;empty&gt;> ]
+"47244640318" [label = <CONTROL_STRUCTURE, 16<BR/>IF<BR/>if (n &lt; 0)> ]
+"30064772103" [label = <&lt;operator&gt;.lessThan, 16<BR/>n &lt; 0> ]
+"68719477544" [label = <IDENTIFIER, 16<BR/>n<BR/>n &lt; 0> ]
+"90194313439" [label = <LITERAL, 16<BR/>0<BR/>n &lt; 0> ]
+"25769803968" [label = <BLOCK, 16<BR/>&lt;empty&gt;> ]
+"47244640319" [label = <CONTROL_STRUCTURE, 17<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;n doit &ecirc;tre...> ]
+"25769803969" [label = <BLOCK, 17<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"94489280642" [label = <LOCAL, 17<BR/>$obj0: java.lang.IllegalArgumentException> ]
+"30064772104" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new IllegalArgumentException(&quot;n doit &ecirc;t...> ]
+"68719477545" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>$obj0 = new IllegalArgumentException(&quot;n doit &ecirc;t...> ]
+"30064772105" [label = <&lt;operator&gt;.alloc, 17<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"30064772106" [label = <&lt;init&gt;, 17<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"68719477546" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"30064772107" [label = <&lt;operator&gt;.addition, 17<BR/>&quot;n doit &ecirc;tre positif : &quot; + n> ]
+"90194313440" [label = <LITERAL, 17<BR/>&quot;n doit &ecirc;tre positif : &quot;<BR/>&quot;n doit &ecirc;tre positif : &quot; + n> ]
+"68719477547" [label = <IDENTIFIER, 17<BR/>n<BR/>&quot;n doit &ecirc;tre positif : &quot; + n> ]
+"68719477548" [label = <IDENTIFIER, 17<BR/>$obj0<BR/>new IllegalArgumentException(&quot;n doit &ecirc;tre posit...> ]
+"47244640320" [label = <CONTROL_STRUCTURE, 19<BR/>IF<BR/>if (n &lt;= 1)> ]
+"30064772108" [label = <&lt;operator&gt;.lessEqualsThan, 19<BR/>n &lt;= 1> ]
+"68719477549" [label = <IDENTIFIER, 19<BR/>n<BR/>n &lt;= 1> ]
+"90194313441" [label = <LITERAL, 19<BR/>1<BR/>n &lt;= 1> ]
+"25769803970" [label = <BLOCK, 19<BR/>&lt;empty&gt;> ]
+"141733920843" [label = <RETURN, 20<BR/>return 1;> ]
+"90194313442" [label = <LITERAL, 20<BR/>1<BR/>return 1;> ]
+"141733920844" [label = <RETURN, 22<BR/>return n * factorial(n - 1);> ]
+"30064772109" [label = <&lt;operator&gt;.multiplication, 22<BR/>n * factorial(n - 1)> ]
+"68719477550" [label = <IDENTIFIER, 22<BR/>n<BR/>n * factorial(n - 1)> ]
+"30064772110" [label = <factorial, 22<BR/>factorial(n - 1)> ]
+"30064772111" [label = <&lt;operator&gt;.subtraction, 22<BR/>n - 1> ]
+"68719477551" [label = <IDENTIFIER, 22<BR/>n<BR/>n - 1> ]
+"90194313443" [label = <LITERAL, 22<BR/>1<BR/>n - 1> ]
+"128849019137" [label = <MODIFIER, 15<BR/>PUBLIC> ]
+"128849019138" [label = <MODIFIER, 15<BR/>STATIC> ]
+"124554051679" [label = <METHOD_RETURN, 15<BR/>long> ]
+  "107374182495" -> "111669149830" 
+  "107374182495" -> "25769803967" 
+  "107374182495" -> "128849019137" 
+  "107374182495" -> "128849019138" 
+  "107374182495" -> "124554051679" 
+  "25769803967" -> "47244640318" 
+  "25769803967" -> "47244640320" 
+  "25769803967" -> "141733920844" 
+  "47244640318" -> "30064772103" 
+  "47244640318" -> "25769803968" 
+  "30064772103" -> "68719477544" 
+  "30064772103" -> "90194313439" 
+  "25769803968" -> "47244640319" 
+  "47244640319" -> "25769803969" 
+  "25769803969" -> "94489280642" 
+  "25769803969" -> "30064772104" 
+  "25769803969" -> "30064772106" 
+  "25769803969" -> "68719477548" 
+  "30064772104" -> "68719477545" 
+  "30064772104" -> "30064772105" 
+  "30064772106" -> "68719477546" 
+  "30064772106" -> "30064772107" 
+  "30064772107" -> "90194313440" 
+  "30064772107" -> "68719477547" 
+  "47244640320" -> "30064772108" 
+  "47244640320" -> "25769803970" 
+  "30064772108" -> "68719477549" 
+  "30064772108" -> "90194313441" 
+  "25769803970" -> "141733920843" 
+  "141733920843" -> "90194313442" 
+  "141733920844" -> "30064772109" 
+  "30064772109" -> "68719477550" 
+  "30064772109" -> "30064772110" 
+  "30064772110" -> "30064772111" 
+  "30064772111" -> "68719477551" 
+  "30064772111" -> "90194313443" 
+}
