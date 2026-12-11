@@ -12,7 +12,7 @@
   <a href="https://github.com/informatique-cdc/retro-doc/releases/latest"><img src="https://img.shields.io/github/v/release/informatique-cdc/retro-doc" alt="Release Badge"></a>
   <a href="https://github.com/informatique-cdc/retro-doc/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202-blue" alt="License Badge"></a>
   <a href="https://angular.dev/"><img src="https://img.shields.io/badge/angular-21-red?logo=angular" alt="Angular 21 Badge"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white" alt="Python 3.12 Badge"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.13-blue?logo=python&logoColor=white" alt="Python 3.13 Badge"></a>
   <a href="https://conventionalcommits.org/"><img src="https://img.shields.io/badge/conventional%20commits-1.0.0-%23FE5196?logo=conventionalcommits&logoColor=white" alt="Conventional Commits Badge"></a>
   <a href="https://prek.j178.dev"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/j178/prek/master/docs/assets/badge-v0.json" alt="prek Badge"></a>
 </p>
@@ -107,7 +107,7 @@ Each component has its own dependency management and can be developed independen
 
 ### Prerequisites
 
-- [Python 3.12](https://www.python.org/)
+- [Python 3.13](https://www.python.org/)
 - [uv 0.10.9](https://docs.astral.sh/uv/)
 - [Node.js 22](https://nodejs.org/) (for the frontend and Azure Functions Core Tools)
 - [Azure Functions Core Tools v4](https://learn.microsoft.com/azure/azure-functions/functions-run-local) (for the worker)
