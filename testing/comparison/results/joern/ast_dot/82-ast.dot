@@ -1,0 +1,22 @@
+digraph "getNumerator" {  
+node [shape="rect"];  
+"107374182482" [label = <METHOD, 31<BR/>getNumerator> ]
+"111669149817" [label = <PARAM, 31<BR/>this> ]
+"25769803946" [label = <BLOCK, 31<BR/>&lt;empty&gt;> ]
+"141733920829" [label = <RETURN, 32<BR/>return numerator;> ]
+"30064772015" [label = <&lt;operator&gt;.fieldAccess, 32<BR/>this.numerator> ]
+"68719477488" [label = <IDENTIFIER, 32<BR/>this<BR/>return numerator;> ]
+"55834575040" [label = <FIELD_IDENTIFIER, 32<BR/>numerator> ]
+"128849019107" [label = <MODIFIER, 31<BR/>PUBLIC> ]
+"128849019108" [label = <MODIFIER, 31<BR/>VIRTUAL> ]
+"124554051666" [label = <METHOD_RETURN, 31<BR/>int> ]
+  "107374182482" -> "111669149817" 
+  "107374182482" -> "25769803946" 
+  "107374182482" -> "128849019107" 
+  "107374182482" -> "128849019108" 
+  "107374182482" -> "124554051666" 
+  "25769803946" -> "141733920829" 
+  "141733920829" -> "30064772015" 
+  "30064772015" -> "68719477488" 
+  "30064772015" -> "55834575040" 
+}

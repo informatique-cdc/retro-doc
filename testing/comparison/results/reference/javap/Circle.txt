@@ -1,0 +1,298 @@
+  Compiled from "Circle.java"
+public class com.example.geometry.Circle extends com.example.geometry.AbstractShape
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #15                         // com/example/geometry/Circle
+  super_class: #4                         // com/example/geometry/AbstractShape
+  interfaces: 0, fields: 2, methods: 8, attributes: 1
+Constant pool:
+   #1 = String             #2             // Cercle
+   #2 = Utf8               Cercle
+   #3 = Methodref          #4.#5          // com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+   #4 = Class              #6             // com/example/geometry/AbstractShape
+   #5 = NameAndType        #7:#8          // "<init>":(Ljava/lang/String;)V
+   #6 = Utf8               com/example/geometry/AbstractShape
+   #7 = Utf8               <init>
+   #8 = Utf8               (Ljava/lang/String;)V
+   #9 = Class              #10            // java/lang/IllegalArgumentException
+  #10 = Utf8               java/lang/IllegalArgumentException
+  #11 = String             #12            // Le rayon doit être strictement positif
+  #12 = Utf8               Le rayon doit être strictement positif
+  #13 = Methodref          #9.#5          // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+  #14 = Fieldref           #15.#16        // com/example/geometry/Circle.center:Lcom/example/geometry/Point;
+  #15 = Class              #17            // com/example/geometry/Circle
+  #16 = NameAndType        #18:#19        // center:Lcom/example/geometry/Point;
+  #17 = Utf8               com/example/geometry/Circle
+  #18 = Utf8               center
+  #19 = Utf8               Lcom/example/geometry/Point;
+  #20 = Fieldref           #15.#21        // com/example/geometry/Circle.radius:D
+  #21 = NameAndType        #22:#23        // radius:D
+  #22 = Utf8               radius
+  #23 = Utf8               D
+  #24 = Fieldref           #25.#26        // com/example/geometry/Point.ORIGIN:Lcom/example/geometry/Point;
+  #25 = Class              #27            // com/example/geometry/Point
+  #26 = NameAndType        #28:#19        // ORIGIN:Lcom/example/geometry/Point;
+  #27 = Utf8               com/example/geometry/Point
+  #28 = Utf8               ORIGIN
+  #29 = Methodref          #15.#30        // com/example/geometry/Circle."<init>":(Lcom/example/geometry/Point;D)V
+  #30 = NameAndType        #7:#31         // "<init>":(Lcom/example/geometry/Point;D)V
+  #31 = Utf8               (Lcom/example/geometry/Point;D)V
+  #32 = Class              #33            // java/lang/Math
+  #33 = Utf8               java/lang/Math
+  #34 = Double             3.141592653589793d
+  #36 = Double             6.283185307179586d
+  #38 = Methodref          #25.#39        // com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+  #39 = NameAndType        #40:#41        // distanceTo:(Lcom/example/geometry/Point;)D
+  #40 = Utf8               distanceTo
+  #41 = Utf8               (Lcom/example/geometry/Point;)D
+  #42 = Methodref          #32.#43        // java/lang/Math.abs:(D)D
+  #43 = NameAndType        #44:#45        // abs:(D)D
+  #44 = Utf8               abs
+  #45 = Utf8               (D)D
+  #46 = Utf8               Code
+  #47 = Utf8               LineNumberTable
+  #48 = Utf8               LocalVariableTable
+  #49 = Utf8               this
+  #50 = Utf8               Lcom/example/geometry/Circle;
+  #51 = Utf8               StackMapTable
+  #52 = Utf8               MethodParameters
+  #53 = Utf8               (D)V
+  #54 = Utf8               getCenter
+  #55 = Utf8               ()Lcom/example/geometry/Point;
+  #56 = Utf8               getRadius
+  #57 = Utf8               ()D
+  #58 = Utf8               area
+  #59 = Utf8               perimeter
+  #60 = Utf8               contains
+  #61 = Utf8               (Lcom/example/geometry/Point;)Z
+  #62 = Utf8               p
+  #63 = Utf8               intersects
+  #64 = Utf8               (Lcom/example/geometry/Circle;)Z
+  #65 = Utf8               other
+  #66 = Utf8               distance
+  #67 = Utf8               SourceFile
+  #68 = Utf8               Circle.java
+{
+  private final com.example.geometry.Point center;
+    descriptor: Lcom/example/geometry/Point;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final double radius;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public com.example.geometry.Circle(com.example.geometry.Point, double);
+    descriptor: (Lcom/example/geometry/Point;D)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=4, args_size=3
+         0: aload_0
+         1: ldc           #1                  // String Cercle
+         3: invokespecial #3                  // Method com/example/geometry/AbstractShape."<init>":(Ljava/lang/String;)V
+         6: dload_2
+         7: dconst_0
+         8: dcmpg
+         9: ifgt          22
+        12: new           #9                  // class java/lang/IllegalArgumentException
+        15: dup
+        16: ldc           #11                 // String Le rayon doit être strictement positif
+        18: invokespecial #13                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        21: athrow
+        22: aload_0
+        23: aload_1
+        24: putfield      #14                 // Field center:Lcom/example/geometry/Point;
+        27: aload_0
+        28: dload_2
+        29: putfield      #20                 // Field radius:D
+        32: return
+      LineNumberTable:
+        line 9: 0
+        line 10: 6
+        line 11: 12
+        line 13: 22
+        line 14: 27
+        line 15: 32
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      33     0  this   Lcom/example/geometry/Circle;
+            0      33     1 center   Lcom/example/geometry/Point;
+            0      33     2 radius   D
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 22
+          locals = [ class com/example/geometry/Circle, class com/example/geometry/Point, double ]
+          stack = []
+    MethodParameters:
+      Name                           Flags
+      center
+      radius
+
+  public com.example.geometry.Circle(double);
+    descriptor: (D)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=3, args_size=2
+         0: aload_0
+         1: getstatic     #24                 // Field com/example/geometry/Point.ORIGIN:Lcom/example/geometry/Point;
+         4: dload_1
+         5: invokespecial #29                 // Method "<init>":(Lcom/example/geometry/Point;D)V
+         8: return
+      LineNumberTable:
+        line 18: 0
+        line 19: 8
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       9     0  this   Lcom/example/geometry/Circle;
+            0       9     1 radius   D
+    MethodParameters:
+      Name                           Flags
+      radius
+
+  public com.example.geometry.Point getCenter();
+    descriptor: ()Lcom/example/geometry/Point;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #14                 // Field center:Lcom/example/geometry/Point;
+         4: areturn
+      LineNumberTable:
+        line 22: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Circle;
+
+  public double getRadius();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field radius:D
+         4: dreturn
+      LineNumberTable:
+        line 26: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/Circle;
+
+  public double area();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: ldc2_w        #34                 // double 3.141592653589793d
+         3: aload_0
+         4: getfield      #20                 // Field radius:D
+         7: dmul
+         8: aload_0
+         9: getfield      #20                 // Field radius:D
+        12: dmul
+        13: dreturn
+      LineNumberTable:
+        line 31: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      14     0  this   Lcom/example/geometry/Circle;
+
+  public double perimeter();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: ldc2_w        #36                 // double 6.283185307179586d
+         3: aload_0
+         4: getfield      #20                 // Field radius:D
+         7: dmul
+         8: dreturn
+      LineNumberTable:
+        line 36: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       9     0  this   Lcom/example/geometry/Circle;
+
+  public boolean contains(com.example.geometry.Point);
+    descriptor: (Lcom/example/geometry/Point;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #14                 // Field center:Lcom/example/geometry/Point;
+         4: aload_1
+         5: invokevirtual #38                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+         8: aload_0
+         9: getfield      #20                 // Field radius:D
+        12: dcmpg
+        13: ifgt          20
+        16: iconst_1
+        17: goto          21
+        20: iconst_0
+        21: ireturn
+      LineNumberTable:
+        line 40: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      22     0  this   Lcom/example/geometry/Circle;
+            0      22     1     p   Lcom/example/geometry/Point;
+      StackMapTable: number_of_entries = 2
+        frame_type = 20 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      p
+
+  public boolean intersects(com.example.geometry.Circle);
+    descriptor: (Lcom/example/geometry/Circle;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=4, args_size=2
+         0: aload_0
+         1: getfield      #14                 // Field center:Lcom/example/geometry/Point;
+         4: aload_1
+         5: getfield      #14                 // Field center:Lcom/example/geometry/Point;
+         8: invokevirtual #38                 // Method com/example/geometry/Point.distanceTo:(Lcom/example/geometry/Point;)D
+        11: dstore_2
+        12: dload_2
+        13: aload_0
+        14: getfield      #20                 // Field radius:D
+        17: aload_1
+        18: getfield      #20                 // Field radius:D
+        21: dadd
+        22: dcmpg
+        23: ifgt          47
+        26: dload_2
+        27: aload_0
+        28: getfield      #20                 // Field radius:D
+        31: aload_1
+        32: getfield      #20                 // Field radius:D
+        35: dsub
+        36: invokestatic  #42                 // Method java/lang/Math.abs:(D)D
+        39: dcmpl
+        40: iflt          47
+        43: iconst_1
+        44: goto          48
+        47: iconst_0
+        48: ireturn
+      LineNumberTable:
+        line 44: 0
+        line 45: 12
+        line 46: 36
+        line 45: 48
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      49     0  this   Lcom/example/geometry/Circle;
+            0      49     1 other   Lcom/example/geometry/Circle;
+           12      37     2 distance   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 252 /* append */
+          offset_delta = 47
+          locals = [ double ]
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+    MethodParameters:
+      Name                           Flags
+      other
+}
+SourceFile: "Circle.java"

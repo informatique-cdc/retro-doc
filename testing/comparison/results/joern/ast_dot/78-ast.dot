@@ -1,0 +1,36 @@
+digraph "isNumber" {  
+node [shape="rect"];  
+"107374182478" [label = <METHOD, 58<BR/>isNumber> ]
+"111669149804" [label = <PARAM, 58<BR/>String token> ]
+"25769803936" [label = <BLOCK, 58<BR/>&lt;empty&gt;> ]
+"47244640308" [label = <CONTROL_STRUCTURE, 59<BR/>TRY<BR/>try> ]
+"25769803937" [label = <BLOCK, 59<BR/>try> ]
+"30064771992" [label = <parseDouble, 60<BR/>Double.parseDouble(token)> ]
+"68719477451" [label = <IDENTIFIER, 60<BR/>Double<BR/>Double.parseDouble(token)> ]
+"68719477452" [label = <IDENTIFIER, 60<BR/>token<BR/>Double.parseDouble(token)> ]
+"141733920827" [label = <RETURN, 61<BR/>return true;> ]
+"90194313423" [label = <LITERAL, 61<BR/>true<BR/>return true;> ]
+"47244640309" [label = <CONTROL_STRUCTURE, 62<BR/>CATCH<BR/>catch> ]
+"25769803938" [label = <BLOCK, 62<BR/>&lt;empty&gt;> ]
+"141733920828" [label = <RETURN, 63<BR/>return false;> ]
+"90194313424" [label = <LITERAL, 63<BR/>false<BR/>return false;> ]
+"128849019094" [label = <MODIFIER, 58<BR/>PRIVATE> ]
+"128849019095" [label = <MODIFIER, 58<BR/>STATIC> ]
+"124554051662" [label = <METHOD_RETURN, 58<BR/>boolean> ]
+  "107374182478" -> "111669149804" 
+  "107374182478" -> "25769803936" 
+  "107374182478" -> "128849019094" 
+  "107374182478" -> "128849019095" 
+  "107374182478" -> "124554051662" 
+  "25769803936" -> "47244640308" 
+  "47244640308" -> "25769803937" 
+  "47244640308" -> "47244640309" 
+  "25769803937" -> "30064771992" 
+  "25769803937" -> "141733920827" 
+  "30064771992" -> "68719477451" 
+  "30064771992" -> "68719477452" 
+  "141733920827" -> "90194313423" 
+  "47244640309" -> "25769803938" 
+  "25769803938" -> "141733920828" 
+  "141733920828" -> "90194313424" 
+}

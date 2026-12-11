@@ -1,0 +1,132 @@
+digraph "buildRegularPolygon" {  
+node [shape="rect"];  
+"107374182407" [label = <METHOD, 126<BR/>buildRegularPolygon> ]
+"111669149697" [label = <PARAM, 126<BR/>int sides> ]
+"111669149698" [label = <PARAM, 126<BR/>double radius> ]
+"25769803797" [label = <BLOCK, 126<BR/>&lt;empty&gt;> ]
+"94489280541" [label = <LOCAL, 127<BR/>Point[] points: com.example.geometry.Point[]> ]
+"30064771339" [label = <&lt;operator&gt;.assignment, 127<BR/>Point[] points = new Point[sides]> ]
+"68719476916" [label = <IDENTIFIER, 127<BR/>points<BR/>Point[] points = new Point[sides]> ]
+"30064771340" [label = <&lt;operator&gt;.alloc, 127<BR/>new Point[sides]> ]
+"68719476917" [label = <IDENTIFIER, 127<BR/>sides<BR/>new Point[sides]> ]
+"94489280542" [label = <LOCAL, 128<BR/>double step: double> ]
+"30064771341" [label = <&lt;operator&gt;.assignment, 128<BR/>double step = 2 * Math.PI / sides> ]
+"68719476918" [label = <IDENTIFIER, 128<BR/>step<BR/>double step = 2 * Math.PI / sides> ]
+"30064771342" [label = <&lt;operator&gt;.division, 128<BR/>2 * Math.PI / sides> ]
+"30064771343" [label = <&lt;operator&gt;.multiplication, 128<BR/>2 * Math.PI> ]
+"90194313325" [label = <LITERAL, 128<BR/>2<BR/>2 * Math.PI> ]
+"30064771344" [label = <&lt;operator&gt;.fieldAccess, 128<BR/>Math.PI> ]
+"68719476919" [label = <IDENTIFIER, 128<BR/>Math<BR/>2 * Math.PI> ]
+"55834574890" [label = <FIELD_IDENTIFIER, 128<BR/>PI> ]
+"68719476920" [label = <IDENTIFIER, 128<BR/>sides<BR/>2 * Math.PI / sides> ]
+"47244640261" [label = <CONTROL_STRUCTURE, 129<BR/>FOR<BR/>for (int i = 0; i &lt; sides; i++)> ]
+"25769803798" [label = <BLOCK, 129<BR/>&lt;empty&gt;> ]
+"94489280543" [label = <LOCAL, 129<BR/>int i: int> ]
+"30064771345" [label = <&lt;operator&gt;.assignment, 129<BR/>int i = 0> ]
+"68719476921" [label = <IDENTIFIER, 129<BR/>i<BR/>int i = 0> ]
+"90194313326" [label = <LITERAL, 129<BR/>0<BR/>int i = 0> ]
+"30064771346" [label = <&lt;operator&gt;.lessThan, 129<BR/>i &lt; sides> ]
+"68719476922" [label = <IDENTIFIER, 129<BR/>i<BR/>i &lt; sides> ]
+"68719476923" [label = <IDENTIFIER, 129<BR/>sides<BR/>i &lt; sides> ]
+"30064771347" [label = <&lt;operator&gt;.postIncrement, 129<BR/>i++> ]
+"68719476924" [label = <IDENTIFIER, 129<BR/>i<BR/>i++> ]
+"25769803799" [label = <BLOCK, 129<BR/>&lt;empty&gt;> ]
+"30064771348" [label = <&lt;operator&gt;.assignment, 130<BR/>points[i] = new Point(radius, 0).rotate(i * step)> ]
+"30064771349" [label = <&lt;operator&gt;.indexAccess, 130<BR/>points[i]> ]
+"68719476925" [label = <IDENTIFIER, 130<BR/>points<BR/>points[i] = new Point(radius, 0).rotate(i * step)> ]
+"68719476926" [label = <IDENTIFIER, 130<BR/>i<BR/>points[i] = new Point(radius, 0).rotate(i * step)> ]
+"30064771350" [label = <rotate, 130<BR/>new Point(radius, 0).rotate(i * step)> ]
+"25769803800" [label = <BLOCK, 130<BR/>new Point(radius, 0)> ]
+"94489280544" [label = <LOCAL, 130<BR/>$obj7: com.example.geometry.Point> ]
+"30064771351" [label = <&lt;operator&gt;.assignment, 130<BR/>$obj7 = new Point(radius, 0)> ]
+"68719476927" [label = <IDENTIFIER, 130<BR/>$obj7<BR/>$obj7 = new Point(radius, 0)> ]
+"30064771352" [label = <&lt;operator&gt;.alloc, 130<BR/>new Point(radius, 0)> ]
+"30064771353" [label = <&lt;init&gt;, 130<BR/>new Point(radius, 0)> ]
+"68719476928" [label = <IDENTIFIER, 130<BR/>$obj7<BR/>new Point(radius, 0)> ]
+"68719476929" [label = <IDENTIFIER, 130<BR/>radius<BR/>new Point(radius, 0)> ]
+"90194313327" [label = <LITERAL, 130<BR/>0<BR/>new Point(radius, 0)> ]
+"68719476930" [label = <IDENTIFIER, 130<BR/>$obj7<BR/>new Point(radius, 0)> ]
+"30064771354" [label = <&lt;operator&gt;.multiplication, 130<BR/>i * step> ]
+"68719476931" [label = <IDENTIFIER, 130<BR/>i<BR/>i * step> ]
+"68719476932" [label = <IDENTIFIER, 130<BR/>step<BR/>i * step> ]
+"141733920768" [label = <RETURN, 132<BR/>return new Polygon(Arrays.asList(points));> ]
+"25769803801" [label = <BLOCK, 132<BR/>new Polygon(Arrays.asList(points))> ]
+"94489280545" [label = <LOCAL, 132<BR/>$obj8: com.example.geometry.Polygon> ]
+"30064771355" [label = <&lt;operator&gt;.assignment, 132<BR/>$obj8 = new Polygon(Arrays.asList(points))> ]
+"68719476933" [label = <IDENTIFIER, 132<BR/>$obj8<BR/>$obj8 = new Polygon(Arrays.asList(points))> ]
+"30064771356" [label = <&lt;operator&gt;.alloc, 132<BR/>new Polygon(Arrays.asList(points))> ]
+"30064771357" [label = <&lt;init&gt;, 132<BR/>new Polygon(Arrays.asList(points))> ]
+"68719476934" [label = <IDENTIFIER, 132<BR/>$obj8<BR/>new Polygon(Arrays.asList(points))> ]
+"30064771358" [label = <asList, 132<BR/>Arrays.asList(points)> ]
+"68719476935" [label = <IDENTIFIER, 132<BR/>Arrays<BR/>Arrays.asList(points)> ]
+"30064771359" [label = <&lt;operator&gt;.arrayInitializer, 132<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476936" [label = <IDENTIFIER, 132<BR/>points<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476937" [label = <IDENTIFIER, 132<BR/>$obj8<BR/>new Polygon(Arrays.asList(points))> ]
+"128849018894" [label = <MODIFIER, 126<BR/>PRIVATE> ]
+"128849018895" [label = <MODIFIER, 126<BR/>STATIC> ]
+"124554051591" [label = <METHOD_RETURN, 126<BR/>com.example.geometry.Polygon> ]
+  "107374182407" -> "111669149697" 
+  "107374182407" -> "111669149698" 
+  "107374182407" -> "25769803797" 
+  "107374182407" -> "128849018894" 
+  "107374182407" -> "128849018895" 
+  "107374182407" -> "124554051591" 
+  "25769803797" -> "94489280541" 
+  "25769803797" -> "30064771339" 
+  "25769803797" -> "94489280542" 
+  "25769803797" -> "30064771341" 
+  "25769803797" -> "47244640261" 
+  "25769803797" -> "141733920768" 
+  "30064771339" -> "68719476916" 
+  "30064771339" -> "30064771340" 
+  "30064771340" -> "68719476917" 
+  "30064771341" -> "68719476918" 
+  "30064771341" -> "30064771342" 
+  "30064771342" -> "30064771343" 
+  "30064771342" -> "68719476920" 
+  "30064771343" -> "90194313325" 
+  "30064771343" -> "30064771344" 
+  "30064771344" -> "68719476919" 
+  "30064771344" -> "55834574890" 
+  "47244640261" -> "25769803798" 
+  "47244640261" -> "30064771346" 
+  "47244640261" -> "30064771347" 
+  "47244640261" -> "25769803799" 
+  "25769803798" -> "94489280543" 
+  "25769803798" -> "30064771345" 
+  "30064771345" -> "68719476921" 
+  "30064771345" -> "90194313326" 
+  "30064771346" -> "68719476922" 
+  "30064771346" -> "68719476923" 
+  "30064771347" -> "68719476924" 
+  "25769803799" -> "30064771348" 
+  "30064771348" -> "30064771349" 
+  "30064771348" -> "30064771350" 
+  "30064771349" -> "68719476925" 
+  "30064771349" -> "68719476926" 
+  "30064771350" -> "25769803800" 
+  "30064771350" -> "30064771354" 
+  "25769803800" -> "94489280544" 
+  "25769803800" -> "30064771351" 
+  "25769803800" -> "30064771353" 
+  "25769803800" -> "68719476930" 
+  "30064771351" -> "68719476927" 
+  "30064771351" -> "30064771352" 
+  "30064771353" -> "68719476928" 
+  "30064771353" -> "68719476929" 
+  "30064771353" -> "90194313327" 
+  "30064771354" -> "68719476931" 
+  "30064771354" -> "68719476932" 
+  "141733920768" -> "25769803801" 
+  "25769803801" -> "94489280545" 
+  "25769803801" -> "30064771355" 
+  "25769803801" -> "30064771357" 
+  "25769803801" -> "68719476937" 
+  "30064771355" -> "68719476933" 
+  "30064771355" -> "30064771356" 
+  "30064771357" -> "68719476934" 
+  "30064771357" -> "30064771358" 
+  "30064771358" -> "68719476935" 
+  "30064771358" -> "30064771359" 
+  "30064771359" -> "68719476936" 
+}

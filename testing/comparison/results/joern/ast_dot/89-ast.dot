@@ -1,0 +1,34 @@
+digraph "toDouble" {  
+node [shape="rect"];  
+"107374182489" [label = <METHOD, 64<BR/>toDouble> ]
+"111669149824" [label = <PARAM, 64<BR/>this> ]
+"25769803959" [label = <BLOCK, 64<BR/>&lt;empty&gt;> ]
+"141733920836" [label = <RETURN, 65<BR/>return (double) numerator / denominator;> ]
+"30064772063" [label = <&lt;operator&gt;.division, 65<BR/>(double) numerator / denominator> ]
+"30064772064" [label = <&lt;operator&gt;.cast, 65<BR/>(double) numerator> ]
+"176093659156" [label = <TYPE_REF, 65<BR/>double> ]
+"30064772065" [label = <&lt;operator&gt;.fieldAccess, 65<BR/>this.numerator> ]
+"68719477520" [label = <IDENTIFIER, 65<BR/>this<BR/>(double) numerator> ]
+"55834575059" [label = <FIELD_IDENTIFIER, 65<BR/>numerator> ]
+"30064772066" [label = <&lt;operator&gt;.fieldAccess, 65<BR/>this.denominator> ]
+"68719477521" [label = <IDENTIFIER, 65<BR/>this<BR/>(double) numerator / denominator> ]
+"55834575060" [label = <FIELD_IDENTIFIER, 65<BR/>denominator> ]
+"128849019121" [label = <MODIFIER, 64<BR/>PUBLIC> ]
+"128849019122" [label = <MODIFIER, 64<BR/>VIRTUAL> ]
+"124554051673" [label = <METHOD_RETURN, 64<BR/>double> ]
+  "107374182489" -> "111669149824" 
+  "107374182489" -> "25769803959" 
+  "107374182489" -> "128849019121" 
+  "107374182489" -> "128849019122" 
+  "107374182489" -> "124554051673" 
+  "25769803959" -> "141733920836" 
+  "141733920836" -> "30064772063" 
+  "30064772063" -> "30064772064" 
+  "30064772063" -> "30064772066" 
+  "30064772064" -> "176093659156" 
+  "30064772064" -> "30064772065" 
+  "30064772065" -> "68719477520" 
+  "30064772065" -> "55834575059" 
+  "30064772066" -> "68719477521" 
+  "30064772066" -> "55834575060" 
+}

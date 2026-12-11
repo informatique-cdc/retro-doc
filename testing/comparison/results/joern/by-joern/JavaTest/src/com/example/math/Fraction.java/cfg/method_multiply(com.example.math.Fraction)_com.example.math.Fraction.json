@@ -1,0 +1,297 @@
+{
+  "method": "com.example.math.Fraction.multiply:com.example.math.Fraction(com.example.math.Fraction)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Fraction multiply(Fraction other)",
+      "line": 49,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 50,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "CALL",
+      "label": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+      "line": 50,
+      "column": 16,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "$obj1 = new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+      "line": 50,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 50,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 50,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "FIELD_IDENTIFIER",
+      "label": "numerator",
+      "line": 50,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "this.numerator",
+      "line": 50,
+      "column": 29,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "other",
+      "line": 50,
+      "column": 46,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "FIELD_IDENTIFIER",
+      "label": "numerator",
+      "line": 50,
+      "column": 52,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "other.numerator",
+      "line": 50,
+      "column": 46,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "this.numerator * other.numerator",
+      "line": 50,
+      "column": 29,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 50,
+      "column": 63,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "FIELD_IDENTIFIER",
+      "label": "denominator",
+      "line": 50,
+      "column": 68,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "this.denominator",
+      "line": 50,
+      "column": 63,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "other",
+      "line": 50,
+      "column": 82,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "FIELD_IDENTIFIER",
+      "label": "denominator",
+      "line": 50,
+      "column": 88,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "other.denominator",
+      "line": 50,
+      "column": 82,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "this.denominator * other.denominator",
+      "line": 50,
+      "column": 63,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+      "line": 50,
+      "column": null,
+      "method_full_name": "com.example.math.Fraction.<init>:void(int,int)"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 50,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "BLOCK",
+      "label": "new Fraction(this.numerator * other.numerator, this.denominator * other.denominator)",
+      "line": 50,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "RETURN",
+      "label": "return new Fraction(this.numerator * other.numerator, this.denominator * other.denominator);",
+      "line": 50,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "exit",
+      "label": "RET",
+      "line": 49,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    }
+  ],
+  "metrics": {
+    "nodes_count": 24,
+    "edges_count": 23,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

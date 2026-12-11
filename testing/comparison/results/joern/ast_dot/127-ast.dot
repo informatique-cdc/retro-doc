@@ -1,0 +1,200 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"107374182527" [label = <METHOD, 6<BR/>&lt;clinit&gt;> ]
+"25769804084" [label = <> ]
+"30064772497" [label = <&lt;operator&gt;.assignment, 7<BR/>Operation.ADD = ADD(&quot;+&quot;)> ]
+"30064772498" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"176093659170" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575149" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"30064772499" [label = <&lt;operator&gt;.alloc, 7<BR/>ADD(&quot;+&quot;)> ]
+"30064772500" [label = <&lt;init&gt;, 7<BR/>com.example.math.Operation(&quot;ADD&quot;, 0, &quot;+&quot;)> ]
+"30064772501" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"176093659171" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575150" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"90194313543" [label = <LITERAL, 7<BR/>&quot;ADD&quot;<BR/>com.example.math.Operation(&quot;ADD&quot;, 0, &quot;+&quot;)> ]
+"90194313544" [label = <LITERAL, 7<BR/>0<BR/>com.example.math.Operation(&quot;ADD&quot;, 0, &quot;+&quot;)> ]
+"90194313545" [label = <LITERAL, 7<BR/>&quot;+&quot;<BR/>com.example.math.Operation(&quot;ADD&quot;, 0, &quot;+&quot;)> ]
+"30064772502" [label = <&lt;operator&gt;.assignment, 8<BR/>Operation.SUBTRACT = SUBTRACT(&quot;-&quot;)> ]
+"30064772503" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"176093659172" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575151" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"30064772504" [label = <&lt;operator&gt;.alloc, 8<BR/>SUBTRACT(&quot;-&quot;)> ]
+"30064772505" [label = <&lt;init&gt;, 8<BR/>com.example.math.Operation(&quot;SUBTRACT&quot;, 1, &quot;-&quot;)> ]
+"30064772506" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"176093659173" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575152" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"90194313546" [label = <LITERAL, 8<BR/>&quot;SUBTRACT&quot;<BR/>com.example.math.Operation(&quot;SUBTRACT&quot;, 1, &quot;-&quot;)> ]
+"90194313547" [label = <LITERAL, 8<BR/>1<BR/>com.example.math.Operation(&quot;SUBTRACT&quot;, 1, &quot;-&quot;)> ]
+"90194313548" [label = <LITERAL, 8<BR/>&quot;-&quot;<BR/>com.example.math.Operation(&quot;SUBTRACT&quot;, 1, &quot;-&quot;)> ]
+"30064772507" [label = <&lt;operator&gt;.assignment, 9<BR/>Operation.MULTIPLY = MULTIPLY(&quot;*&quot;)> ]
+"30064772508" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"176093659174" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575153" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"30064772509" [label = <&lt;operator&gt;.alloc, 9<BR/>MULTIPLY(&quot;*&quot;)> ]
+"30064772510" [label = <&lt;init&gt;, 9<BR/>com.example.math.Operation(&quot;MULTIPLY&quot;, 2, &quot;*&quot;)> ]
+"30064772511" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"176093659175" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575154" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"90194313549" [label = <LITERAL, 9<BR/>&quot;MULTIPLY&quot;<BR/>com.example.math.Operation(&quot;MULTIPLY&quot;, 2, &quot;*&quot;)> ]
+"90194313550" [label = <LITERAL, 9<BR/>2<BR/>com.example.math.Operation(&quot;MULTIPLY&quot;, 2, &quot;*&quot;)> ]
+"90194313551" [label = <LITERAL, 9<BR/>&quot;*&quot;<BR/>com.example.math.Operation(&quot;MULTIPLY&quot;, 2, &quot;*&quot;)> ]
+"30064772512" [label = <&lt;operator&gt;.assignment, 10<BR/>Operation.DIVIDE = DIVIDE(&quot;/&quot;)> ]
+"30064772513" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"176093659176" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575155" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"30064772514" [label = <&lt;operator&gt;.alloc, 10<BR/>DIVIDE(&quot;/&quot;)> ]
+"30064772515" [label = <&lt;init&gt;, 10<BR/>com.example.math.Operation(&quot;DIVIDE&quot;, 3, &quot;/&quot;)> ]
+"30064772516" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"176093659177" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575156" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"90194313552" [label = <LITERAL, 10<BR/>&quot;DIVIDE&quot;<BR/>com.example.math.Operation(&quot;DIVIDE&quot;, 3, &quot;/&quot;)> ]
+"90194313553" [label = <LITERAL, 10<BR/>3<BR/>com.example.math.Operation(&quot;DIVIDE&quot;, 3, &quot;/&quot;)> ]
+"90194313554" [label = <LITERAL, 10<BR/>&quot;/&quot;<BR/>com.example.math.Operation(&quot;DIVIDE&quot;, 3, &quot;/&quot;)> ]
+"30064772517" [label = <&lt;operator&gt;.assignment, 11<BR/>Operation.MODULO = MODULO(&quot;%&quot;)> ]
+"30064772518" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"176093659178" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575157" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"30064772519" [label = <&lt;operator&gt;.alloc, 11<BR/>MODULO(&quot;%&quot;)> ]
+"30064772520" [label = <&lt;init&gt;, 11<BR/>com.example.math.Operation(&quot;MODULO&quot;, 4, &quot;%&quot;)> ]
+"30064772521" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"176093659179" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575158" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"90194313555" [label = <LITERAL, 11<BR/>&quot;MODULO&quot;<BR/>com.example.math.Operation(&quot;MODULO&quot;, 4, &quot;%&quot;)> ]
+"90194313556" [label = <LITERAL, 11<BR/>4<BR/>com.example.math.Operation(&quot;MODULO&quot;, 4, &quot;%&quot;)> ]
+"90194313557" [label = <LITERAL, 11<BR/>&quot;%&quot;<BR/>com.example.math.Operation(&quot;MODULO&quot;, 4, &quot;%&quot;)> ]
+"30064772522" [label = <&lt;operator&gt;.assignment, 12<BR/>Operation.POWER = POWER(&quot;^&quot;)> ]
+"30064772523" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"176093659180" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575159" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"30064772524" [label = <&lt;operator&gt;.alloc, 12<BR/>POWER(&quot;^&quot;)> ]
+"30064772525" [label = <&lt;init&gt;, 12<BR/>com.example.math.Operation(&quot;POWER&quot;, 5, &quot;^&quot;)> ]
+"30064772526" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"176093659181" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575160" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"90194313558" [label = <LITERAL, 12<BR/>&quot;POWER&quot;<BR/>com.example.math.Operation(&quot;POWER&quot;, 5, &quot;^&quot;)> ]
+"90194313559" [label = <LITERAL, 12<BR/>5<BR/>com.example.math.Operation(&quot;POWER&quot;, 5, &quot;^&quot;)> ]
+"90194313560" [label = <LITERAL, 12<BR/>&quot;^&quot;<BR/>com.example.math.Operation(&quot;POWER&quot;, 5, &quot;^&quot;)> ]
+"30064772527" [label = <&lt;operator&gt;.assignment, 6<BR/>$VALUES = {ADD, SUBTRACT, MULTIPLY, DIVIDE, MOD...> ]
+"30064772528" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Operation.$VALUES> ]
+"176093659182" [label = <TYPE_REF, 6<BR/>Operation> ]
+"55834575161" [label = <FIELD_IDENTIFIER, 6<BR/>$VALUES> ]
+"30064772529" [label = <&lt;operator&gt;.arrayInitializer, 6<BR/>{ADD, SUBTRACT, MULTIPLY, DIVIDE, MODULO, POWER}> ]
+"30064772530" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"176093659183" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575162" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"30064772531" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"176093659184" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575163" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"30064772532" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"176093659185" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575164" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"30064772533" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"176093659186" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575165" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"30064772534" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"176093659187" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575166" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"30064772535" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"176093659188" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575167" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"128849019231" [label = <> ]
+"124554051711" [label = <METHOD_RETURN, 6<BR/>void> ]
+  "107374182527" -> "25769804084" 
+  "107374182527" -> "128849019231" 
+  "107374182527" -> "124554051711" 
+  "25769804084" -> "30064772497" 
+  "25769804084" -> "30064772500" 
+  "25769804084" -> "30064772502" 
+  "25769804084" -> "30064772505" 
+  "25769804084" -> "30064772507" 
+  "25769804084" -> "30064772510" 
+  "25769804084" -> "30064772512" 
+  "25769804084" -> "30064772515" 
+  "25769804084" -> "30064772517" 
+  "25769804084" -> "30064772520" 
+  "25769804084" -> "30064772522" 
+  "25769804084" -> "30064772525" 
+  "25769804084" -> "30064772527" 
+  "30064772497" -> "30064772498" 
+  "30064772497" -> "30064772499" 
+  "30064772498" -> "176093659170" 
+  "30064772498" -> "55834575149" 
+  "30064772500" -> "30064772501" 
+  "30064772500" -> "90194313543" 
+  "30064772500" -> "90194313544" 
+  "30064772500" -> "90194313545" 
+  "30064772501" -> "176093659171" 
+  "30064772501" -> "55834575150" 
+  "30064772502" -> "30064772503" 
+  "30064772502" -> "30064772504" 
+  "30064772503" -> "176093659172" 
+  "30064772503" -> "55834575151" 
+  "30064772505" -> "30064772506" 
+  "30064772505" -> "90194313546" 
+  "30064772505" -> "90194313547" 
+  "30064772505" -> "90194313548" 
+  "30064772506" -> "176093659173" 
+  "30064772506" -> "55834575152" 
+  "30064772507" -> "30064772508" 
+  "30064772507" -> "30064772509" 
+  "30064772508" -> "176093659174" 
+  "30064772508" -> "55834575153" 
+  "30064772510" -> "30064772511" 
+  "30064772510" -> "90194313549" 
+  "30064772510" -> "90194313550" 
+  "30064772510" -> "90194313551" 
+  "30064772511" -> "176093659175" 
+  "30064772511" -> "55834575154" 
+  "30064772512" -> "30064772513" 
+  "30064772512" -> "30064772514" 
+  "30064772513" -> "176093659176" 
+  "30064772513" -> "55834575155" 
+  "30064772515" -> "30064772516" 
+  "30064772515" -> "90194313552" 
+  "30064772515" -> "90194313553" 
+  "30064772515" -> "90194313554" 
+  "30064772516" -> "176093659177" 
+  "30064772516" -> "55834575156" 
+  "30064772517" -> "30064772518" 
+  "30064772517" -> "30064772519" 
+  "30064772518" -> "176093659178" 
+  "30064772518" -> "55834575157" 
+  "30064772520" -> "30064772521" 
+  "30064772520" -> "90194313555" 
+  "30064772520" -> "90194313556" 
+  "30064772520" -> "90194313557" 
+  "30064772521" -> "176093659179" 
+  "30064772521" -> "55834575158" 
+  "30064772522" -> "30064772523" 
+  "30064772522" -> "30064772524" 
+  "30064772523" -> "176093659180" 
+  "30064772523" -> "55834575159" 
+  "30064772525" -> "30064772526" 
+  "30064772525" -> "90194313558" 
+  "30064772525" -> "90194313559" 
+  "30064772525" -> "90194313560" 
+  "30064772526" -> "176093659181" 
+  "30064772526" -> "55834575160" 
+  "30064772527" -> "30064772528" 
+  "30064772527" -> "30064772529" 
+  "30064772528" -> "176093659182" 
+  "30064772528" -> "55834575161" 
+  "30064772529" -> "30064772530" 
+  "30064772529" -> "30064772531" 
+  "30064772529" -> "30064772532" 
+  "30064772529" -> "30064772533" 
+  "30064772529" -> "30064772534" 
+  "30064772529" -> "30064772535" 
+  "30064772530" -> "176093659183" 
+  "30064772530" -> "55834575162" 
+  "30064772531" -> "176093659184" 
+  "30064772531" -> "55834575163" 
+  "30064772532" -> "176093659185" 
+  "30064772532" -> "55834575164" 
+  "30064772533" -> "176093659186" 
+  "30064772533" -> "55834575165" 
+  "30064772534" -> "176093659187" 
+  "30064772534" -> "55834575166" 
+  "30064772535" -> "176093659188" 
+  "30064772535" -> "55834575167" 
+}

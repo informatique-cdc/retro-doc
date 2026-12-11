@@ -1,0 +1,12 @@
+digraph "values" {  
+node [shape="rect"];  
+"107374182465" [label = <METHOD, 5<BR/>values> ]
+"25769803899" [label = <> ]
+"128849019060" [label = <MODIFIER, 5<BR/>PUBLIC> ]
+"128849019061" [label = <MODIFIER, 5<BR/>STATIC> ]
+"124554051649" [label = <METHOD_RETURN, 5<BR/>com.example.geometry.Triangle$Kind[]> ]
+  "107374182465" -> "25769803899" 
+  "107374182465" -> "128849019060" 
+  "107374182465" -> "128849019061" 
+  "107374182465" -> "124554051649" 
+}

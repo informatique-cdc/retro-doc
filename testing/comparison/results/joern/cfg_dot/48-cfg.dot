@@ -1,0 +1,72 @@
+digraph "contains" {  
+node [shape="rect"];  
+"30064771683" [label = <&lt;operator&gt;.assignment, 46<BR/>boolean insideX = p.getX() &gt;= topLeft.getX() &amp;&amp;...> ]
+"30064771695" [label = <&lt;operator&gt;.assignment, 47<BR/>boolean insideY = p.getY() &lt;= topLeft.getY() &amp;&amp;...> ]
+"141733920804" [label = <RETURN, 48<BR/>return insideX &amp;&amp; insideY;> ]
+"30064771684" [label = <&lt;operator&gt;.logicalAnd, 46<BR/>p.getX() &gt;= topLeft.getX() &amp;&amp; p.getX() &lt;= topLe...> ]
+"30064771696" [label = <&lt;operator&gt;.logicalAnd, 47<BR/>p.getY() &lt;= topLeft.getY() &amp;&amp; p.getY() &gt;= topLe...> ]
+"30064771707" [label = <&lt;operator&gt;.logicalAnd, 48<BR/>insideX &amp;&amp; insideY> ]
+"30064771685" [label = <&lt;operator&gt;.greaterEqualsThan, 46<BR/>p.getX() &gt;= topLeft.getX()> ]
+"30064771689" [label = <&lt;operator&gt;.lessEqualsThan, 46<BR/>p.getX() &lt;= topLeft.getX() + width> ]
+"30064771697" [label = <&lt;operator&gt;.lessEqualsThan, 47<BR/>p.getY() &lt;= topLeft.getY()> ]
+"30064771701" [label = <&lt;operator&gt;.greaterEqualsThan, 47<BR/>p.getY() &gt;= topLeft.getY() - height> ]
+"30064771686" [label = <getX, 46<BR/>p.getX()> ]
+"30064771687" [label = <getX, 46<BR/>this.topLeft.getX()> ]
+"30064771690" [label = <getX, 46<BR/>p.getX()> ]
+"30064771691" [label = <&lt;operator&gt;.addition, 46<BR/>topLeft.getX() + width> ]
+"30064771698" [label = <getY, 47<BR/>p.getY()> ]
+"30064771699" [label = <getY, 47<BR/>this.topLeft.getY()> ]
+"30064771702" [label = <getY, 47<BR/>p.getY()> ]
+"30064771703" [label = <&lt;operator&gt;.subtraction, 47<BR/>topLeft.getY() - height> ]
+"30064771688" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.topLeft> ]
+"30064771692" [label = <getX, 46<BR/>this.topLeft.getX()> ]
+"30064771694" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.width> ]
+"30064771700" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.topLeft> ]
+"30064771704" [label = <getY, 47<BR/>this.topLeft.getY()> ]
+"30064771706" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.height> ]
+"55834574977" [label = <FIELD_IDENTIFIER, 46<BR/>topLeft> ]
+"30064771693" [label = <&lt;operator&gt;.fieldAccess, 46<BR/>this.topLeft> ]
+"55834574979" [label = <FIELD_IDENTIFIER, 46<BR/>width> ]
+"55834574980" [label = <FIELD_IDENTIFIER, 47<BR/>topLeft> ]
+"30064771705" [label = <&lt;operator&gt;.fieldAccess, 47<BR/>this.topLeft> ]
+"55834574982" [label = <FIELD_IDENTIFIER, 47<BR/>height> ]
+"55834574978" [label = <FIELD_IDENTIFIER, 46<BR/>topLeft> ]
+"55834574981" [label = <FIELD_IDENTIFIER, 47<BR/>topLeft> ]
+"107374182448" [label = <METHOD, 45<BR/>contains> ]
+"124554051632" [label = <METHOD_RETURN, 45<BR/>boolean> ]
+  "30064771683" -> "30064771698" 
+  "30064771695" -> "30064771707" 
+  "141733920804" -> "124554051632" 
+  "30064771684" -> "30064771683" 
+  "30064771696" -> "30064771695" 
+  "30064771707" -> "141733920804" 
+  "30064771685" -> "30064771684" 
+  "30064771685" -> "30064771690" 
+  "30064771689" -> "30064771684" 
+  "30064771697" -> "30064771696" 
+  "30064771697" -> "30064771702" 
+  "30064771701" -> "30064771696" 
+  "30064771686" -> "55834574977" 
+  "30064771687" -> "30064771685" 
+  "30064771690" -> "55834574978" 
+  "30064771691" -> "30064771689" 
+  "30064771698" -> "55834574980" 
+  "30064771699" -> "30064771697" 
+  "30064771702" -> "55834574981" 
+  "30064771703" -> "30064771701" 
+  "30064771688" -> "30064771687" 
+  "30064771692" -> "55834574979" 
+  "30064771694" -> "30064771691" 
+  "30064771700" -> "30064771699" 
+  "30064771704" -> "55834574982" 
+  "30064771706" -> "30064771703" 
+  "55834574977" -> "30064771688" 
+  "30064771693" -> "30064771692" 
+  "55834574979" -> "30064771694" 
+  "55834574980" -> "30064771700" 
+  "30064771705" -> "30064771704" 
+  "55834574982" -> "30064771706" 
+  "55834574978" -> "30064771693" 
+  "55834574981" -> "30064771705" 
+  "107374182448" -> "30064771686" 
+}

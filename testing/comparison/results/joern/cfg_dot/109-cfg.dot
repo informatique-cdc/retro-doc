@@ -1,0 +1,12 @@
+digraph "getRows" {  
+node [shape="rect"];  
+"141733920863" [label = <RETURN, 39<BR/>return rows;> ]
+"30064772236" [label = <&lt;operator&gt;.fieldAccess, 39<BR/>this.rows> ]
+"55834575086" [label = <FIELD_IDENTIFIER, 39<BR/>rows> ]
+"107374182509" [label = <METHOD, 38<BR/>getRows> ]
+"124554051693" [label = <METHOD_RETURN, 38<BR/>int> ]
+  "141733920863" -> "124554051693" 
+  "30064772236" -> "141733920863" 
+  "55834575086" -> "30064772236" 
+  "107374182509" -> "55834575086" 
+}

@@ -1,0 +1,501 @@
+{
+  "method": "com.example.geometry.Point.equals:boolean(java.lang.Object)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public boolean equals(Object obj)",
+      "line": 62,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 63,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "obj",
+      "line": 63,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "this == obj",
+      "line": 63,
+      "column": 13,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 4,
+      "type": "LITERAL",
+      "label": "true",
+      "line": 64,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "RETURN",
+      "label": "return true;",
+      "line": 64,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "exit",
+      "label": "RET",
+      "line": 62,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "obj",
+      "line": 66,
+      "column": 15,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "TYPE_REF",
+      "label": "Point",
+      "line": 66,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "obj instanceof Point",
+      "line": 66,
+      "column": 15,
+      "method_full_name": "<operator>.instanceOf"
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "!(obj instanceof Point)",
+      "line": 66,
+      "column": 13,
+      "method_full_name": "<operator>.logicalNot"
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "false",
+      "line": 67,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "RETURN",
+      "label": "return false;",
+      "line": 67,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 69,
+      "column": 15,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "TYPE_REF",
+      "label": "Point",
+      "line": 69,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "obj",
+      "line": 69,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "(Point) obj",
+      "line": 69,
+      "column": 19,
+      "method_full_name": "<operator>.cast"
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "Point p = (Point) obj",
+      "line": 69,
+      "column": 15,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "Double",
+      "line": 70,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 70,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 70,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 70,
+      "column": 31,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 70,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 70,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "p.x",
+      "line": 70,
+      "column": 34,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "Double.compare(x, p.x)",
+      "line": 70,
+      "column": 16,
+      "method_full_name": "java.lang.Double.compare:int(double,double)"
+    },
+    {
+      "id": 26,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 70,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "Double.compare(x, p.x) == 0",
+      "line": 70,
+      "column": 16,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "Double",
+      "line": 70,
+      "column": 47,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 70,
+      "column": 62,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 70,
+      "column": 62,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 70,
+      "column": 62,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 32,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 70,
+      "column": 65,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 70,
+      "column": 67,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "p.y",
+      "line": 70,
+      "column": 65,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "Double.compare(y, p.y)",
+      "line": 70,
+      "column": 47,
+      "method_full_name": "java.lang.Double.compare:int(double,double)"
+    },
+    {
+      "id": 36,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 70,
+      "column": 73,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "CALL",
+      "label": "Double.compare(y, p.y) == 0",
+      "line": 70,
+      "column": 47,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "Double.compare(x, p.x) == 0 && Double.compare(y, p.y) == 0",
+      "line": 70,
+      "column": 16,
+      "method_full_name": "<operator>.logicalAnd"
+    },
+    {
+      "id": 39,
+      "type": "RETURN",
+      "label": "return Double.compare(x, p.x) == 0 && Double.compare(y, p.y) == 0;",
+      "line": 70,
+      "column": 9,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 6
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 27,
+      "to": 38
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 6
+    }
+  ],
+  "metrics": {
+    "nodes_count": 40,
+    "edges_count": 42,
+    "cyclomatic_complexity": 4,
+    "branch_nodes": 3
+  }
+}

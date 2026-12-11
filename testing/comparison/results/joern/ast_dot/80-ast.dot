@@ -1,0 +1,132 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182480" [label = <METHOD, 11<BR/>&lt;init&gt;> ]
+"111669149812" [label = <PARAM, 11<BR/>this> ]
+"111669149815" [label = <PARAM, 11<BR/>int numerator> ]
+"111669149816" [label = <PARAM, 11<BR/>int denominator> ]
+"25769803940" [label = <BLOCK, 11<BR/>&lt;empty&gt;> ]
+"47244640310" [label = <CONTROL_STRUCTURE, 12<BR/>IF<BR/>if (denominator == 0)> ]
+"30064771996" [label = <&lt;operator&gt;.equals, 12<BR/>denominator == 0> ]
+"68719477469" [label = <IDENTIFIER, 12<BR/>denominator<BR/>denominator == 0> ]
+"90194313427" [label = <LITERAL, 12<BR/>0<BR/>denominator == 0> ]
+"25769803941" [label = <BLOCK, 12<BR/>&lt;empty&gt;> ]
+"47244640311" [label = <CONTROL_STRUCTURE, 13<BR/>THROW<BR/>throw new ArithmeticException(&quot;D&eacute;nominateur nul&quot;);> ]
+"25769803942" [label = <BLOCK, 13<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"94489280630" [label = <LOCAL, 13<BR/>$obj5: java.lang.ArithmeticException> ]
+"30064771997" [label = <&lt;operator&gt;.assignment, 13<BR/>$obj5 = new ArithmeticException(&quot;D&eacute;nominateur n...> ]
+"68719477470" [label = <IDENTIFIER, 13<BR/>$obj5<BR/>$obj5 = new ArithmeticException(&quot;D&eacute;nominateur n...> ]
+"30064771998" [label = <&lt;operator&gt;.alloc, 13<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"30064771999" [label = <&lt;init&gt;, 13<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"68719477471" [label = <IDENTIFIER, 13<BR/>$obj5<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"90194313428" [label = <LITERAL, 13<BR/>&quot;D&eacute;nominateur nul&quot;<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"68719477472" [label = <IDENTIFIER, 13<BR/>$obj5<BR/>new ArithmeticException(&quot;D&eacute;nominateur nul&quot;)> ]
+"47244640312" [label = <CONTROL_STRUCTURE, 15<BR/>IF<BR/>if (denominator &lt; 0)> ]
+"30064772000" [label = <&lt;operator&gt;.lessThan, 15<BR/>denominator &lt; 0> ]
+"68719477473" [label = <IDENTIFIER, 15<BR/>denominator<BR/>denominator &lt; 0> ]
+"90194313429" [label = <LITERAL, 15<BR/>0<BR/>denominator &lt; 0> ]
+"25769803943" [label = <BLOCK, 15<BR/>&lt;empty&gt;> ]
+"30064772001" [label = <&lt;operator&gt;.assignment, 16<BR/>numerator = -numerator> ]
+"68719477474" [label = <IDENTIFIER, 16<BR/>numerator<BR/>numerator = -numerator> ]
+"30064772002" [label = <&lt;operator&gt;.minus, 16<BR/>-numerator> ]
+"68719477475" [label = <IDENTIFIER, 16<BR/>numerator<BR/>-numerator> ]
+"30064772003" [label = <&lt;operator&gt;.assignment, 17<BR/>denominator = -denominator> ]
+"68719477476" [label = <IDENTIFIER, 17<BR/>denominator<BR/>denominator = -denominator> ]
+"30064772004" [label = <&lt;operator&gt;.minus, 17<BR/>-denominator> ]
+"68719477477" [label = <IDENTIFIER, 17<BR/>denominator<BR/>-denominator> ]
+"94489280631" [label = <LOCAL, 19<BR/>int g: int> ]
+"30064772005" [label = <&lt;operator&gt;.assignment, 19<BR/>int g = MathUtils.gcd(numerator, denominator)> ]
+"68719477478" [label = <IDENTIFIER, 19<BR/>g<BR/>int g = MathUtils.gcd(numerator, denominator)> ]
+"30064772006" [label = <gcd, 19<BR/>MathUtils.gcd(numerator, denominator)> ]
+"68719477479" [label = <IDENTIFIER, 19<BR/>MathUtils<BR/>MathUtils.gcd(numerator, denominator)> ]
+"68719477480" [label = <IDENTIFIER, 19<BR/>numerator<BR/>MathUtils.gcd(numerator, denominator)> ]
+"68719477481" [label = <IDENTIFIER, 19<BR/>denominator<BR/>MathUtils.gcd(numerator, denominator)> ]
+"47244640313" [label = <CONTROL_STRUCTURE, 20<BR/>IF<BR/>if (g == 0)> ]
+"30064772007" [label = <&lt;operator&gt;.equals, 20<BR/>g == 0> ]
+"68719477482" [label = <IDENTIFIER, 20<BR/>g<BR/>g == 0> ]
+"90194313430" [label = <LITERAL, 20<BR/>0<BR/>g == 0> ]
+"25769803944" [label = <BLOCK, 20<BR/>&lt;empty&gt;> ]
+"30064772008" [label = <&lt;operator&gt;.assignment, 21<BR/>g = 1> ]
+"68719477483" [label = <IDENTIFIER, 21<BR/>g<BR/>g = 1> ]
+"90194313431" [label = <LITERAL, 21<BR/>1<BR/>g = 1> ]
+"30064772009" [label = <&lt;operator&gt;.assignment, 23<BR/>this.numerator = numerator / g> ]
+"30064772010" [label = <&lt;operator&gt;.fieldAccess, 23<BR/>this.numerator> ]
+"68719477465" [label = <IDENTIFIER, 23<BR/>this<BR/>this.numerator = numerator / g> ]
+"55834575038" [label = <FIELD_IDENTIFIER, 23<BR/>numerator> ]
+"30064772011" [label = <&lt;operator&gt;.division, 23<BR/>numerator / g> ]
+"68719477484" [label = <IDENTIFIER, 23<BR/>numerator<BR/>numerator / g> ]
+"68719477485" [label = <IDENTIFIER, 23<BR/>g<BR/>numerator / g> ]
+"30064772012" [label = <&lt;operator&gt;.assignment, 24<BR/>this.denominator = denominator / g> ]
+"30064772013" [label = <&lt;operator&gt;.fieldAccess, 24<BR/>this.denominator> ]
+"68719477466" [label = <IDENTIFIER, 24<BR/>this<BR/>this.denominator = denominator / g> ]
+"55834575039" [label = <FIELD_IDENTIFIER, 24<BR/>denominator> ]
+"30064772014" [label = <&lt;operator&gt;.division, 24<BR/>denominator / g> ]
+"68719477486" [label = <IDENTIFIER, 24<BR/>denominator<BR/>denominator / g> ]
+"68719477487" [label = <IDENTIFIER, 24<BR/>g<BR/>denominator / g> ]
+"128849019103" [label = <> ]
+"128849019104" [label = <MODIFIER, 11<BR/>PUBLIC> ]
+"124554051664" [label = <METHOD_RETURN, 11<BR/>void> ]
+  "107374182480" -> "111669149812" 
+  "107374182480" -> "111669149815" 
+  "107374182480" -> "111669149816" 
+  "107374182480" -> "25769803940" 
+  "107374182480" -> "128849019103" 
+  "107374182480" -> "128849019104" 
+  "107374182480" -> "124554051664" 
+  "25769803940" -> "47244640310" 
+  "25769803940" -> "47244640312" 
+  "25769803940" -> "94489280631" 
+  "25769803940" -> "30064772005" 
+  "25769803940" -> "47244640313" 
+  "25769803940" -> "30064772009" 
+  "25769803940" -> "30064772012" 
+  "47244640310" -> "30064771996" 
+  "47244640310" -> "25769803941" 
+  "30064771996" -> "68719477469" 
+  "30064771996" -> "90194313427" 
+  "25769803941" -> "47244640311" 
+  "47244640311" -> "25769803942" 
+  "25769803942" -> "94489280630" 
+  "25769803942" -> "30064771997" 
+  "25769803942" -> "30064771999" 
+  "25769803942" -> "68719477472" 
+  "30064771997" -> "68719477470" 
+  "30064771997" -> "30064771998" 
+  "30064771999" -> "68719477471" 
+  "30064771999" -> "90194313428" 
+  "47244640312" -> "30064772000" 
+  "47244640312" -> "25769803943" 
+  "30064772000" -> "68719477473" 
+  "30064772000" -> "90194313429" 
+  "25769803943" -> "30064772001" 
+  "25769803943" -> "30064772003" 
+  "30064772001" -> "68719477474" 
+  "30064772001" -> "30064772002" 
+  "30064772002" -> "68719477475" 
+  "30064772003" -> "68719477476" 
+  "30064772003" -> "30064772004" 
+  "30064772004" -> "68719477477" 
+  "30064772005" -> "68719477478" 
+  "30064772005" -> "30064772006" 
+  "30064772006" -> "68719477479" 
+  "30064772006" -> "68719477480" 
+  "30064772006" -> "68719477481" 
+  "47244640313" -> "30064772007" 
+  "47244640313" -> "25769803944" 
+  "30064772007" -> "68719477482" 
+  "30064772007" -> "90194313430" 
+  "25769803944" -> "30064772008" 
+  "30064772008" -> "68719477483" 
+  "30064772008" -> "90194313431" 
+  "30064772009" -> "30064772010" 
+  "30064772009" -> "30064772011" 
+  "30064772010" -> "68719477465" 
+  "30064772010" -> "55834575038" 
+  "30064772011" -> "68719477484" 
+  "30064772011" -> "68719477485" 
+  "30064772012" -> "30064772013" 
+  "30064772012" -> "30064772014" 
+  "30064772013" -> "68719477466" 
+  "30064772013" -> "55834575039" 
+  "30064772014" -> "68719477486" 
+  "30064772014" -> "68719477487" 
+}

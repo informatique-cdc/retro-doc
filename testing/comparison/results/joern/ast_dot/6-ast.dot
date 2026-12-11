@@ -1,0 +1,430 @@
+digraph "demoGeometry" {  
+node [shape="rect"];  
+"107374182406" [label = <METHOD, 103<BR/>demoGeometry> ]
+"25769803789" [label = <BLOCK, 103<BR/>&lt;empty&gt;> ]
+"30064771257" [label = <println, 104<BR/>System.out.println(&quot;\n=== G&eacute;om&eacute;trie ===&quot;)> ]
+"30064771258" [label = <&lt;operator&gt;.fieldAccess, 104<BR/>System.out> ]
+"68719476851" [label = <IDENTIFIER, 104<BR/>System<BR/>System.out.println(&quot;\n=== G&eacute;om&eacute;trie ===&quot;)> ]
+"55834574879" [label = <FIELD_IDENTIFIER, 104<BR/>out> ]
+"90194313296" [label = <LITERAL, 104<BR/>&quot;\n=== G&eacute;om&eacute;trie ===&quot;<BR/>System.out.println(&quot;\n=== G&eacute;om&eacute;trie ===&quot;)> ]
+"94489280527" [label = <LOCAL, 105<BR/>Circle circle: com.example.geometry.Circle> ]
+"30064771259" [label = <&lt;operator&gt;.assignment, 105<BR/>Circle circle = new Circle(new Point(0, 0), 2)> ]
+"68719476852" [label = <IDENTIFIER, 105<BR/>circle<BR/>Circle circle = new Circle(new Point(0, 0), 2)> ]
+"30064771260" [label = <&lt;operator&gt;.alloc, 105<BR/>new Circle(new Point(0, 0), 2)> ]
+"30064771261" [label = <&lt;init&gt;, 105<BR/>new Circle(new Point(0, 0), 2)> ]
+"68719476853" [label = <IDENTIFIER, 105<BR/>circle<BR/>new Circle(new Point(0, 0), 2)> ]
+"25769803790" [label = <BLOCK, 105<BR/>new Point(0, 0)> ]
+"94489280528" [label = <LOCAL, 105<BR/>$obj1: com.example.geometry.Point> ]
+"30064771262" [label = <&lt;operator&gt;.assignment, 105<BR/>$obj1 = new Point(0, 0)> ]
+"68719476854" [label = <IDENTIFIER, 105<BR/>$obj1<BR/>$obj1 = new Point(0, 0)> ]
+"30064771263" [label = <&lt;operator&gt;.alloc, 105<BR/>new Point(0, 0)> ]
+"30064771264" [label = <&lt;init&gt;, 105<BR/>new Point(0, 0)> ]
+"68719476855" [label = <IDENTIFIER, 105<BR/>$obj1<BR/>new Point(0, 0)> ]
+"90194313297" [label = <LITERAL, 105<BR/>0<BR/>new Point(0, 0)> ]
+"90194313298" [label = <LITERAL, 105<BR/>0<BR/>new Point(0, 0)> ]
+"68719476856" [label = <IDENTIFIER, 105<BR/>$obj1<BR/>new Point(0, 0)> ]
+"90194313299" [label = <LITERAL, 105<BR/>2<BR/>new Circle(new Point(0, 0), 2)> ]
+"94489280529" [label = <LOCAL, 106<BR/>Rectangle rect: com.example.geometry.Rectangle> ]
+"30064771265" [label = <&lt;operator&gt;.assignment, 106<BR/>Rectangle rect = new Rectangle(new Point(0, 4),...> ]
+"68719476857" [label = <IDENTIFIER, 106<BR/>rect<BR/>Rectangle rect = new Rectangle(new Point(0, 4),...> ]
+"30064771266" [label = <&lt;operator&gt;.alloc, 106<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"30064771267" [label = <&lt;init&gt;, 106<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"68719476858" [label = <IDENTIFIER, 106<BR/>rect<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"25769803791" [label = <BLOCK, 106<BR/>new Point(0, 4)> ]
+"94489280530" [label = <LOCAL, 106<BR/>$obj2: com.example.geometry.Point> ]
+"30064771268" [label = <&lt;operator&gt;.assignment, 106<BR/>$obj2 = new Point(0, 4)> ]
+"68719476859" [label = <IDENTIFIER, 106<BR/>$obj2<BR/>$obj2 = new Point(0, 4)> ]
+"30064771269" [label = <&lt;operator&gt;.alloc, 106<BR/>new Point(0, 4)> ]
+"30064771270" [label = <&lt;init&gt;, 106<BR/>new Point(0, 4)> ]
+"68719476860" [label = <IDENTIFIER, 106<BR/>$obj2<BR/>new Point(0, 4)> ]
+"90194313300" [label = <LITERAL, 106<BR/>0<BR/>new Point(0, 4)> ]
+"90194313301" [label = <LITERAL, 106<BR/>4<BR/>new Point(0, 4)> ]
+"68719476861" [label = <IDENTIFIER, 106<BR/>$obj2<BR/>new Point(0, 4)> ]
+"90194313302" [label = <LITERAL, 106<BR/>5<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"90194313303" [label = <LITERAL, 106<BR/>4<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"94489280531" [label = <LOCAL, 107<BR/>Square square: com.example.geometry.Square> ]
+"30064771271" [label = <&lt;operator&gt;.assignment, 107<BR/>Square square = new Square(new Point(1, 1), 3)> ]
+"68719476862" [label = <IDENTIFIER, 107<BR/>square<BR/>Square square = new Square(new Point(1, 1), 3)> ]
+"30064771272" [label = <&lt;operator&gt;.alloc, 107<BR/>new Square(new Point(1, 1), 3)> ]
+"30064771273" [label = <&lt;init&gt;, 107<BR/>new Square(new Point(1, 1), 3)> ]
+"68719476863" [label = <IDENTIFIER, 107<BR/>square<BR/>new Square(new Point(1, 1), 3)> ]
+"25769803792" [label = <BLOCK, 107<BR/>new Point(1, 1)> ]
+"94489280532" [label = <LOCAL, 107<BR/>$obj3: com.example.geometry.Point> ]
+"30064771274" [label = <&lt;operator&gt;.assignment, 107<BR/>$obj3 = new Point(1, 1)> ]
+"68719476864" [label = <IDENTIFIER, 107<BR/>$obj3<BR/>$obj3 = new Point(1, 1)> ]
+"30064771275" [label = <&lt;operator&gt;.alloc, 107<BR/>new Point(1, 1)> ]
+"30064771276" [label = <&lt;init&gt;, 107<BR/>new Point(1, 1)> ]
+"68719476865" [label = <IDENTIFIER, 107<BR/>$obj3<BR/>new Point(1, 1)> ]
+"90194313304" [label = <LITERAL, 107<BR/>1<BR/>new Point(1, 1)> ]
+"90194313305" [label = <LITERAL, 107<BR/>1<BR/>new Point(1, 1)> ]
+"68719476866" [label = <IDENTIFIER, 107<BR/>$obj3<BR/>new Point(1, 1)> ]
+"90194313306" [label = <LITERAL, 107<BR/>3<BR/>new Square(new Point(1, 1), 3)> ]
+"94489280533" [label = <LOCAL, 108<BR/>Triangle triangle: com.example.geometry.Triangle> ]
+"30064771277" [label = <&lt;operator&gt;.assignment, 108<BR/>Triangle triangle = new Triangle(new Point(0, 0...> ]
+"68719476867" [label = <IDENTIFIER, 108<BR/>triangle<BR/>Triangle triangle = new Triangle(new Point(0, 0...> ]
+"30064771278" [label = <&lt;operator&gt;.alloc, 108<BR/>new Triangle(new Point(0, 0), new Point(3, 0), ...> ]
+"30064771279" [label = <&lt;init&gt;, 108<BR/>new Triangle(new Point(0, 0), new Point(3, 0), ...> ]
+"68719476868" [label = <IDENTIFIER, 108<BR/>triangle<BR/>new Triangle(new Point(0, 0), new Point(3, 0), ...> ]
+"25769803793" [label = <BLOCK, 108<BR/>new Point(0, 0)> ]
+"94489280534" [label = <LOCAL, 108<BR/>$obj4: com.example.geometry.Point> ]
+"30064771280" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj4 = new Point(0, 0)> ]
+"68719476869" [label = <IDENTIFIER, 108<BR/>$obj4<BR/>$obj4 = new Point(0, 0)> ]
+"30064771281" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(0, 0)> ]
+"30064771282" [label = <&lt;init&gt;, 108<BR/>new Point(0, 0)> ]
+"68719476870" [label = <IDENTIFIER, 108<BR/>$obj4<BR/>new Point(0, 0)> ]
+"90194313307" [label = <LITERAL, 108<BR/>0<BR/>new Point(0, 0)> ]
+"90194313308" [label = <LITERAL, 108<BR/>0<BR/>new Point(0, 0)> ]
+"68719476871" [label = <IDENTIFIER, 108<BR/>$obj4<BR/>new Point(0, 0)> ]
+"25769803794" [label = <BLOCK, 108<BR/>new Point(3, 0)> ]
+"94489280535" [label = <LOCAL, 108<BR/>$obj5: com.example.geometry.Point> ]
+"30064771283" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj5 = new Point(3, 0)> ]
+"68719476872" [label = <IDENTIFIER, 108<BR/>$obj5<BR/>$obj5 = new Point(3, 0)> ]
+"30064771284" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(3, 0)> ]
+"30064771285" [label = <&lt;init&gt;, 108<BR/>new Point(3, 0)> ]
+"68719476873" [label = <IDENTIFIER, 108<BR/>$obj5<BR/>new Point(3, 0)> ]
+"90194313309" [label = <LITERAL, 108<BR/>3<BR/>new Point(3, 0)> ]
+"90194313310" [label = <LITERAL, 108<BR/>0<BR/>new Point(3, 0)> ]
+"68719476874" [label = <IDENTIFIER, 108<BR/>$obj5<BR/>new Point(3, 0)> ]
+"25769803795" [label = <BLOCK, 108<BR/>new Point(0, 4)> ]
+"94489280536" [label = <LOCAL, 108<BR/>$obj6: com.example.geometry.Point> ]
+"30064771286" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj6 = new Point(0, 4)> ]
+"68719476875" [label = <IDENTIFIER, 108<BR/>$obj6<BR/>$obj6 = new Point(0, 4)> ]
+"30064771287" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(0, 4)> ]
+"30064771288" [label = <&lt;init&gt;, 108<BR/>new Point(0, 4)> ]
+"68719476876" [label = <IDENTIFIER, 108<BR/>$obj6<BR/>new Point(0, 4)> ]
+"90194313311" [label = <LITERAL, 108<BR/>0<BR/>new Point(0, 4)> ]
+"90194313312" [label = <LITERAL, 108<BR/>4<BR/>new Point(0, 4)> ]
+"68719476877" [label = <IDENTIFIER, 108<BR/>$obj6<BR/>new Point(0, 4)> ]
+"94489280537" [label = <LOCAL, 109<BR/>Polygon hexagon: com.example.geometry.Polygon> ]
+"30064771289" [label = <&lt;operator&gt;.assignment, 109<BR/>Polygon hexagon = buildRegularPolygon(6, 1.5)> ]
+"68719476878" [label = <IDENTIFIER, 109<BR/>hexagon<BR/>Polygon hexagon = buildRegularPolygon(6, 1.5)> ]
+"30064771290" [label = <buildRegularPolygon, 109<BR/>buildRegularPolygon(6, 1.5)> ]
+"90194313313" [label = <LITERAL, 109<BR/>6<BR/>buildRegularPolygon(6, 1.5)> ]
+"90194313314" [label = <LITERAL, 109<BR/>1.5<BR/>buildRegularPolygon(6, 1.5)> ]
+"94489280538" [label = <LOCAL, 111<BR/>List&lt;Shape&gt; shapes: java.util.List> ]
+"30064771291" [label = <&lt;operator&gt;.assignment, 111<BR/>List shapes = Arrays.asList(circle, rect, squar...> ]
+"68719476879" [label = <IDENTIFIER, 111<BR/>shapes<BR/>List shapes = Arrays.asList(circle, rect, squar...> ]
+"30064771292" [label = <asList, 111<BR/>Arrays.asList(circle, rect, square, triangle, h...> ]
+"68719476880" [label = <IDENTIFIER, 111<BR/>Arrays<BR/>Arrays.asList(circle, rect, square, triangle, h...> ]
+"30064771293" [label = <&lt;operator&gt;.arrayInitializer, 111<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476881" [label = <IDENTIFIER, 111<BR/>circle<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476882" [label = <IDENTIFIER, 111<BR/>rect<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476883" [label = <IDENTIFIER, 111<BR/>square<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476884" [label = <IDENTIFIER, 111<BR/>triangle<BR/>&lt;operator&gt;.arrayInitializer> ]
+"68719476885" [label = <IDENTIFIER, 111<BR/>hexagon<BR/>&lt;operator&gt;.arrayInitializer> ]
+"94489280539" [label = <LOCAL, 112<BR/>$iterLocal0: java.util.Iterator> ]
+"30064771294" [label = <&lt;operator&gt;.assignment, 112<BR/>shapes> ]
+"68719476886" [label = <IDENTIFIER, 112<BR/>$iterLocal0<BR/>shapes> ]
+"30064771295" [label = <iterator, 112<BR/>shapes> ]
+"68719476887" [label = <IDENTIFIER, 112<BR/>shapes> ]
+"47244640260" [label = <CONTROL_STRUCTURE, 112<BR/>WHILE<BR/>FOR> ]
+"30064771296" [label = <hasNext, 112<BR/>for (Shape s : shapes) { System.out.println...> ]
+"68719476888" [label = <IDENTIFIER, 112<BR/>$iterLocal0<BR/>for (Shape s : shapes) { System.out.println...> ]
+"25769803796" [label = <BLOCK, 112<BR/>&lt;empty&gt;> ]
+"94489280540" [label = <LOCAL, 112<BR/>s: com.example.geometry.Shape> ]
+"30064771297" [label = <&lt;operator&gt;.assignment, 112<BR/>&lt;empty&gt;> ]
+"68719476889" [label = <IDENTIFIER, 112<BR/>s<BR/>&lt;empty&gt;> ]
+"30064771298" [label = <next, 112<BR/>for (Shape s : shapes) { System.out.println...> ]
+"68719476890" [label = <IDENTIFIER, 112<BR/>$iterLocal0<BR/>for (Shape s : shapes) { System.out.println...> ]
+"30064771299" [label = <println, 113<BR/>System.out.println(s)> ]
+"30064771300" [label = <&lt;operator&gt;.fieldAccess, 113<BR/>System.out> ]
+"68719476891" [label = <IDENTIFIER, 113<BR/>System<BR/>System.out.println(s)> ]
+"55834574880" [label = <FIELD_IDENTIFIER, 113<BR/>out> ]
+"68719476892" [label = <IDENTIFIER, 113<BR/>s<BR/>System.out.println(s)> ]
+"30064771301" [label = <println, 116<BR/>System.out.println(&quot;Aire totale = &quot; + ShapeUtil...> ]
+"30064771302" [label = <&lt;operator&gt;.fieldAccess, 116<BR/>System.out> ]
+"68719476893" [label = <IDENTIFIER, 116<BR/>System<BR/>System.out.println(&quot;Aire totale = &quot; + ShapeUtil...> ]
+"55834574881" [label = <FIELD_IDENTIFIER, 116<BR/>out> ]
+"30064771303" [label = <&lt;operator&gt;.addition, 116<BR/>&quot;Aire totale = &quot; + ShapeUtils.totalArea(shapes)> ]
+"90194313315" [label = <LITERAL, 116<BR/>&quot;Aire totale = &quot;<BR/>&quot;Aire totale = &quot; + ShapeUtils.totalArea(shapes)> ]
+"30064771304" [label = <totalArea, 116<BR/>ShapeUtils.totalArea(shapes)> ]
+"68719476894" [label = <IDENTIFIER, 116<BR/>ShapeUtils<BR/>ShapeUtils.totalArea(shapes)> ]
+"68719476895" [label = <IDENTIFIER, 116<BR/>shapes<BR/>ShapeUtils.totalArea(shapes)> ]
+"30064771305" [label = <println, 117<BR/>System.out.println(&quot;Plus grande forme = &quot; + Sha...> ]
+"30064771306" [label = <&lt;operator&gt;.fieldAccess, 117<BR/>System.out> ]
+"68719476896" [label = <IDENTIFIER, 117<BR/>System<BR/>System.out.println(&quot;Plus grande forme = &quot; + Sha...> ]
+"55834574882" [label = <FIELD_IDENTIFIER, 117<BR/>out> ]
+"30064771307" [label = <&lt;operator&gt;.addition, 117<BR/>&quot;Plus grande forme = &quot; + ShapeUtils.largest(sha...> ]
+"90194313316" [label = <LITERAL, 117<BR/>&quot;Plus grande forme = &quot;<BR/>&quot;Plus grande forme = &quot; + ShapeUtils.largest(sha...> ]
+"30064771308" [label = <getName, 117<BR/>ShapeUtils.largest(shapes).getName()> ]
+"30064771309" [label = <largest, 117<BR/>ShapeUtils.largest(shapes)> ]
+"68719476897" [label = <IDENTIFIER, 117<BR/>ShapeUtils<BR/>ShapeUtils.largest(shapes)> ]
+"68719476898" [label = <IDENTIFIER, 117<BR/>shapes<BR/>ShapeUtils.largest(shapes)> ]
+"30064771310" [label = <println, 118<BR/>System.out.println(&quot;Formes d'aire &gt; 10 : &quot; + Sh...> ]
+"30064771311" [label = <&lt;operator&gt;.fieldAccess, 118<BR/>System.out> ]
+"68719476899" [label = <IDENTIFIER, 118<BR/>System<BR/>System.out.println(&quot;Formes d'aire &gt; 10 : &quot; + Sh...> ]
+"55834574883" [label = <FIELD_IDENTIFIER, 118<BR/>out> ]
+"30064771312" [label = <&lt;operator&gt;.addition, 118<BR/>&quot;Formes d'aire &gt; 10 : &quot; + ShapeUtils.namesOfSha...> ]
+"90194313317" [label = <LITERAL, 118<BR/>&quot;Formes d'aire &gt; 10 : &quot;<BR/>&quot;Formes d'aire &gt; 10 : &quot; + ShapeUtils.namesOfSha...> ]
+"30064771313" [label = <namesOfShapesBiggerThan, 118<BR/>ShapeUtils.namesOfShapesBiggerThan(shapes, 10)> ]
+"68719476900" [label = <IDENTIFIER, 118<BR/>ShapeUtils<BR/>ShapeUtils.namesOfShapesBiggerThan(shapes, 10)> ]
+"68719476901" [label = <IDENTIFIER, 118<BR/>shapes<BR/>ShapeUtils.namesOfShapesBiggerThan(shapes, 10)> ]
+"90194313318" [label = <LITERAL, 118<BR/>10<BR/>ShapeUtils.namesOfShapesBiggerThan(shapes, 10)> ]
+"30064771314" [label = <println, 119<BR/>System.out.println(&quot;Comptage par type : &quot; + Arr...> ]
+"30064771315" [label = <&lt;operator&gt;.fieldAccess, 119<BR/>System.out> ]
+"68719476902" [label = <IDENTIFIER, 119<BR/>System<BR/>System.out.println(&quot;Comptage par type : &quot; + Arr...> ]
+"55834574884" [label = <FIELD_IDENTIFIER, 119<BR/>out> ]
+"30064771316" [label = <&lt;operator&gt;.addition, 119<BR/>&quot;Comptage par type : &quot; + Arrays.toString(ShapeU...> ]
+"90194313319" [label = <LITERAL, 119<BR/>&quot;Comptage par type : &quot;<BR/>&quot;Comptage par type : &quot; + Arrays.toString(ShapeU...> ]
+"30064771317" [label = <toString, 119<BR/>toString(ShapeUtils.countByType(shapes))> ]
+"68719476903" [label = <IDENTIFIER, 119<BR/>Arrays<BR/>toString(ShapeUtils.countByType(shapes))> ]
+"30064771318" [label = <countByType, 119<BR/>ShapeUtils.countByType(shapes)> ]
+"68719476904" [label = <IDENTIFIER, 119<BR/>ShapeUtils<BR/>ShapeUtils.countByType(shapes)> ]
+"68719476905" [label = <IDENTIFIER, 119<BR/>shapes<BR/>ShapeUtils.countByType(shapes)> ]
+"30064771319" [label = <println, 120<BR/>System.out.println(&quot;Triangle : &quot; + triangle.cla...> ]
+"30064771320" [label = <&lt;operator&gt;.fieldAccess, 120<BR/>System.out> ]
+"68719476906" [label = <IDENTIFIER, 120<BR/>System<BR/>System.out.println(&quot;Triangle : &quot; + triangle.cla...> ]
+"55834574885" [label = <FIELD_IDENTIFIER, 120<BR/>out> ]
+"30064771321" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify() + &quot;, rectan...> ]
+"30064771322" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify() + &quot;, rectan...> ]
+"30064771323" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify()> ]
+"90194313320" [label = <LITERAL, 120<BR/>&quot;Triangle : &quot;<BR/>&quot;Triangle : &quot; + triangle.classify()> ]
+"30064771324" [label = <classify, 120<BR/>triangle.classify()> ]
+"68719476907" [label = <IDENTIFIER, 120<BR/>triangle<BR/>triangle.classify()> ]
+"90194313321" [label = <LITERAL, 120<BR/>&quot;, rectangle ? &quot;<BR/>&quot;Triangle : &quot; + triangle.classify() + &quot;, rectan...> ]
+"30064771325" [label = <isRightTriangle, 120<BR/>triangle.isRightTriangle()> ]
+"68719476908" [label = <IDENTIFIER, 120<BR/>triangle<BR/>triangle.isRightTriangle()> ]
+"30064771326" [label = <println, 121<BR/>System.out.println(&quot;Hexagone convexe ? &quot; + hexa...> ]
+"30064771327" [label = <&lt;operator&gt;.fieldAccess, 121<BR/>System.out> ]
+"68719476909" [label = <IDENTIFIER, 121<BR/>System<BR/>System.out.println(&quot;Hexagone convexe ? &quot; + hexa...> ]
+"55834574886" [label = <FIELD_IDENTIFIER, 121<BR/>out> ]
+"30064771328" [label = <&lt;operator&gt;.addition, 121<BR/>&quot;Hexagone convexe ? &quot; + hexagon.isConvex()> ]
+"90194313322" [label = <LITERAL, 121<BR/>&quot;Hexagone convexe ? &quot;<BR/>&quot;Hexagone convexe ? &quot; + hexagon.isConvex()> ]
+"30064771329" [label = <isConvex, 121<BR/>hexagon.isConvex()> ]
+"68719476910" [label = <IDENTIFIER, 121<BR/>hexagon<BR/>hexagon.isConvex()> ]
+"30064771330" [label = <println, 122<BR/>System.out.println(&quot;Origine dans l'hexagone ? &quot;...> ]
+"30064771331" [label = <&lt;operator&gt;.fieldAccess, 122<BR/>System.out> ]
+"68719476911" [label = <IDENTIFIER, 122<BR/>System<BR/>System.out.println(&quot;Origine dans l'hexagone ? &quot;...> ]
+"55834574887" [label = <FIELD_IDENTIFIER, 122<BR/>out> ]
+"30064771332" [label = <&lt;operator&gt;.addition, 122<BR/>&quot;Origine dans l'hexagone ? &quot; + hexagon.contains...> ]
+"90194313323" [label = <LITERAL, 122<BR/>&quot;Origine dans l'hexagone ? &quot;<BR/>&quot;Origine dans l'hexagone ? &quot; + hexagon.contains...> ]
+"30064771333" [label = <contains, 122<BR/>hexagon.contains(Point.ORIGIN)> ]
+"68719476912" [label = <IDENTIFIER, 122<BR/>hexagon<BR/>hexagon.contains(Point.ORIGIN)> ]
+"30064771334" [label = <&lt;operator&gt;.fieldAccess, 122<BR/>Point.ORIGIN> ]
+"68719476913" [label = <IDENTIFIER, 122<BR/>Point<BR/>hexagon.contains(Point.ORIGIN)> ]
+"55834574888" [label = <FIELD_IDENTIFIER, 122<BR/>ORIGIN> ]
+"30064771335" [label = <println, 123<BR/>System.out.println(&quot;Instances de formes cr&eacute;&eacute;es ...> ]
+"30064771336" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>System.out> ]
+"68719476914" [label = <IDENTIFIER, 123<BR/>System<BR/>System.out.println(&quot;Instances de formes cr&eacute;&eacute;es ...> ]
+"55834574889" [label = <FIELD_IDENTIFIER, 123<BR/>out> ]
+"30064771337" [label = <&lt;operator&gt;.addition, 123<BR/>&quot;Instances de formes cr&eacute;&eacute;es : &quot; + AbstractShape...> ]
+"90194313324" [label = <LITERAL, 123<BR/>&quot;Instances de formes cr&eacute;&eacute;es : &quot;<BR/>&quot;Instances de formes cr&eacute;&eacute;es : &quot; + AbstractShape...> ]
+"30064771338" [label = <getInstanceCount, 123<BR/>AbstractShape.getInstanceCount()> ]
+"68719476915" [label = <IDENTIFIER, 123<BR/>AbstractShape<BR/>AbstractShape.getInstanceCount()> ]
+"128849018892" [label = <MODIFIER, 103<BR/>PRIVATE> ]
+"128849018893" [label = <MODIFIER, 103<BR/>STATIC> ]
+"124554051590" [label = <METHOD_RETURN, 103<BR/>void> ]
+  "107374182406" -> "25769803789" 
+  "107374182406" -> "128849018892" 
+  "107374182406" -> "128849018893" 
+  "107374182406" -> "124554051590" 
+  "25769803789" -> "30064771257" 
+  "25769803789" -> "94489280527" 
+  "25769803789" -> "30064771259" 
+  "25769803789" -> "30064771261" 
+  "25769803789" -> "94489280529" 
+  "25769803789" -> "30064771265" 
+  "25769803789" -> "30064771267" 
+  "25769803789" -> "94489280531" 
+  "25769803789" -> "30064771271" 
+  "25769803789" -> "30064771273" 
+  "25769803789" -> "94489280533" 
+  "25769803789" -> "30064771277" 
+  "25769803789" -> "30064771279" 
+  "25769803789" -> "94489280537" 
+  "25769803789" -> "30064771289" 
+  "25769803789" -> "94489280538" 
+  "25769803789" -> "30064771291" 
+  "25769803789" -> "94489280539" 
+  "25769803789" -> "30064771294" 
+  "25769803789" -> "47244640260" 
+  "25769803789" -> "30064771301" 
+  "25769803789" -> "30064771305" 
+  "25769803789" -> "30064771310" 
+  "25769803789" -> "30064771314" 
+  "25769803789" -> "30064771319" 
+  "25769803789" -> "30064771326" 
+  "25769803789" -> "30064771330" 
+  "25769803789" -> "30064771335" 
+  "30064771257" -> "30064771258" 
+  "30064771257" -> "90194313296" 
+  "30064771258" -> "68719476851" 
+  "30064771258" -> "55834574879" 
+  "30064771259" -> "68719476852" 
+  "30064771259" -> "30064771260" 
+  "30064771261" -> "68719476853" 
+  "30064771261" -> "25769803790" 
+  "30064771261" -> "90194313299" 
+  "25769803790" -> "94489280528" 
+  "25769803790" -> "30064771262" 
+  "25769803790" -> "30064771264" 
+  "25769803790" -> "68719476856" 
+  "30064771262" -> "68719476854" 
+  "30064771262" -> "30064771263" 
+  "30064771264" -> "68719476855" 
+  "30064771264" -> "90194313297" 
+  "30064771264" -> "90194313298" 
+  "30064771265" -> "68719476857" 
+  "30064771265" -> "30064771266" 
+  "30064771267" -> "68719476858" 
+  "30064771267" -> "25769803791" 
+  "30064771267" -> "90194313302" 
+  "30064771267" -> "90194313303" 
+  "25769803791" -> "94489280530" 
+  "25769803791" -> "30064771268" 
+  "25769803791" -> "30064771270" 
+  "25769803791" -> "68719476861" 
+  "30064771268" -> "68719476859" 
+  "30064771268" -> "30064771269" 
+  "30064771270" -> "68719476860" 
+  "30064771270" -> "90194313300" 
+  "30064771270" -> "90194313301" 
+  "30064771271" -> "68719476862" 
+  "30064771271" -> "30064771272" 
+  "30064771273" -> "68719476863" 
+  "30064771273" -> "25769803792" 
+  "30064771273" -> "90194313306" 
+  "25769803792" -> "94489280532" 
+  "25769803792" -> "30064771274" 
+  "25769803792" -> "30064771276" 
+  "25769803792" -> "68719476866" 
+  "30064771274" -> "68719476864" 
+  "30064771274" -> "30064771275" 
+  "30064771276" -> "68719476865" 
+  "30064771276" -> "90194313304" 
+  "30064771276" -> "90194313305" 
+  "30064771277" -> "68719476867" 
+  "30064771277" -> "30064771278" 
+  "30064771279" -> "68719476868" 
+  "30064771279" -> "25769803793" 
+  "30064771279" -> "25769803794" 
+  "30064771279" -> "25769803795" 
+  "25769803793" -> "94489280534" 
+  "25769803793" -> "30064771280" 
+  "25769803793" -> "30064771282" 
+  "25769803793" -> "68719476871" 
+  "30064771280" -> "68719476869" 
+  "30064771280" -> "30064771281" 
+  "30064771282" -> "68719476870" 
+  "30064771282" -> "90194313307" 
+  "30064771282" -> "90194313308" 
+  "25769803794" -> "94489280535" 
+  "25769803794" -> "30064771283" 
+  "25769803794" -> "30064771285" 
+  "25769803794" -> "68719476874" 
+  "30064771283" -> "68719476872" 
+  "30064771283" -> "30064771284" 
+  "30064771285" -> "68719476873" 
+  "30064771285" -> "90194313309" 
+  "30064771285" -> "90194313310" 
+  "25769803795" -> "94489280536" 
+  "25769803795" -> "30064771286" 
+  "25769803795" -> "30064771288" 
+  "25769803795" -> "68719476877" 
+  "30064771286" -> "68719476875" 
+  "30064771286" -> "30064771287" 
+  "30064771288" -> "68719476876" 
+  "30064771288" -> "90194313311" 
+  "30064771288" -> "90194313312" 
+  "30064771289" -> "68719476878" 
+  "30064771289" -> "30064771290" 
+  "30064771290" -> "90194313313" 
+  "30064771290" -> "90194313314" 
+  "30064771291" -> "68719476879" 
+  "30064771291" -> "30064771292" 
+  "30064771292" -> "68719476880" 
+  "30064771292" -> "30064771293" 
+  "30064771293" -> "68719476881" 
+  "30064771293" -> "68719476882" 
+  "30064771293" -> "68719476883" 
+  "30064771293" -> "68719476884" 
+  "30064771293" -> "68719476885" 
+  "30064771294" -> "68719476886" 
+  "30064771294" -> "30064771295" 
+  "30064771295" -> "68719476887" 
+  "47244640260" -> "30064771296" 
+  "47244640260" -> "25769803796" 
+  "30064771296" -> "68719476888" 
+  "25769803796" -> "94489280540" 
+  "25769803796" -> "30064771297" 
+  "25769803796" -> "30064771299" 
+  "30064771297" -> "68719476889" 
+  "30064771297" -> "30064771298" 
+  "30064771298" -> "68719476890" 
+  "30064771299" -> "30064771300" 
+  "30064771299" -> "68719476892" 
+  "30064771300" -> "68719476891" 
+  "30064771300" -> "55834574880" 
+  "30064771301" -> "30064771302" 
+  "30064771301" -> "30064771303" 
+  "30064771302" -> "68719476893" 
+  "30064771302" -> "55834574881" 
+  "30064771303" -> "90194313315" 
+  "30064771303" -> "30064771304" 
+  "30064771304" -> "68719476894" 
+  "30064771304" -> "68719476895" 
+  "30064771305" -> "30064771306" 
+  "30064771305" -> "30064771307" 
+  "30064771306" -> "68719476896" 
+  "30064771306" -> "55834574882" 
+  "30064771307" -> "90194313316" 
+  "30064771307" -> "30064771308" 
+  "30064771308" -> "30064771309" 
+  "30064771309" -> "68719476897" 
+  "30064771309" -> "68719476898" 
+  "30064771310" -> "30064771311" 
+  "30064771310" -> "30064771312" 
+  "30064771311" -> "68719476899" 
+  "30064771311" -> "55834574883" 
+  "30064771312" -> "90194313317" 
+  "30064771312" -> "30064771313" 
+  "30064771313" -> "68719476900" 
+  "30064771313" -> "68719476901" 
+  "30064771313" -> "90194313318" 
+  "30064771314" -> "30064771315" 
+  "30064771314" -> "30064771316" 
+  "30064771315" -> "68719476902" 
+  "30064771315" -> "55834574884" 
+  "30064771316" -> "90194313319" 
+  "30064771316" -> "30064771317" 
+  "30064771317" -> "68719476903" 
+  "30064771317" -> "30064771318" 
+  "30064771318" -> "68719476904" 
+  "30064771318" -> "68719476905" 
+  "30064771319" -> "30064771320" 
+  "30064771319" -> "30064771321" 
+  "30064771320" -> "68719476906" 
+  "30064771320" -> "55834574885" 
+  "30064771321" -> "30064771322" 
+  "30064771321" -> "30064771325" 
+  "30064771322" -> "30064771323" 
+  "30064771322" -> "90194313321" 
+  "30064771323" -> "90194313320" 
+  "30064771323" -> "30064771324" 
+  "30064771324" -> "68719476907" 
+  "30064771325" -> "68719476908" 
+  "30064771326" -> "30064771327" 
+  "30064771326" -> "30064771328" 
+  "30064771327" -> "68719476909" 
+  "30064771327" -> "55834574886" 
+  "30064771328" -> "90194313322" 
+  "30064771328" -> "30064771329" 
+  "30064771329" -> "68719476910" 
+  "30064771330" -> "30064771331" 
+  "30064771330" -> "30064771332" 
+  "30064771331" -> "68719476911" 
+  "30064771331" -> "55834574887" 
+  "30064771332" -> "90194313323" 
+  "30064771332" -> "30064771333" 
+  "30064771333" -> "68719476912" 
+  "30064771333" -> "30064771334" 
+  "30064771334" -> "68719476913" 
+  "30064771334" -> "55834574888" 
+  "30064771335" -> "30064771336" 
+  "30064771335" -> "30064771337" 
+  "30064771336" -> "68719476914" 
+  "30064771336" -> "55834574889" 
+  "30064771337" -> "90194313324" 
+  "30064771337" -> "30064771338" 
+  "30064771338" -> "68719476915" 
+}

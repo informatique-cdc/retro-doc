@@ -1,0 +1,193 @@
+digraph "demoGeometry" {  
+node [shape="rect"];  
+"30064771257" [label = <println, 104<BR/>System.out.println(&quot;\n=== G&eacute;om&eacute;trie ===&quot;)> ]
+"30064771259" [label = <&lt;operator&gt;.assignment, 105<BR/>Circle circle = new Circle(new Point(0, 0), 2)> ]
+"30064771261" [label = <&lt;init&gt;, 105<BR/>new Circle(new Point(0, 0), 2)> ]
+"30064771265" [label = <&lt;operator&gt;.assignment, 106<BR/>Rectangle rect = new Rectangle(new Point(0, 4),...> ]
+"30064771267" [label = <&lt;init&gt;, 106<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"30064771271" [label = <&lt;operator&gt;.assignment, 107<BR/>Square square = new Square(new Point(1, 1), 3)> ]
+"30064771273" [label = <&lt;init&gt;, 107<BR/>new Square(new Point(1, 1), 3)> ]
+"30064771277" [label = <&lt;operator&gt;.assignment, 108<BR/>Triangle triangle = new Triangle(new Point(0, 0...> ]
+"30064771279" [label = <&lt;init&gt;, 108<BR/>new Triangle(new Point(0, 0), new Point(3, 0), ...> ]
+"30064771289" [label = <&lt;operator&gt;.assignment, 109<BR/>Polygon hexagon = buildRegularPolygon(6, 1.5)> ]
+"30064771291" [label = <&lt;operator&gt;.assignment, 111<BR/>List shapes = Arrays.asList(circle, rect, squar...> ]
+"30064771294" [label = <&lt;operator&gt;.assignment, 112<BR/>shapes> ]
+"30064771301" [label = <println, 116<BR/>System.out.println(&quot;Aire totale = &quot; + ShapeUtil...> ]
+"30064771305" [label = <println, 117<BR/>System.out.println(&quot;Plus grande forme = &quot; + Sha...> ]
+"30064771310" [label = <println, 118<BR/>System.out.println(&quot;Formes d'aire &gt; 10 : &quot; + Sh...> ]
+"30064771314" [label = <println, 119<BR/>System.out.println(&quot;Comptage par type : &quot; + Arr...> ]
+"30064771319" [label = <println, 120<BR/>System.out.println(&quot;Triangle : &quot; + triangle.cla...> ]
+"30064771326" [label = <println, 121<BR/>System.out.println(&quot;Hexagone convexe ? &quot; + hexa...> ]
+"30064771330" [label = <println, 122<BR/>System.out.println(&quot;Origine dans l'hexagone ? &quot;...> ]
+"30064771335" [label = <println, 123<BR/>System.out.println(&quot;Instances de formes cr&eacute;&eacute;es ...> ]
+"30064771258" [label = <&lt;operator&gt;.fieldAccess, 104<BR/>System.out> ]
+"30064771260" [label = <&lt;operator&gt;.alloc, 105<BR/>new Circle(new Point(0, 0), 2)> ]
+"30064771266" [label = <&lt;operator&gt;.alloc, 106<BR/>new Rectangle(new Point(0, 4), 5, 4)> ]
+"30064771272" [label = <&lt;operator&gt;.alloc, 107<BR/>new Square(new Point(1, 1), 3)> ]
+"30064771278" [label = <&lt;operator&gt;.alloc, 108<BR/>new Triangle(new Point(0, 0), new Point(3, 0), ...> ]
+"30064771290" [label = <buildRegularPolygon, 109<BR/>buildRegularPolygon(6, 1.5)> ]
+"30064771292" [label = <asList, 111<BR/>Arrays.asList(circle, rect, square, triangle, h...> ]
+"30064771295" [label = <iterator, 112<BR/>shapes> ]
+"30064771296" [label = <hasNext, 112<BR/>for (Shape s : shapes) { System.out.println...> ]
+"30064771302" [label = <&lt;operator&gt;.fieldAccess, 116<BR/>System.out> ]
+"30064771303" [label = <&lt;operator&gt;.addition, 116<BR/>&quot;Aire totale = &quot; + ShapeUtils.totalArea(shapes)> ]
+"30064771306" [label = <&lt;operator&gt;.fieldAccess, 117<BR/>System.out> ]
+"30064771307" [label = <&lt;operator&gt;.addition, 117<BR/>&quot;Plus grande forme = &quot; + ShapeUtils.largest(sha...> ]
+"30064771311" [label = <&lt;operator&gt;.fieldAccess, 118<BR/>System.out> ]
+"30064771312" [label = <&lt;operator&gt;.addition, 118<BR/>&quot;Formes d'aire &gt; 10 : &quot; + ShapeUtils.namesOfSha...> ]
+"30064771315" [label = <&lt;operator&gt;.fieldAccess, 119<BR/>System.out> ]
+"30064771316" [label = <&lt;operator&gt;.addition, 119<BR/>&quot;Comptage par type : &quot; + Arrays.toString(ShapeU...> ]
+"30064771320" [label = <&lt;operator&gt;.fieldAccess, 120<BR/>System.out> ]
+"30064771321" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify() + &quot;, rectan...> ]
+"30064771327" [label = <&lt;operator&gt;.fieldAccess, 121<BR/>System.out> ]
+"30064771328" [label = <&lt;operator&gt;.addition, 121<BR/>&quot;Hexagone convexe ? &quot; + hexagon.isConvex()> ]
+"30064771331" [label = <&lt;operator&gt;.fieldAccess, 122<BR/>System.out> ]
+"30064771332" [label = <&lt;operator&gt;.addition, 122<BR/>&quot;Origine dans l'hexagone ? &quot; + hexagon.contains...> ]
+"30064771336" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>System.out> ]
+"30064771337" [label = <&lt;operator&gt;.addition, 123<BR/>&quot;Instances de formes cr&eacute;&eacute;es : &quot; + AbstractShape...> ]
+"55834574879" [label = <FIELD_IDENTIFIER, 104<BR/>out> ]
+"30064771262" [label = <&lt;operator&gt;.assignment, 105<BR/>$obj1 = new Point(0, 0)> ]
+"30064771264" [label = <&lt;init&gt;, 105<BR/>new Point(0, 0)> ]
+"30064771268" [label = <&lt;operator&gt;.assignment, 106<BR/>$obj2 = new Point(0, 4)> ]
+"30064771270" [label = <&lt;init&gt;, 106<BR/>new Point(0, 4)> ]
+"30064771274" [label = <&lt;operator&gt;.assignment, 107<BR/>$obj3 = new Point(1, 1)> ]
+"30064771276" [label = <&lt;init&gt;, 107<BR/>new Point(1, 1)> ]
+"30064771280" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj4 = new Point(0, 0)> ]
+"30064771282" [label = <&lt;init&gt;, 108<BR/>new Point(0, 0)> ]
+"30064771283" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj5 = new Point(3, 0)> ]
+"30064771285" [label = <&lt;init&gt;, 108<BR/>new Point(3, 0)> ]
+"30064771286" [label = <&lt;operator&gt;.assignment, 108<BR/>$obj6 = new Point(0, 4)> ]
+"30064771288" [label = <&lt;init&gt;, 108<BR/>new Point(0, 4)> ]
+"30064771293" [label = <&lt;operator&gt;.arrayInitializer, 111<BR/>&lt;operator&gt;.arrayInitializer> ]
+"30064771297" [label = <&lt;operator&gt;.assignment, 112<BR/>&lt;empty&gt;> ]
+"30064771299" [label = <println, 113<BR/>System.out.println(s)> ]
+"55834574881" [label = <FIELD_IDENTIFIER, 116<BR/>out> ]
+"30064771304" [label = <totalArea, 116<BR/>ShapeUtils.totalArea(shapes)> ]
+"55834574882" [label = <FIELD_IDENTIFIER, 117<BR/>out> ]
+"30064771308" [label = <getName, 117<BR/>ShapeUtils.largest(shapes).getName()> ]
+"55834574883" [label = <FIELD_IDENTIFIER, 118<BR/>out> ]
+"30064771313" [label = <namesOfShapesBiggerThan, 118<BR/>ShapeUtils.namesOfShapesBiggerThan(shapes, 10)> ]
+"55834574884" [label = <FIELD_IDENTIFIER, 119<BR/>out> ]
+"30064771317" [label = <toString, 119<BR/>toString(ShapeUtils.countByType(shapes))> ]
+"55834574885" [label = <FIELD_IDENTIFIER, 120<BR/>out> ]
+"30064771322" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify() + &quot;, rectan...> ]
+"30064771325" [label = <isRightTriangle, 120<BR/>triangle.isRightTriangle()> ]
+"55834574886" [label = <FIELD_IDENTIFIER, 121<BR/>out> ]
+"30064771329" [label = <isConvex, 121<BR/>hexagon.isConvex()> ]
+"55834574887" [label = <FIELD_IDENTIFIER, 122<BR/>out> ]
+"30064771333" [label = <contains, 122<BR/>hexagon.contains(Point.ORIGIN)> ]
+"55834574889" [label = <FIELD_IDENTIFIER, 123<BR/>out> ]
+"30064771338" [label = <getInstanceCount, 123<BR/>AbstractShape.getInstanceCount()> ]
+"30064771263" [label = <&lt;operator&gt;.alloc, 105<BR/>new Point(0, 0)> ]
+"30064771269" [label = <&lt;operator&gt;.alloc, 106<BR/>new Point(0, 4)> ]
+"30064771275" [label = <&lt;operator&gt;.alloc, 107<BR/>new Point(1, 1)> ]
+"30064771281" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(0, 0)> ]
+"30064771284" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(3, 0)> ]
+"30064771287" [label = <&lt;operator&gt;.alloc, 108<BR/>new Point(0, 4)> ]
+"30064771298" [label = <next, 112<BR/>for (Shape s : shapes) { System.out.println...> ]
+"30064771300" [label = <&lt;operator&gt;.fieldAccess, 113<BR/>System.out> ]
+"30064771309" [label = <largest, 117<BR/>ShapeUtils.largest(shapes)> ]
+"30064771318" [label = <countByType, 119<BR/>ShapeUtils.countByType(shapes)> ]
+"30064771323" [label = <&lt;operator&gt;.addition, 120<BR/>&quot;Triangle : &quot; + triangle.classify()> ]
+"30064771334" [label = <&lt;operator&gt;.fieldAccess, 122<BR/>Point.ORIGIN> ]
+"55834574880" [label = <FIELD_IDENTIFIER, 113<BR/>out> ]
+"30064771324" [label = <classify, 120<BR/>triangle.classify()> ]
+"55834574888" [label = <FIELD_IDENTIFIER, 122<BR/>ORIGIN> ]
+"107374182406" [label = <METHOD, 103<BR/>demoGeometry> ]
+"124554051590" [label = <METHOD_RETURN, 103<BR/>void> ]
+  "30064771257" -> "30064771260" 
+  "30064771259" -> "30064771263" 
+  "30064771261" -> "30064771266" 
+  "30064771265" -> "30064771269" 
+  "30064771267" -> "30064771272" 
+  "30064771271" -> "30064771275" 
+  "30064771273" -> "30064771278" 
+  "30064771277" -> "30064771281" 
+  "30064771279" -> "30064771290" 
+  "30064771289" -> "30064771293" 
+  "30064771291" -> "30064771295" 
+  "30064771294" -> "30064771296" 
+  "30064771301" -> "55834574882" 
+  "30064771305" -> "55834574883" 
+  "30064771310" -> "55834574884" 
+  "30064771314" -> "55834574885" 
+  "30064771319" -> "55834574886" 
+  "30064771326" -> "55834574887" 
+  "30064771330" -> "55834574889" 
+  "30064771335" -> "124554051590" 
+  "30064771258" -> "30064771257" 
+  "30064771260" -> "30064771259" 
+  "30064771266" -> "30064771265" 
+  "30064771272" -> "30064771271" 
+  "30064771278" -> "30064771277" 
+  "30064771290" -> "30064771289" 
+  "30064771292" -> "30064771291" 
+  "30064771295" -> "30064771294" 
+  "30064771296" -> "30064771298" 
+  "30064771296" -> "55834574881" 
+  "30064771302" -> "30064771304" 
+  "30064771303" -> "30064771301" 
+  "30064771306" -> "30064771309" 
+  "30064771307" -> "30064771305" 
+  "30064771311" -> "30064771313" 
+  "30064771312" -> "30064771310" 
+  "30064771315" -> "30064771318" 
+  "30064771316" -> "30064771314" 
+  "30064771320" -> "30064771324" 
+  "30064771321" -> "30064771319" 
+  "30064771327" -> "30064771329" 
+  "30064771328" -> "30064771326" 
+  "30064771331" -> "55834574888" 
+  "30064771332" -> "30064771330" 
+  "30064771336" -> "30064771338" 
+  "30064771337" -> "30064771335" 
+  "55834574879" -> "30064771258" 
+  "30064771262" -> "30064771264" 
+  "30064771264" -> "30064771261" 
+  "30064771268" -> "30064771270" 
+  "30064771270" -> "30064771267" 
+  "30064771274" -> "30064771276" 
+  "30064771276" -> "30064771273" 
+  "30064771280" -> "30064771282" 
+  "30064771282" -> "30064771284" 
+  "30064771283" -> "30064771285" 
+  "30064771285" -> "30064771287" 
+  "30064771286" -> "30064771288" 
+  "30064771288" -> "30064771279" 
+  "30064771293" -> "30064771292" 
+  "30064771297" -> "55834574880" 
+  "30064771299" -> "30064771296" 
+  "55834574881" -> "30064771302" 
+  "30064771304" -> "30064771303" 
+  "55834574882" -> "30064771306" 
+  "30064771308" -> "30064771307" 
+  "55834574883" -> "30064771311" 
+  "30064771313" -> "30064771312" 
+  "55834574884" -> "30064771315" 
+  "30064771317" -> "30064771316" 
+  "55834574885" -> "30064771320" 
+  "30064771322" -> "30064771325" 
+  "30064771325" -> "30064771321" 
+  "55834574886" -> "30064771327" 
+  "30064771329" -> "30064771328" 
+  "55834574887" -> "30064771331" 
+  "30064771333" -> "30064771332" 
+  "55834574889" -> "30064771336" 
+  "30064771338" -> "30064771337" 
+  "30064771263" -> "30064771262" 
+  "30064771269" -> "30064771268" 
+  "30064771275" -> "30064771274" 
+  "30064771281" -> "30064771280" 
+  "30064771284" -> "30064771283" 
+  "30064771287" -> "30064771286" 
+  "30064771298" -> "30064771297" 
+  "30064771300" -> "30064771299" 
+  "30064771309" -> "30064771308" 
+  "30064771318" -> "30064771317" 
+  "30064771323" -> "30064771322" 
+  "30064771334" -> "30064771333" 
+  "55834574880" -> "30064771300" 
+  "30064771324" -> "30064771323" 
+  "55834574888" -> "30064771334" 
+  "107374182406" -> "55834574879" 
+}

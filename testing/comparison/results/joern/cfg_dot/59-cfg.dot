@@ -1,0 +1,52 @@
+digraph "countByType" {  
+node [shape="rect"];  
+"30064771742" [label = <&lt;operator&gt;.assignment, 52<BR/>int circles = 0> ]
+"30064771743" [label = <&lt;operator&gt;.assignment, 53<BR/>int squares = 0> ]
+"30064771744" [label = <&lt;operator&gt;.assignment, 54<BR/>int rectangles = 0> ]
+"30064771745" [label = <&lt;operator&gt;.assignment, 55<BR/>int others = 0> ]
+"30064771746" [label = <&lt;operator&gt;.assignment, 56<BR/>shapes> ]
+"141733920812" [label = <RETURN, 67<BR/>return new int[] { circles, squares, rectangles...> ]
+"30064771747" [label = <iterator, 56<BR/>shapes> ]
+"30064771748" [label = <hasNext, 56<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"30064771758" [label = <&lt;operator&gt;.arrayInitializer, 67<BR/>new int[] { circles, squares, rectangles, others }> ]
+"30064771749" [label = <&lt;operator&gt;.assignment, 56<BR/>&lt;empty&gt;> ]
+"30064771750" [label = <next, 56<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"30064771751" [label = <&lt;operator&gt;.instanceOf, 57<BR/>s instanceof Circle> ]
+"176093659143" [label = <TYPE_REF, 57<BR/>Circle> ]
+"30064771752" [label = <&lt;operator&gt;.postIncrement, 58<BR/>circles++> ]
+"30064771753" [label = <&lt;operator&gt;.instanceOf, 59<BR/>s instanceof Square> ]
+"176093659144" [label = <TYPE_REF, 59<BR/>Square> ]
+"30064771754" [label = <&lt;operator&gt;.postIncrement, 60<BR/>squares++> ]
+"30064771755" [label = <&lt;operator&gt;.instanceOf, 61<BR/>s instanceof Rectangle> ]
+"176093659145" [label = <TYPE_REF, 61<BR/>Rectangle> ]
+"30064771756" [label = <&lt;operator&gt;.postIncrement, 62<BR/>rectangles++> ]
+"30064771757" [label = <&lt;operator&gt;.postIncrement, 64<BR/>others++> ]
+"107374182459" [label = <METHOD, 51<BR/>countByType> ]
+"124554051643" [label = <METHOD_RETURN, 51<BR/>int[]> ]
+  "30064771742" -> "30064771743" 
+  "30064771743" -> "30064771744" 
+  "30064771744" -> "30064771745" 
+  "30064771745" -> "30064771747" 
+  "30064771746" -> "30064771748" 
+  "141733920812" -> "124554051643" 
+  "30064771747" -> "30064771746" 
+  "30064771748" -> "30064771750" 
+  "30064771748" -> "30064771758" 
+  "30064771758" -> "141733920812" 
+  "30064771749" -> "176093659143" 
+  "30064771750" -> "30064771749" 
+  "30064771751" -> "30064771752" 
+  "30064771751" -> "176093659144" 
+  "176093659143" -> "30064771751" 
+  "30064771752" -> "30064771748" 
+  "30064771753" -> "30064771754" 
+  "30064771753" -> "176093659145" 
+  "176093659144" -> "30064771753" 
+  "30064771754" -> "30064771748" 
+  "30064771755" -> "30064771756" 
+  "30064771755" -> "30064771757" 
+  "176093659145" -> "30064771755" 
+  "30064771756" -> "30064771748" 
+  "30064771757" -> "30064771748" 
+  "107374182459" -> "30064771742" 
+}

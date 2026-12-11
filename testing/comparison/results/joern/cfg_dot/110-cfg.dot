@@ -1,0 +1,12 @@
+digraph "getCols" {  
+node [shape="rect"];  
+"141733920864" [label = <RETURN, 43<BR/>return cols;> ]
+"30064772237" [label = <&lt;operator&gt;.fieldAccess, 43<BR/>this.cols> ]
+"55834575087" [label = <FIELD_IDENTIFIER, 43<BR/>cols> ]
+"107374182510" [label = <METHOD, 42<BR/>getCols> ]
+"124554051694" [label = <METHOD_RETURN, 42<BR/>int> ]
+  "141733920864" -> "124554051694" 
+  "30064772237" -> "141733920864" 
+  "55834575087" -> "30064772237" 
+  "107374182510" -> "55834575087" 
+}

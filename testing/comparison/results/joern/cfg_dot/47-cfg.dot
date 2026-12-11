@@ -1,0 +1,32 @@
+digraph "diagonal" {  
+node [shape="rect"];  
+"141733920803" [label = <RETURN, 42<BR/>return Math.sqrt(width * width + height * height);> ]
+"30064771675" [label = <sqrt, 42<BR/>Math.sqrt(width * width + height * height)> ]
+"30064771676" [label = <&lt;operator&gt;.addition, 42<BR/>width * width + height * height> ]
+"30064771677" [label = <&lt;operator&gt;.multiplication, 42<BR/>width * width> ]
+"30064771680" [label = <&lt;operator&gt;.multiplication, 42<BR/>height * height> ]
+"30064771678" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>this.width> ]
+"30064771679" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>this.width> ]
+"30064771681" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>this.height> ]
+"30064771682" [label = <&lt;operator&gt;.fieldAccess, 42<BR/>this.height> ]
+"55834574973" [label = <FIELD_IDENTIFIER, 42<BR/>width> ]
+"55834574974" [label = <FIELD_IDENTIFIER, 42<BR/>width> ]
+"55834574975" [label = <FIELD_IDENTIFIER, 42<BR/>height> ]
+"55834574976" [label = <FIELD_IDENTIFIER, 42<BR/>height> ]
+"107374182447" [label = <METHOD, 41<BR/>diagonal> ]
+"124554051631" [label = <METHOD_RETURN, 41<BR/>double> ]
+  "141733920803" -> "124554051631" 
+  "30064771675" -> "141733920803" 
+  "30064771676" -> "30064771675" 
+  "30064771677" -> "55834574975" 
+  "30064771680" -> "30064771676" 
+  "30064771678" -> "55834574974" 
+  "30064771679" -> "30064771677" 
+  "30064771681" -> "55834574976" 
+  "30064771682" -> "30064771680" 
+  "55834574973" -> "30064771678" 
+  "55834574974" -> "30064771679" 
+  "55834574975" -> "30064771681" 
+  "55834574976" -> "30064771682" 
+  "107374182447" -> "55834574973" 
+}

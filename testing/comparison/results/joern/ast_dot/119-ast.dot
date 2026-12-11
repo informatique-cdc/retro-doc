@@ -1,0 +1,70 @@
+digraph "checkSameSize" {  
+node [shape="rect"];  
+"107374182519" [label = <METHOD, 145<BR/>checkSameSize> ]
+"111669149871" [label = <PARAM, 145<BR/>this> ]
+"111669149872" [label = <PARAM, 145<BR/>Matrix other> ]
+"25769804057" [label = <BLOCK, 145<BR/>&lt;empty&gt;> ]
+"47244640369" [label = <CONTROL_STRUCTURE, 146<BR/>IF<BR/>if (rows != other.rows || cols != other.cols)> ]
+"30064772420" [label = <&lt;operator&gt;.logicalOr, 146<BR/>rows != other.rows || cols != other.cols> ]
+"30064772421" [label = <&lt;operator&gt;.notEquals, 146<BR/>rows != other.rows> ]
+"30064772422" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>this.rows> ]
+"68719477851" [label = <IDENTIFIER, 146<BR/>this<BR/>rows != other.rows> ]
+"55834575136" [label = <FIELD_IDENTIFIER, 146<BR/>rows> ]
+"30064772423" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>other.rows> ]
+"68719477852" [label = <IDENTIFIER, 146<BR/>other<BR/>rows != other.rows> ]
+"55834575137" [label = <FIELD_IDENTIFIER, 146<BR/>rows> ]
+"30064772424" [label = <&lt;operator&gt;.notEquals, 146<BR/>cols != other.cols> ]
+"30064772425" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>this.cols> ]
+"68719477853" [label = <IDENTIFIER, 146<BR/>this<BR/>cols != other.cols> ]
+"55834575138" [label = <FIELD_IDENTIFIER, 146<BR/>cols> ]
+"30064772426" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>other.cols> ]
+"68719477854" [label = <IDENTIFIER, 146<BR/>other<BR/>cols != other.cols> ]
+"55834575139" [label = <FIELD_IDENTIFIER, 146<BR/>cols> ]
+"25769804058" [label = <BLOCK, 146<BR/>&lt;empty&gt;> ]
+"47244640370" [label = <CONTROL_STRUCTURE, 147<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Tailles dif...> ]
+"25769804059" [label = <BLOCK, 147<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"94489280686" [label = <LOCAL, 147<BR/>$obj2: java.lang.IllegalArgumentException> ]
+"30064772427" [label = <&lt;operator&gt;.assignment, 147<BR/>$obj2 = new IllegalArgumentException(&quot;Tailles d...> ]
+"68719477855" [label = <IDENTIFIER, 147<BR/>$obj2<BR/>$obj2 = new IllegalArgumentException(&quot;Tailles d...> ]
+"30064772428" [label = <&lt;operator&gt;.alloc, 147<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"30064772429" [label = <&lt;init&gt;, 147<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"68719477856" [label = <IDENTIFIER, 147<BR/>$obj2<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"90194313530" [label = <LITERAL, 147<BR/>&quot;Tailles diff&eacute;rentes&quot;<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"68719477857" [label = <IDENTIFIER, 147<BR/>$obj2<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"128849019192" [label = <MODIFIER, 145<BR/>PRIVATE> ]
+"128849019193" [label = <MODIFIER, 145<BR/>VIRTUAL> ]
+"124554051703" [label = <METHOD_RETURN, 145<BR/>void> ]
+  "107374182519" -> "111669149871" 
+  "107374182519" -> "111669149872" 
+  "107374182519" -> "25769804057" 
+  "107374182519" -> "128849019192" 
+  "107374182519" -> "128849019193" 
+  "107374182519" -> "124554051703" 
+  "25769804057" -> "47244640369" 
+  "47244640369" -> "30064772420" 
+  "47244640369" -> "25769804058" 
+  "30064772420" -> "30064772421" 
+  "30064772420" -> "30064772424" 
+  "30064772421" -> "30064772422" 
+  "30064772421" -> "30064772423" 
+  "30064772422" -> "68719477851" 
+  "30064772422" -> "55834575136" 
+  "30064772423" -> "68719477852" 
+  "30064772423" -> "55834575137" 
+  "30064772424" -> "30064772425" 
+  "30064772424" -> "30064772426" 
+  "30064772425" -> "68719477853" 
+  "30064772425" -> "55834575138" 
+  "30064772426" -> "68719477854" 
+  "30064772426" -> "55834575139" 
+  "25769804058" -> "47244640370" 
+  "47244640370" -> "25769804059" 
+  "25769804059" -> "94489280686" 
+  "25769804059" -> "30064772427" 
+  "25769804059" -> "30064772429" 
+  "25769804059" -> "68719477857" 
+  "30064772427" -> "68719477855" 
+  "30064772427" -> "30064772428" 
+  "30064772429" -> "68719477856" 
+  "30064772429" -> "90194313530" 
+}

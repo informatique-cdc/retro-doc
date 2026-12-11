@@ -1,0 +1,36 @@
+digraph "checkSameSize" {  
+node [shape="rect"];  
+"30064772420" [label = <&lt;operator&gt;.logicalOr, 146<BR/>rows != other.rows || cols != other.cols> ]
+"30064772421" [label = <&lt;operator&gt;.notEquals, 146<BR/>rows != other.rows> ]
+"30064772424" [label = <&lt;operator&gt;.notEquals, 146<BR/>cols != other.cols> ]
+"30064772422" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>this.rows> ]
+"30064772423" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>other.rows> ]
+"30064772425" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>this.cols> ]
+"30064772426" [label = <&lt;operator&gt;.fieldAccess, 146<BR/>other.cols> ]
+"55834575136" [label = <FIELD_IDENTIFIER, 146<BR/>rows> ]
+"55834575137" [label = <FIELD_IDENTIFIER, 146<BR/>rows> ]
+"55834575138" [label = <FIELD_IDENTIFIER, 146<BR/>cols> ]
+"55834575139" [label = <FIELD_IDENTIFIER, 146<BR/>cols> ]
+"30064772427" [label = <&lt;operator&gt;.assignment, 147<BR/>$obj2 = new IllegalArgumentException(&quot;Tailles d...> ]
+"30064772429" [label = <&lt;init&gt;, 147<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"30064772428" [label = <&lt;operator&gt;.alloc, 147<BR/>new IllegalArgumentException(&quot;Tailles diff&eacute;rent...> ]
+"107374182519" [label = <METHOD, 145<BR/>checkSameSize> ]
+"124554051703" [label = <METHOD_RETURN, 145<BR/>void> ]
+  "30064772420" -> "124554051703" 
+  "30064772420" -> "30064772428" 
+  "30064772421" -> "30064772420" 
+  "30064772421" -> "55834575138" 
+  "30064772424" -> "30064772420" 
+  "30064772422" -> "55834575137" 
+  "30064772423" -> "30064772421" 
+  "30064772425" -> "55834575139" 
+  "30064772426" -> "30064772424" 
+  "55834575136" -> "30064772422" 
+  "55834575137" -> "30064772423" 
+  "55834575138" -> "30064772425" 
+  "55834575139" -> "30064772426" 
+  "30064772427" -> "30064772429" 
+  "30064772429" -> "124554051703" 
+  "30064772428" -> "30064772427" 
+  "107374182519" -> "55834575136" 
+}

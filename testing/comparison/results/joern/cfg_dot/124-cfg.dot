@@ -1,0 +1,40 @@
+digraph "fromSymbol" {  
+node [shape="rect"];  
+"30064772483" [label = <&lt;operator&gt;.assignment, 55<BR/>values()> ]
+"30064772484" [label = <values, 55<BR/>values()> ]
+"30064772485" [label = <&lt;operator&gt;.assignment, 55<BR/>int $idx0 = 0> ]
+"30064772486" [label = <&lt;operator&gt;.lessThan, 55<BR/>$idx0 &lt; $iterLocal0.length> ]
+"30064772488" [label = <&lt;operator&gt;.postIncrement, 55<BR/>$idx0++> ]
+"30064772487" [label = <&lt;operator&gt;.sizeOf, 55<BR/>$iterLocal0.length> ]
+"30064772489" [label = <&lt;operator&gt;.assignment, 55<BR/>&lt;empty&gt;> ]
+"30064772493" [label = <&lt;operator&gt;.assignment, 60<BR/>$obj2 = new IllegalArgumentException(&quot;Symbole i...> ]
+"30064772495" [label = <&lt;init&gt;, 60<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"30064772490" [label = <&lt;operator&gt;.indexAccess, 55<BR/>&lt;empty&gt;> ]
+"30064772491" [label = <equals, 56<BR/>op.symbol.equals(symbol)> ]
+"30064772494" [label = <&lt;operator&gt;.alloc, 60<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"30064772496" [label = <&lt;operator&gt;.addition, 60<BR/>&quot;Symbole inconnu : &quot; + symbol> ]
+"30064772492" [label = <&lt;operator&gt;.fieldAccess, 56<BR/>op.symbol> ]
+"141733920879" [label = <RETURN, 57<BR/>return op;> ]
+"55834575148" [label = <FIELD_IDENTIFIER, 56<BR/>symbol> ]
+"107374182524" [label = <METHOD, 54<BR/>fromSymbol> ]
+"124554051708" [label = <METHOD_RETURN, 54<BR/>com.example.math.Operation> ]
+  "30064772483" -> "30064772485" 
+  "30064772484" -> "30064772483" 
+  "30064772485" -> "30064772487" 
+  "30064772486" -> "30064772490" 
+  "30064772486" -> "30064772494" 
+  "30064772488" -> "30064772487" 
+  "30064772487" -> "30064772486" 
+  "30064772489" -> "55834575148" 
+  "30064772493" -> "30064772496" 
+  "30064772495" -> "124554051708" 
+  "30064772490" -> "30064772489" 
+  "30064772491" -> "141733920879" 
+  "30064772491" -> "30064772488" 
+  "30064772494" -> "30064772493" 
+  "30064772496" -> "30064772495" 
+  "30064772492" -> "30064772491" 
+  "141733920879" -> "124554051708" 
+  "55834575148" -> "30064772492" 
+  "107374182524" -> "30064772484" 
+}

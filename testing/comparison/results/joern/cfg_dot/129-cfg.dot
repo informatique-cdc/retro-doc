@@ -1,0 +1,33 @@
+digraph "mean" {  
+node [shape="rect"];  
+"30064772547" [label = <&lt;operator&gt;.assignment, 24<BR/>double sum = 0> ]
+"141733920880" [label = <RETURN, 28<BR/>return sum / values.length;> ]
+"30064772548" [label = <&lt;operator&gt;.assignment, 25<BR/>int $idx0 = 0> ]
+"30064772549" [label = <&lt;operator&gt;.lessThan, 25<BR/>$idx0 &lt; values.length> ]
+"30064772551" [label = <&lt;operator&gt;.postIncrement, 25<BR/>$idx0++> ]
+"30064772555" [label = <&lt;operator&gt;.division, 28<BR/>sum / values.length> ]
+"30064772550" [label = <&lt;operator&gt;.sizeOf, 25<BR/>values.length> ]
+"30064772552" [label = <&lt;operator&gt;.assignment, 25<BR/>&lt;empty&gt;> ]
+"30064772554" [label = <&lt;operator&gt;.assignmentPlus, 26<BR/>sum += v> ]
+"30064772556" [label = <&lt;operator&gt;.sizeOf, 28<BR/>values.length> ]
+"30064772553" [label = <&lt;operator&gt;.indexAccess, 25<BR/>&lt;empty&gt;> ]
+"30064772557" [label = <&lt;operator&gt;.fieldAccess, 28<BR/>this.values> ]
+"55834575169" [label = <FIELD_IDENTIFIER, 28<BR/>values> ]
+"107374182529" [label = <METHOD, 23<BR/>mean> ]
+"124554051713" [label = <METHOD_RETURN, 23<BR/>double> ]
+  "30064772547" -> "30064772548" 
+  "141733920880" -> "124554051713" 
+  "30064772548" -> "30064772550" 
+  "30064772549" -> "30064772553" 
+  "30064772549" -> "55834575169" 
+  "30064772551" -> "30064772550" 
+  "30064772555" -> "141733920880" 
+  "30064772550" -> "30064772549" 
+  "30064772552" -> "30064772554" 
+  "30064772554" -> "30064772551" 
+  "30064772556" -> "30064772555" 
+  "30064772553" -> "30064772552" 
+  "30064772557" -> "30064772556" 
+  "55834575169" -> "30064772557" 
+  "107374182529" -> "30064772547" 
+}

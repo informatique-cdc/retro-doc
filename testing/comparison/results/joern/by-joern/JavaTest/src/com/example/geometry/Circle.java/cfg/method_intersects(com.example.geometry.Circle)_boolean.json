@@ -1,0 +1,409 @@
+{
+  "method": "com.example.geometry.Circle.intersects:boolean(com.example.geometry.Circle)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public boolean intersects(Circle other)",
+      "line": 43,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "distance",
+      "line": 44,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 44,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "FIELD_IDENTIFIER",
+      "label": "center",
+      "line": 44,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "this.center",
+      "line": 44,
+      "column": 27,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "other",
+      "line": 44,
+      "column": 45,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "FIELD_IDENTIFIER",
+      "label": "center",
+      "line": 44,
+      "column": 51,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "other.center",
+      "line": 44,
+      "column": 45,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "this.center.distanceTo(other.center)",
+      "line": 44,
+      "column": 27,
+      "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)"
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "double distance = center.distanceTo(other.center)",
+      "line": 44,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "distance",
+      "line": 45,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 45,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "FIELD_IDENTIFIER",
+      "label": "radius",
+      "line": 45,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "this.radius",
+      "line": 45,
+      "column": 28,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "other",
+      "line": 45,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "FIELD_IDENTIFIER",
+      "label": "radius",
+      "line": 45,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "other.radius",
+      "line": 45,
+      "column": 42,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "this.radius + other.radius",
+      "line": 45,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "distance <= this.radius + other.radius",
+      "line": 45,
+      "column": 16,
+      "method_full_name": "<operator>.lessEqualsThan"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "distance",
+      "line": 46,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 46,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 46,
+      "column": 41,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "FIELD_IDENTIFIER",
+      "label": "radius",
+      "line": 46,
+      "column": 46,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "this.radius",
+      "line": 46,
+      "column": 41,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "other",
+      "line": 46,
+      "column": 55,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "FIELD_IDENTIFIER",
+      "label": "radius",
+      "line": 46,
+      "column": 61,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "CALL",
+      "label": "other.radius",
+      "line": 46,
+      "column": 55,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "this.radius - other.radius",
+      "line": 46,
+      "column": 41,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "Math.abs(this.radius - other.radius)",
+      "line": 46,
+      "column": 32,
+      "method_full_name": "java.lang.Math.abs:double(double)"
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "distance >= Math.abs(this.radius - other.radius)",
+      "line": 46,
+      "column": 20,
+      "method_full_name": "<operator>.greaterEqualsThan"
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "distance <= this.radius + other.radius && distance >= Math.abs(this.radius - other.radius)",
+      "line": 45,
+      "column": 16,
+      "method_full_name": "<operator>.logicalAnd"
+    },
+    {
+      "id": 31,
+      "type": "RETURN",
+      "label": "return distance <= this.radius + other.radius && distance >= Math.abs(this.radius - other.radius);",
+      "line": 45,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "exit",
+      "label": "RET",
+      "line": 43,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 30
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    }
+  ],
+  "metrics": {
+    "nodes_count": 33,
+    "edges_count": 33,
+    "cyclomatic_complexity": 2,
+    "branch_nodes": 1
+  }
+}

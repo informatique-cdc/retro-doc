@@ -1,0 +1,47 @@
+digraph "divide" {  
+node [shape="rect"];  
+"141733920834" [label = <RETURN, 57<BR/>return new Fraction(this.numerator * other.deno...> ]
+"30064772043" [label = <&lt;operator&gt;.equals, 54<BR/>other.numerator == 0> ]
+"30064772044" [label = <&lt;operator&gt;.fieldAccess, 54<BR/>other.numerator> ]
+"30064772048" [label = <&lt;operator&gt;.assignment, 57<BR/>$obj3 = new Fraction(this.numerator * other.den...> ]
+"30064772050" [label = <&lt;init&gt;, 57<BR/>new Fraction(this.numerator * other.denominator...> ]
+"55834575052" [label = <FIELD_IDENTIFIER, 54<BR/>numerator> ]
+"30064772049" [label = <&lt;operator&gt;.alloc, 57<BR/>new Fraction(this.numerator * other.denominator...> ]
+"30064772051" [label = <&lt;operator&gt;.multiplication, 57<BR/>this.numerator * other.denominator> ]
+"30064772054" [label = <&lt;operator&gt;.multiplication, 57<BR/>this.denominator * other.numerator> ]
+"30064772045" [label = <&lt;operator&gt;.assignment, 55<BR/>$obj2 = new ArithmeticException(&quot;Division par z...> ]
+"30064772047" [label = <&lt;init&gt;, 55<BR/>new ArithmeticException(&quot;Division par z&eacute;ro&quot;)> ]
+"30064772052" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.numerator> ]
+"30064772053" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>other.denominator> ]
+"30064772055" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>this.denominator> ]
+"30064772056" [label = <&lt;operator&gt;.fieldAccess, 57<BR/>other.numerator> ]
+"30064772046" [label = <&lt;operator&gt;.alloc, 55<BR/>new ArithmeticException(&quot;Division par z&eacute;ro&quot;)> ]
+"55834575053" [label = <FIELD_IDENTIFIER, 57<BR/>numerator> ]
+"55834575054" [label = <FIELD_IDENTIFIER, 57<BR/>denominator> ]
+"55834575055" [label = <FIELD_IDENTIFIER, 57<BR/>denominator> ]
+"55834575056" [label = <FIELD_IDENTIFIER, 57<BR/>numerator> ]
+"107374182487" [label = <METHOD, 53<BR/>divide> ]
+"124554051671" [label = <METHOD_RETURN, 53<BR/>com.example.math.Fraction> ]
+  "141733920834" -> "124554051671" 
+  "30064772043" -> "30064772046" 
+  "30064772043" -> "30064772049" 
+  "30064772044" -> "30064772043" 
+  "30064772048" -> "55834575053" 
+  "30064772050" -> "141733920834" 
+  "55834575052" -> "30064772044" 
+  "30064772049" -> "30064772048" 
+  "30064772051" -> "55834575055" 
+  "30064772054" -> "30064772050" 
+  "30064772045" -> "30064772047" 
+  "30064772047" -> "124554051671" 
+  "30064772052" -> "55834575054" 
+  "30064772053" -> "30064772051" 
+  "30064772055" -> "55834575056" 
+  "30064772056" -> "30064772054" 
+  "30064772046" -> "30064772045" 
+  "55834575053" -> "30064772052" 
+  "55834575054" -> "30064772053" 
+  "55834575055" -> "30064772055" 
+  "55834575056" -> "30064772056" 
+  "107374182487" -> "55834575052" 
+}

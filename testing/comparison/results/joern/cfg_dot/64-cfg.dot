@@ -1,0 +1,12 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771769" [label = <&lt;operator&gt;.assignment, 5<BR/>this.outerClass = outerClass> ]
+"30064771770" [label = <&lt;operator&gt;.fieldAccess, 5<BR/>this.outerClass> ]
+"55834574985" [label = <FIELD_IDENTIFIER, 5<BR/>outerClass> ]
+"107374182464" [label = <METHOD, 5<BR/>&lt;init&gt;> ]
+"124554051648" [label = <METHOD_RETURN, 5<BR/>void> ]
+  "30064771769" -> "124554051648" 
+  "30064771770" -> "30064771769" 
+  "55834574985" -> "30064771770" 
+  "107374182464" -> "55834574985" 
+}

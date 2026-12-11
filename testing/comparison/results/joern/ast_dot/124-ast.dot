@@ -1,0 +1,100 @@
+digraph "fromSymbol" {  
+node [shape="rect"];  
+"107374182524" [label = <METHOD, 54<BR/>fromSymbol> ]
+"111669149882" [label = <PARAM, 54<BR/>String symbol> ]
+"25769804078" [label = <BLOCK, 54<BR/>&lt;empty&gt;> ]
+"94489280694" [label = <LOCAL, 55<BR/>$iterLocal0: com.example.math.Operation[]> ]
+"30064772483" [label = <&lt;operator&gt;.assignment, 55<BR/>values()> ]
+"68719477913" [label = <IDENTIFIER, 55<BR/>$iterLocal0<BR/>values()> ]
+"30064772484" [label = <values, 55<BR/>values()> ]
+"47244640384" [label = <CONTROL_STRUCTURE, 55<BR/>FOR<BR/>for (Operation op : values()) { if (op.symb...> ]
+"94489280695" [label = <LOCAL, 55<BR/>$idx0: int> ]
+"30064772485" [label = <&lt;operator&gt;.assignment, 55<BR/>int $idx0 = 0> ]
+"68719477914" [label = <IDENTIFIER, 55<BR/>$idx0<BR/>int $idx0 = 0> ]
+"90194313541" [label = <LITERAL, 55<BR/>0<BR/>int $idx0 = 0> ]
+"30064772486" [label = <&lt;operator&gt;.lessThan, 55<BR/>$idx0 &lt; $iterLocal0.length> ]
+"68719477915" [label = <IDENTIFIER, 55<BR/>$idx0<BR/>$idx0 &lt; $iterLocal0.length> ]
+"30064772487" [label = <&lt;operator&gt;.sizeOf, 55<BR/>$iterLocal0.length> ]
+"68719477916" [label = <IDENTIFIER, 55<BR/>$iterLocal0<BR/>$iterLocal0.length> ]
+"30064772488" [label = <&lt;operator&gt;.postIncrement, 55<BR/>$idx0++> ]
+"68719477917" [label = <IDENTIFIER, 55<BR/>$idx0<BR/>$idx0++> ]
+"25769804079" [label = <BLOCK, 55<BR/>&lt;empty&gt;> ]
+"94489280696" [label = <LOCAL, 55<BR/>op: com.example.math.Operation> ]
+"30064772489" [label = <&lt;operator&gt;.assignment, 55<BR/>&lt;empty&gt;> ]
+"68719477918" [label = <IDENTIFIER, 55<BR/>op<BR/>&lt;empty&gt;> ]
+"30064772490" [label = <&lt;operator&gt;.indexAccess, 55<BR/>&lt;empty&gt;> ]
+"68719477919" [label = <IDENTIFIER, 55<BR/>$iterLocal0<BR/>&lt;empty&gt;> ]
+"68719477920" [label = <IDENTIFIER, 55<BR/>$idx0<BR/>&lt;empty&gt;> ]
+"47244640385" [label = <CONTROL_STRUCTURE, 56<BR/>IF<BR/>if (op.symbol.equals(symbol))> ]
+"30064772491" [label = <equals, 56<BR/>op.symbol.equals(symbol)> ]
+"30064772492" [label = <&lt;operator&gt;.fieldAccess, 56<BR/>op.symbol> ]
+"68719477921" [label = <IDENTIFIER, 56<BR/>op<BR/>op.symbol.equals(symbol)> ]
+"55834575148" [label = <FIELD_IDENTIFIER, 56<BR/>symbol> ]
+"68719477922" [label = <IDENTIFIER, 56<BR/>symbol<BR/>op.symbol.equals(symbol)> ]
+"25769804080" [label = <BLOCK, 56<BR/>&lt;empty&gt;> ]
+"141733920879" [label = <RETURN, 57<BR/>return op;> ]
+"68719477923" [label = <IDENTIFIER, 57<BR/>op<BR/>return op;> ]
+"47244640386" [label = <CONTROL_STRUCTURE, 60<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Symbole inc...> ]
+"25769804081" [label = <BLOCK, 60<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"94489280697" [label = <LOCAL, 60<BR/>$obj2: java.lang.IllegalArgumentException> ]
+"30064772493" [label = <&lt;operator&gt;.assignment, 60<BR/>$obj2 = new IllegalArgumentException(&quot;Symbole i...> ]
+"68719477924" [label = <IDENTIFIER, 60<BR/>$obj2<BR/>$obj2 = new IllegalArgumentException(&quot;Symbole i...> ]
+"30064772494" [label = <&lt;operator&gt;.alloc, 60<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"30064772495" [label = <&lt;init&gt;, 60<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"68719477925" [label = <IDENTIFIER, 60<BR/>$obj2<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"30064772496" [label = <&lt;operator&gt;.addition, 60<BR/>&quot;Symbole inconnu : &quot; + symbol> ]
+"90194313542" [label = <LITERAL, 60<BR/>&quot;Symbole inconnu : &quot;<BR/>&quot;Symbole inconnu : &quot; + symbol> ]
+"68719477926" [label = <IDENTIFIER, 60<BR/>symbol<BR/>&quot;Symbole inconnu : &quot; + symbol> ]
+"68719477927" [label = <IDENTIFIER, 60<BR/>$obj2<BR/>new IllegalArgumentException(&quot;Symbole inconnu :...> ]
+"128849019222" [label = <MODIFIER, 54<BR/>PUBLIC> ]
+"128849019223" [label = <MODIFIER, 54<BR/>STATIC> ]
+"124554051708" [label = <METHOD_RETURN, 54<BR/>com.example.math.Operation> ]
+  "107374182524" -> "111669149882" 
+  "107374182524" -> "25769804078" 
+  "107374182524" -> "128849019222" 
+  "107374182524" -> "128849019223" 
+  "107374182524" -> "124554051708" 
+  "25769804078" -> "94489280694" 
+  "25769804078" -> "30064772483" 
+  "25769804078" -> "47244640384" 
+  "25769804078" -> "47244640386" 
+  "30064772483" -> "68719477913" 
+  "30064772483" -> "30064772484" 
+  "47244640384" -> "94489280695" 
+  "47244640384" -> "30064772485" 
+  "47244640384" -> "30064772486" 
+  "47244640384" -> "30064772488" 
+  "47244640384" -> "25769804079" 
+  "30064772485" -> "68719477914" 
+  "30064772485" -> "90194313541" 
+  "30064772486" -> "68719477915" 
+  "30064772486" -> "30064772487" 
+  "30064772487" -> "68719477916" 
+  "30064772488" -> "68719477917" 
+  "25769804079" -> "94489280696" 
+  "25769804079" -> "30064772489" 
+  "25769804079" -> "47244640385" 
+  "30064772489" -> "68719477918" 
+  "30064772489" -> "30064772490" 
+  "30064772490" -> "68719477919" 
+  "30064772490" -> "68719477920" 
+  "47244640385" -> "30064772491" 
+  "47244640385" -> "25769804080" 
+  "30064772491" -> "30064772492" 
+  "30064772491" -> "68719477922" 
+  "30064772492" -> "68719477921" 
+  "30064772492" -> "55834575148" 
+  "25769804080" -> "141733920879" 
+  "141733920879" -> "68719477923" 
+  "47244640386" -> "25769804081" 
+  "25769804081" -> "94489280697" 
+  "25769804081" -> "30064772493" 
+  "25769804081" -> "30064772495" 
+  "25769804081" -> "68719477927" 
+  "30064772493" -> "68719477924" 
+  "30064772493" -> "30064772494" 
+  "30064772495" -> "68719477925" 
+  "30064772495" -> "30064772496" 
+  "30064772496" -> "90194313542" 
+  "30064772496" -> "68719477926" 
+}

@@ -1,0 +1,36 @@
+digraph "namesOfShapesBiggerThan" {  
+node [shape="rect"];  
+"107374182458" [label = <METHOD, 43<BR/>namesOfShapesBiggerThan> ]
+"111669149772" [label = <PARAM, 43<BR/>List&lt;? extends Shape&gt; shapes> ]
+"111669149767" [label = <PARAM, 43<BR/>double minArea> ]
+"25769803884" [label = <BLOCK, 43<BR/>&lt;empty&gt;> ]
+"141733920811" [label = <RETURN, 44<BR/>return shapes.stream().filter(s -&gt; s.area() &gt; m...> ]
+"30064771737" [label = <collect, 44<BR/>shapes.stream().filter(&lt;lambda&gt;).map(Shape::get...> ]
+"30064771738" [label = <map, 44<BR/>shapes.stream().filter(&lt;lambda&gt;).map(Shape::get...> ]
+"30064771739" [label = <filter, 44<BR/>shapes.stream().filter(&lt;lambda&gt;)> ]
+"30064771740" [label = <stream, 44<BR/>shapes.stream()> ]
+"68719477241" [label = <IDENTIFIER, 44<BR/>shapes<BR/>shapes.stream()> ]
+"120259084288" [label = <> ]
+"120259084290" [label = <METHOD_REF, 46<BR/>Shape::getName<BR/>shapes.stream().filter(&lt;lambda&gt;).map(Shape::get...> ]
+"30064771741" [label = <toList, 47<BR/>Collectors.toList()> ]
+"68719477242" [label = <IDENTIFIER, 47<BR/>Collectors<BR/>Collectors.toList()> ]
+"128849019029" [label = <MODIFIER, 43<BR/>PUBLIC> ]
+"128849019030" [label = <MODIFIER, 43<BR/>STATIC> ]
+"124554051642" [label = <METHOD_RETURN, 43<BR/>java.util.List> ]
+  "107374182458" -> "111669149772" 
+  "107374182458" -> "111669149767" 
+  "107374182458" -> "25769803884" 
+  "107374182458" -> "128849019029" 
+  "107374182458" -> "128849019030" 
+  "107374182458" -> "124554051642" 
+  "25769803884" -> "141733920811" 
+  "141733920811" -> "30064771737" 
+  "30064771737" -> "30064771738" 
+  "30064771737" -> "30064771741" 
+  "30064771738" -> "30064771739" 
+  "30064771738" -> "120259084290" 
+  "30064771739" -> "30064771740" 
+  "30064771739" -> "120259084288" 
+  "30064771740" -> "68719477241" 
+  "30064771741" -> "68719477242" 
+}

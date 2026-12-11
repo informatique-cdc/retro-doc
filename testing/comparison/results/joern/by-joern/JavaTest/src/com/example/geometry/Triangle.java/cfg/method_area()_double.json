@@ -1,0 +1,621 @@
+{
+  "method": "com.example.geometry.Triangle.area:double()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public double area()",
+      "line": 30,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 32,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 32,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "this.perimeter()",
+      "line": 32,
+      "column": 20,
+      "method_full_name": "com.example.geometry.Triangle.perimeter:double()"
+    },
+    {
+      "id": 4,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 32,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "perimeter() / 2",
+      "line": 32,
+      "column": 20,
+      "method_full_name": "<operator>.division"
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "double s = perimeter() / 2",
+      "line": 32,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "ab",
+      "line": 33,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 33,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "FIELD_IDENTIFIER",
+      "label": "a",
+      "line": 33,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "this.a",
+      "line": 33,
+      "column": 21,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 11,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 33,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "FIELD_IDENTIFIER",
+      "label": "b",
+      "line": 33,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "this.b",
+      "line": 33,
+      "column": 34,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "this.a.distanceTo(b)",
+      "line": 33,
+      "column": 21,
+      "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)"
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "double ab = a.distanceTo(b)",
+      "line": 33,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "bc",
+      "line": 34,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 34,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "FIELD_IDENTIFIER",
+      "label": "b",
+      "line": 34,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "this.b",
+      "line": 34,
+      "column": 21,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 34,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "FIELD_IDENTIFIER",
+      "label": "c",
+      "line": 34,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "this.c",
+      "line": 34,
+      "column": 34,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "this.b.distanceTo(c)",
+      "line": 34,
+      "column": 21,
+      "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)"
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "double bc = b.distanceTo(c)",
+      "line": 34,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "ca",
+      "line": 35,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 35,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "FIELD_IDENTIFIER",
+      "label": "c",
+      "line": 35,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "this.c",
+      "line": 35,
+      "column": 21,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 35,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "FIELD_IDENTIFIER",
+      "label": "a",
+      "line": 35,
+      "column": 34,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "this.a",
+      "line": 35,
+      "column": 34,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "this.c.distanceTo(a)",
+      "line": 35,
+      "column": 21,
+      "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)"
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "double ca = c.distanceTo(a)",
+      "line": 35,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 34,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 36,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 36,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 36,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "IDENTIFIER",
+      "label": "ab",
+      "line": 36,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "s - ab",
+      "line": 36,
+      "column": 31,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "s * (s - ab)",
+      "line": 36,
+      "column": 26,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 40,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 36,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "IDENTIFIER",
+      "label": "bc",
+      "line": 36,
+      "column": 46,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "CALL",
+      "label": "s - bc",
+      "line": 36,
+      "column": 42,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 43,
+      "type": "CALL",
+      "label": "s * (s - ab) * (s - bc)",
+      "line": 36,
+      "column": 26,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 44,
+      "type": "IDENTIFIER",
+      "label": "s",
+      "line": 36,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 45,
+      "type": "IDENTIFIER",
+      "label": "ca",
+      "line": 36,
+      "column": 57,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "CALL",
+      "label": "s - ca",
+      "line": 36,
+      "column": 53,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "s * (s - ab) * (s - bc) * (s - ca)",
+      "line": 36,
+      "column": 26,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 48,
+      "type": "CALL",
+      "label": "Math.sqrt(s * (s - ab) * (s - bc) * (s - ca))",
+      "line": 36,
+      "column": 16,
+      "method_full_name": "java.lang.Math.sqrt:double(double)"
+    },
+    {
+      "id": 49,
+      "type": "RETURN",
+      "label": "return Math.sqrt(s * (s - ab) * (s - bc) * (s - ca));",
+      "line": 36,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "exit",
+      "label": "RET",
+      "line": 30,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    }
+  ],
+  "metrics": {
+    "nodes_count": 51,
+    "edges_count": 50,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

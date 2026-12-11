@@ -1,0 +1,18 @@
+digraph "isSquare" {  
+node [shape="rect"];  
+"141733920805" [label = <RETURN, 52<BR/>return width == height;> ]
+"30064771708" [label = <&lt;operator&gt;.equals, 52<BR/>width == height> ]
+"30064771709" [label = <&lt;operator&gt;.fieldAccess, 52<BR/>this.width> ]
+"30064771710" [label = <&lt;operator&gt;.fieldAccess, 52<BR/>this.height> ]
+"55834574983" [label = <FIELD_IDENTIFIER, 52<BR/>width> ]
+"55834574984" [label = <FIELD_IDENTIFIER, 52<BR/>height> ]
+"107374182449" [label = <METHOD, 51<BR/>isSquare> ]
+"124554051633" [label = <METHOD_RETURN, 51<BR/>boolean> ]
+  "141733920805" -> "124554051633" 
+  "30064771708" -> "141733920805" 
+  "30064771709" -> "55834574984" 
+  "30064771710" -> "30064771708" 
+  "55834574983" -> "30064771709" 
+  "55834574984" -> "30064771710" 
+  "107374182449" -> "55834574983" 
+}

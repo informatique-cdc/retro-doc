@@ -1,0 +1,24 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182481" [label = <METHOD, 27<BR/>&lt;init&gt;> ]
+"111669149813" [label = <PARAM, 27<BR/>this> ]
+"111669149814" [label = <PARAM, 27<BR/>int wholeNumber> ]
+"25769803945" [label = <BLOCK, 27<BR/>&lt;empty&gt;> ]
+"30064771995" [label = <&lt;init&gt;, 28<BR/>this(wholeNumber, 1);> ]
+"68719477467" [label = <IDENTIFIER, 28<BR/>this<BR/>this(wholeNumber, 1);> ]
+"68719477468" [label = <IDENTIFIER, 28<BR/>wholeNumber<BR/>this(wholeNumber, 1);> ]
+"90194313426" [label = <LITERAL, 28<BR/>1<BR/>this(wholeNumber, 1);> ]
+"128849019105" [label = <> ]
+"128849019106" [label = <MODIFIER, 27<BR/>PUBLIC> ]
+"124554051665" [label = <METHOD_RETURN, 27<BR/>void> ]
+  "107374182481" -> "111669149813" 
+  "107374182481" -> "111669149814" 
+  "107374182481" -> "25769803945" 
+  "107374182481" -> "128849019105" 
+  "107374182481" -> "128849019106" 
+  "107374182481" -> "124554051665" 
+  "25769803945" -> "30064771995" 
+  "30064771995" -> "68719477467" 
+  "30064771995" -> "68719477468" 
+  "30064771995" -> "90194313426" 
+}

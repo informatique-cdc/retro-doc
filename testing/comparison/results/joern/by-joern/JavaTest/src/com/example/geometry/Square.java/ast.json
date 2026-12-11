@@ -1,0 +1,386 @@
+{
+  "file": "src\\com\\example\\geometry\\Square.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "Square",
+      "full_name": "com.example.geometry.Square",
+      "line_start": 6,
+      "code": "public class Square",
+      "inherits_from": "com.example.geometry.Rectangle",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Square.<init>:void(com.example.geometry.Point,double)",
+          "signature": "void(com.example.geometry.Point,double)",
+          "code": "public Square(Point topLeft, double side)",
+          "line_start": 8,
+          "line_end": 10,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Square",
+              "index": 0,
+              "varargs": false,
+              "line": 8
+            },
+            {
+              "name": "topLeft",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 8
+            },
+            {
+              "name": "side",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 8
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 8,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "super(\"Carré\", topLeft, side, side);",
+                "line_number": 9,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.Rectangle.<init>:void(java.lang.String,com.example.geometry.Point,double,double)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 9,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.Rectangle",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"Carré\"",
+                    "line_number": 9,
+                    "column_number": 15,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "topLeft",
+                    "code": "topLeft",
+                    "line_number": 9,
+                    "column_number": 24,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "side",
+                    "code": "side",
+                    "line_number": 9,
+                    "column_number": 33,
+                    "type_full_name": "double",
+                    "order": 4,
+                    "argument_index": 3
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "side",
+                    "code": "side",
+                    "line_number": 9,
+                    "column_number": 39,
+                    "type_full_name": "double",
+                    "order": 5,
+                    "argument_index": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getSide",
+          "full_name": "com.example.geometry.Square.getSide:double()",
+          "signature": "double()",
+          "code": "public double getSide()",
+          "line_start": 12,
+          "line_end": 14,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Square",
+              "index": 0,
+              "varargs": false,
+              "line": 12
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 12,
+            "column_number": 29,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return getWidth();",
+                "line_number": 13,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "getWidth",
+                    "code": "this.getWidth()",
+                    "line_number": 13,
+                    "column_number": 16,
+                    "method_full_name": "com.example.geometry.Square.getWidth:double()",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 13,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Square",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "inscribedCircle",
+          "full_name": "com.example.geometry.Square.inscribedCircle:com.example.geometry.Circle(com.example.geometry.Point)",
+          "signature": "com.example.geometry.Circle(com.example.geometry.Point)",
+          "code": "public Circle inscribedCircle(Point center)",
+          "line_start": 16,
+          "line_end": 18,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Circle",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Square",
+              "index": 0,
+              "varargs": false,
+              "line": 16
+            },
+            {
+              "name": "center",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 16
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 16,
+            "column_number": 49,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return new Circle(center, getSide() / 2);",
+                "line_number": 17,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Circle(center, getSide() / 2)",
+                    "line_number": 17,
+                    "column_number": 16,
+                    "type_full_name": "com.example.geometry.Circle",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 17,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj0 = new Circle(center, getSide() / 2)",
+                        "line_number": 17,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 17,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Circle(center, getSide() / 2)",
+                            "line_number": 17,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Circle(center, getSide() / 2)",
+                        "line_number": 17,
+                        "method_full_name": "com.example.geometry.Circle.<init>:void(com.example.geometry.Point,double)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 17,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "center",
+                            "code": "center",
+                            "line_number": 17,
+                            "column_number": 27,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.division",
+                            "code": "getSide() / 2",
+                            "line_number": 17,
+                            "column_number": 35,
+                            "method_full_name": "<operator>.division",
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "getSide",
+                                "code": "this.getSide()",
+                                "line_number": 17,
+                                "column_number": 35,
+                                "method_full_name": "com.example.geometry.Square.getSide:double()",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 17,
+                                    "column_number": 35,
+                                    "type_full_name": "com.example.geometry.Square",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "2",
+                                "line_number": 17,
+                                "column_number": 47,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 17,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+digraph "demoCalculator" {  
+node [shape="rect"];  
+"30064771233" [label = <println, 93<BR/>System.out.println(&quot;\n=== Calculatrice RPN ===&quot;)> ]
+"30064771235" [label = <&lt;operator&gt;.assignment, 94<BR/>Calculator calc = new Calculator()> ]
+"30064771237" [label = <&lt;init&gt;, 94<BR/>new Calculator()> ]
+"30064771238" [label = <&lt;operator&gt;.assignment, 95<BR/>String[] expressions = { &quot;3 4 + 2 *&quot;, &quot;5 1 2 + ...> ]
+"30064771253" [label = <println, 100<BR/>System.out.println(&quot;&Eacute;valuations r&eacute;ussies : &quot; + ...> ]
+"30064771234" [label = <&lt;operator&gt;.fieldAccess, 93<BR/>System.out> ]
+"30064771236" [label = <&lt;operator&gt;.alloc, 94<BR/>new Calculator()> ]
+"30064771239" [label = <&lt;operator&gt;.arrayInitializer, 95<BR/>{ &quot;3 4 + 2 *&quot;, &quot;5 1 2 + 4 * + 3 -&quot;, &quot;2 3 ^&quot;, &quot;1...> ]
+"30064771240" [label = <&lt;operator&gt;.assignment, 96<BR/>int $idx0 = 0> ]
+"30064771241" [label = <&lt;operator&gt;.lessThan, 96<BR/>$idx0 &lt; expressions.length> ]
+"30064771243" [label = <&lt;operator&gt;.postIncrement, 96<BR/>$idx0++> ]
+"30064771254" [label = <&lt;operator&gt;.fieldAccess, 100<BR/>System.out> ]
+"30064771255" [label = <&lt;operator&gt;.addition, 100<BR/>&quot;&Eacute;valuations r&eacute;ussies : &quot; + calc.getEvaluationC...> ]
+"55834574875" [label = <FIELD_IDENTIFIER, 93<BR/>out> ]
+"30064771242" [label = <&lt;operator&gt;.sizeOf, 96<BR/>expressions.length> ]
+"30064771244" [label = <&lt;operator&gt;.assignment, 96<BR/>&lt;empty&gt;> ]
+"30064771246" [label = <&lt;operator&gt;.assignment, 97<BR/>double result = calc.safeEvaluate(expr, Double....> ]
+"30064771249" [label = <println, 98<BR/>System.out.println(expr + &quot; =&gt; &quot; + result)> ]
+"55834574878" [label = <FIELD_IDENTIFIER, 100<BR/>out> ]
+"30064771256" [label = <getEvaluationCount, 100<BR/>calc.getEvaluationCount()> ]
+"30064771245" [label = <&lt;operator&gt;.indexAccess, 96<BR/>&lt;empty&gt;> ]
+"30064771247" [label = <safeEvaluate, 97<BR/>calc.safeEvaluate(expr, Double.NaN)> ]
+"30064771250" [label = <&lt;operator&gt;.fieldAccess, 98<BR/>System.out> ]
+"30064771251" [label = <&lt;operator&gt;.addition, 98<BR/>expr + &quot; =&gt; &quot; + result> ]
+"30064771248" [label = <&lt;operator&gt;.fieldAccess, 97<BR/>Double.NaN> ]
+"55834574877" [label = <FIELD_IDENTIFIER, 98<BR/>out> ]
+"30064771252" [label = <&lt;operator&gt;.addition, 98<BR/>expr + &quot; =&gt; &quot;> ]
+"55834574876" [label = <FIELD_IDENTIFIER, 97<BR/>NaN> ]
+"107374182405" [label = <METHOD, 92<BR/>demoCalculator> ]
+"124554051589" [label = <METHOD_RETURN, 92<BR/>void> ]
+  "30064771233" -> "30064771236" 
+  "30064771235" -> "30064771237" 
+  "30064771237" -> "30064771239" 
+  "30064771238" -> "30064771240" 
+  "30064771253" -> "124554051589" 
+  "30064771234" -> "30064771233" 
+  "30064771236" -> "30064771235" 
+  "30064771239" -> "30064771238" 
+  "30064771240" -> "30064771242" 
+  "30064771241" -> "30064771245" 
+  "30064771241" -> "55834574878" 
+  "30064771243" -> "30064771242" 
+  "30064771254" -> "30064771256" 
+  "30064771255" -> "30064771253" 
+  "55834574875" -> "30064771234" 
+  "30064771242" -> "30064771241" 
+  "30064771244" -> "55834574876" 
+  "30064771246" -> "55834574877" 
+  "30064771249" -> "30064771243" 
+  "55834574878" -> "30064771254" 
+  "30064771256" -> "30064771255" 
+  "30064771245" -> "30064771244" 
+  "30064771247" -> "30064771246" 
+  "30064771250" -> "30064771252" 
+  "30064771251" -> "30064771249" 
+  "30064771248" -> "30064771247" 
+  "55834574877" -> "30064771250" 
+  "30064771252" -> "30064771251" 
+  "55834574876" -> "30064771248" 
+  "107374182405" -> "55834574875" 
+}

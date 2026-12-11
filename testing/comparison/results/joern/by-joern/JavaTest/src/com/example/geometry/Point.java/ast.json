@@ -1,0 +1,3372 @@
+{
+  "file": "src\\com\\example\\geometry\\Point.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "Point",
+      "full_name": "com.example.geometry.Point",
+      "line_start": 6,
+      "code": "public class Point",
+      "inherits_from": "java.lang.Object",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "ORIGIN",
+          "type": "com.example.geometry.Point",
+          "line": 8,
+          "code": "Point ORIGIN",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "x",
+          "type": "double",
+          "line": 10,
+          "code": "double x",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "line": 11,
+          "code": "double y",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Point.<init>:void(double,double)",
+          "signature": "void(double,double)",
+          "code": "public Point(double x, double y)",
+          "line_start": 13,
+          "line_end": 16,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "x",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "y",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 13
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 13,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.x = x",
+                "line_number": 14,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.x",
+                    "line_number": 14,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 14,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "x",
+                        "line_number": 14,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "x",
+                    "code": "x",
+                    "line_number": 14,
+                    "column_number": 18,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.y = y",
+                "line_number": 15,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.y",
+                    "line_number": 15,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 15,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "y",
+                        "line_number": 15,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "y",
+                    "code": "y",
+                    "line_number": 15,
+                    "column_number": 18,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getX",
+          "full_name": "com.example.geometry.Point.getX:double()",
+          "signature": "double()",
+          "code": "public double getX()",
+          "line_start": 18,
+          "line_end": 20,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 18
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 18,
+            "column_number": 26,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return x;",
+                "line_number": 19,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.x",
+                    "line_number": 19,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 19,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "x",
+                        "line_number": 19,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getY",
+          "full_name": "com.example.geometry.Point.getY:double()",
+          "signature": "double()",
+          "code": "public double getY()",
+          "line_start": 22,
+          "line_end": 24,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 22
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 22,
+            "column_number": 26,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return y;",
+                "line_number": 23,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.y",
+                    "line_number": 23,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 23,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "y",
+                        "line_number": 23,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "distanceTo",
+          "full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)",
+          "signature": "double(com.example.geometry.Point)",
+          "code": "public double distanceTo(Point other)",
+          "line_start": 26,
+          "line_end": 30,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 26
+            },
+            {
+              "name": "other",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 26
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 26,
+            "column_number": 43,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "dx",
+                "code": "double dx",
+                "line_number": 27,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double dx = other.x - this.x",
+                "line_number": 27,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "dx",
+                    "code": "dx",
+                    "line_number": 27,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.subtraction",
+                    "code": "other.x - this.x",
+                    "line_number": 27,
+                    "column_number": 21,
+                    "method_full_name": "<operator>.subtraction",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.x",
+                        "line_number": 27,
+                        "column_number": 21,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 27,
+                            "column_number": 21,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "x",
+                            "line_number": 27,
+                            "column_number": 27,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.x",
+                        "line_number": 27,
+                        "column_number": 31,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 27,
+                            "column_number": 31,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "x",
+                            "line_number": 27,
+                            "column_number": 36,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "dy",
+                "code": "double dy",
+                "line_number": 28,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double dy = other.y - this.y",
+                "line_number": 28,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "dy",
+                    "code": "dy",
+                    "line_number": 28,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.subtraction",
+                    "code": "other.y - this.y",
+                    "line_number": 28,
+                    "column_number": 21,
+                    "method_full_name": "<operator>.subtraction",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.y",
+                        "line_number": 28,
+                        "column_number": 21,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 28,
+                            "column_number": 21,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "y",
+                            "line_number": 28,
+                            "column_number": 27,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.y",
+                        "line_number": 28,
+                        "column_number": 31,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 28,
+                            "column_number": 31,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "y",
+                            "line_number": 28,
+                            "column_number": 36,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return Math.sqrt(dx * dx + dy * dy);",
+                "line_number": 29,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "sqrt",
+                    "code": "Math.sqrt(dx * dx + dy * dy)",
+                    "line_number": 29,
+                    "column_number": 16,
+                    "method_full_name": "java.lang.Math.sqrt:double(double)",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 29,
+                        "column_number": 16,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.addition",
+                        "code": "dx * dx + dy * dy",
+                        "line_number": 29,
+                        "column_number": 26,
+                        "method_full_name": "<operator>.addition",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "dx * dx",
+                            "line_number": 29,
+                            "column_number": 26,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dx",
+                                "code": "dx",
+                                "line_number": 29,
+                                "column_number": 26,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dx",
+                                "code": "dx",
+                                "line_number": 29,
+                                "column_number": 31,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "dy * dy",
+                            "line_number": 29,
+                            "column_number": 36,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dy",
+                                "code": "dy",
+                                "line_number": 29,
+                                "column_number": 36,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dy",
+                                "code": "dy",
+                                "line_number": 29,
+                                "column_number": 41,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "translate",
+          "full_name": "com.example.geometry.Point.translate:com.example.geometry.Point(double,double)",
+          "signature": "com.example.geometry.Point(double,double)",
+          "code": "public Point translate(double dx, double dy)",
+          "line_start": 32,
+          "line_end": 34,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Point",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 32
+            },
+            {
+              "name": "dx",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 32
+            },
+            {
+              "name": "dy",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 32
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 32,
+            "column_number": 50,
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return new Point(x + dx, y + dy);",
+                "line_number": 33,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Point(x + dx, y + dy)",
+                    "line_number": 33,
+                    "column_number": 16,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 33,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj0 = new Point(x + dx, y + dy)",
+                        "line_number": 33,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 33,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Point(x + dx, y + dy)",
+                            "line_number": 33,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Point(x + dx, y + dy)",
+                        "line_number": 33,
+                        "method_full_name": "com.example.geometry.Point.<init>:void(double,double)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj0",
+                            "code": "$obj0",
+                            "line_number": 33,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "x + dx",
+                            "line_number": 33,
+                            "column_number": 26,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.x",
+                                "line_number": 33,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 33,
+                                    "column_number": 26,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "x",
+                                    "line_number": 33,
+                                    "column_number": 26,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dx",
+                                "code": "dx",
+                                "line_number": 33,
+                                "column_number": 30,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "y + dy",
+                            "line_number": 33,
+                            "column_number": 34,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.y",
+                                "line_number": 33,
+                                "column_number": 34,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 33,
+                                    "column_number": 34,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "y",
+                                    "line_number": 33,
+                                    "column_number": 34,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "dy",
+                                "code": "dy",
+                                "line_number": 33,
+                                "column_number": 38,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj0",
+                        "code": "$obj0",
+                        "line_number": 33,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "midpoint",
+          "full_name": "com.example.geometry.Point.midpoint:com.example.geometry.Point(com.example.geometry.Point)",
+          "signature": "com.example.geometry.Point(com.example.geometry.Point)",
+          "code": "public Point midpoint(Point other)",
+          "line_start": 36,
+          "line_end": 38,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Point",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 36
+            },
+            {
+              "name": "other",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 36
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 36,
+            "column_number": 40,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return new Point((x + other.x) / 2, (y + other.y) / 2);",
+                "line_number": 37,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Point((x + other.x) / 2, (y + other.y) / 2)",
+                    "line_number": 37,
+                    "column_number": 16,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj1",
+                        "code": "$obj1",
+                        "line_number": 37,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj1 = new Point((x + other.x) / 2, (y + other.y) / 2)",
+                        "line_number": 37,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj1",
+                            "code": "$obj1",
+                            "line_number": 37,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Point((x + other.x) / 2, (y + other.y) / 2)",
+                            "line_number": 37,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Point((x + other.x) / 2, (y + other.y) / 2)",
+                        "line_number": 37,
+                        "method_full_name": "com.example.geometry.Point.<init>:void(double,double)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj1",
+                            "code": "$obj1",
+                            "line_number": 37,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.division",
+                            "code": "(x + other.x) / 2",
+                            "line_number": 37,
+                            "column_number": 26,
+                            "method_full_name": "<operator>.division",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "x + other.x",
+                                "line_number": 37,
+                                "column_number": 27,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.x",
+                                    "line_number": 37,
+                                    "column_number": 27,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 37,
+                                        "column_number": 27,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "x",
+                                        "line_number": 37,
+                                        "column_number": 27,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "other.x",
+                                    "line_number": 37,
+                                    "column_number": 31,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "other",
+                                        "code": "other",
+                                        "line_number": 37,
+                                        "column_number": 31,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "x",
+                                        "line_number": 37,
+                                        "column_number": 37,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "2",
+                                "line_number": 37,
+                                "column_number": 42,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.division",
+                            "code": "(y + other.y) / 2",
+                            "line_number": 37,
+                            "column_number": 45,
+                            "method_full_name": "<operator>.division",
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "y + other.y",
+                                "line_number": 37,
+                                "column_number": 46,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.y",
+                                    "line_number": 37,
+                                    "column_number": 46,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 37,
+                                        "column_number": 46,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "y",
+                                        "line_number": 37,
+                                        "column_number": 46,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "other.y",
+                                    "line_number": 37,
+                                    "column_number": 50,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "other",
+                                        "code": "other",
+                                        "line_number": 37,
+                                        "column_number": 50,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "y",
+                                        "line_number": 37,
+                                        "column_number": 56,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "2",
+                                "line_number": 37,
+                                "column_number": 61,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj1",
+                        "code": "$obj1",
+                        "line_number": 37,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "rotate",
+          "full_name": "com.example.geometry.Point.rotate:com.example.geometry.Point(double)",
+          "signature": "com.example.geometry.Point(double)",
+          "code": "public Point rotate(double angle)",
+          "line_start": 41,
+          "line_end": 47,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Point",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 41
+            },
+            {
+              "name": "angle",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 41
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 41,
+            "column_number": 39,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "cos",
+                "code": "double cos",
+                "line_number": 42,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double cos = Math.cos(angle)",
+                "line_number": 42,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "cos",
+                    "code": "cos",
+                    "line_number": 42,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "cos",
+                    "code": "Math.cos(angle)",
+                    "line_number": 42,
+                    "column_number": 22,
+                    "method_full_name": "java.lang.Math.cos:double(double)",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 42,
+                        "column_number": 22,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "angle",
+                        "code": "angle",
+                        "line_number": 42,
+                        "column_number": 31,
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "sin",
+                "code": "double sin",
+                "line_number": 43,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double sin = Math.sin(angle)",
+                "line_number": 43,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "sin",
+                    "code": "sin",
+                    "line_number": 43,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "sin",
+                    "code": "Math.sin(angle)",
+                    "line_number": 43,
+                    "column_number": 22,
+                    "method_full_name": "java.lang.Math.sin:double(double)",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 43,
+                        "column_number": 22,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "angle",
+                        "code": "angle",
+                        "line_number": 43,
+                        "column_number": 31,
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "newX",
+                "code": "double newX",
+                "line_number": 44,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 5
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double newX = x * cos - y * sin",
+                "line_number": 44,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "newX",
+                    "code": "newX",
+                    "line_number": 44,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.subtraction",
+                    "code": "x * cos - y * sin",
+                    "line_number": 44,
+                    "column_number": 23,
+                    "method_full_name": "<operator>.subtraction",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "x * cos",
+                        "line_number": 44,
+                        "column_number": 23,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.x",
+                            "line_number": 44,
+                            "column_number": 23,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 44,
+                                "column_number": 23,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "x",
+                                "line_number": 44,
+                                "column_number": 23,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "cos",
+                            "code": "cos",
+                            "line_number": 44,
+                            "column_number": 27,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "y * sin",
+                        "line_number": 44,
+                        "column_number": 33,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.y",
+                            "line_number": 44,
+                            "column_number": 33,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 44,
+                                "column_number": 33,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "y",
+                                "line_number": 44,
+                                "column_number": 33,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "sin",
+                            "code": "sin",
+                            "line_number": 44,
+                            "column_number": 37,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "newY",
+                "code": "double newY",
+                "line_number": 45,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 7
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double newY = x * sin + y * cos",
+                "line_number": 45,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "newY",
+                    "code": "newY",
+                    "line_number": 45,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.addition",
+                    "code": "x * sin + y * cos",
+                    "line_number": 45,
+                    "column_number": 23,
+                    "method_full_name": "<operator>.addition",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "x * sin",
+                        "line_number": 45,
+                        "column_number": 23,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.x",
+                            "line_number": 45,
+                            "column_number": 23,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 45,
+                                "column_number": 23,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "x",
+                                "line_number": 45,
+                                "column_number": 23,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "sin",
+                            "code": "sin",
+                            "line_number": 45,
+                            "column_number": 27,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "y * cos",
+                        "line_number": 45,
+                        "column_number": 33,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.y",
+                            "line_number": 45,
+                            "column_number": 33,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 45,
+                                "column_number": 33,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "y",
+                                "line_number": 45,
+                                "column_number": 33,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "cos",
+                            "code": "cos",
+                            "line_number": 45,
+                            "column_number": 37,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return new Point(newX, newY);",
+                "line_number": 46,
+                "column_number": 9,
+                "order": 9,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "code": "new Point(newX, newY)",
+                    "line_number": 46,
+                    "column_number": 16,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "$obj2",
+                        "code": "$obj2",
+                        "line_number": 46,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "$obj2 = new Point(newX, newY)",
+                        "line_number": 46,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj2",
+                            "code": "$obj2",
+                            "line_number": 46,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.alloc",
+                            "code": "new Point(newX, newY)",
+                            "line_number": 46,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.alloc",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<init>",
+                        "code": "new Point(newX, newY)",
+                        "line_number": 46,
+                        "method_full_name": "com.example.geometry.Point.<init>:void(double,double)",
+                        "type_full_name": "void",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "$obj2",
+                            "code": "$obj2",
+                            "line_number": 46,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "newX",
+                            "code": "newX",
+                            "line_number": 46,
+                            "column_number": 26,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "newY",
+                            "code": "newY",
+                            "line_number": 46,
+                            "column_number": 32,
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$obj2",
+                        "code": "$obj2",
+                        "line_number": 46,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 4,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "quadrant",
+          "full_name": "com.example.geometry.Point.quadrant:int()",
+          "signature": "int()",
+          "code": "public int quadrant()",
+          "line_start": 50,
+          "line_end": 59,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 50
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 50,
+            "column_number": 27,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (x == 0 || y == 0)",
+                "line_number": 51,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalOr",
+                    "code": "x == 0 || y == 0",
+                    "line_number": 51,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.logicalOr",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "x == 0",
+                        "line_number": 51,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.x",
+                            "line_number": 51,
+                            "column_number": 13,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 51,
+                                "column_number": 13,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "x",
+                                "line_number": 51,
+                                "column_number": 13,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 51,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "y == 0",
+                        "line_number": 51,
+                        "column_number": 23,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.y",
+                            "line_number": 51,
+                            "column_number": 23,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 51,
+                                "column_number": 23,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "y",
+                                "line_number": 51,
+                                "column_number": 23,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 51,
+                            "column_number": 28,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 51,
+                    "column_number": 31,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return 0;",
+                        "line_number": 52,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 52,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (x > 0)",
+                "line_number": 54,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.greaterThan",
+                    "code": "x > 0",
+                    "line_number": 54,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.greaterThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.x",
+                        "line_number": 54,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 54,
+                            "column_number": 13,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "x",
+                            "line_number": 54,
+                            "column_number": 13,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 54,
+                        "column_number": 17,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 54,
+                    "column_number": 20,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return y > 0 ? 1 : 4;",
+                        "line_number": 55,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.conditional",
+                            "code": "y > 0 ? 1 : 4",
+                            "line_number": 55,
+                            "column_number": 20,
+                            "method_full_name": "<operator>.conditional",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.greaterThan",
+                                "code": "y > 0",
+                                "line_number": 55,
+                                "column_number": 20,
+                                "method_full_name": "<operator>.greaterThan",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.y",
+                                    "line_number": 55,
+                                    "column_number": 20,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 55,
+                                        "column_number": 20,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "y",
+                                        "line_number": 55,
+                                        "column_number": 20,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "0",
+                                    "line_number": 55,
+                                    "column_number": 24,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "1",
+                                "line_number": 55,
+                                "column_number": 28,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "4",
+                                "line_number": 55,
+                                "column_number": 32,
+                                "type_full_name": "int",
+                                "order": 3,
+                                "argument_index": 3
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 56,
+                    "column_number": 16,
+                    "type_full_name": "ANY",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return y > 0 ? 2 : 3;",
+                        "line_number": 57,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.conditional",
+                            "code": "y > 0 ? 2 : 3",
+                            "line_number": 57,
+                            "column_number": 20,
+                            "method_full_name": "<operator>.conditional",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.greaterThan",
+                                "code": "y > 0",
+                                "line_number": 57,
+                                "column_number": 20,
+                                "method_full_name": "<operator>.greaterThan",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.y",
+                                    "line_number": 57,
+                                    "column_number": 20,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 57,
+                                        "column_number": 20,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "y",
+                                        "line_number": 57,
+                                        "column_number": 20,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "0",
+                                    "line_number": 57,
+                                    "column_number": 24,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "2",
+                                "line_number": 57,
+                                "column_number": 28,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "3",
+                                "line_number": 57,
+                                "column_number": 32,
+                                "type_full_name": "int",
+                                "order": 3,
+                                "argument_index": 3
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "equals",
+          "full_name": "com.example.geometry.Point.equals:boolean(java.lang.Object)",
+          "signature": "boolean(java.lang.Object)",
+          "code": "public boolean equals(Object obj)",
+          "line_start": 62,
+          "line_end": 71,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 61
+            }
+          ],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 62
+            },
+            {
+              "name": "obj",
+              "type": "java.lang.Object",
+              "index": 1,
+              "varargs": false,
+              "line": 62
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 62,
+            "column_number": 39,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (this == obj)",
+                "line_number": 63,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "this == obj",
+                    "line_number": 63,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 63,
+                        "column_number": 13,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "obj",
+                        "code": "obj",
+                        "line_number": 63,
+                        "column_number": 21,
+                        "type_full_name": "java.lang.Object",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 63,
+                    "column_number": 26,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return true;",
+                        "line_number": 64,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "true",
+                            "line_number": 64,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (!(obj instanceof Point))",
+                "line_number": 66,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalNot",
+                    "code": "!(obj instanceof Point)",
+                    "line_number": 66,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.logicalNot",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.instanceOf",
+                        "code": "obj instanceof Point",
+                        "line_number": 66,
+                        "column_number": 15,
+                        "method_full_name": "<operator>.instanceOf",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "obj",
+                            "code": "obj",
+                            "line_number": 66,
+                            "column_number": 15,
+                            "type_full_name": "java.lang.Object",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "Point",
+                            "line_number": 66,
+                            "column_number": 30,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 66,
+                    "column_number": 38,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return false;",
+                        "line_number": 67,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "false",
+                            "line_number": 67,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "p",
+                "code": "Point p",
+                "line_number": 69,
+                "column_number": 9,
+                "type_full_name": "com.example.geometry.Point",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Point p = (Point) obj",
+                "line_number": 69,
+                "column_number": 15,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.geometry.Point",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "p",
+                    "code": "p",
+                    "line_number": 69,
+                    "column_number": 15,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.cast",
+                    "code": "(Point) obj",
+                    "line_number": 69,
+                    "column_number": 19,
+                    "method_full_name": "<operator>.cast",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Point",
+                        "line_number": 69,
+                        "column_number": 19,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "obj",
+                        "code": "obj",
+                        "line_number": 69,
+                        "column_number": 27,
+                        "type_full_name": "java.lang.Object",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return Double.compare(x, p.x) == 0 && Double.compare(y, p.y) == 0;",
+                "line_number": 70,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "Double.compare(x, p.x) == 0 && Double.compare(y, p.y) == 0",
+                    "line_number": 70,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "Double.compare(x, p.x) == 0",
+                        "line_number": 70,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "compare",
+                            "code": "Double.compare(x, p.x)",
+                            "line_number": 70,
+                            "column_number": 16,
+                            "method_full_name": "java.lang.Double.compare:int(double,double)",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Double",
+                                "code": "Double",
+                                "line_number": 70,
+                                "column_number": 16,
+                                "type_full_name": "java.lang.Double",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.x",
+                                "line_number": 70,
+                                "column_number": 31,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 70,
+                                    "column_number": 31,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "x",
+                                    "line_number": 70,
+                                    "column_number": 31,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "p.x",
+                                "line_number": 70,
+                                "column_number": 34,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 3,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "p",
+                                    "code": "p",
+                                    "line_number": 70,
+                                    "column_number": 34,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "x",
+                                    "line_number": 70,
+                                    "column_number": 36,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 70,
+                            "column_number": 42,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "Double.compare(y, p.y) == 0",
+                        "line_number": 70,
+                        "column_number": 47,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "compare",
+                            "code": "Double.compare(y, p.y)",
+                            "line_number": 70,
+                            "column_number": 47,
+                            "method_full_name": "java.lang.Double.compare:int(double,double)",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Double",
+                                "code": "Double",
+                                "line_number": 70,
+                                "column_number": 47,
+                                "type_full_name": "java.lang.Double",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.y",
+                                "line_number": 70,
+                                "column_number": 62,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 70,
+                                    "column_number": 62,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "y",
+                                    "line_number": 70,
+                                    "column_number": 62,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "p.y",
+                                "line_number": 70,
+                                "column_number": 65,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 3,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "p",
+                                    "code": "p",
+                                    "line_number": 70,
+                                    "column_number": 65,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "y",
+                                    "line_number": 70,
+                                    "column_number": 67,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 70,
+                            "column_number": 73,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "hashCode",
+          "full_name": "com.example.geometry.Point.hashCode:int()",
+          "signature": "int()",
+          "code": "public int hashCode()",
+          "line_start": 74,
+          "line_end": 76,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 73
+            }
+          ],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 74
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 74,
+            "column_number": 27,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return Double.hashCode(x) * 31 + Double.hashCode(y);",
+                "line_number": 75,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.addition",
+                    "code": "Double.hashCode(x) * 31 + Double.hashCode(y)",
+                    "line_number": 75,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.addition",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "Double.hashCode(x) * 31",
+                        "line_number": 75,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "hashCode",
+                            "code": "Double.hashCode(x)",
+                            "line_number": 75,
+                            "column_number": 16,
+                            "method_full_name": "java.lang.Double.hashCode:int(double)",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Double",
+                                "code": "Double",
+                                "line_number": 75,
+                                "column_number": 16,
+                                "type_full_name": "java.lang.Double",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.x",
+                                "line_number": 75,
+                                "column_number": 32,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 75,
+                                    "column_number": 32,
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "x",
+                                    "line_number": 75,
+                                    "column_number": 32,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "31",
+                            "line_number": 75,
+                            "column_number": 37,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "hashCode",
+                        "code": "Double.hashCode(y)",
+                        "line_number": 75,
+                        "column_number": 42,
+                        "method_full_name": "java.lang.Double.hashCode:int(double)",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "Double",
+                            "code": "Double",
+                            "line_number": 75,
+                            "column_number": 42,
+                            "type_full_name": "java.lang.Double",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.y",
+                            "line_number": 75,
+                            "column_number": 58,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 75,
+                                "column_number": 58,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "y",
+                                "line_number": 75,
+                                "column_number": 58,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "toString",
+          "full_name": "com.example.geometry.Point.toString:java.lang.String()",
+          "signature": "java.lang.String()",
+          "code": "public String toString()",
+          "line_start": 79,
+          "line_end": 81,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 78
+            }
+          ],
+          "return_type": "java.lang.String",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Point",
+              "index": 0,
+              "varargs": false,
+              "line": 79
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 79,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return \"(\" + x + \", \" + y + \")\";",
+                "line_number": 80,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.addition",
+                    "code": "\"(\" + x + \", \" + y + \")\"",
+                    "line_number": 80,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.addition",
+                    "type_full_name": "java.lang.String",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.addition",
+                        "code": "\"(\" + x + \", \" + y",
+                        "line_number": 80,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.addition",
+                        "type_full_name": "java.lang.String",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "\"(\" + x + \", \"",
+                            "line_number": 80,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "java.lang.String",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "\"(\" + x",
+                                "line_number": 80,
+                                "column_number": 16,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "java.lang.String",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"(\"",
+                                    "line_number": 80,
+                                    "column_number": 16,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.x",
+                                    "line_number": 80,
+                                    "column_number": 22,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 80,
+                                        "column_number": 22,
+                                        "type_full_name": "com.example.geometry.Point",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "x",
+                                        "line_number": 80,
+                                        "column_number": 22,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "\", \"",
+                                "line_number": 80,
+                                "column_number": 26,
+                                "type_full_name": "java.lang.String",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.y",
+                            "line_number": 80,
+                            "column_number": 33,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 80,
+                                "column_number": 33,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "y",
+                                "line_number": 80,
+                                "column_number": 33,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "\")\"",
+                        "line_number": 80,
+                        "column_number": 37,
+                        "type_full_name": "java.lang.String",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<clinit>",
+          "full_name": "com.example.geometry.Point.<clinit>:void()",
+          "signature": "void()",
+          "code": "<clinit>",
+          "line_start": 6,
+          "line_end": 82,
+          "modifiers": [
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 1,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Point Point.ORIGIN = new Point(0, 0)",
+                "line_number": 8,
+                "column_number": 31,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.geometry.Point",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Point.ORIGIN",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Point",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "ORIGIN",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "new Point(0, 0)",
+                    "line_number": 8,
+                    "column_number": 40,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "new Point(0, 0)",
+                "line_number": 8,
+                "method_full_name": "com.example.geometry.Point.<init>:void(double,double)",
+                "type_full_name": "void",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Point.ORIGIN",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 0,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "Point",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "ORIGIN",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 8,
+                    "column_number": 50,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 8,
+                    "column_number": 53,
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

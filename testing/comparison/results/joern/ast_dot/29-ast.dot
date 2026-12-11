@@ -1,0 +1,118 @@
+digraph "rotate" {  
+node [shape="rect"];  
+"107374182429" [label = <METHOD, 41<BR/>rotate> ]
+"111669149731" [label = <PARAM, 41<BR/>this> ]
+"111669149732" [label = <PARAM, 41<BR/>double angle> ]
+"25769803827" [label = <BLOCK, 41<BR/>&lt;empty&gt;> ]
+"94489280552" [label = <LOCAL, 42<BR/>double cos: double> ]
+"30064771450" [label = <&lt;operator&gt;.assignment, 42<BR/>double cos = Math.cos(angle)> ]
+"68719477010" [label = <IDENTIFIER, 42<BR/>cos<BR/>double cos = Math.cos(angle)> ]
+"30064771451" [label = <cos, 42<BR/>Math.cos(angle)> ]
+"68719477011" [label = <IDENTIFIER, 42<BR/>Math<BR/>Math.cos(angle)> ]
+"68719477012" [label = <IDENTIFIER, 42<BR/>angle<BR/>Math.cos(angle)> ]
+"94489280553" [label = <LOCAL, 43<BR/>double sin: double> ]
+"30064771452" [label = <&lt;operator&gt;.assignment, 43<BR/>double sin = Math.sin(angle)> ]
+"68719477013" [label = <IDENTIFIER, 43<BR/>sin<BR/>double sin = Math.sin(angle)> ]
+"30064771453" [label = <sin, 43<BR/>Math.sin(angle)> ]
+"68719477014" [label = <IDENTIFIER, 43<BR/>Math<BR/>Math.sin(angle)> ]
+"68719477015" [label = <IDENTIFIER, 43<BR/>angle<BR/>Math.sin(angle)> ]
+"94489280554" [label = <LOCAL, 44<BR/>double newX: double> ]
+"30064771454" [label = <&lt;operator&gt;.assignment, 44<BR/>double newX = x * cos - y * sin> ]
+"68719477016" [label = <IDENTIFIER, 44<BR/>newX<BR/>double newX = x * cos - y * sin> ]
+"30064771455" [label = <&lt;operator&gt;.subtraction, 44<BR/>x * cos - y * sin> ]
+"30064771456" [label = <&lt;operator&gt;.multiplication, 44<BR/>x * cos> ]
+"30064771457" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.x> ]
+"68719477017" [label = <IDENTIFIER, 44<BR/>this<BR/>x * cos> ]
+"55834574929" [label = <FIELD_IDENTIFIER, 44<BR/>x> ]
+"68719477018" [label = <IDENTIFIER, 44<BR/>cos<BR/>x * cos> ]
+"30064771458" [label = <&lt;operator&gt;.multiplication, 44<BR/>y * sin> ]
+"30064771459" [label = <&lt;operator&gt;.fieldAccess, 44<BR/>this.y> ]
+"68719477019" [label = <IDENTIFIER, 44<BR/>this<BR/>y * sin> ]
+"55834574930" [label = <FIELD_IDENTIFIER, 44<BR/>y> ]
+"68719477020" [label = <IDENTIFIER, 44<BR/>sin<BR/>y * sin> ]
+"94489280555" [label = <LOCAL, 45<BR/>double newY: double> ]
+"30064771460" [label = <&lt;operator&gt;.assignment, 45<BR/>double newY = x * sin + y * cos> ]
+"68719477021" [label = <IDENTIFIER, 45<BR/>newY<BR/>double newY = x * sin + y * cos> ]
+"30064771461" [label = <&lt;operator&gt;.addition, 45<BR/>x * sin + y * cos> ]
+"30064771462" [label = <&lt;operator&gt;.multiplication, 45<BR/>x * sin> ]
+"30064771463" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>this.x> ]
+"68719477022" [label = <IDENTIFIER, 45<BR/>this<BR/>x * sin> ]
+"55834574931" [label = <FIELD_IDENTIFIER, 45<BR/>x> ]
+"68719477023" [label = <IDENTIFIER, 45<BR/>sin<BR/>x * sin> ]
+"30064771464" [label = <&lt;operator&gt;.multiplication, 45<BR/>y * cos> ]
+"30064771465" [label = <&lt;operator&gt;.fieldAccess, 45<BR/>this.y> ]
+"68719477024" [label = <IDENTIFIER, 45<BR/>this<BR/>y * cos> ]
+"55834574932" [label = <FIELD_IDENTIFIER, 45<BR/>y> ]
+"68719477025" [label = <IDENTIFIER, 45<BR/>cos<BR/>y * cos> ]
+"141733920784" [label = <RETURN, 46<BR/>return new Point(newX, newY);> ]
+"25769803828" [label = <BLOCK, 46<BR/>new Point(newX, newY)> ]
+"94489280556" [label = <LOCAL, 46<BR/>$obj2: com.example.geometry.Point> ]
+"30064771466" [label = <&lt;operator&gt;.assignment, 46<BR/>$obj2 = new Point(newX, newY)> ]
+"68719477026" [label = <IDENTIFIER, 46<BR/>$obj2<BR/>$obj2 = new Point(newX, newY)> ]
+"30064771467" [label = <&lt;operator&gt;.alloc, 46<BR/>new Point(newX, newY)> ]
+"30064771468" [label = <&lt;init&gt;, 46<BR/>new Point(newX, newY)> ]
+"68719477027" [label = <IDENTIFIER, 46<BR/>$obj2<BR/>new Point(newX, newY)> ]
+"68719477028" [label = <IDENTIFIER, 46<BR/>newX<BR/>new Point(newX, newY)> ]
+"68719477029" [label = <IDENTIFIER, 46<BR/>newY<BR/>new Point(newX, newY)> ]
+"68719477030" [label = <IDENTIFIER, 46<BR/>$obj2<BR/>new Point(newX, newY)> ]
+"128849018956" [label = <MODIFIER, 41<BR/>PUBLIC> ]
+"128849018957" [label = <MODIFIER, 41<BR/>VIRTUAL> ]
+"124554051613" [label = <METHOD_RETURN, 41<BR/>com.example.geometry.Point> ]
+  "107374182429" -> "111669149731" 
+  "107374182429" -> "111669149732" 
+  "107374182429" -> "25769803827" 
+  "107374182429" -> "128849018956" 
+  "107374182429" -> "128849018957" 
+  "107374182429" -> "124554051613" 
+  "25769803827" -> "94489280552" 
+  "25769803827" -> "30064771450" 
+  "25769803827" -> "94489280553" 
+  "25769803827" -> "30064771452" 
+  "25769803827" -> "94489280554" 
+  "25769803827" -> "30064771454" 
+  "25769803827" -> "94489280555" 
+  "25769803827" -> "30064771460" 
+  "25769803827" -> "141733920784" 
+  "30064771450" -> "68719477010" 
+  "30064771450" -> "30064771451" 
+  "30064771451" -> "68719477011" 
+  "30064771451" -> "68719477012" 
+  "30064771452" -> "68719477013" 
+  "30064771452" -> "30064771453" 
+  "30064771453" -> "68719477014" 
+  "30064771453" -> "68719477015" 
+  "30064771454" -> "68719477016" 
+  "30064771454" -> "30064771455" 
+  "30064771455" -> "30064771456" 
+  "30064771455" -> "30064771458" 
+  "30064771456" -> "30064771457" 
+  "30064771456" -> "68719477018" 
+  "30064771457" -> "68719477017" 
+  "30064771457" -> "55834574929" 
+  "30064771458" -> "30064771459" 
+  "30064771458" -> "68719477020" 
+  "30064771459" -> "68719477019" 
+  "30064771459" -> "55834574930" 
+  "30064771460" -> "68719477021" 
+  "30064771460" -> "30064771461" 
+  "30064771461" -> "30064771462" 
+  "30064771461" -> "30064771464" 
+  "30064771462" -> "30064771463" 
+  "30064771462" -> "68719477023" 
+  "30064771463" -> "68719477022" 
+  "30064771463" -> "55834574931" 
+  "30064771464" -> "30064771465" 
+  "30064771464" -> "68719477025" 
+  "30064771465" -> "68719477024" 
+  "30064771465" -> "55834574932" 
+  "141733920784" -> "25769803828" 
+  "25769803828" -> "94489280556" 
+  "25769803828" -> "30064771466" 
+  "25769803828" -> "30064771468" 
+  "25769803828" -> "68719477030" 
+  "30064771466" -> "68719477026" 
+  "30064771466" -> "30064771467" 
+  "30064771468" -> "68719477027" 
+  "30064771468" -> "68719477028" 
+  "30064771468" -> "68719477029" 
+}

@@ -1,0 +1,537 @@
+  Compiled from "Operation.java"
+public final class com.example.math.Operation extends java.lang.Enum<com.example.math.Operation>
+  minor version: 0
+  major version: 65
+  flags: (0x4031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER, ACC_ENUM
+  this_class: #1                          // com/example/math/Operation
+  super_class: #32                        // java/lang/Enum
+  interfaces: 0, fields: 8, methods: 8, attributes: 4
+Constant pool:
+    #1 = Class              #2            // com/example/math/Operation
+    #2 = Utf8               com/example/math/Operation
+    #3 = Fieldref           #1.#4         // com/example/math/Operation.ADD:Lcom/example/math/Operation;
+    #4 = NameAndType        #5:#6         // ADD:Lcom/example/math/Operation;
+    #5 = Utf8               ADD
+    #6 = Utf8               Lcom/example/math/Operation;
+    #7 = Fieldref           #1.#8         // com/example/math/Operation.SUBTRACT:Lcom/example/math/Operation;
+    #8 = NameAndType        #9:#6         // SUBTRACT:Lcom/example/math/Operation;
+    #9 = Utf8               SUBTRACT
+   #10 = Fieldref           #1.#11        // com/example/math/Operation.MULTIPLY:Lcom/example/math/Operation;
+   #11 = NameAndType        #12:#6        // MULTIPLY:Lcom/example/math/Operation;
+   #12 = Utf8               MULTIPLY
+   #13 = Fieldref           #1.#14        // com/example/math/Operation.DIVIDE:Lcom/example/math/Operation;
+   #14 = NameAndType        #15:#6        // DIVIDE:Lcom/example/math/Operation;
+   #15 = Utf8               DIVIDE
+   #16 = Fieldref           #1.#17        // com/example/math/Operation.MODULO:Lcom/example/math/Operation;
+   #17 = NameAndType        #18:#6        // MODULO:Lcom/example/math/Operation;
+   #18 = Utf8               MODULO
+   #19 = Fieldref           #1.#20        // com/example/math/Operation.POWER:Lcom/example/math/Operation;
+   #20 = NameAndType        #21:#6        // POWER:Lcom/example/math/Operation;
+   #21 = Utf8               POWER
+   #22 = Fieldref           #1.#23        // com/example/math/Operation.$VALUES:[Lcom/example/math/Operation;
+   #23 = NameAndType        #24:#25       // $VALUES:[Lcom/example/math/Operation;
+   #24 = Utf8               $VALUES
+   #25 = Utf8               [Lcom/example/math/Operation;
+   #26 = Methodref          #27.#28       // "[Lcom/example/math/Operation;".clone:()Ljava/lang/Object;
+   #27 = Class              #25           // "[Lcom/example/math/Operation;"
+   #28 = NameAndType        #29:#30       // clone:()Ljava/lang/Object;
+   #29 = Utf8               clone
+   #30 = Utf8               ()Ljava/lang/Object;
+   #31 = Methodref          #32.#33       // java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+   #32 = Class              #34           // java/lang/Enum
+   #33 = NameAndType        #35:#36       // valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+   #34 = Utf8               java/lang/Enum
+   #35 = Utf8               valueOf
+   #36 = Utf8               (Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+   #37 = Methodref          #32.#38       // java/lang/Enum."<init>":(Ljava/lang/String;I)V
+   #38 = NameAndType        #39:#40       // "<init>":(Ljava/lang/String;I)V
+   #39 = Utf8               <init>
+   #40 = Utf8               (Ljava/lang/String;I)V
+   #41 = Fieldref           #1.#42        // com/example/math/Operation.symbol:Ljava/lang/String;
+   #42 = NameAndType        #43:#44       // symbol:Ljava/lang/String;
+   #43 = Utf8               symbol
+   #44 = Utf8               Ljava/lang/String;
+   #45 = Methodref          #1.#46        // com/example/math/Operation.ordinal:()I
+   #46 = NameAndType        #47:#48       // ordinal:()I
+   #47 = Utf8               ordinal
+   #48 = Utf8               ()I
+   #49 = Class              #50           // java/lang/ArithmeticException
+   #50 = Utf8               java/lang/ArithmeticException
+   #51 = String             #52           // Division par zéro
+   #52 = Utf8               Division par zéro
+   #53 = Methodref          #49.#54       // java/lang/ArithmeticException."<init>":(Ljava/lang/String;)V
+   #54 = NameAndType        #39:#55       // "<init>":(Ljava/lang/String;)V
+   #55 = Utf8               (Ljava/lang/String;)V
+   #56 = Methodref          #57.#58       // java/lang/Math.pow:(DD)D
+   #57 = Class              #59           // java/lang/Math
+   #58 = NameAndType        #60:#61       // pow:(DD)D
+   #59 = Utf8               java/lang/Math
+   #60 = Utf8               pow
+   #61 = Utf8               (DD)D
+   #62 = Class              #63           // java/lang/IllegalStateException
+   #63 = Utf8               java/lang/IllegalStateException
+   #64 = Methodref          #65.#66       // java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+   #65 = Class              #67           // java/lang/String
+   #66 = NameAndType        #35:#68       // valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+   #67 = Utf8               java/lang/String
+   #68 = Utf8               (Ljava/lang/Object;)Ljava/lang/String;
+   #69 = InvokeDynamic      #0:#70        // #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #70 = NameAndType        #71:#72       // makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #71 = Utf8               makeConcatWithConstants
+   #72 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+   #73 = Methodref          #62.#54       // java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+   #74 = Methodref          #1.#75        // com/example/math/Operation.values:()[Lcom/example/math/Operation;
+   #75 = NameAndType        #76:#77       // values:()[Lcom/example/math/Operation;
+   #76 = Utf8               values
+   #77 = Utf8               ()[Lcom/example/math/Operation;
+   #78 = Methodref          #65.#79       // java/lang/String.equals:(Ljava/lang/Object;)Z
+   #79 = NameAndType        #80:#81       // equals:(Ljava/lang/Object;)Z
+   #80 = Utf8               equals
+   #81 = Utf8               (Ljava/lang/Object;)Z
+   #82 = Class              #83           // java/lang/IllegalArgumentException
+   #83 = Utf8               java/lang/IllegalArgumentException
+   #84 = InvokeDynamic      #1:#70        // #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #85 = Methodref          #82.#54       // java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+   #86 = String             #5            // ADD
+   #87 = String             #88           // +
+   #88 = Utf8               +
+   #89 = Methodref          #1.#90        // com/example/math/Operation."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+   #90 = NameAndType        #39:#91       // "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+   #91 = Utf8               (Ljava/lang/String;ILjava/lang/String;)V
+   #92 = String             #9            // SUBTRACT
+   #93 = String             #94           // -
+   #94 = Utf8               -
+   #95 = String             #12           // MULTIPLY
+   #96 = String             #97           // *
+   #97 = Utf8               *
+   #98 = String             #15           // DIVIDE
+   #99 = String             #100          // /
+  #100 = Utf8               /
+  #101 = String             #18           // MODULO
+  #102 = String             #103          // %
+  #103 = Utf8               %
+  #104 = String             #21           // POWER
+  #105 = String             #106          // ^
+  #106 = Utf8               ^
+  #107 = Methodref          #1.#108       // com/example/math/Operation.$values:()[Lcom/example/math/Operation;
+  #108 = NameAndType        #109:#77      // $values:()[Lcom/example/math/Operation;
+  #109 = Utf8               $values
+  #110 = Utf8               Code
+  #111 = Utf8               LineNumberTable
+  #112 = Utf8               (Ljava/lang/String;)Lcom/example/math/Operation;
+  #113 = Utf8               LocalVariableTable
+  #114 = Utf8               name
+  #115 = Utf8               MethodParameters
+  #116 = Utf8               this
+  #117 = Utf8               $enum$name
+  #118 = Utf8               $enum$ordinal
+  #119 = Utf8               Signature
+  #120 = Utf8               getSymbol
+  #121 = Utf8               ()Ljava/lang/String;
+  #122 = Utf8               apply
+  #123 = Utf8               result
+  #124 = Utf8               D
+  #125 = Utf8               a
+  #126 = Utf8               b
+  #127 = Utf8               StackMapTable
+  #128 = Utf8               fromSymbol
+  #129 = Utf8               op
+  #130 = Utf8               <clinit>
+  #131 = Utf8               ()V
+  #132 = Utf8               Ljava/lang/Enum<Lcom/example/math/Operation;>;
+  #133 = Utf8               SourceFile
+  #134 = Utf8               Operation.java
+  #135 = Utf8               BootstrapMethods
+  #136 = String             #137          // Opération inconnue : \u0001
+  #137 = Utf8               Opération inconnue : \u0001
+  #138 = String             #139          // Symbole inconnu : \u0001
+  #139 = Utf8               Symbole inconnu : \u0001
+  #140 = MethodHandle       6:#141        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #141 = Methodref          #142.#143     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #142 = Class              #144          // java/lang/invoke/StringConcatFactory
+  #143 = NameAndType        #71:#145      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #144 = Utf8               java/lang/invoke/StringConcatFactory
+  #145 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #146 = Utf8               InnerClasses
+  #147 = Class              #148          // java/lang/invoke/MethodHandles$Lookup
+  #148 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #149 = Class              #150          // java/lang/invoke/MethodHandles
+  #150 = Utf8               java/lang/invoke/MethodHandles
+  #151 = Utf8               Lookup
+{
+  public static final com.example.math.Operation ADD;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.math.Operation SUBTRACT;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.math.Operation MULTIPLY;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.math.Operation DIVIDE;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.math.Operation MODULO;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.math.Operation POWER;
+    descriptor: Lcom/example/math/Operation;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  private final java.lang.String symbol;
+    descriptor: Ljava/lang/String;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private static final com.example.math.Operation[] $VALUES;
+    descriptor: [Lcom/example/math/Operation;
+    flags: (0x101a) ACC_PRIVATE, ACC_STATIC, ACC_FINAL, ACC_SYNTHETIC
+
+  public static com.example.math.Operation[] values();
+    descriptor: ()[Lcom/example/math/Operation;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=0, args_size=0
+         0: getstatic     #22                 // Field $VALUES:[Lcom/example/math/Operation;
+         3: invokevirtual #26                 // Method "[Lcom/example/math/Operation;".clone:()Ljava/lang/Object;
+         6: checkcast     #27                 // class "[Lcom/example/math/Operation;"
+         9: areturn
+      LineNumberTable:
+        line 6: 0
+
+  public static com.example.math.Operation valueOf(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcom/example/math/Operation;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: ldc           #1                  // class com/example/math/Operation
+         2: aload_0
+         3: invokestatic  #31                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+         6: checkcast     #1                  // class com/example/math/Operation
+         9: areturn
+      LineNumberTable:
+        line 6: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      10     0  name   Ljava/lang/String;
+    MethodParameters:
+      Name                           Flags
+      name                           mandated
+
+  private com.example.math.Operation(java.lang.String);
+    descriptor: (Ljava/lang/String;ILjava/lang/String;)V
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=3, locals=4, args_size=4
+         0: aload_0
+         1: aload_1
+         2: iload_2
+         3: invokespecial #37                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+         6: aload_0
+         7: aload_3
+         8: putfield      #41                 // Field symbol:Ljava/lang/String;
+        11: return
+      LineNumberTable:
+        line 16: 0
+        line 17: 6
+        line 18: 11
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      12     0  this   Lcom/example/math/Operation;
+            0      12     3 symbol   Ljava/lang/String;
+    MethodParameters:
+      Name                           Flags
+      $enum$name                     synthetic
+      $enum$ordinal                  synthetic
+      symbol
+    Signature: #55                          // (Ljava/lang/String;)V
+
+  public java.lang.String getSymbol();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #41                 // Field symbol:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/math/Operation;
+
+  public double apply(double, double);
+    descriptor: (DD)D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=7, args_size=3
+         0: aload_0
+         1: invokevirtual #45                 // Method ordinal:()I
+         4: tableswitch   { // 0 to 5
+                       0: 44
+                       1: 52
+                       2: 60
+                       3: 68
+                       4: 92
+                       5: 100
+                 default: 110
+            }
+        44: dload_1
+        45: dload_3
+        46: dadd
+        47: dstore        5
+        49: goto          127
+        52: dload_1
+        53: dload_3
+        54: dsub
+        55: dstore        5
+        57: goto          127
+        60: dload_1
+        61: dload_3
+        62: dmul
+        63: dstore        5
+        65: goto          127
+        68: dload_3
+        69: dconst_0
+        70: dcmpl
+        71: ifne          84
+        74: new           #49                 // class java/lang/ArithmeticException
+        77: dup
+        78: ldc           #51                 // String Division par zéro
+        80: invokespecial #53                 // Method java/lang/ArithmeticException."<init>":(Ljava/lang/String;)V
+        83: athrow
+        84: dload_1
+        85: dload_3
+        86: ddiv
+        87: dstore        5
+        89: goto          127
+        92: dload_1
+        93: dload_3
+        94: drem
+        95: dstore        5
+        97: goto          127
+       100: dload_1
+       101: dload_3
+       102: invokestatic  #56                 // Method java/lang/Math.pow:(DD)D
+       105: dstore        5
+       107: goto          127
+       110: new           #62                 // class java/lang/IllegalStateException
+       113: dup
+       114: aload_0
+       115: invokestatic  #64                 // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       118: invokedynamic #69,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       123: invokespecial #73                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+       126: athrow
+       127: dload         5
+       129: dreturn
+      LineNumberTable:
+        line 26: 0
+        line 28: 44
+        line 29: 49
+        line 31: 52
+        line 32: 57
+        line 34: 60
+        line 35: 65
+        line 37: 68
+        line 38: 74
+        line 40: 84
+        line 41: 89
+        line 43: 92
+        line 44: 97
+        line 46: 100
+        line 47: 107
+        line 49: 110
+        line 51: 127
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           49       3     5 result   D
+           57       3     5 result   D
+           65       3     5 result   D
+           89       3     5 result   D
+           97       3     5 result   D
+          107       3     5 result   D
+            0     130     0  this   Lcom/example/math/Operation;
+            0     130     1     a   D
+            0     130     3     b   D
+          127       3     5 result   D
+      StackMapTable: number_of_entries = 9
+        frame_type = 44 /* same */
+        frame_type = 7 /* same */
+        frame_type = 7 /* same */
+        frame_type = 7 /* same */
+        frame_type = 15 /* same */
+        frame_type = 7 /* same */
+        frame_type = 7 /* same */
+        frame_type = 9 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 16
+          locals = [ double ]
+    MethodParameters:
+      Name                           Flags
+      a
+      b
+
+  public static com.example.math.Operation fromSymbol(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcom/example/math/Operation;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=5, args_size=1
+         0: invokestatic  #74                 // Method values:()[Lcom/example/math/Operation;
+         3: astore_1
+         4: aload_1
+         5: arraylength
+         6: istore_2
+         7: iconst_0
+         8: istore_3
+         9: iload_3
+        10: iload_2
+        11: if_icmpge     40
+        14: aload_1
+        15: iload_3
+        16: aaload
+        17: astore        4
+        19: aload         4
+        21: getfield      #41                 // Field symbol:Ljava/lang/String;
+        24: aload_0
+        25: invokevirtual #78                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        28: ifeq          34
+        31: aload         4
+        33: areturn
+        34: iinc          3, 1
+        37: goto          9
+        40: new           #82                 // class java/lang/IllegalArgumentException
+        43: dup
+        44: aload_0
+        45: invokedynamic #84,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        50: invokespecial #85                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+        53: athrow
+      LineNumberTable:
+        line 55: 0
+        line 56: 19
+        line 57: 31
+        line 55: 34
+        line 60: 40
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           19      15     4    op   Lcom/example/math/Operation;
+            0      54     0 symbol   Ljava/lang/String;
+      StackMapTable: number_of_entries = 3
+        frame_type = 254 /* append */
+          offset_delta = 9
+          locals = [ class "[Lcom/example/math/Operation;", int, int ]
+        frame_type = 24 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 5
+    MethodParameters:
+      Name                           Flags
+      symbol
+
+  private static com.example.math.Operation[] $values();
+    descriptor: ()[Lcom/example/math/Operation;
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=0, args_size=0
+         0: bipush        6
+         2: anewarray     #1                  // class com/example/math/Operation
+         5: dup
+         6: iconst_0
+         7: getstatic     #3                  // Field ADD:Lcom/example/math/Operation;
+        10: aastore
+        11: dup
+        12: iconst_1
+        13: getstatic     #7                  // Field SUBTRACT:Lcom/example/math/Operation;
+        16: aastore
+        17: dup
+        18: iconst_2
+        19: getstatic     #10                 // Field MULTIPLY:Lcom/example/math/Operation;
+        22: aastore
+        23: dup
+        24: iconst_3
+        25: getstatic     #13                 // Field DIVIDE:Lcom/example/math/Operation;
+        28: aastore
+        29: dup
+        30: iconst_4
+        31: getstatic     #16                 // Field MODULO:Lcom/example/math/Operation;
+        34: aastore
+        35: dup
+        36: iconst_5
+        37: getstatic     #19                 // Field POWER:Lcom/example/math/Operation;
+        40: aastore
+        41: areturn
+      LineNumberTable:
+        line 6: 0
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=5, locals=0, args_size=0
+         0: new           #1                  // class com/example/math/Operation
+         3: dup
+         4: ldc           #86                 // String ADD
+         6: iconst_0
+         7: ldc           #87                 // String +
+         9: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        12: putstatic     #3                  // Field ADD:Lcom/example/math/Operation;
+        15: new           #1                  // class com/example/math/Operation
+        18: dup
+        19: ldc           #92                 // String SUBTRACT
+        21: iconst_1
+        22: ldc           #93                 // String -
+        24: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        27: putstatic     #7                  // Field SUBTRACT:Lcom/example/math/Operation;
+        30: new           #1                  // class com/example/math/Operation
+        33: dup
+        34: ldc           #95                 // String MULTIPLY
+        36: iconst_2
+        37: ldc           #96                 // String *
+        39: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        42: putstatic     #10                 // Field MULTIPLY:Lcom/example/math/Operation;
+        45: new           #1                  // class com/example/math/Operation
+        48: dup
+        49: ldc           #98                 // String DIVIDE
+        51: iconst_3
+        52: ldc           #99                 // String /
+        54: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        57: putstatic     #13                 // Field DIVIDE:Lcom/example/math/Operation;
+        60: new           #1                  // class com/example/math/Operation
+        63: dup
+        64: ldc           #101                // String MODULO
+        66: iconst_4
+        67: ldc           #102                // String %
+        69: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        72: putstatic     #16                 // Field MODULO:Lcom/example/math/Operation;
+        75: new           #1                  // class com/example/math/Operation
+        78: dup
+        79: ldc           #104                // String POWER
+        81: iconst_5
+        82: ldc           #105                // String ^
+        84: invokespecial #89                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        87: putstatic     #19                 // Field POWER:Lcom/example/math/Operation;
+        90: invokestatic  #107                // Method $values:()[Lcom/example/math/Operation;
+        93: putstatic     #22                 // Field $VALUES:[Lcom/example/math/Operation;
+        96: return
+      LineNumberTable:
+        line 7: 0
+        line 8: 15
+        line 9: 30
+        line 10: 45
+        line 11: 60
+        line 12: 75
+        line 6: 90
+}
+Signature: #132                         // Ljava/lang/Enum<Lcom/example/math/Operation;>;
+SourceFile: "Operation.java"
+BootstrapMethods:
+  0: #140 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #136 Opération inconnue : \u0001
+  1: #140 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #138 Symbole inconnu : \u0001
+InnerClasses:
+  public static final #151= #147 of #149; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

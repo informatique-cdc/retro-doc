@@ -1,0 +1,160 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"30064772497" [label = <&lt;operator&gt;.assignment, 7<BR/>Operation.ADD = ADD(&quot;+&quot;)> ]
+"30064772500" [label = <&lt;init&gt;, 7<BR/>com.example.math.Operation(&quot;ADD&quot;, 0, &quot;+&quot;)> ]
+"30064772502" [label = <&lt;operator&gt;.assignment, 8<BR/>Operation.SUBTRACT = SUBTRACT(&quot;-&quot;)> ]
+"30064772505" [label = <&lt;init&gt;, 8<BR/>com.example.math.Operation(&quot;SUBTRACT&quot;, 1, &quot;-&quot;)> ]
+"30064772507" [label = <&lt;operator&gt;.assignment, 9<BR/>Operation.MULTIPLY = MULTIPLY(&quot;*&quot;)> ]
+"30064772510" [label = <&lt;init&gt;, 9<BR/>com.example.math.Operation(&quot;MULTIPLY&quot;, 2, &quot;*&quot;)> ]
+"30064772512" [label = <&lt;operator&gt;.assignment, 10<BR/>Operation.DIVIDE = DIVIDE(&quot;/&quot;)> ]
+"30064772515" [label = <&lt;init&gt;, 10<BR/>com.example.math.Operation(&quot;DIVIDE&quot;, 3, &quot;/&quot;)> ]
+"30064772517" [label = <&lt;operator&gt;.assignment, 11<BR/>Operation.MODULO = MODULO(&quot;%&quot;)> ]
+"30064772520" [label = <&lt;init&gt;, 11<BR/>com.example.math.Operation(&quot;MODULO&quot;, 4, &quot;%&quot;)> ]
+"30064772522" [label = <&lt;operator&gt;.assignment, 12<BR/>Operation.POWER = POWER(&quot;^&quot;)> ]
+"30064772525" [label = <&lt;init&gt;, 12<BR/>com.example.math.Operation(&quot;POWER&quot;, 5, &quot;^&quot;)> ]
+"30064772527" [label = <&lt;operator&gt;.assignment, 6<BR/>$VALUES = {ADD, SUBTRACT, MULTIPLY, DIVIDE, MOD...> ]
+"30064772498" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"30064772499" [label = <&lt;operator&gt;.alloc, 7<BR/>ADD(&quot;+&quot;)> ]
+"30064772501" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"30064772503" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"30064772504" [label = <&lt;operator&gt;.alloc, 8<BR/>SUBTRACT(&quot;-&quot;)> ]
+"30064772506" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"30064772508" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"30064772509" [label = <&lt;operator&gt;.alloc, 9<BR/>MULTIPLY(&quot;*&quot;)> ]
+"30064772511" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"30064772513" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"30064772514" [label = <&lt;operator&gt;.alloc, 10<BR/>DIVIDE(&quot;/&quot;)> ]
+"30064772516" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"30064772518" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"30064772519" [label = <&lt;operator&gt;.alloc, 11<BR/>MODULO(&quot;%&quot;)> ]
+"30064772521" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"30064772523" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"30064772524" [label = <&lt;operator&gt;.alloc, 12<BR/>POWER(&quot;^&quot;)> ]
+"30064772526" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"30064772528" [label = <&lt;operator&gt;.fieldAccess, 6<BR/>Operation.$VALUES> ]
+"30064772529" [label = <&lt;operator&gt;.arrayInitializer, 6<BR/>{ADD, SUBTRACT, MULTIPLY, DIVIDE, MODULO, POWER}> ]
+"176093659170" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575149" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"176093659171" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575150" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"176093659172" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575151" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"176093659173" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575152" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"176093659174" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575153" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"176093659175" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575154" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"176093659176" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575155" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"176093659177" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575156" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"176093659178" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575157" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"176093659179" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575158" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"176093659180" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575159" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"176093659181" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575160" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"176093659182" [label = <TYPE_REF, 6<BR/>Operation> ]
+"55834575161" [label = <FIELD_IDENTIFIER, 6<BR/>$VALUES> ]
+"30064772530" [label = <&lt;operator&gt;.fieldAccess, 7<BR/>Operation.ADD> ]
+"30064772531" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Operation.SUBTRACT> ]
+"30064772532" [label = <&lt;operator&gt;.fieldAccess, 9<BR/>Operation.MULTIPLY> ]
+"30064772533" [label = <&lt;operator&gt;.fieldAccess, 10<BR/>Operation.DIVIDE> ]
+"30064772534" [label = <&lt;operator&gt;.fieldAccess, 11<BR/>Operation.MODULO> ]
+"30064772535" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>Operation.POWER> ]
+"176093659183" [label = <TYPE_REF, 7<BR/>Operation> ]
+"55834575162" [label = <FIELD_IDENTIFIER, 7<BR/>ADD> ]
+"176093659184" [label = <TYPE_REF, 8<BR/>Operation> ]
+"55834575163" [label = <FIELD_IDENTIFIER, 8<BR/>SUBTRACT> ]
+"176093659185" [label = <TYPE_REF, 9<BR/>Operation> ]
+"55834575164" [label = <FIELD_IDENTIFIER, 9<BR/>MULTIPLY> ]
+"176093659186" [label = <TYPE_REF, 10<BR/>Operation> ]
+"55834575165" [label = <FIELD_IDENTIFIER, 10<BR/>DIVIDE> ]
+"176093659187" [label = <TYPE_REF, 11<BR/>Operation> ]
+"55834575166" [label = <FIELD_IDENTIFIER, 11<BR/>MODULO> ]
+"176093659188" [label = <TYPE_REF, 12<BR/>Operation> ]
+"55834575167" [label = <FIELD_IDENTIFIER, 12<BR/>POWER> ]
+"107374182527" [label = <METHOD, 6<BR/>&lt;clinit&gt;> ]
+"124554051711" [label = <METHOD_RETURN, 6<BR/>void> ]
+  "30064772497" -> "176093659171" 
+  "30064772500" -> "176093659172" 
+  "30064772502" -> "176093659173" 
+  "30064772505" -> "176093659174" 
+  "30064772507" -> "176093659175" 
+  "30064772510" -> "176093659176" 
+  "30064772512" -> "176093659177" 
+  "30064772515" -> "176093659178" 
+  "30064772517" -> "176093659179" 
+  "30064772520" -> "176093659180" 
+  "30064772522" -> "176093659181" 
+  "30064772525" -> "176093659182" 
+  "30064772527" -> "124554051711" 
+  "30064772498" -> "30064772499" 
+  "30064772499" -> "30064772497" 
+  "30064772501" -> "30064772500" 
+  "30064772503" -> "30064772504" 
+  "30064772504" -> "30064772502" 
+  "30064772506" -> "30064772505" 
+  "30064772508" -> "30064772509" 
+  "30064772509" -> "30064772507" 
+  "30064772511" -> "30064772510" 
+  "30064772513" -> "30064772514" 
+  "30064772514" -> "30064772512" 
+  "30064772516" -> "30064772515" 
+  "30064772518" -> "30064772519" 
+  "30064772519" -> "30064772517" 
+  "30064772521" -> "30064772520" 
+  "30064772523" -> "30064772524" 
+  "30064772524" -> "30064772522" 
+  "30064772526" -> "30064772525" 
+  "30064772528" -> "176093659183" 
+  "30064772529" -> "30064772527" 
+  "176093659170" -> "55834575149" 
+  "55834575149" -> "30064772498" 
+  "176093659171" -> "55834575150" 
+  "55834575150" -> "30064772501" 
+  "176093659172" -> "55834575151" 
+  "55834575151" -> "30064772503" 
+  "176093659173" -> "55834575152" 
+  "55834575152" -> "30064772506" 
+  "176093659174" -> "55834575153" 
+  "55834575153" -> "30064772508" 
+  "176093659175" -> "55834575154" 
+  "55834575154" -> "30064772511" 
+  "176093659176" -> "55834575155" 
+  "55834575155" -> "30064772513" 
+  "176093659177" -> "55834575156" 
+  "55834575156" -> "30064772516" 
+  "176093659178" -> "55834575157" 
+  "55834575157" -> "30064772518" 
+  "176093659179" -> "55834575158" 
+  "55834575158" -> "30064772521" 
+  "176093659180" -> "55834575159" 
+  "55834575159" -> "30064772523" 
+  "176093659181" -> "55834575160" 
+  "55834575160" -> "30064772526" 
+  "176093659182" -> "55834575161" 
+  "55834575161" -> "30064772528" 
+  "30064772530" -> "176093659184" 
+  "30064772531" -> "176093659185" 
+  "30064772532" -> "176093659186" 
+  "30064772533" -> "176093659187" 
+  "30064772534" -> "176093659188" 
+  "30064772535" -> "30064772529" 
+  "176093659183" -> "55834575162" 
+  "55834575162" -> "30064772530" 
+  "176093659184" -> "55834575163" 
+  "55834575163" -> "30064772531" 
+  "176093659185" -> "55834575164" 
+  "55834575164" -> "30064772532" 
+  "176093659186" -> "55834575165" 
+  "55834575165" -> "30064772533" 
+  "176093659187" -> "55834575166" 
+  "55834575166" -> "30064772534" 
+  "176093659188" -> "55834575167" 
+  "55834575167" -> "30064772535" 
+  "107374182527" -> "176093659170" 
+}

@@ -1,0 +1,32 @@
+digraph "fibonacci" {  
+node [shape="rect"];  
+"30064772113" [label = <&lt;operator&gt;.assignment, 30<BR/>long previous = 0> ]
+"30064772114" [label = <&lt;operator&gt;.assignment, 31<BR/>long current = 1> ]
+"141733920846" [label = <RETURN, 37<BR/>return current;> ]
+"30064772112" [label = <&lt;operator&gt;.lessEqualsThan, 27<BR/>n &lt;= 0> ]
+"30064772116" [label = <&lt;operator&gt;.lessEqualsThan, 32<BR/>i &lt;= n> ]
+"30064772117" [label = <&lt;operator&gt;.postIncrement, 32<BR/>i++> ]
+"141733920845" [label = <RETURN, 28<BR/>return 0;> ]
+"30064772115" [label = <&lt;operator&gt;.assignment, 32<BR/>int i = 2> ]
+"30064772118" [label = <&lt;operator&gt;.assignment, 33<BR/>long next = previous + current> ]
+"30064772120" [label = <&lt;operator&gt;.assignment, 34<BR/>previous = current> ]
+"30064772121" [label = <&lt;operator&gt;.assignment, 35<BR/>current = next> ]
+"30064772119" [label = <&lt;operator&gt;.addition, 33<BR/>previous + current> ]
+"107374182496" [label = <METHOD, 26<BR/>fibonacci> ]
+"124554051680" [label = <METHOD_RETURN, 26<BR/>long> ]
+  "30064772113" -> "30064772114" 
+  "30064772114" -> "30064772115" 
+  "141733920846" -> "124554051680" 
+  "30064772112" -> "141733920845" 
+  "30064772112" -> "30064772113" 
+  "30064772116" -> "30064772119" 
+  "30064772116" -> "141733920846" 
+  "30064772117" -> "30064772116" 
+  "141733920845" -> "124554051680" 
+  "30064772115" -> "30064772116" 
+  "30064772118" -> "30064772120" 
+  "30064772120" -> "30064772121" 
+  "30064772121" -> "30064772117" 
+  "30064772119" -> "30064772118" 
+  "107374182496" -> "30064772112" 
+}

@@ -1,0 +1,349 @@
+{
+  "method": "com.example.math.Matrix.identity:com.example.math.Matrix(int)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static Matrix identity(int size)",
+      "line": 30,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "m",
+      "line": 31,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "CALL",
+      "label": "new Matrix(size, size)",
+      "line": 31,
+      "column": 20,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "Matrix m = new Matrix(size, size)",
+      "line": 31,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "m",
+      "line": 31,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "size",
+      "line": 31,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "size",
+      "line": 31,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "new Matrix(size, size)",
+      "line": 31,
+      "column": null,
+      "method_full_name": "com.example.math.Matrix.<init>:void(int,int)"
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 32,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 32,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "int i = 0",
+      "line": 32,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 11,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 32,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "size",
+      "line": 32,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "i < size",
+      "line": 32,
+      "column": 25,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "m",
+      "line": 33,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "FIELD_IDENTIFIER",
+      "label": "data",
+      "line": 33,
+      "column": 15,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "m.data",
+      "line": 33,
+      "column": 13,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 33,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "m.data[i]",
+      "line": 33,
+      "column": 13,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 33,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "m.data[i][i]",
+      "line": 33,
+      "column": 13,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 21,
+      "type": "LITERAL",
+      "label": "1.0",
+      "line": 33,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "m.data[i][i] = 1.0",
+      "line": 33,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 23,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 32,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "i++",
+      "line": 32,
+      "column": 35,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "m",
+      "line": 35,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "RETURN",
+      "label": "return m;",
+      "line": 35,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "exit",
+      "label": "RET",
+      "line": 30,
+      "column": 19,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 25
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 11
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    }
+  ],
+  "metrics": {
+    "nodes_count": 28,
+    "edges_count": 28,
+    "cyclomatic_complexity": 2,
+    "branch_nodes": 1
+  }
+}

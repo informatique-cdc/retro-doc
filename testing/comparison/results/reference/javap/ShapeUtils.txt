@@ -1,0 +1,531 @@
+  Compiled from "ShapeUtils.java"
+public final class com.example.geometry.ShapeUtils
+  minor version: 0
+  major version: 65
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #97                         // com/example/geometry/ShapeUtils
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 7, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = InterfaceMethodref #8.#9         // java/util/List.iterator:()Ljava/util/Iterator;
+    #8 = Class              #10           // java/util/List
+    #9 = NameAndType        #11:#12       // iterator:()Ljava/util/Iterator;
+   #10 = Utf8               java/util/List
+   #11 = Utf8               iterator
+   #12 = Utf8               ()Ljava/util/Iterator;
+   #13 = InterfaceMethodref #14.#15       // java/util/Iterator.hasNext:()Z
+   #14 = Class              #16           // java/util/Iterator
+   #15 = NameAndType        #17:#18       // hasNext:()Z
+   #16 = Utf8               java/util/Iterator
+   #17 = Utf8               hasNext
+   #18 = Utf8               ()Z
+   #19 = InterfaceMethodref #14.#20       // java/util/Iterator.next:()Ljava/lang/Object;
+   #20 = NameAndType        #21:#22       // next:()Ljava/lang/Object;
+   #21 = Utf8               next
+   #22 = Utf8               ()Ljava/lang/Object;
+   #23 = Class              #24           // com/example/geometry/Shape
+   #24 = Utf8               com/example/geometry/Shape
+   #25 = InterfaceMethodref #23.#26       // com/example/geometry/Shape.area:()D
+   #26 = NameAndType        #27:#28       // area:()D
+   #27 = Utf8               area
+   #28 = Utf8               ()D
+   #29 = InterfaceMethodref #8.#30        // java/util/List.isEmpty:()Z
+   #30 = NameAndType        #31:#18       // isEmpty:()Z
+   #31 = Utf8               isEmpty
+   #32 = InterfaceMethodref #8.#33        // java/util/List.get:(I)Ljava/lang/Object;
+   #33 = NameAndType        #34:#35       // get:(I)Ljava/lang/Object;
+   #34 = Utf8               get
+   #35 = Utf8               (I)Ljava/lang/Object;
+   #36 = InterfaceMethodref #23.#37       // com/example/geometry/Shape.isLargerThan:(Lcom/example/geometry/Shape;)Z
+   #37 = NameAndType        #38:#39       // isLargerThan:(Lcom/example/geometry/Shape;)Z
+   #38 = Utf8               isLargerThan
+   #39 = Utf8               (Lcom/example/geometry/Shape;)Z
+   #40 = Class              #41           // java/util/ArrayList
+   #41 = Utf8               java/util/ArrayList
+   #42 = Methodref          #40.#43       // java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+   #43 = NameAndType        #5:#44        // "<init>":(Ljava/util/Collection;)V
+   #44 = Utf8               (Ljava/util/Collection;)V
+   #45 = InvokeDynamic      #0:#46        // #0:applyAsDouble:()Ljava/util/function/ToDoubleFunction;
+   #46 = NameAndType        #47:#48       // applyAsDouble:()Ljava/util/function/ToDoubleFunction;
+   #47 = Utf8               applyAsDouble
+   #48 = Utf8               ()Ljava/util/function/ToDoubleFunction;
+   #49 = InterfaceMethodref #50.#51       // java/util/Comparator.comparingDouble:(Ljava/util/function/ToDoubleFunction;)Ljava/util/Comparator;
+   #50 = Class              #52           // java/util/Comparator
+   #51 = NameAndType        #53:#54       // comparingDouble:(Ljava/util/function/ToDoubleFunction;)Ljava/util/Comparator;
+   #52 = Utf8               java/util/Comparator
+   #53 = Utf8               comparingDouble
+   #54 = Utf8               (Ljava/util/function/ToDoubleFunction;)Ljava/util/Comparator;
+   #55 = InterfaceMethodref #8.#56        // java/util/List.sort:(Ljava/util/Comparator;)V
+   #56 = NameAndType        #57:#58       // sort:(Ljava/util/Comparator;)V
+   #57 = Utf8               sort
+   #58 = Utf8               (Ljava/util/Comparator;)V
+   #59 = InterfaceMethodref #8.#60        // java/util/List.stream:()Ljava/util/stream/Stream;
+   #60 = NameAndType        #61:#62       // stream:()Ljava/util/stream/Stream;
+   #61 = Utf8               stream
+   #62 = Utf8               ()Ljava/util/stream/Stream;
+   #63 = InvokeDynamic      #1:#64        // #1:test:(D)Ljava/util/function/Predicate;
+   #64 = NameAndType        #65:#66       // test:(D)Ljava/util/function/Predicate;
+   #65 = Utf8               test
+   #66 = Utf8               (D)Ljava/util/function/Predicate;
+   #67 = InterfaceMethodref #68.#69       // java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+   #68 = Class              #70           // java/util/stream/Stream
+   #69 = NameAndType        #71:#72       // filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+   #70 = Utf8               java/util/stream/Stream
+   #71 = Utf8               filter
+   #72 = Utf8               (Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+   #73 = InvokeDynamic      #2:#74        // #2:apply:()Ljava/util/function/Function;
+   #74 = NameAndType        #75:#76       // apply:()Ljava/util/function/Function;
+   #75 = Utf8               apply
+   #76 = Utf8               ()Ljava/util/function/Function;
+   #77 = InterfaceMethodref #68.#78       // java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #78 = NameAndType        #79:#80       // map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #79 = Utf8               map
+   #80 = Utf8               (Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #81 = Methodref          #82.#83       // java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+   #82 = Class              #84           // java/util/stream/Collectors
+   #83 = NameAndType        #85:#86       // toList:()Ljava/util/stream/Collector;
+   #84 = Utf8               java/util/stream/Collectors
+   #85 = Utf8               toList
+   #86 = Utf8               ()Ljava/util/stream/Collector;
+   #87 = InterfaceMethodref #68.#88       // java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+   #88 = NameAndType        #89:#90       // collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+   #89 = Utf8               collect
+   #90 = Utf8               (Ljava/util/stream/Collector;)Ljava/lang/Object;
+   #91 = Class              #92           // com/example/geometry/Circle
+   #92 = Utf8               com/example/geometry/Circle
+   #93 = Class              #94           // com/example/geometry/Square
+   #94 = Utf8               com/example/geometry/Square
+   #95 = Class              #96           // com/example/geometry/Rectangle
+   #96 = Utf8               com/example/geometry/Rectangle
+   #97 = Class              #98           // com/example/geometry/ShapeUtils
+   #98 = Utf8               com/example/geometry/ShapeUtils
+   #99 = Utf8               Code
+  #100 = Utf8               LineNumberTable
+  #101 = Utf8               LocalVariableTable
+  #102 = Utf8               this
+  #103 = Utf8               Lcom/example/geometry/ShapeUtils;
+  #104 = Utf8               totalArea
+  #105 = Utf8               (Ljava/util/List;)D
+  #106 = Utf8               s
+  #107 = Utf8               Lcom/example/geometry/Shape;
+  #108 = Utf8               shapes
+  #109 = Utf8               Ljava/util/List;
+  #110 = Utf8               total
+  #111 = Utf8               D
+  #112 = Utf8               LocalVariableTypeTable
+  #113 = Utf8               Ljava/util/List<+Lcom/example/geometry/Shape;>;
+  #114 = Utf8               StackMapTable
+  #115 = Utf8               MethodParameters
+  #116 = Utf8               Signature
+  #117 = Utf8               (Ljava/util/List<+Lcom/example/geometry/Shape;>;)D
+  #118 = Utf8               largest
+  #119 = Utf8               (Ljava/util/List;)Lcom/example/geometry/Shape;
+  #120 = Utf8               best
+  #121 = Utf8               (Ljava/util/List<+Lcom/example/geometry/Shape;>;)Lcom/example/geometry/Shape;
+  #122 = Utf8               sortByArea
+  #123 = Utf8               (Ljava/util/List;)Ljava/util/List;
+  #124 = Utf8               copy
+  #125 = Utf8               Ljava/util/List<Lcom/example/geometry/Shape;>;
+  #126 = Utf8               (Ljava/util/List<+Lcom/example/geometry/Shape;>;)Ljava/util/List<Lcom/example/geometry/Shape;>;
+  #127 = Utf8               namesOfShapesBiggerThan
+  #128 = Utf8               (Ljava/util/List;D)Ljava/util/List;
+  #129 = Utf8               minArea
+  #130 = Utf8               (Ljava/util/List<+Lcom/example/geometry/Shape;>;D)Ljava/util/List<Ljava/lang/String;>;
+  #131 = Utf8               countByType
+  #132 = Utf8               (Ljava/util/List;)[I
+  #133 = Utf8               circles
+  #134 = Utf8               I
+  #135 = Utf8               squares
+  #136 = Utf8               rectangles
+  #137 = Utf8               others
+  #138 = Utf8               (Ljava/util/List<+Lcom/example/geometry/Shape;>;)[I
+  #139 = Utf8               lambda$namesOfShapesBiggerThan$0
+  #140 = Utf8               (DLcom/example/geometry/Shape;)Z
+  #141 = Utf8               SourceFile
+  #142 = Utf8               ShapeUtils.java
+  #143 = Utf8               BootstrapMethods
+  #144 = MethodType         #145          //  (Ljava/lang/Object;)D
+  #145 = Utf8               (Ljava/lang/Object;)D
+  #146 = MethodHandle       9:#25         // REF_invokeInterface com/example/geometry/Shape.area:()D
+  #147 = MethodType         #148          //  (Lcom/example/geometry/Shape;)D
+  #148 = Utf8               (Lcom/example/geometry/Shape;)D
+  #149 = MethodType         #150          //  (Ljava/lang/Object;)Z
+  #150 = Utf8               (Ljava/lang/Object;)Z
+  #151 = MethodHandle       6:#152        // REF_invokeStatic com/example/geometry/ShapeUtils.lambda$namesOfShapesBiggerThan$0:(DLcom/example/geometry/Shape;)Z
+  #152 = Methodref          #97.#153      // com/example/geometry/ShapeUtils.lambda$namesOfShapesBiggerThan$0:(DLcom/example/geometry/Shape;)Z
+  #153 = NameAndType        #139:#140     // lambda$namesOfShapesBiggerThan$0:(DLcom/example/geometry/Shape;)Z
+  #154 = MethodType         #39           //  (Lcom/example/geometry/Shape;)Z
+  #155 = MethodType         #156          //  (Ljava/lang/Object;)Ljava/lang/Object;
+  #156 = Utf8               (Ljava/lang/Object;)Ljava/lang/Object;
+  #157 = MethodHandle       9:#158        // REF_invokeInterface com/example/geometry/Shape.getName:()Ljava/lang/String;
+  #158 = InterfaceMethodref #23.#159      // com/example/geometry/Shape.getName:()Ljava/lang/String;
+  #159 = NameAndType        #160:#161     // getName:()Ljava/lang/String;
+  #160 = Utf8               getName
+  #161 = Utf8               ()Ljava/lang/String;
+  #162 = MethodType         #163          //  (Lcom/example/geometry/Shape;)Ljava/lang/String;
+  #163 = Utf8               (Lcom/example/geometry/Shape;)Ljava/lang/String;
+  #164 = MethodHandle       6:#165        // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #165 = Methodref          #166.#167     // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #166 = Class              #168          // java/lang/invoke/LambdaMetafactory
+  #167 = NameAndType        #169:#170     // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #168 = Utf8               java/lang/invoke/LambdaMetafactory
+  #169 = Utf8               metafactory
+  #170 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #171 = Utf8               InnerClasses
+  #172 = Class              #173          // java/lang/invoke/MethodHandles$Lookup
+  #173 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #174 = Class              #175          // java/lang/invoke/MethodHandles
+  #175 = Utf8               java/lang/invoke/MethodHandles
+  #176 = Utf8               Lookup
+{
+  private com.example.geometry.ShapeUtils();
+    descriptor: ()V
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 13: 0
+        line 14: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/geometry/ShapeUtils;
+
+  public static double totalArea(java.util.List<? extends com.example.geometry.Shape>);
+    descriptor: (Ljava/util/List;)D
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=5, args_size=1
+         0: dconst_0
+         1: dstore_1
+         2: aload_0
+         3: invokeinterface #7,  1            // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+         8: astore_3
+         9: aload_3
+        10: invokeinterface #13,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        15: ifeq          42
+        18: aload_3
+        19: invokeinterface #19,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        24: checkcast     #23                 // class com/example/geometry/Shape
+        27: astore        4
+        29: dload_1
+        30: aload         4
+        32: invokeinterface #25,  1           // InterfaceMethod com/example/geometry/Shape.area:()D
+        37: dadd
+        38: dstore_1
+        39: goto          9
+        42: dload_1
+        43: dreturn
+      LineNumberTable:
+        line 17: 0
+        line 18: 2
+        line 19: 29
+        line 20: 39
+        line 21: 42
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           29      10     4     s   Lcom/example/geometry/Shape;
+            0      44     0 shapes   Ljava/util/List;
+            2      42     1 total   D
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0      44     0 shapes   Ljava/util/List<+Lcom/example/geometry/Shape;>;
+      StackMapTable: number_of_entries = 2
+        frame_type = 253 /* append */
+          offset_delta = 9
+          locals = [ double, class java/util/Iterator ]
+        frame_type = 250 /* chop */
+          offset_delta = 32
+    MethodParameters:
+      Name                           Flags
+      shapes
+    Signature: #117                         // (Ljava/util/List<+Lcom/example/geometry/Shape;>;)D
+
+  public static com.example.geometry.Shape largest(java.util.List<? extends com.example.geometry.Shape>);
+    descriptor: (Ljava/util/List;)Lcom/example/geometry/Shape;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=4, args_size=1
+         0: aload_0
+         1: invokeinterface #29,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+         6: ifeq          11
+         9: aconst_null
+        10: areturn
+        11: aload_0
+        12: iconst_0
+        13: invokeinterface #32,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        18: checkcast     #23                 // class com/example/geometry/Shape
+        21: astore_1
+        22: aload_0
+        23: invokeinterface #7,  1            // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        28: astore_2
+        29: aload_2
+        30: invokeinterface #13,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        35: ifeq          63
+        38: aload_2
+        39: invokeinterface #19,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        44: checkcast     #23                 // class com/example/geometry/Shape
+        47: astore_3
+        48: aload_3
+        49: aload_1
+        50: invokeinterface #36,  2           // InterfaceMethod com/example/geometry/Shape.isLargerThan:(Lcom/example/geometry/Shape;)Z
+        55: ifeq          60
+        58: aload_3
+        59: astore_1
+        60: goto          29
+        63: aload_1
+        64: areturn
+      LineNumberTable:
+        line 25: 0
+        line 26: 9
+        line 28: 11
+        line 29: 22
+        line 30: 48
+        line 31: 58
+        line 33: 60
+        line 34: 63
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           48      12     3     s   Lcom/example/geometry/Shape;
+            0      65     0 shapes   Ljava/util/List;
+           22      43     1  best   Lcom/example/geometry/Shape;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0      65     0 shapes   Ljava/util/List<+Lcom/example/geometry/Shape;>;
+      StackMapTable: number_of_entries = 4
+        frame_type = 11 /* same */
+        frame_type = 253 /* append */
+          offset_delta = 17
+          locals = [ class com/example/geometry/Shape, class java/util/Iterator ]
+        frame_type = 30 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 2
+    MethodParameters:
+      Name                           Flags
+      shapes
+    Signature: #121                         // (Ljava/util/List<+Lcom/example/geometry/Shape;>;)Lcom/example/geometry/Shape;
+
+  public static java.util.List<com.example.geometry.Shape> sortByArea(java.util.List<? extends com.example.geometry.Shape>);
+    descriptor: (Ljava/util/List;)Ljava/util/List;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=2, args_size=1
+         0: new           #40                 // class java/util/ArrayList
+         3: dup
+         4: aload_0
+         5: invokespecial #42                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+         8: astore_1
+         9: aload_1
+        10: invokedynamic #45,  0             // InvokeDynamic #0:applyAsDouble:()Ljava/util/function/ToDoubleFunction;
+        15: invokestatic  #49                 // InterfaceMethod java/util/Comparator.comparingDouble:(Ljava/util/function/ToDoubleFunction;)Ljava/util/Comparator;
+        18: invokeinterface #55,  2           // InterfaceMethod java/util/List.sort:(Ljava/util/Comparator;)V
+        23: aload_1
+        24: areturn
+      LineNumberTable:
+        line 38: 0
+        line 39: 9
+        line 40: 23
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      25     0 shapes   Ljava/util/List;
+            9      16     1  copy   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0      25     0 shapes   Ljava/util/List<+Lcom/example/geometry/Shape;>;
+            9      16     1  copy   Ljava/util/List<Lcom/example/geometry/Shape;>;
+    MethodParameters:
+      Name                           Flags
+      shapes
+    Signature: #126                         // (Ljava/util/List<+Lcom/example/geometry/Shape;>;)Ljava/util/List<Lcom/example/geometry/Shape;>;
+
+  public static java.util.List<java.lang.String> namesOfShapesBiggerThan(java.util.List<? extends com.example.geometry.Shape>, double);
+    descriptor: (Ljava/util/List;D)Ljava/util/List;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=3, args_size=2
+         0: aload_0
+         1: invokeinterface #59,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+         6: dload_1
+         7: invokedynamic #63,  0             // InvokeDynamic #1:test:(D)Ljava/util/function/Predicate;
+        12: invokeinterface #67,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+        17: invokedynamic #73,  0             // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+        22: invokeinterface #77,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+        27: invokestatic  #81                 // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+        30: invokeinterface #87,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+        35: checkcast     #8                  // class java/util/List
+        38: areturn
+      LineNumberTable:
+        line 44: 0
+        line 45: 12
+        line 46: 22
+        line 47: 27
+        line 44: 38
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      39     0 shapes   Ljava/util/List;
+            0      39     1 minArea   D
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0      39     0 shapes   Ljava/util/List<+Lcom/example/geometry/Shape;>;
+    MethodParameters:
+      Name                           Flags
+      shapes
+      minArea
+    Signature: #130                         // (Ljava/util/List<+Lcom/example/geometry/Shape;>;D)Ljava/util/List<Ljava/lang/String;>;
+
+  public static int[] countByType(java.util.List<? extends com.example.geometry.Shape>);
+    descriptor: (Ljava/util/List;)[I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=7, args_size=1
+         0: iconst_0
+         1: istore_1
+         2: iconst_0
+         3: istore_2
+         4: iconst_0
+         5: istore_3
+         6: iconst_0
+         7: istore        4
+         9: aload_0
+        10: invokeinterface #7,  1            // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        15: astore        5
+        17: aload         5
+        19: invokeinterface #13,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        24: ifeq          87
+        27: aload         5
+        29: invokeinterface #19,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        34: checkcast     #23                 // class com/example/geometry/Shape
+        37: astore        6
+        39: aload         6
+        41: instanceof    #91                 // class com/example/geometry/Circle
+        44: ifeq          53
+        47: iinc          1, 1
+        50: goto          84
+        53: aload         6
+        55: instanceof    #93                 // class com/example/geometry/Square
+        58: ifeq          67
+        61: iinc          2, 1
+        64: goto          84
+        67: aload         6
+        69: instanceof    #95                 // class com/example/geometry/Rectangle
+        72: ifeq          81
+        75: iinc          3, 1
+        78: goto          84
+        81: iinc          4, 1
+        84: goto          17
+        87: iconst_4
+        88: newarray       int
+        90: dup
+        91: iconst_0
+        92: iload_1
+        93: iastore
+        94: dup
+        95: iconst_1
+        96: iload_2
+        97: iastore
+        98: dup
+        99: iconst_2
+       100: iload_3
+       101: iastore
+       102: dup
+       103: iconst_3
+       104: iload         4
+       106: iastore
+       107: areturn
+      LineNumberTable:
+        line 52: 0
+        line 53: 2
+        line 54: 4
+        line 55: 6
+        line 56: 9
+        line 57: 39
+        line 58: 47
+        line 59: 53
+        line 60: 61
+        line 61: 67
+        line 62: 75
+        line 64: 81
+        line 66: 84
+        line 67: 87
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           39      45     6     s   Lcom/example/geometry/Shape;
+            0     108     0 shapes   Ljava/util/List;
+            2     106     1 circles   I
+            4     104     2 squares   I
+            6     102     3 rectangles   I
+            9      99     4 others   I
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0     108     0 shapes   Ljava/util/List<+Lcom/example/geometry/Shape;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 255 /* full_frame */
+          offset_delta = 17
+          locals = [ class java/util/List, int, int, int, int, class java/util/Iterator ]
+          stack = []
+        frame_type = 252 /* append */
+          offset_delta = 35
+          locals = [ class com/example/geometry/Shape ]
+        frame_type = 13 /* same */
+        frame_type = 13 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 2
+        frame_type = 250 /* chop */
+          offset_delta = 2
+    MethodParameters:
+      Name                           Flags
+      shapes
+    Signature: #138                         // (Ljava/util/List<+Lcom/example/geometry/Shape;>;)[I
+
+  private static boolean lambda$namesOfShapesBiggerThan$0(double, com.example.geometry.Shape);
+    descriptor: (DLcom/example/geometry/Shape;)Z
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=3, args_size=2
+         0: aload_2
+         1: invokeinterface #25,  1           // InterfaceMethod com/example/geometry/Shape.area:()D
+         6: dload_0
+         7: dcmpl
+         8: ifle          15
+        11: iconst_1
+        12: goto          16
+        15: iconst_0
+        16: ireturn
+      LineNumberTable:
+        line 45: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      17     0 minArea   D
+            0      17     2     s   Lcom/example/geometry/Shape;
+      StackMapTable: number_of_entries = 2
+        frame_type = 15 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+}
+SourceFile: "ShapeUtils.java"
+BootstrapMethods:
+  0: #164 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #144 (Ljava/lang/Object;)D
+      #146 REF_invokeInterface com/example/geometry/Shape.area:()D
+      #147 (Lcom/example/geometry/Shape;)D
+  1: #164 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #149 (Ljava/lang/Object;)Z
+      #151 REF_invokeStatic com/example/geometry/ShapeUtils.lambda$namesOfShapesBiggerThan$0:(DLcom/example/geometry/Shape;)Z
+      #154 (Lcom/example/geometry/Shape;)Z
+  2: #164 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #155 (Ljava/lang/Object;)Ljava/lang/Object;
+      #157 REF_invokeInterface com/example/geometry/Shape.getName:()Ljava/lang/String;
+      #162 (Lcom/example/geometry/Shape;)Ljava/lang/String;
+InnerClasses:
+  public static final #176= #172 of #174; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

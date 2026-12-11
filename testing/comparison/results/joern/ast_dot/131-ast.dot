@@ -1,0 +1,104 @@
+digraph "variance" {  
+node [shape="rect"];  
+"107374182531" [label = <METHOD, 42<BR/>variance> ]
+"111669149884" [label = <PARAM, 42<BR/>this> ]
+"25769804093" [label = <BLOCK, 42<BR/>&lt;empty&gt;> ]
+"94489280704" [label = <LOCAL, 43<BR/>double m: double> ]
+"30064772576" [label = <&lt;operator&gt;.assignment, 43<BR/>double m = mean()> ]
+"68719477965" [label = <IDENTIFIER, 43<BR/>m<BR/>double m = mean()> ]
+"30064772577" [label = <mean, 43<BR/>this.mean()> ]
+"68719477928" [label = <IDENTIFIER, 43<BR/>this<BR/>this.mean()> ]
+"94489280705" [label = <LOCAL, 44<BR/>double acc: double> ]
+"30064772578" [label = <&lt;operator&gt;.assignment, 44<BR/>double acc = 0> ]
+"68719477966" [label = <IDENTIFIER, 44<BR/>acc<BR/>double acc = 0> ]
+"90194313571" [label = <LITERAL, 44<BR/>0<BR/>double acc = 0> ]
+"47244640391" [label = <CONTROL_STRUCTURE, 45<BR/>FOR<BR/>for (double v : values) { double diff = v -...> ]
+"94489280706" [label = <LOCAL, 45<BR/>$idx1: int> ]
+"30064772579" [label = <&lt;operator&gt;.assignment, 45<BR/>int $idx1 = 0> ]
+"68719477967" [label = <IDENTIFIER, 45<BR/>$idx1<BR/>int $idx1 = 0> ]
+"90194313572" [label = <LITERAL, 45<BR/>0<BR/>int $idx1 = 0> ]
+"30064772580" [label = <&lt;operator&gt;.lessThan, 45<BR/>$idx1 &lt; values.length> ]
+"68719477968" [label = <IDENTIFIER, 45<BR/>$idx1<BR/>$idx1 &lt; values.length> ]
+"30064772581" [label = <&lt;operator&gt;.sizeOf, 45<BR/>values.length> ]
+"68719477969" [label = <IDENTIFIER, 45<BR/>values<BR/>values.length> ]
+"30064772582" [label = <&lt;operator&gt;.postIncrement, 45<BR/>$idx1++> ]
+"68719477970" [label = <IDENTIFIER, 45<BR/>$idx1<BR/>$idx1++> ]
+"25769804094" [label = <BLOCK, 45<BR/>&lt;empty&gt;> ]
+"94489280707" [label = <LOCAL, 45<BR/>v: double> ]
+"30064772583" [label = <&lt;operator&gt;.assignment, 45<BR/>&lt;empty&gt;> ]
+"68719477971" [label = <IDENTIFIER, 45<BR/>v<BR/>&lt;empty&gt;> ]
+"30064772584" [label = <&lt;operator&gt;.indexAccess, 45<BR/>&lt;empty&gt;> ]
+"68719477972" [label = <IDENTIFIER, 45<BR/>values<BR/>&lt;empty&gt;> ]
+"68719477973" [label = <IDENTIFIER, 45<BR/>$idx1<BR/>&lt;empty&gt;> ]
+"94489280708" [label = <LOCAL, 46<BR/>double diff: double> ]
+"30064772585" [label = <&lt;operator&gt;.assignment, 46<BR/>double diff = v - m> ]
+"68719477974" [label = <IDENTIFIER, 46<BR/>diff<BR/>double diff = v - m> ]
+"30064772586" [label = <&lt;operator&gt;.subtraction, 46<BR/>v - m> ]
+"68719477975" [label = <IDENTIFIER, 46<BR/>v<BR/>v - m> ]
+"68719477976" [label = <IDENTIFIER, 46<BR/>m<BR/>v - m> ]
+"30064772587" [label = <&lt;operator&gt;.assignmentPlus, 47<BR/>acc += diff * diff> ]
+"68719477977" [label = <IDENTIFIER, 47<BR/>acc<BR/>acc += diff * diff> ]
+"30064772588" [label = <&lt;operator&gt;.multiplication, 47<BR/>diff * diff> ]
+"68719477978" [label = <IDENTIFIER, 47<BR/>diff<BR/>diff * diff> ]
+"68719477979" [label = <IDENTIFIER, 47<BR/>diff<BR/>diff * diff> ]
+"141733920883" [label = <RETURN, 49<BR/>return acc / values.length;> ]
+"30064772589" [label = <&lt;operator&gt;.division, 49<BR/>acc / values.length> ]
+"68719477980" [label = <IDENTIFIER, 49<BR/>acc<BR/>acc / values.length> ]
+"30064772590" [label = <&lt;operator&gt;.sizeOf, 49<BR/>values.length> ]
+"30064772591" [label = <&lt;operator&gt;.fieldAccess, 49<BR/>this.values> ]
+"68719477981" [label = <IDENTIFIER, 49<BR/>this<BR/>values.length> ]
+"55834575172" [label = <FIELD_IDENTIFIER, 49<BR/>values> ]
+"128849019241" [label = <MODIFIER, 42<BR/>PUBLIC> ]
+"128849019242" [label = <MODIFIER, 42<BR/>VIRTUAL> ]
+"124554051715" [label = <METHOD_RETURN, 42<BR/>double> ]
+  "107374182531" -> "111669149884" 
+  "107374182531" -> "25769804093" 
+  "107374182531" -> "128849019241" 
+  "107374182531" -> "128849019242" 
+  "107374182531" -> "124554051715" 
+  "25769804093" -> "94489280704" 
+  "25769804093" -> "30064772576" 
+  "25769804093" -> "94489280705" 
+  "25769804093" -> "30064772578" 
+  "25769804093" -> "47244640391" 
+  "25769804093" -> "141733920883" 
+  "30064772576" -> "68719477965" 
+  "30064772576" -> "30064772577" 
+  "30064772577" -> "68719477928" 
+  "30064772578" -> "68719477966" 
+  "30064772578" -> "90194313571" 
+  "47244640391" -> "94489280706" 
+  "47244640391" -> "30064772579" 
+  "47244640391" -> "30064772580" 
+  "47244640391" -> "30064772582" 
+  "47244640391" -> "25769804094" 
+  "30064772579" -> "68719477967" 
+  "30064772579" -> "90194313572" 
+  "30064772580" -> "68719477968" 
+  "30064772580" -> "30064772581" 
+  "30064772581" -> "68719477969" 
+  "30064772582" -> "68719477970" 
+  "25769804094" -> "94489280707" 
+  "25769804094" -> "30064772583" 
+  "25769804094" -> "94489280708" 
+  "25769804094" -> "30064772585" 
+  "25769804094" -> "30064772587" 
+  "30064772583" -> "68719477971" 
+  "30064772583" -> "30064772584" 
+  "30064772584" -> "68719477972" 
+  "30064772584" -> "68719477973" 
+  "30064772585" -> "68719477974" 
+  "30064772585" -> "30064772586" 
+  "30064772586" -> "68719477975" 
+  "30064772586" -> "68719477976" 
+  "30064772587" -> "68719477977" 
+  "30064772587" -> "30064772588" 
+  "30064772588" -> "68719477978" 
+  "30064772588" -> "68719477979" 
+  "141733920883" -> "30064772589" 
+  "30064772589" -> "68719477980" 
+  "30064772589" -> "30064772590" 
+  "30064772590" -> "30064772591" 
+  "30064772591" -> "68719477981" 
+  "30064772591" -> "55834575172" 
+}

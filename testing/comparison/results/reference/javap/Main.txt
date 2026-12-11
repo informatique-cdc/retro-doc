@@ -1,0 +1,1432 @@
+  Compiled from "Main.java"
+public class com.example.Main
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // com/example/Main
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 9, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Methodref          #8.#9         // com/example/Main.demoMath:()V
+    #8 = Class              #10           // com/example/Main
+    #9 = NameAndType        #11:#6        // demoMath:()V
+   #10 = Utf8               com/example/Main
+   #11 = Utf8               demoMath
+   #12 = Methodref          #8.#13        // com/example/Main.demoFractions:()V
+   #13 = NameAndType        #14:#6        // demoFractions:()V
+   #14 = Utf8               demoFractions
+   #15 = Methodref          #8.#16        // com/example/Main.demoMatrix:()V
+   #16 = NameAndType        #17:#6        // demoMatrix:()V
+   #17 = Utf8               demoMatrix
+   #18 = Methodref          #8.#19        // com/example/Main.demoStatistics:()V
+   #19 = NameAndType        #20:#6        // demoStatistics:()V
+   #20 = Utf8               demoStatistics
+   #21 = Methodref          #8.#22        // com/example/Main.demoCalculator:()V
+   #22 = NameAndType        #23:#6        // demoCalculator:()V
+   #23 = Utf8               demoCalculator
+   #24 = Methodref          #8.#25        // com/example/Main.demoGeometry:()V
+   #25 = NameAndType        #26:#6        // demoGeometry:()V
+   #26 = Utf8               demoGeometry
+   #27 = Fieldref           #28.#29       // java/lang/System.out:Ljava/io/PrintStream;
+   #28 = Class              #30           // java/lang/System
+   #29 = NameAndType        #31:#32       // out:Ljava/io/PrintStream;
+   #30 = Utf8               java/lang/System
+   #31 = Utf8               out
+   #32 = Utf8               Ljava/io/PrintStream;
+   #33 = String             #34           // === MathUtils ===
+   #34 = Utf8               === MathUtils ===
+   #35 = Methodref          #36.#37       // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #36 = Class              #38           // java/io/PrintStream
+   #37 = NameAndType        #39:#40       // println:(Ljava/lang/String;)V
+   #38 = Utf8               java/io/PrintStream
+   #39 = Utf8               println
+   #40 = Utf8               (Ljava/lang/String;)V
+   #41 = Methodref          #42.#43       // com/example/math/MathUtils.factorial:(I)J
+   #42 = Class              #44           // com/example/math/MathUtils
+   #43 = NameAndType        #45:#46       // factorial:(I)J
+   #44 = Utf8               com/example/math/MathUtils
+   #45 = Utf8               factorial
+   #46 = Utf8               (I)J
+   #47 = InvokeDynamic      #0:#48        // #0:makeConcatWithConstants:(J)Ljava/lang/String;
+   #48 = NameAndType        #49:#50       // makeConcatWithConstants:(J)Ljava/lang/String;
+   #49 = Utf8               makeConcatWithConstants
+   #50 = Utf8               (J)Ljava/lang/String;
+   #51 = Methodref          #42.#52       // com/example/math/MathUtils.fibonacci:(I)J
+   #52 = NameAndType        #53:#46       // fibonacci:(I)J
+   #53 = Utf8               fibonacci
+   #54 = InvokeDynamic      #1:#48        // #1:makeConcatWithConstants:(J)Ljava/lang/String;
+   #55 = Methodref          #42.#56       // com/example/math/MathUtils.gcd:(II)I
+   #56 = NameAndType        #57:#58       // gcd:(II)I
+   #57 = Utf8               gcd
+   #58 = Utf8               (II)I
+   #59 = InvokeDynamic      #2:#60        // #2:makeConcatWithConstants:(I)Ljava/lang/String;
+   #60 = NameAndType        #49:#61       // makeConcatWithConstants:(I)Ljava/lang/String;
+   #61 = Utf8               (I)Ljava/lang/String;
+   #62 = Methodref          #42.#63       // com/example/math/MathUtils.lcm:(II)I
+   #63 = NameAndType        #64:#58       // lcm:(II)I
+   #64 = Utf8               lcm
+   #65 = InvokeDynamic      #3:#60        // #3:makeConcatWithConstants:(I)Ljava/lang/String;
+   #66 = Long               2l
+   #68 = Methodref          #42.#69       // com/example/math/MathUtils.power:(JI)J
+   #69 = NameAndType        #70:#71       // power:(JI)J
+   #70 = Utf8               power
+   #71 = Utf8               (JI)J
+   #72 = InvokeDynamic      #4:#48        // #4:makeConcatWithConstants:(J)Ljava/lang/String;
+   #73 = Double             2.0d
+   #75 = Methodref          #42.#76       // com/example/math/MathUtils.sqrtNewton:(D)D
+   #76 = NameAndType        #77:#78       // sqrtNewton:(D)D
+   #77 = Utf8               sqrtNewton
+   #78 = Utf8               (D)D
+   #79 = InvokeDynamic      #5:#80        // #5:makeConcatWithConstants:(D)Ljava/lang/String;
+   #80 = NameAndType        #49:#81       // makeConcatWithConstants:(D)Ljava/lang/String;
+   #81 = Utf8               (D)Ljava/lang/String;
+   #82 = Methodref          #42.#83       // com/example/math/MathUtils.sumOfPrimesBelow:(I)I
+   #83 = NameAndType        #84:#85       // sumOfPrimesBelow:(I)I
+   #84 = Utf8               sumOfPrimesBelow
+   #85 = Utf8               (I)I
+   #86 = InvokeDynamic      #6:#60        // #6:makeConcatWithConstants:(I)Ljava/lang/String;
+   #87 = Class              #88           // java/lang/StringBuilder
+   #88 = Utf8               java/lang/StringBuilder
+   #89 = Methodref          #87.#3        // java/lang/StringBuilder."<init>":()V
+   #90 = Methodref          #42.#91       // com/example/math/MathUtils.isPrime:(I)Z
+   #91 = NameAndType        #92:#93       // isPrime:(I)Z
+   #92 = Utf8               isPrime
+   #93 = Utf8               (I)Z
+   #94 = Methodref          #87.#95       // java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+   #95 = NameAndType        #96:#97       // append:(I)Ljava/lang/StringBuilder;
+   #96 = Utf8               append
+   #97 = Utf8               (I)Ljava/lang/StringBuilder;
+   #98 = Methodref          #87.#99       // java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+   #99 = NameAndType        #96:#100      // append:(C)Ljava/lang/StringBuilder;
+  #100 = Utf8               (C)Ljava/lang/StringBuilder;
+  #101 = Methodref          #87.#102      // java/lang/StringBuilder.toString:()Ljava/lang/String;
+  #102 = NameAndType        #103:#104     // toString:()Ljava/lang/String;
+  #103 = Utf8               toString
+  #104 = Utf8               ()Ljava/lang/String;
+  #105 = Methodref          #106.#107     // java/lang/String.trim:()Ljava/lang/String;
+  #106 = Class              #108          // java/lang/String
+  #107 = NameAndType        #109:#104     // trim:()Ljava/lang/String;
+  #108 = Utf8               java/lang/String
+  #109 = Utf8               trim
+  #110 = InvokeDynamic      #7:#111       // #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #111 = NameAndType        #49:#112      // makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #112 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+  #113 = String             #114          // \n=== Fractions ===
+  #114 = Utf8               \n=== Fractions ===
+  #115 = Class              #116          // com/example/math/Fraction
+  #116 = Utf8               com/example/math/Fraction
+  #117 = Methodref          #115.#118     // com/example/math/Fraction."<init>":(II)V
+  #118 = NameAndType        #5:#119       // "<init>":(II)V
+  #119 = Utf8               (II)V
+  #120 = Methodref          #106.#121     // java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+  #121 = NameAndType        #122:#123     // valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+  #122 = Utf8               valueOf
+  #123 = Utf8               (Ljava/lang/Object;)Ljava/lang/String;
+  #124 = Methodref          #115.#125     // com/example/math/Fraction.add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #125 = NameAndType        #126:#127     // add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #126 = Utf8               add
+  #127 = Utf8               (Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #128 = InvokeDynamic      #8:#129       // #8:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #129 = NameAndType        #49:#130      // makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #130 = Utf8               (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #131 = Methodref          #115.#132     // com/example/math/Fraction.subtract:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #132 = NameAndType        #133:#127     // subtract:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #133 = Utf8               subtract
+  #134 = InvokeDynamic      #9:#129       // #9:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #135 = Methodref          #115.#136     // com/example/math/Fraction.multiply:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #136 = NameAndType        #137:#127     // multiply:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #137 = Utf8               multiply
+  #138 = InvokeDynamic      #10:#129      // #10:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #139 = Methodref          #115.#140     // com/example/math/Fraction.divide:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #140 = NameAndType        #141:#127     // divide:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+  #141 = Utf8               divide
+  #142 = InvokeDynamic      #11:#129      // #11:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #143 = Methodref          #115.#144     // com/example/math/Fraction."<init>":(I)V
+  #144 = NameAndType        #5:#145       // "<init>":(I)V
+  #145 = Utf8               (I)V
+  #146 = Methodref          #115.#147     // com/example/math/Fraction.toDouble:()D
+  #147 = NameAndType        #148:#149     // toDouble:()D
+  #148 = Utf8               toDouble
+  #149 = Utf8               ()D
+  #150 = InvokeDynamic      #12:#151      // #12:makeConcatWithConstants:(Ljava/lang/String;D)Ljava/lang/String;
+  #151 = NameAndType        #49:#152      // makeConcatWithConstants:(Ljava/lang/String;D)Ljava/lang/String;
+  #152 = Utf8               (Ljava/lang/String;D)Ljava/lang/String;
+  #153 = String             #154          // \n=== Matrices ===
+  #154 = Utf8               \n=== Matrices ===
+  #155 = Class              #156          // com/example/math/Matrix
+  #156 = Utf8               com/example/math/Matrix
+  #157 = Class              #158          // "[D"
+  #158 = Utf8               [D
+  #159 = Double             3.0d
+  #161 = Methodref          #155.#162     // com/example/math/Matrix."<init>":([[D)V
+  #162 = NameAndType        #5:#163       // "<init>":([[D)V
+  #163 = Utf8               ([[D)V
+  #164 = Methodref          #155.#165     // com/example/math/Matrix.identity:(I)Lcom/example/math/Matrix;
+  #165 = NameAndType        #166:#167     // identity:(I)Lcom/example/math/Matrix;
+  #166 = Utf8               identity
+  #167 = Utf8               (I)Lcom/example/math/Matrix;
+  #168 = InvokeDynamic      #13:#111      // #13:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #169 = Methodref          #155.#170     // com/example/math/Matrix.multiply:(Lcom/example/math/Matrix;)Lcom/example/math/Matrix;
+  #170 = NameAndType        #137:#171     // multiply:(Lcom/example/math/Matrix;)Lcom/example/math/Matrix;
+  #171 = Utf8               (Lcom/example/math/Matrix;)Lcom/example/math/Matrix;
+  #172 = InvokeDynamic      #14:#111      // #14:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #173 = Methodref          #155.#174     // com/example/math/Matrix.transpose:()Lcom/example/math/Matrix;
+  #174 = NameAndType        #175:#176     // transpose:()Lcom/example/math/Matrix;
+  #175 = Utf8               transpose
+  #176 = Utf8               ()Lcom/example/math/Matrix;
+  #177 = InvokeDynamic      #15:#111      // #15:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #178 = Methodref          #155.#179     // com/example/math/Matrix.determinant:()D
+  #179 = NameAndType        #180:#149     // determinant:()D
+  #180 = Utf8               determinant
+  #181 = InvokeDynamic      #16:#80       // #16:makeConcatWithConstants:(D)Ljava/lang/String;
+  #182 = Methodref          #155.#183     // com/example/math/Matrix.isSymmetric:()Z
+  #183 = NameAndType        #184:#185     // isSymmetric:()Z
+  #184 = Utf8               isSymmetric
+  #185 = Utf8               ()Z
+  #186 = InvokeDynamic      #17:#187      // #17:makeConcatWithConstants:(Z)Ljava/lang/String;
+  #187 = NameAndType        #49:#188      // makeConcatWithConstants:(Z)Ljava/lang/String;
+  #188 = Utf8               (Z)Ljava/lang/String;
+  #189 = String             #190          // \n=== Statistiques ===
+  #190 = Utf8               \n=== Statistiques ===
+  #191 = Class              #192          // com/example/math/Statistics
+  #192 = Utf8               com/example/math/Statistics
+  #193 = Double             4.0d
+  #195 = Double             8.0d
+  #197 = Double             15.0d
+  #199 = Double             16.0d
+  #201 = Double             23.0d
+  #203 = Double             42.0d
+  #205 = Methodref          #191.#206     // com/example/math/Statistics."<init>":([D)V
+  #206 = NameAndType        #5:#207       // "<init>":([D)V
+  #207 = Utf8               ([D)V
+  #208 = Methodref          #191.#209     // com/example/math/Statistics.mean:()D
+  #209 = NameAndType        #210:#149     // mean:()D
+  #210 = Utf8               mean
+  #211 = InvokeDynamic      #18:#80       // #18:makeConcatWithConstants:(D)Ljava/lang/String;
+  #212 = Methodref          #191.#213     // com/example/math/Statistics.median:()D
+  #213 = NameAndType        #214:#149     // median:()D
+  #214 = Utf8               median
+  #215 = InvokeDynamic      #19:#80       // #19:makeConcatWithConstants:(D)Ljava/lang/String;
+  #216 = Methodref          #191.#217     // com/example/math/Statistics.standardDeviation:()D
+  #217 = NameAndType        #218:#149     // standardDeviation:()D
+  #218 = Utf8               standardDeviation
+  #219 = InvokeDynamic      #20:#80       // #20:makeConcatWithConstants:(D)Ljava/lang/String;
+  #220 = Methodref          #191.#221     // com/example/math/Statistics.min:()D
+  #221 = NameAndType        #222:#149     // min:()D
+  #222 = Utf8               min
+  #223 = Methodref          #191.#224     // com/example/math/Statistics.max:()D
+  #224 = NameAndType        #225:#149     // max:()D
+  #225 = Utf8               max
+  #226 = InvokeDynamic      #21:#227      // #21:makeConcatWithConstants:(DD)Ljava/lang/String;
+  #227 = NameAndType        #49:#228      // makeConcatWithConstants:(DD)Ljava/lang/String;
+  #228 = Utf8               (DD)Ljava/lang/String;
+  #229 = Methodref          #191.#230     // com/example/math/Statistics.modes:()Ljava/util/List;
+  #230 = NameAndType        #231:#232     // modes:()Ljava/util/List;
+  #231 = Utf8               modes
+  #232 = Utf8               ()Ljava/util/List;
+  #233 = InvokeDynamic      #22:#111      // #22:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #234 = String             #235          // \n=== Calculatrice RPN ===
+  #235 = Utf8               \n=== Calculatrice RPN ===
+  #236 = Class              #237          // com/example/math/Calculator
+  #237 = Utf8               com/example/math/Calculator
+  #238 = Methodref          #236.#3       // com/example/math/Calculator."<init>":()V
+  #239 = String             #240          // 3 4 + 2 *
+  #240 = Utf8               3 4 + 2 *
+  #241 = String             #242          // 5 1 2 + 4 * + 3 -
+  #242 = Utf8               5 1 2 + 4 * + 3 -
+  #243 = String             #244          // 2 3 ^
+  #244 = Utf8               2 3 ^
+  #245 = String             #246          // 1 0 /
+  #246 = Utf8               1 0 /
+  #247 = String             #248          // 1 +
+  #248 = Utf8               1 +
+  #249 = Class              #250          // java/lang/Double
+  #250 = Utf8               java/lang/Double
+  #251 = Double             NaNd
+  #253 = Methodref          #236.#254     // com/example/math/Calculator.safeEvaluate:(Ljava/lang/String;D)D
+  #254 = NameAndType        #255:#256     // safeEvaluate:(Ljava/lang/String;D)D
+  #255 = Utf8               safeEvaluate
+  #256 = Utf8               (Ljava/lang/String;D)D
+  #257 = InvokeDynamic      #23:#151      // #23:makeConcatWithConstants:(Ljava/lang/String;D)Ljava/lang/String;
+  #258 = Methodref          #236.#259     // com/example/math/Calculator.getEvaluationCount:()I
+  #259 = NameAndType        #260:#261     // getEvaluationCount:()I
+  #260 = Utf8               getEvaluationCount
+  #261 = Utf8               ()I
+  #262 = InvokeDynamic      #24:#60       // #24:makeConcatWithConstants:(I)Ljava/lang/String;
+  #263 = String             #264          // \n=== Géométrie ===
+  #264 = Utf8               \n=== Géométrie ===
+  #265 = Class              #266          // com/example/geometry/Circle
+  #266 = Utf8               com/example/geometry/Circle
+  #267 = Class              #268          // com/example/geometry/Point
+  #268 = Utf8               com/example/geometry/Point
+  #269 = Methodref          #267.#270     // com/example/geometry/Point."<init>":(DD)V
+  #270 = NameAndType        #5:#271       // "<init>":(DD)V
+  #271 = Utf8               (DD)V
+  #272 = Methodref          #265.#273     // com/example/geometry/Circle."<init>":(Lcom/example/geometry/Point;D)V
+  #273 = NameAndType        #5:#274       // "<init>":(Lcom/example/geometry/Point;D)V
+  #274 = Utf8               (Lcom/example/geometry/Point;D)V
+  #275 = Class              #276          // com/example/geometry/Rectangle
+  #276 = Utf8               com/example/geometry/Rectangle
+  #277 = Double             5.0d
+  #279 = Methodref          #275.#280     // com/example/geometry/Rectangle."<init>":(Lcom/example/geometry/Point;DD)V
+  #280 = NameAndType        #5:#281       // "<init>":(Lcom/example/geometry/Point;DD)V
+  #281 = Utf8               (Lcom/example/geometry/Point;DD)V
+  #282 = Class              #283          // com/example/geometry/Square
+  #283 = Utf8               com/example/geometry/Square
+  #284 = Methodref          #282.#273     // com/example/geometry/Square."<init>":(Lcom/example/geometry/Point;D)V
+  #285 = Class              #286          // com/example/geometry/Triangle
+  #286 = Utf8               com/example/geometry/Triangle
+  #287 = Methodref          #285.#288     // com/example/geometry/Triangle."<init>":(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+  #288 = NameAndType        #5:#289       // "<init>":(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+  #289 = Utf8               (Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+  #290 = Double             1.5d
+  #292 = Methodref          #8.#293       // com/example/Main.buildRegularPolygon:(ID)Lcom/example/geometry/Polygon;
+  #293 = NameAndType        #294:#295     // buildRegularPolygon:(ID)Lcom/example/geometry/Polygon;
+  #294 = Utf8               buildRegularPolygon
+  #295 = Utf8               (ID)Lcom/example/geometry/Polygon;
+  #296 = Class              #297          // com/example/geometry/Shape
+  #297 = Utf8               com/example/geometry/Shape
+  #298 = Methodref          #299.#300     // java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+  #299 = Class              #301          // java/util/Arrays
+  #300 = NameAndType        #302:#303     // asList:([Ljava/lang/Object;)Ljava/util/List;
+  #301 = Utf8               java/util/Arrays
+  #302 = Utf8               asList
+  #303 = Utf8               ([Ljava/lang/Object;)Ljava/util/List;
+  #304 = InterfaceMethodref #305.#306     // java/util/List.iterator:()Ljava/util/Iterator;
+  #305 = Class              #307          // java/util/List
+  #306 = NameAndType        #308:#309     // iterator:()Ljava/util/Iterator;
+  #307 = Utf8               java/util/List
+  #308 = Utf8               iterator
+  #309 = Utf8               ()Ljava/util/Iterator;
+  #310 = InterfaceMethodref #311.#312     // java/util/Iterator.hasNext:()Z
+  #311 = Class              #313          // java/util/Iterator
+  #312 = NameAndType        #314:#185     // hasNext:()Z
+  #313 = Utf8               java/util/Iterator
+  #314 = Utf8               hasNext
+  #315 = InterfaceMethodref #311.#316     // java/util/Iterator.next:()Ljava/lang/Object;
+  #316 = NameAndType        #317:#318     // next:()Ljava/lang/Object;
+  #317 = Utf8               next
+  #318 = Utf8               ()Ljava/lang/Object;
+  #319 = Methodref          #36.#320      // java/io/PrintStream.println:(Ljava/lang/Object;)V
+  #320 = NameAndType        #39:#321      // println:(Ljava/lang/Object;)V
+  #321 = Utf8               (Ljava/lang/Object;)V
+  #322 = Methodref          #323.#324     // com/example/geometry/ShapeUtils.totalArea:(Ljava/util/List;)D
+  #323 = Class              #325          // com/example/geometry/ShapeUtils
+  #324 = NameAndType        #326:#327     // totalArea:(Ljava/util/List;)D
+  #325 = Utf8               com/example/geometry/ShapeUtils
+  #326 = Utf8               totalArea
+  #327 = Utf8               (Ljava/util/List;)D
+  #328 = InvokeDynamic      #25:#80       // #25:makeConcatWithConstants:(D)Ljava/lang/String;
+  #329 = Methodref          #323.#330     // com/example/geometry/ShapeUtils.largest:(Ljava/util/List;)Lcom/example/geometry/Shape;
+  #330 = NameAndType        #331:#332     // largest:(Ljava/util/List;)Lcom/example/geometry/Shape;
+  #331 = Utf8               largest
+  #332 = Utf8               (Ljava/util/List;)Lcom/example/geometry/Shape;
+  #333 = InterfaceMethodref #296.#334     // com/example/geometry/Shape.getName:()Ljava/lang/String;
+  #334 = NameAndType        #335:#104     // getName:()Ljava/lang/String;
+  #335 = Utf8               getName
+  #336 = InvokeDynamic      #26:#111      // #26:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #337 = Double             10.0d
+  #339 = Methodref          #323.#340     // com/example/geometry/ShapeUtils.namesOfShapesBiggerThan:(Ljava/util/List;D)Ljava/util/List;
+  #340 = NameAndType        #341:#342     // namesOfShapesBiggerThan:(Ljava/util/List;D)Ljava/util/List;
+  #341 = Utf8               namesOfShapesBiggerThan
+  #342 = Utf8               (Ljava/util/List;D)Ljava/util/List;
+  #343 = InvokeDynamic      #27:#111      // #27:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #344 = Methodref          #323.#345     // com/example/geometry/ShapeUtils.countByType:(Ljava/util/List;)[I
+  #345 = NameAndType        #346:#347     // countByType:(Ljava/util/List;)[I
+  #346 = Utf8               countByType
+  #347 = Utf8               (Ljava/util/List;)[I
+  #348 = Methodref          #299.#349     // java/util/Arrays.toString:([I)Ljava/lang/String;
+  #349 = NameAndType        #103:#350     // toString:([I)Ljava/lang/String;
+  #350 = Utf8               ([I)Ljava/lang/String;
+  #351 = InvokeDynamic      #28:#111      // #28:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #352 = Methodref          #285.#353     // com/example/geometry/Triangle.classify:()Lcom/example/geometry/Triangle$Kind;
+  #353 = NameAndType        #354:#355     // classify:()Lcom/example/geometry/Triangle$Kind;
+  #354 = Utf8               classify
+  #355 = Utf8               ()Lcom/example/geometry/Triangle$Kind;
+  #356 = Methodref          #285.#357     // com/example/geometry/Triangle.isRightTriangle:()Z
+  #357 = NameAndType        #358:#185     // isRightTriangle:()Z
+  #358 = Utf8               isRightTriangle
+  #359 = InvokeDynamic      #29:#360      // #29:makeConcatWithConstants:(Ljava/lang/String;Z)Ljava/lang/String;
+  #360 = NameAndType        #49:#361      // makeConcatWithConstants:(Ljava/lang/String;Z)Ljava/lang/String;
+  #361 = Utf8               (Ljava/lang/String;Z)Ljava/lang/String;
+  #362 = Methodref          #363.#364     // com/example/geometry/Polygon.isConvex:()Z
+  #363 = Class              #365          // com/example/geometry/Polygon
+  #364 = NameAndType        #366:#185     // isConvex:()Z
+  #365 = Utf8               com/example/geometry/Polygon
+  #366 = Utf8               isConvex
+  #367 = InvokeDynamic      #30:#187      // #30:makeConcatWithConstants:(Z)Ljava/lang/String;
+  #368 = Fieldref           #267.#369     // com/example/geometry/Point.ORIGIN:Lcom/example/geometry/Point;
+  #369 = NameAndType        #370:#371     // ORIGIN:Lcom/example/geometry/Point;
+  #370 = Utf8               ORIGIN
+  #371 = Utf8               Lcom/example/geometry/Point;
+  #372 = Methodref          #363.#373     // com/example/geometry/Polygon.contains:(Lcom/example/geometry/Point;)Z
+  #373 = NameAndType        #374:#375     // contains:(Lcom/example/geometry/Point;)Z
+  #374 = Utf8               contains
+  #375 = Utf8               (Lcom/example/geometry/Point;)Z
+  #376 = InvokeDynamic      #31:#187      // #31:makeConcatWithConstants:(Z)Ljava/lang/String;
+  #377 = Methodref          #378.#379     // com/example/geometry/AbstractShape.getInstanceCount:()I
+  #378 = Class              #380          // com/example/geometry/AbstractShape
+  #379 = NameAndType        #381:#261     // getInstanceCount:()I
+  #380 = Utf8               com/example/geometry/AbstractShape
+  #381 = Utf8               getInstanceCount
+  #382 = InvokeDynamic      #32:#60       // #32:makeConcatWithConstants:(I)Ljava/lang/String;
+  #383 = Class              #384          // java/lang/Math
+  #384 = Utf8               java/lang/Math
+  #385 = Double             6.283185307179586d
+  #387 = Methodref          #267.#388     // com/example/geometry/Point.rotate:(D)Lcom/example/geometry/Point;
+  #388 = NameAndType        #389:#390     // rotate:(D)Lcom/example/geometry/Point;
+  #389 = Utf8               rotate
+  #390 = Utf8               (D)Lcom/example/geometry/Point;
+  #391 = Methodref          #363.#392     // com/example/geometry/Polygon."<init>":(Ljava/util/List;)V
+  #392 = NameAndType        #5:#393       // "<init>":(Ljava/util/List;)V
+  #393 = Utf8               (Ljava/util/List;)V
+  #394 = Utf8               Code
+  #395 = Utf8               LineNumberTable
+  #396 = Utf8               LocalVariableTable
+  #397 = Utf8               this
+  #398 = Utf8               Lcom/example/Main;
+  #399 = Utf8               main
+  #400 = Utf8               ([Ljava/lang/String;)V
+  #401 = Utf8               args
+  #402 = Utf8               [Ljava/lang/String;
+  #403 = Utf8               MethodParameters
+  #404 = Utf8               i
+  #405 = Utf8               I
+  #406 = Utf8               primes
+  #407 = Utf8               Ljava/lang/StringBuilder;
+  #408 = Utf8               StackMapTable
+  #409 = Utf8               half
+  #410 = Utf8               Lcom/example/math/Fraction;
+  #411 = Utf8               third
+  #412 = Utf8               sum
+  #413 = Utf8               a
+  #414 = Utf8               Lcom/example/math/Matrix;
+  #415 = Utf8               id
+  #416 = Utf8               stats
+  #417 = Utf8               Lcom/example/math/Statistics;
+  #418 = Utf8               result
+  #419 = Utf8               D
+  #420 = Utf8               expr
+  #421 = Utf8               Ljava/lang/String;
+  #422 = Utf8               calc
+  #423 = Utf8               Lcom/example/math/Calculator;
+  #424 = Utf8               expressions
+  #425 = Class              #402          // "[Ljava/lang/String;"
+  #426 = Utf8               s
+  #427 = Utf8               Lcom/example/geometry/Shape;
+  #428 = Utf8               circle
+  #429 = Utf8               Lcom/example/geometry/Circle;
+  #430 = Utf8               rect
+  #431 = Utf8               Lcom/example/geometry/Rectangle;
+  #432 = Utf8               square
+  #433 = Utf8               Lcom/example/geometry/Square;
+  #434 = Utf8               triangle
+  #435 = Utf8               Lcom/example/geometry/Triangle;
+  #436 = Utf8               hexagon
+  #437 = Utf8               Lcom/example/geometry/Polygon;
+  #438 = Utf8               shapes
+  #439 = Utf8               Ljava/util/List;
+  #440 = Utf8               LocalVariableTypeTable
+  #441 = Utf8               Ljava/util/List<Lcom/example/geometry/Shape;>;
+  #442 = Utf8               sides
+  #443 = Utf8               radius
+  #444 = Utf8               points
+  #445 = Utf8               [Lcom/example/geometry/Point;
+  #446 = Utf8               step
+  #447 = Class              #445          // "[Lcom/example/geometry/Point;"
+  #448 = Utf8               SourceFile
+  #449 = Utf8               Main.java
+  #450 = Utf8               BootstrapMethods
+  #451 = String             #452          // 10! = \u0001
+  #452 = Utf8               10! = \u0001
+  #453 = String             #454          // fib(20) = \u0001
+  #454 = Utf8               fib(20) = \u0001
+  #455 = String             #456          // pgcd(84, 36) = \u0001
+  #456 = Utf8               pgcd(84, 36) = \u0001
+  #457 = String             #458          // ppcm(4, 6) = \u0001
+  #458 = Utf8               ppcm(4, 6) = \u0001
+  #459 = String             #460          // 2^10 = \u0001
+  #460 = Utf8               2^10 = \u0001
+  #461 = String             #462          // sqrt(2) ~ \u0001
+  #462 = Utf8               sqrt(2) ~ \u0001
+  #463 = String             #464          // somme des premiers < 50 = \u0001
+  #464 = Utf8               somme des premiers < 50 = \u0001
+  #465 = String             #466          // Premiers < 30 : \u0001
+  #466 = Utf8               Premiers < 30 : \u0001
+  #467 = String             #468          // \u0001 + \u0001 = \u0001
+  #468 = Utf8               \u0001 + \u0001 = \u0001
+  #469 = String             #470          // \u0001 - \u0001 = \u0001
+  #470 = Utf8               \u0001 - \u0001 = \u0001
+  #471 = String             #472          // \u0001 * \u0001 = \u0001
+  #472 = Utf8               \u0001 * \u0001 = \u0001
+  #473 = String             #474          // \u0001 / \u0001 = \u0001
+  #474 = Utf8               \u0001 / \u0001 = \u0001
+  #475 = String             #476          // Somme harmonique H5 = \u0001 ~ \u0001
+  #476 = Utf8               Somme harmonique H5 = \u0001 ~ \u0001
+  #477 = String             #478          // A =\n\u0001
+  #478 = Utf8               A =\n\u0001
+  #479 = String             #480          // A * I =\n\u0001
+  #480 = Utf8               A * I =\n\u0001
+  #481 = String             #482          // A^T =\n\u0001
+  #482 = Utf8               A^T =\n\u0001
+  #483 = String             #484          // det(A) = \u0001
+  #484 = Utf8               det(A) = \u0001
+  #485 = String             #486          // A symétrique ? \u0001
+  #486 = Utf8               A symétrique ? \u0001
+  #487 = String             #488          // moyenne = \u0001
+  #488 = Utf8               moyenne = \u0001
+  #489 = String             #490          // médiane = \u0001
+  #490 = Utf8               médiane = \u0001
+  #491 = String             #492          // écart-type = \u0001
+  #492 = Utf8               écart-type = \u0001
+  #493 = String             #494          // min = \u0001, max = \u0001
+  #494 = Utf8               min = \u0001, max = \u0001
+  #495 = String             #496          // modes = \u0001
+  #496 = Utf8               modes = \u0001
+  #497 = String             #498          // \u0001 => \u0001
+  #498 = Utf8               \u0001 => \u0001
+  #499 = String             #500          // Évaluations réussies : \u0001
+  #500 = Utf8               Évaluations réussies : \u0001
+  #501 = String             #502          // Aire totale = \u0001
+  #502 = Utf8               Aire totale = \u0001
+  #503 = String             #504          // Plus grande forme = \u0001
+  #504 = Utf8               Plus grande forme = \u0001
+  #505 = String             #506          // Formes d\'aire > 10 : \u0001
+  #506 = Utf8               Formes d\'aire > 10 : \u0001
+  #507 = String             #508          // Comptage par type : \u0001
+  #508 = Utf8               Comptage par type : \u0001
+  #509 = String             #510          // Triangle : \u0001, rectangle ? \u0001
+  #510 = Utf8               Triangle : \u0001, rectangle ? \u0001
+  #511 = String             #512          // Hexagone convexe ? \u0001
+  #512 = Utf8               Hexagone convexe ? \u0001
+  #513 = String             #514          // Origine dans l\'hexagone ? \u0001
+  #514 = Utf8               Origine dans l\'hexagone ? \u0001
+  #515 = String             #516          // Instances de formes créées : \u0001
+  #516 = Utf8               Instances de formes créées : \u0001
+  #517 = MethodHandle       6:#518        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #518 = Methodref          #519.#520     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #519 = Class              #521          // java/lang/invoke/StringConcatFactory
+  #520 = NameAndType        #49:#522      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #521 = Utf8               java/lang/invoke/StringConcatFactory
+  #522 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #523 = Utf8               InnerClasses
+  #524 = Class              #525          // com/example/geometry/Triangle$Kind
+  #525 = Utf8               com/example/geometry/Triangle$Kind
+  #526 = Utf8               Kind
+  #527 = Class              #528          // java/lang/invoke/MethodHandles$Lookup
+  #528 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #529 = Class              #530          // java/lang/invoke/MethodHandles
+  #530 = Utf8               java/lang/invoke/MethodHandles
+  #531 = Utf8               Lookup
+{
+  public com.example.Main();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/Main;
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: invokestatic  #7                  // Method demoMath:()V
+         3: invokestatic  #12                 // Method demoFractions:()V
+         6: invokestatic  #15                 // Method demoMatrix:()V
+         9: invokestatic  #18                 // Method demoStatistics:()V
+        12: invokestatic  #21                 // Method demoCalculator:()V
+        15: invokestatic  #24                 // Method demoGeometry:()V
+        18: return
+      LineNumberTable:
+        line 24: 0
+        line 25: 3
+        line 26: 6
+        line 27: 9
+        line 28: 12
+        line 29: 15
+        line 30: 18
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      19     0  args   [Ljava/lang/String;
+    MethodParameters:
+      Name                           Flags
+      args
+
+  private static void demoMath();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=4, locals=2, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #33                 // String === MathUtils ===
+         5: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        11: bipush        10
+        13: invokestatic  #41                 // Method com/example/math/MathUtils.factorial:(I)J
+        16: invokedynamic #47,  0             // InvokeDynamic #0:makeConcatWithConstants:(J)Ljava/lang/String;
+        21: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        24: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        27: bipush        20
+        29: invokestatic  #51                 // Method com/example/math/MathUtils.fibonacci:(I)J
+        32: invokedynamic #54,  0             // InvokeDynamic #1:makeConcatWithConstants:(J)Ljava/lang/String;
+        37: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        40: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        43: bipush        84
+        45: bipush        36
+        47: invokestatic  #55                 // Method com/example/math/MathUtils.gcd:(II)I
+        50: invokedynamic #59,  0             // InvokeDynamic #2:makeConcatWithConstants:(I)Ljava/lang/String;
+        55: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        58: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        61: iconst_4
+        62: bipush        6
+        64: invokestatic  #62                 // Method com/example/math/MathUtils.lcm:(II)I
+        67: invokedynamic #65,  0             // InvokeDynamic #3:makeConcatWithConstants:(I)Ljava/lang/String;
+        72: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        75: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        78: ldc2_w        #66                 // long 2l
+        81: bipush        10
+        83: invokestatic  #68                 // Method com/example/math/MathUtils.power:(JI)J
+        86: invokedynamic #72,  0             // InvokeDynamic #4:makeConcatWithConstants:(J)Ljava/lang/String;
+        91: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        94: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        97: ldc2_w        #73                 // double 2.0d
+       100: invokestatic  #75                 // Method com/example/math/MathUtils.sqrtNewton:(D)D
+       103: invokedynamic #79,  0             // InvokeDynamic #5:makeConcatWithConstants:(D)Ljava/lang/String;
+       108: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       111: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       114: bipush        50
+       116: invokestatic  #82                 // Method com/example/math/MathUtils.sumOfPrimesBelow:(I)I
+       119: invokedynamic #86,  0             // InvokeDynamic #6:makeConcatWithConstants:(I)Ljava/lang/String;
+       124: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       127: new           #87                 // class java/lang/StringBuilder
+       130: dup
+       131: invokespecial #89                 // Method java/lang/StringBuilder."<init>":()V
+       134: astore_0
+       135: iconst_0
+       136: istore_1
+       137: iload_1
+       138: bipush        30
+       140: if_icmpge     167
+       143: iload_1
+       144: invokestatic  #90                 // Method com/example/math/MathUtils.isPrime:(I)Z
+       147: ifeq          161
+       150: aload_0
+       151: iload_1
+       152: invokevirtual #94                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+       155: bipush        32
+       157: invokevirtual #98                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+       160: pop
+       161: iinc          1, 1
+       164: goto          137
+       167: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       170: aload_0
+       171: invokevirtual #101                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+       174: invokevirtual #105                // Method java/lang/String.trim:()Ljava/lang/String;
+       177: invokedynamic #110,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       182: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       185: return
+      LineNumberTable:
+        line 33: 0
+        line 34: 8
+        line 35: 24
+        line 36: 40
+        line 37: 58
+        line 38: 75
+        line 39: 94
+        line 40: 111
+        line 42: 127
+        line 43: 135
+        line 44: 143
+        line 45: 150
+        line 43: 161
+        line 48: 167
+        line 49: 185
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+          137      30     1     i   I
+          135      51     0 primes   Ljava/lang/StringBuilder;
+      StackMapTable: number_of_entries = 3
+        frame_type = 253 /* append */
+          offset_delta = 137
+          locals = [ class java/lang/StringBuilder, int ]
+        frame_type = 23 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+
+  private static void demoFractions();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=5, locals=4, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #113                // String \n=== Fractions ===
+         5: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: new           #115                // class com/example/math/Fraction
+        11: dup
+        12: iconst_1
+        13: iconst_2
+        14: invokespecial #117                // Method com/example/math/Fraction."<init>":(II)V
+        17: astore_0
+        18: new           #115                // class com/example/math/Fraction
+        21: dup
+        22: iconst_1
+        23: iconst_3
+        24: invokespecial #117                // Method com/example/math/Fraction."<init>":(II)V
+        27: astore_1
+        28: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        31: aload_0
+        32: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        35: aload_1
+        36: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        39: aload_0
+        40: aload_1
+        41: invokevirtual #124                // Method com/example/math/Fraction.add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+        44: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        47: invokedynamic #128,  0            // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        52: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        55: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        58: aload_0
+        59: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        62: aload_1
+        63: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        66: aload_0
+        67: aload_1
+        68: invokevirtual #131                // Method com/example/math/Fraction.subtract:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+        71: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        74: invokedynamic #134,  0            // InvokeDynamic #9:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        79: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        82: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        85: aload_0
+        86: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        89: aload_1
+        90: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        93: aload_0
+        94: aload_1
+        95: invokevirtual #135                // Method com/example/math/Fraction.multiply:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+        98: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       101: invokedynamic #138,  0            // InvokeDynamic #10:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       106: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       109: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       112: aload_0
+       113: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       116: aload_1
+       117: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       120: aload_0
+       121: aload_1
+       122: invokevirtual #139                // Method com/example/math/Fraction.divide:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+       125: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       128: invokedynamic #142,  0            // InvokeDynamic #11:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       133: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       136: new           #115                // class com/example/math/Fraction
+       139: dup
+       140: iconst_0
+       141: invokespecial #143                // Method com/example/math/Fraction."<init>":(I)V
+       144: astore_2
+       145: iconst_1
+       146: istore_3
+       147: iload_3
+       148: iconst_5
+       149: if_icmpgt     172
+       152: aload_2
+       153: new           #115                // class com/example/math/Fraction
+       156: dup
+       157: iconst_1
+       158: iload_3
+       159: invokespecial #117                // Method com/example/math/Fraction."<init>":(II)V
+       162: invokevirtual #124                // Method com/example/math/Fraction.add:(Lcom/example/math/Fraction;)Lcom/example/math/Fraction;
+       165: astore_2
+       166: iinc          3, 1
+       169: goto          147
+       172: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       175: aload_2
+       176: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       179: aload_2
+       180: invokevirtual #146                // Method com/example/math/Fraction.toDouble:()D
+       183: invokedynamic #150,  0            // InvokeDynamic #12:makeConcatWithConstants:(Ljava/lang/String;D)Ljava/lang/String;
+       188: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       191: return
+      LineNumberTable:
+        line 52: 0
+        line 53: 8
+        line 54: 18
+        line 55: 28
+        line 56: 55
+        line 57: 82
+        line 58: 109
+        line 60: 136
+        line 61: 145
+        line 62: 152
+        line 61: 166
+        line 64: 172
+        line 65: 191
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+          147      25     3     i   I
+           18     174     0  half   Lcom/example/math/Fraction;
+           28     164     1 third   Lcom/example/math/Fraction;
+          145      47     2   sum   Lcom/example/math/Fraction;
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 147
+          locals = [ class com/example/math/Fraction, class com/example/math/Fraction, class com/example/math/Fraction, int ]
+          stack = []
+        frame_type = 250 /* chop */
+          offset_delta = 24
+
+  private static void demoMatrix();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=10, locals=2, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #153                // String \n=== Matrices ===
+         5: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: new           #155                // class com/example/math/Matrix
+        11: dup
+        12: iconst_3
+        13: anewarray     #157                // class "[D"
+        16: dup
+        17: iconst_0
+        18: iconst_3
+        19: newarray       double
+        21: dup
+        22: iconst_0
+        23: ldc2_w        #73                 // double 2.0d
+        26: dastore
+        27: dup
+        28: iconst_1
+        29: dconst_0
+        30: dastore
+        31: dup
+        32: iconst_2
+        33: dconst_1
+        34: dastore
+        35: aastore
+        36: dup
+        37: iconst_1
+        38: iconst_3
+        39: newarray       double
+        41: dup
+        42: iconst_0
+        43: dconst_1
+        44: dastore
+        45: dup
+        46: iconst_1
+        47: ldc2_w        #159                // double 3.0d
+        50: dastore
+        51: dup
+        52: iconst_2
+        53: ldc2_w        #73                 // double 2.0d
+        56: dastore
+        57: aastore
+        58: dup
+        59: iconst_2
+        60: iconst_3
+        61: newarray       double
+        63: dup
+        64: iconst_0
+        65: dconst_1
+        66: dastore
+        67: dup
+        68: iconst_1
+        69: dconst_1
+        70: dastore
+        71: dup
+        72: iconst_2
+        73: dconst_1
+        74: dastore
+        75: aastore
+        76: invokespecial #161                // Method com/example/math/Matrix."<init>":([[D)V
+        79: astore_0
+        80: iconst_3
+        81: invokestatic  #164                // Method com/example/math/Matrix.identity:(I)Lcom/example/math/Matrix;
+        84: astore_1
+        85: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        88: aload_0
+        89: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+        92: invokedynamic #168,  0            // InvokeDynamic #13:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        97: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       100: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       103: aload_0
+       104: aload_1
+       105: invokevirtual #169                // Method com/example/math/Matrix.multiply:(Lcom/example/math/Matrix;)Lcom/example/math/Matrix;
+       108: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       111: invokedynamic #172,  0            // InvokeDynamic #14:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       116: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       119: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       122: aload_0
+       123: invokevirtual #173                // Method com/example/math/Matrix.transpose:()Lcom/example/math/Matrix;
+       126: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       129: invokedynamic #177,  0            // InvokeDynamic #15:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       134: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       137: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       140: aload_0
+       141: invokevirtual #178                // Method com/example/math/Matrix.determinant:()D
+       144: invokedynamic #181,  0            // InvokeDynamic #16:makeConcatWithConstants:(D)Ljava/lang/String;
+       149: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       152: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       155: aload_0
+       156: invokevirtual #182                // Method com/example/math/Matrix.isSymmetric:()Z
+       159: invokedynamic #186,  0            // InvokeDynamic #17:makeConcatWithConstants:(Z)Ljava/lang/String;
+       164: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       167: return
+      LineNumberTable:
+        line 68: 0
+        line 69: 8
+        line 74: 80
+        line 75: 85
+        line 76: 100
+        line 77: 119
+        line 78: 137
+        line 79: 152
+        line 80: 167
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           80      88     0     a   Lcom/example/math/Matrix;
+           85      83     1    id   Lcom/example/math/Matrix;
+
+  private static void demoStatistics();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=7, locals=1, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #189                // String \n=== Statistiques ===
+         5: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: new           #191                // class com/example/math/Statistics
+        11: dup
+        12: bipush        7
+        14: newarray       double
+        16: dup
+        17: iconst_0
+        18: ldc2_w        #193                // double 4.0d
+        21: dastore
+        22: dup
+        23: iconst_1
+        24: ldc2_w        #195                // double 8.0d
+        27: dastore
+        28: dup
+        29: iconst_2
+        30: ldc2_w        #197                // double 15.0d
+        33: dastore
+        34: dup
+        35: iconst_3
+        36: ldc2_w        #199                // double 16.0d
+        39: dastore
+        40: dup
+        41: iconst_4
+        42: ldc2_w        #201                // double 23.0d
+        45: dastore
+        46: dup
+        47: iconst_5
+        48: ldc2_w        #203                // double 42.0d
+        51: dastore
+        52: dup
+        53: bipush        6
+        55: ldc2_w        #195                // double 8.0d
+        58: dastore
+        59: invokespecial #205                // Method com/example/math/Statistics."<init>":([D)V
+        62: astore_0
+        63: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        66: aload_0
+        67: invokevirtual #208                // Method com/example/math/Statistics.mean:()D
+        70: invokedynamic #211,  0            // InvokeDynamic #18:makeConcatWithConstants:(D)Ljava/lang/String;
+        75: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        78: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        81: aload_0
+        82: invokevirtual #212                // Method com/example/math/Statistics.median:()D
+        85: invokedynamic #215,  0            // InvokeDynamic #19:makeConcatWithConstants:(D)Ljava/lang/String;
+        90: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        93: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        96: aload_0
+        97: invokevirtual #216                // Method com/example/math/Statistics.standardDeviation:()D
+       100: invokedynamic #219,  0            // InvokeDynamic #20:makeConcatWithConstants:(D)Ljava/lang/String;
+       105: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       108: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       111: aload_0
+       112: invokevirtual #220                // Method com/example/math/Statistics.min:()D
+       115: aload_0
+       116: invokevirtual #223                // Method com/example/math/Statistics.max:()D
+       119: invokedynamic #226,  0            // InvokeDynamic #21:makeConcatWithConstants:(DD)Ljava/lang/String;
+       124: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       127: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       130: aload_0
+       131: invokevirtual #229                // Method com/example/math/Statistics.modes:()Ljava/util/List;
+       134: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       137: invokedynamic #233,  0            // InvokeDynamic #22:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       142: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       145: return
+      LineNumberTable:
+        line 83: 0
+        line 84: 8
+        line 85: 63
+        line 86: 78
+        line 87: 93
+        line 88: 108
+        line 89: 127
+        line 90: 145
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           63      83     0 stats   Lcom/example/math/Statistics;
+
+  private static void demoCalculator();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=4, locals=8, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #234                // String \n=== Calculatrice RPN ===
+         5: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: new           #236                // class com/example/math/Calculator
+        11: dup
+        12: invokespecial #238                // Method com/example/math/Calculator."<init>":()V
+        15: astore_0
+        16: iconst_5
+        17: anewarray     #106                // class java/lang/String
+        20: dup
+        21: iconst_0
+        22: ldc           #239                // String 3 4 + 2 *
+        24: aastore
+        25: dup
+        26: iconst_1
+        27: ldc           #241                // String 5 1 2 + 4 * + 3 -
+        29: aastore
+        30: dup
+        31: iconst_2
+        32: ldc           #243                // String 2 3 ^
+        34: aastore
+        35: dup
+        36: iconst_3
+        37: ldc           #245                // String 1 0 /
+        39: aastore
+        40: dup
+        41: iconst_4
+        42: ldc           #247                // String 1 +
+        44: aastore
+        45: astore_1
+        46: aload_1
+        47: astore_2
+        48: aload_2
+        49: arraylength
+        50: istore_3
+        51: iconst_0
+        52: istore        4
+        54: iload         4
+        56: iload_3
+        57: if_icmpge     98
+        60: aload_2
+        61: iload         4
+        63: aaload
+        64: astore        5
+        66: aload_0
+        67: aload         5
+        69: ldc2_w        #251                // double NaNd
+        72: invokevirtual #253                // Method com/example/math/Calculator.safeEvaluate:(Ljava/lang/String;D)D
+        75: dstore        6
+        77: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        80: aload         5
+        82: dload         6
+        84: invokedynamic #257,  0            // InvokeDynamic #23:makeConcatWithConstants:(Ljava/lang/String;D)Ljava/lang/String;
+        89: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        92: iinc          4, 1
+        95: goto          54
+        98: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       101: aload_0
+       102: invokevirtual #258                // Method com/example/math/Calculator.getEvaluationCount:()I
+       105: invokedynamic #262,  0            // InvokeDynamic #24:makeConcatWithConstants:(I)Ljava/lang/String;
+       110: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       113: return
+      LineNumberTable:
+        line 93: 0
+        line 94: 8
+        line 95: 16
+        line 96: 46
+        line 97: 66
+        line 98: 77
+        line 96: 92
+        line 100: 98
+        line 101: 113
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           77      15     6 result   D
+           66      26     5  expr   Ljava/lang/String;
+           16      98     0  calc   Lcom/example/math/Calculator;
+           46      68     1 expressions   [Ljava/lang/String;
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 54
+          locals = [ class com/example/math/Calculator, class "[Ljava/lang/String;", class "[Ljava/lang/String;", int, int ]
+          stack = []
+        frame_type = 248 /* chop */
+          offset_delta = 43
+
+  private static void demoGeometry();
+    descriptor: ()V
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=10, locals=8, args_size=0
+         0: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc_w         #263                // String \n=== Géométrie ===
+         6: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         9: new           #265                // class com/example/geometry/Circle
+        12: dup
+        13: new           #267                // class com/example/geometry/Point
+        16: dup
+        17: dconst_0
+        18: dconst_0
+        19: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        22: ldc2_w        #73                 // double 2.0d
+        25: invokespecial #272                // Method com/example/geometry/Circle."<init>":(Lcom/example/geometry/Point;D)V
+        28: astore_0
+        29: new           #275                // class com/example/geometry/Rectangle
+        32: dup
+        33: new           #267                // class com/example/geometry/Point
+        36: dup
+        37: dconst_0
+        38: ldc2_w        #193                // double 4.0d
+        41: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        44: ldc2_w        #277                // double 5.0d
+        47: ldc2_w        #193                // double 4.0d
+        50: invokespecial #279                // Method com/example/geometry/Rectangle."<init>":(Lcom/example/geometry/Point;DD)V
+        53: astore_1
+        54: new           #282                // class com/example/geometry/Square
+        57: dup
+        58: new           #267                // class com/example/geometry/Point
+        61: dup
+        62: dconst_1
+        63: dconst_1
+        64: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        67: ldc2_w        #159                // double 3.0d
+        70: invokespecial #284                // Method com/example/geometry/Square."<init>":(Lcom/example/geometry/Point;D)V
+        73: astore_2
+        74: new           #285                // class com/example/geometry/Triangle
+        77: dup
+        78: new           #267                // class com/example/geometry/Point
+        81: dup
+        82: dconst_0
+        83: dconst_0
+        84: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        87: new           #267                // class com/example/geometry/Point
+        90: dup
+        91: ldc2_w        #159                // double 3.0d
+        94: dconst_0
+        95: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        98: new           #267                // class com/example/geometry/Point
+       101: dup
+       102: dconst_0
+       103: ldc2_w        #193                // double 4.0d
+       106: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+       109: invokespecial #287                // Method com/example/geometry/Triangle."<init>":(Lcom/example/geometry/Point;Lcom/example/geometry/Point;Lcom/example/geometry/Point;)V
+       112: astore_3
+       113: bipush        6
+       115: ldc2_w        #290                // double 1.5d
+       118: invokestatic  #292                // Method buildRegularPolygon:(ID)Lcom/example/geometry/Polygon;
+       121: astore        4
+       123: iconst_5
+       124: anewarray     #296                // class com/example/geometry/Shape
+       127: dup
+       128: iconst_0
+       129: aload_0
+       130: aastore
+       131: dup
+       132: iconst_1
+       133: aload_1
+       134: aastore
+       135: dup
+       136: iconst_2
+       137: aload_2
+       138: aastore
+       139: dup
+       140: iconst_3
+       141: aload_3
+       142: aastore
+       143: dup
+       144: iconst_4
+       145: aload         4
+       147: aastore
+       148: invokestatic  #298                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+       151: astore        5
+       153: aload         5
+       155: invokeinterface #304,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       160: astore        6
+       162: aload         6
+       164: invokeinterface #310,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       169: ifeq          195
+       172: aload         6
+       174: invokeinterface #315,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       179: checkcast     #296                // class com/example/geometry/Shape
+       182: astore        7
+       184: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       187: aload         7
+       189: invokevirtual #319                // Method java/io/PrintStream.println:(Ljava/lang/Object;)V
+       192: goto          162
+       195: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       198: aload         5
+       200: invokestatic  #322                // Method com/example/geometry/ShapeUtils.totalArea:(Ljava/util/List;)D
+       203: invokedynamic #328,  0            // InvokeDynamic #25:makeConcatWithConstants:(D)Ljava/lang/String;
+       208: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       211: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       214: aload         5
+       216: invokestatic  #329                // Method com/example/geometry/ShapeUtils.largest:(Ljava/util/List;)Lcom/example/geometry/Shape;
+       219: invokeinterface #333,  1          // InterfaceMethod com/example/geometry/Shape.getName:()Ljava/lang/String;
+       224: invokedynamic #336,  0            // InvokeDynamic #26:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       229: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       232: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       235: aload         5
+       237: ldc2_w        #337                // double 10.0d
+       240: invokestatic  #339                // Method com/example/geometry/ShapeUtils.namesOfShapesBiggerThan:(Ljava/util/List;D)Ljava/util/List;
+       243: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       246: invokedynamic #343,  0            // InvokeDynamic #27:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       251: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       254: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       257: aload         5
+       259: invokestatic  #344                // Method com/example/geometry/ShapeUtils.countByType:(Ljava/util/List;)[I
+       262: invokestatic  #348                // Method java/util/Arrays.toString:([I)Ljava/lang/String;
+       265: invokedynamic #351,  0            // InvokeDynamic #28:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       270: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       273: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       276: aload_3
+       277: invokevirtual #352                // Method com/example/geometry/Triangle.classify:()Lcom/example/geometry/Triangle$Kind;
+       280: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       283: aload_3
+       284: invokevirtual #356                // Method com/example/geometry/Triangle.isRightTriangle:()Z
+       287: invokedynamic #359,  0            // InvokeDynamic #29:makeConcatWithConstants:(Ljava/lang/String;Z)Ljava/lang/String;
+       292: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       295: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       298: aload         4
+       300: invokevirtual #362                // Method com/example/geometry/Polygon.isConvex:()Z
+       303: invokedynamic #367,  0            // InvokeDynamic #30:makeConcatWithConstants:(Z)Ljava/lang/String;
+       308: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       311: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       314: aload         4
+       316: getstatic     #368                // Field com/example/geometry/Point.ORIGIN:Lcom/example/geometry/Point;
+       319: invokevirtual #372                // Method com/example/geometry/Polygon.contains:(Lcom/example/geometry/Point;)Z
+       322: invokedynamic #376,  0            // InvokeDynamic #31:makeConcatWithConstants:(Z)Ljava/lang/String;
+       327: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       330: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       333: invokestatic  #377                // Method com/example/geometry/AbstractShape.getInstanceCount:()I
+       336: invokedynamic #382,  0            // InvokeDynamic #32:makeConcatWithConstants:(I)Ljava/lang/String;
+       341: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       344: return
+      LineNumberTable:
+        line 104: 0
+        line 105: 9
+        line 106: 29
+        line 107: 54
+        line 108: 74
+        line 109: 113
+        line 111: 123
+        line 112: 153
+        line 113: 184
+        line 114: 192
+        line 116: 195
+        line 117: 211
+        line 118: 232
+        line 119: 254
+        line 120: 273
+        line 121: 295
+        line 122: 311
+        line 123: 330
+        line 124: 344
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+          184       8     7     s   Lcom/example/geometry/Shape;
+           29     316     0 circle   Lcom/example/geometry/Circle;
+           54     291     1  rect   Lcom/example/geometry/Rectangle;
+           74     271     2 square   Lcom/example/geometry/Square;
+          113     232     3 triangle   Lcom/example/geometry/Triangle;
+          123     222     4 hexagon   Lcom/example/geometry/Polygon;
+          153     192     5 shapes   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+          153     192     5 shapes   Ljava/util/List<Lcom/example/geometry/Shape;>;
+      StackMapTable: number_of_entries = 2
+        frame_type = 255 /* full_frame */
+          offset_delta = 162
+          locals = [ class com/example/geometry/Circle, class com/example/geometry/Rectangle, class com/example/geometry/Square, class com/example/geometry/Triangle, class com/example/geometry/Polygon, class java/util/List, class java/util/Iterator ]
+          stack = []
+        frame_type = 250 /* chop */
+          offset_delta = 32
+
+  private static com.example.geometry.Polygon buildRegularPolygon(int, double);
+    descriptor: (ID)Lcom/example/geometry/Polygon;
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=8, locals=7, args_size=2
+         0: iload_0
+         1: anewarray     #267                // class com/example/geometry/Point
+         4: astore_3
+         5: ldc2_w        #385                // double 6.283185307179586d
+         8: iload_0
+         9: i2d
+        10: ddiv
+        11: dstore        4
+        13: iconst_0
+        14: istore        6
+        16: iload         6
+        18: iload_0
+        19: if_icmpge     50
+        22: aload_3
+        23: iload         6
+        25: new           #267                // class com/example/geometry/Point
+        28: dup
+        29: dload_1
+        30: dconst_0
+        31: invokespecial #269                // Method com/example/geometry/Point."<init>":(DD)V
+        34: iload         6
+        36: i2d
+        37: dload         4
+        39: dmul
+        40: invokevirtual #387                // Method com/example/geometry/Point.rotate:(D)Lcom/example/geometry/Point;
+        43: aastore
+        44: iinc          6, 1
+        47: goto          16
+        50: new           #363                // class com/example/geometry/Polygon
+        53: dup
+        54: aload_3
+        55: invokestatic  #298                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+        58: invokespecial #391                // Method com/example/geometry/Polygon."<init>":(Ljava/util/List;)V
+        61: areturn
+      LineNumberTable:
+        line 127: 0
+        line 128: 5
+        line 129: 13
+        line 130: 22
+        line 129: 44
+        line 132: 50
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           16      34     6     i   I
+            0      62     0 sides   I
+            0      62     1 radius   D
+            5      57     3 points   [Lcom/example/geometry/Point;
+           13      49     4  step   D
+      StackMapTable: number_of_entries = 2
+        frame_type = 254 /* append */
+          offset_delta = 16
+          locals = [ class "[Lcom/example/geometry/Point;", double, int ]
+        frame_type = 250 /* chop */
+          offset_delta = 33
+    MethodParameters:
+      Name                           Flags
+      sides
+      radius
+}
+SourceFile: "Main.java"
+BootstrapMethods:
+  0: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #451 10! = \u0001
+  1: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #453 fib(20) = \u0001
+  2: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #455 pgcd(84, 36) = \u0001
+  3: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #457 ppcm(4, 6) = \u0001
+  4: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #459 2^10 = \u0001
+  5: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #461 sqrt(2) ~ \u0001
+  6: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #463 somme des premiers < 50 = \u0001
+  7: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #465 Premiers < 30 : \u0001
+  8: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #467 \u0001 + \u0001 = \u0001
+  9: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #469 \u0001 - \u0001 = \u0001
+  10: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #471 \u0001 * \u0001 = \u0001
+  11: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #473 \u0001 / \u0001 = \u0001
+  12: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #475 Somme harmonique H5 = \u0001 ~ \u0001
+  13: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #477 A =\n\u0001
+  14: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #479 A * I =\n\u0001
+  15: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #481 A^T =\n\u0001
+  16: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #483 det(A) = \u0001
+  17: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #485 A symétrique ? \u0001
+  18: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #487 moyenne = \u0001
+  19: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #489 médiane = \u0001
+  20: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #491 écart-type = \u0001
+  21: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #493 min = \u0001, max = \u0001
+  22: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #495 modes = \u0001
+  23: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #497 \u0001 => \u0001
+  24: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #499 Évaluations réussies : \u0001
+  25: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #501 Aire totale = \u0001
+  26: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #503 Plus grande forme = \u0001
+  27: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #505 Formes d\'aire > 10 : \u0001
+  28: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #507 Comptage par type : \u0001
+  29: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #509 Triangle : \u0001, rectangle ? \u0001
+  30: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #511 Hexagone convexe ? \u0001
+  31: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #513 Origine dans l\'hexagone ? \u0001
+  32: #517 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #515 Instances de formes créées : \u0001
+InnerClasses:
+  public static final #526= #524 of #285; // Kind=class com/example/geometry/Triangle$Kind of class com/example/geometry/Triangle
+  public static final #531= #527 of #529; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

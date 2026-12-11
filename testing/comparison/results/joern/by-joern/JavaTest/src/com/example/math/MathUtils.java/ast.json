@@ -1,0 +1,3962 @@
+{
+  "file": "src\\com\\example\\math\\MathUtils.java",
+  "namespace": "com.example.math",
+  "imports": [],
+  "types": [
+    {
+      "name": "MathUtils",
+      "full_name": "com.example.math.MathUtils",
+      "line_start": 6,
+      "code": "public final class MathUtils",
+      "inherits_from": "java.lang.Object",
+      "modifiers": [
+        "final",
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "EPSILON",
+          "type": "double",
+          "line": 8,
+          "code": "double EPSILON",
+          "modifiers": [
+            "final",
+            "public",
+            "static"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.math.MathUtils.<init>:void()",
+          "signature": "void()",
+          "code": "private MathUtils()",
+          "line_start": 10,
+          "line_end": 12,
+          "modifiers": [
+            "constructor",
+            "private"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.math.MathUtils",
+              "index": 0,
+              "varargs": false,
+              "line": 10
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 10,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "factorial",
+          "full_name": "com.example.math.MathUtils.factorial:long(int)",
+          "signature": "long(int)",
+          "code": "public static long factorial(int n)",
+          "line_start": 15,
+          "line_end": 23,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "long",
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 15
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 15,
+            "column_number": 41,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n < 0)",
+                "line_number": 16,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "n < 0",
+                    "line_number": 16,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 16,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 16,
+                        "column_number": 17,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 16,
+                    "column_number": 20,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalArgumentException(\"n doit être positif : \" + n);",
+                        "line_number": 17,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalArgumentException(\"n doit être positif : \" + n)",
+                            "line_number": 17,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj0 = new IllegalArgumentException(\"n doit être positif : \" + n)",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalArgumentException(\"n doit être positif : \" + n)",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalArgumentException(\"n doit être positif : \" + n)",
+                                "line_number": 17,
+                                "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 17,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.addition",
+                                    "code": "\"n doit être positif : \" + n",
+                                    "line_number": 17,
+                                    "column_number": 48,
+                                    "method_full_name": "<operator>.addition",
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "LITERAL",
+                                        "code": "\"n doit être positif : \"",
+                                        "line_number": 17,
+                                        "column_number": 48,
+                                        "type_full_name": "java.lang.String",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "n",
+                                        "code": "n",
+                                        "line_number": 17,
+                                        "column_number": 75,
+                                        "type_full_name": "int",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 17,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n <= 1)",
+                "line_number": 19,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "n <= 1",
+                    "line_number": 19,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 19,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "1",
+                        "line_number": 19,
+                        "column_number": 18,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 19,
+                    "column_number": 21,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return 1;",
+                        "line_number": 20,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "1",
+                            "line_number": 20,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return n * factorial(n - 1);",
+                "line_number": 22,
+                "column_number": 9,
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "n * factorial(n - 1)",
+                    "line_number": 22,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 22,
+                        "column_number": 16,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "factorial",
+                        "code": "factorial(n - 1)",
+                        "line_number": 22,
+                        "column_number": 20,
+                        "method_full_name": "com.example.math.MathUtils.factorial:long(int)",
+                        "type_full_name": "long",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "n - 1",
+                            "line_number": 22,
+                            "column_number": 30,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "n",
+                                "code": "n",
+                                "line_number": 22,
+                                "column_number": 30,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "1",
+                                "line_number": 22,
+                                "column_number": 34,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "fibonacci",
+          "full_name": "com.example.math.MathUtils.fibonacci:long(int)",
+          "signature": "long(int)",
+          "code": "public static long fibonacci(int n)",
+          "line_start": 26,
+          "line_end": 38,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "long",
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 26
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 26,
+            "column_number": 41,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n <= 0)",
+                "line_number": 27,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "n <= 0",
+                    "line_number": 27,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 27,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 27,
+                        "column_number": 18,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 27,
+                    "column_number": 21,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return 0;",
+                        "line_number": 28,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 28,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "previous",
+                "code": "long previous",
+                "line_number": 30,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 2
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long previous = 0",
+                "line_number": 30,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "previous",
+                    "code": "previous",
+                    "line_number": 30,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 30,
+                    "column_number": 25,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "current",
+                "code": "long current",
+                "line_number": 31,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 4
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long current = 1",
+                "line_number": 31,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "current",
+                    "code": "current",
+                    "line_number": 31,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "1",
+                    "line_number": 31,
+                    "column_number": 24,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 2; i <= n; i++)",
+                "line_number": 32,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 32,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 32,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 2",
+                        "line_number": 32,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 32,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "2",
+                            "line_number": 32,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "i <= n",
+                    "line_number": 32,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 32,
+                        "column_number": 25,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 32,
+                        "column_number": 30,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "i++",
+                    "line_number": 32,
+                    "column_number": 33,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 32,
+                        "column_number": 33,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 32,
+                    "column_number": 38,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "next",
+                        "code": "long next",
+                        "line_number": 33,
+                        "column_number": 13,
+                        "type_full_name": "long",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "long next = previous + current",
+                        "line_number": 33,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "long",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "next",
+                            "code": "next",
+                            "line_number": 33,
+                            "column_number": 18,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "previous + current",
+                            "line_number": 33,
+                            "column_number": 25,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "long",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "previous",
+                                "code": "previous",
+                                "line_number": 33,
+                                "column_number": 25,
+                                "type_full_name": "long",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "current",
+                                "code": "current",
+                                "line_number": 33,
+                                "column_number": 36,
+                                "type_full_name": "long",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "previous = current",
+                        "line_number": 34,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "long",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "previous",
+                            "code": "previous",
+                            "line_number": 34,
+                            "column_number": 13,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "current",
+                            "code": "current",
+                            "line_number": 34,
+                            "column_number": 24,
+                            "type_full_name": "long",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "current = next",
+                        "line_number": 35,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "long",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "current",
+                            "code": "current",
+                            "line_number": 35,
+                            "column_number": 13,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "next",
+                            "code": "next",
+                            "line_number": 35,
+                            "column_number": 23,
+                            "type_full_name": "long",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return current;",
+                "line_number": 37,
+                "column_number": 9,
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "current",
+                    "code": "current",
+                    "line_number": 37,
+                    "column_number": 16,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "gcd",
+          "full_name": "com.example.math.MathUtils.gcd:int(int,int)",
+          "signature": "int(int,int)",
+          "code": "public static int gcd(int a, int b)",
+          "line_start": 41,
+          "line_end": 50,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "a",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 41
+            },
+            {
+              "name": "b",
+              "type": "int",
+              "index": 2,
+              "varargs": false,
+              "line": 41
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 41,
+            "column_number": 41,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "a = Math.abs(a)",
+                "line_number": 42,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "a",
+                    "code": "a",
+                    "line_number": 42,
+                    "column_number": 9,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "abs",
+                    "code": "Math.abs(a)",
+                    "line_number": 42,
+                    "column_number": 13,
+                    "method_full_name": "java.lang.Math.abs:int(int)",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 42,
+                        "column_number": 13,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "a",
+                        "code": "a",
+                        "line_number": 42,
+                        "column_number": 22,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "b = Math.abs(b)",
+                "line_number": 43,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "b",
+                    "code": "b",
+                    "line_number": 43,
+                    "column_number": 9,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "abs",
+                    "code": "Math.abs(b)",
+                    "line_number": 43,
+                    "column_number": 13,
+                    "method_full_name": "java.lang.Math.abs:int(int)",
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 43,
+                        "column_number": 13,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "b",
+                        "code": "b",
+                        "line_number": 43,
+                        "column_number": 22,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "while (b != 0)",
+                "line_number": 44,
+                "column_number": 9,
+                "control_structure_type": "WHILE",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.notEquals",
+                    "code": "b != 0",
+                    "line_number": 44,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.notEquals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "b",
+                        "code": "b",
+                        "line_number": 44,
+                        "column_number": 16,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 44,
+                        "column_number": 21,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 44,
+                    "column_number": 24,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "temp",
+                        "code": "int temp",
+                        "line_number": 45,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int temp = b",
+                        "line_number": 45,
+                        "column_number": 17,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "temp",
+                            "code": "temp",
+                            "line_number": 45,
+                            "column_number": 17,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 45,
+                            "column_number": 24,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "b = a % b",
+                        "line_number": 46,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 46,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.modulo",
+                            "code": "a % b",
+                            "line_number": 46,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.modulo",
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "a",
+                                "code": "a",
+                                "line_number": 46,
+                                "column_number": 17,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "b",
+                                "code": "b",
+                                "line_number": 46,
+                                "column_number": 21,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "a = temp",
+                        "line_number": 47,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 4,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "a",
+                            "code": "a",
+                            "line_number": 47,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "temp",
+                            "code": "temp",
+                            "line_number": 47,
+                            "column_number": 17,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return a;",
+                "line_number": 49,
+                "column_number": 9,
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "a",
+                    "code": "a",
+                    "line_number": 49,
+                    "column_number": 16,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "lcm",
+          "full_name": "com.example.math.MathUtils.lcm:int(int,int)",
+          "signature": "int(int,int)",
+          "code": "public static int lcm(int a, int b)",
+          "line_start": 53,
+          "line_end": 58,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "a",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 53
+            },
+            {
+              "name": "b",
+              "type": "int",
+              "index": 2,
+              "varargs": false,
+              "line": 53
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 53,
+            "column_number": 41,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (a == 0 || b == 0)",
+                "line_number": 54,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalOr",
+                    "code": "a == 0 || b == 0",
+                    "line_number": 54,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.logicalOr",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "a == 0",
+                        "line_number": 54,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "a",
+                            "code": "a",
+                            "line_number": 54,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 54,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.equals",
+                        "code": "b == 0",
+                        "line_number": 54,
+                        "column_number": 23,
+                        "method_full_name": "<operator>.equals",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 54,
+                            "column_number": 23,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 54,
+                            "column_number": 28,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 54,
+                    "column_number": 31,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return 0;",
+                        "line_number": 55,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 55,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return Math.abs(a / gcd(a, b) * b);",
+                "line_number": 57,
+                "column_number": 9,
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "abs",
+                    "code": "Math.abs(a / gcd(a, b) * b)",
+                    "line_number": 57,
+                    "column_number": 16,
+                    "method_full_name": "java.lang.Math.abs:int(int)",
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 57,
+                        "column_number": 16,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "a / gcd(a, b) * b",
+                        "line_number": 57,
+                        "column_number": 25,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.division",
+                            "code": "a / gcd(a, b)",
+                            "line_number": 57,
+                            "column_number": 25,
+                            "method_full_name": "<operator>.division",
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "a",
+                                "code": "a",
+                                "line_number": 57,
+                                "column_number": 25,
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "gcd",
+                                "code": "gcd(a, b)",
+                                "line_number": 57,
+                                "column_number": 29,
+                                "method_full_name": "com.example.math.MathUtils.gcd:int(int,int)",
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "a",
+                                    "code": "a",
+                                    "line_number": 57,
+                                    "column_number": 33,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 57,
+                                    "column_number": 36,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 57,
+                            "column_number": 41,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "isPrime",
+          "full_name": "com.example.math.MathUtils.isPrime:boolean(int)",
+          "signature": "boolean(int)",
+          "code": "public static boolean isPrime(int n)",
+          "line_start": 61,
+          "line_end": 77,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "n",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 61
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 61,
+            "column_number": 42,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n < 2)",
+                "line_number": 62,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "n < 2",
+                    "line_number": 62,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 62,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "2",
+                        "line_number": 62,
+                        "column_number": 17,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 62,
+                    "column_number": 20,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return false;",
+                        "line_number": 63,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "false",
+                            "line_number": 63,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n == 2)",
+                "line_number": 65,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "n == 2",
+                    "line_number": 65,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 65,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "2",
+                        "line_number": 65,
+                        "column_number": 18,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 65,
+                    "column_number": 21,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return true;",
+                        "line_number": 66,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "true",
+                            "line_number": 66,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (n % 2 == 0)",
+                "line_number": 68,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "n % 2 == 0",
+                    "line_number": 68,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.modulo",
+                        "code": "n % 2",
+                        "line_number": 68,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.modulo",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "n",
+                            "code": "n",
+                            "line_number": 68,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "2",
+                            "line_number": 68,
+                            "column_number": 17,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 68,
+                        "column_number": 22,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 68,
+                    "column_number": 25,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return false;",
+                        "line_number": 69,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "false",
+                            "line_number": 69,
+                            "column_number": 20,
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 3; i * i <= n; i += 2)",
+                "line_number": 71,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 71,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 71,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 3",
+                        "line_number": 71,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 71,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "3",
+                            "line_number": 71,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "i * i <= n",
+                    "line_number": 71,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "i * i",
+                        "line_number": 71,
+                        "column_number": 25,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 71,
+                            "column_number": 25,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 71,
+                            "column_number": 29,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "n",
+                        "code": "n",
+                        "line_number": 71,
+                        "column_number": 34,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.assignmentPlus",
+                    "code": "i += 2",
+                    "line_number": 71,
+                    "column_number": 37,
+                    "method_full_name": "<operator>.assignmentPlus",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 71,
+                        "column_number": 37,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "2",
+                        "line_number": 71,
+                        "column_number": 42,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 71,
+                    "column_number": 45,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (n % i == 0)",
+                        "line_number": 72,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.equals",
+                            "code": "n % i == 0",
+                            "line_number": 72,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.equals",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.modulo",
+                                "code": "n % i",
+                                "line_number": 72,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.modulo",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "n",
+                                    "code": "n",
+                                    "line_number": 72,
+                                    "column_number": 17,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "i",
+                                    "code": "i",
+                                    "line_number": 72,
+                                    "column_number": 21,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "0",
+                                "line_number": 72,
+                                "column_number": 26,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 72,
+                            "column_number": 29,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "RETURN",
+                                "code": "return false;",
+                                "line_number": 73,
+                                "column_number": 17,
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "false",
+                                    "line_number": 73,
+                                    "column_number": 24,
+                                    "type_full_name": "boolean",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return true;",
+                "line_number": 76,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "LITERAL",
+                    "code": "true",
+                    "line_number": 76,
+                    "column_number": 16,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "power",
+          "full_name": "com.example.math.MathUtils.power:long(long,int)",
+          "signature": "long(long,int)",
+          "code": "public static long power(long base, int exponent)",
+          "line_start": 80,
+          "line_end": 95,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "long",
+          "parameters": [
+            {
+              "name": "base",
+              "type": "long",
+              "index": 1,
+              "varargs": false,
+              "line": 80
+            },
+            {
+              "name": "exponent",
+              "type": "int",
+              "index": 2,
+              "varargs": false,
+              "line": 80
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 80,
+            "column_number": 55,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (exponent < 0)",
+                "line_number": 81,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "exponent < 0",
+                    "line_number": 81,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "exponent",
+                        "code": "exponent",
+                        "line_number": 81,
+                        "column_number": 13,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 81,
+                        "column_number": 24,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 81,
+                    "column_number": 27,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalArgumentException(\"exposant négatif\");",
+                        "line_number": 82,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalArgumentException(\"exposant négatif\")",
+                            "line_number": 82,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 82,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj1 = new IllegalArgumentException(\"exposant négatif\")",
+                                "line_number": 82,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 82,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalArgumentException(\"exposant négatif\")",
+                                    "line_number": 82,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalArgumentException(\"exposant négatif\")",
+                                "line_number": 82,
+                                "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj1",
+                                    "code": "$obj1",
+                                    "line_number": 82,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"exposant négatif\"",
+                                    "line_number": 82,
+                                    "column_number": 48,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj1",
+                                "code": "$obj1",
+                                "line_number": 82,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "result",
+                "code": "long result",
+                "line_number": 84,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 2
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long result = 1",
+                "line_number": 84,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "result",
+                    "code": "result",
+                    "line_number": 84,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "1",
+                    "line_number": 84,
+                    "column_number": 23,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "b",
+                "code": "long b",
+                "line_number": 85,
+                "column_number": 9,
+                "type_full_name": "long",
+                "order": 4
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "long b = base",
+                "line_number": 85,
+                "column_number": 14,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "long",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "b",
+                    "code": "b",
+                    "line_number": 85,
+                    "column_number": 14,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "base",
+                    "code": "base",
+                    "line_number": 85,
+                    "column_number": 18,
+                    "type_full_name": "long",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "e",
+                "code": "int e",
+                "line_number": 86,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 6
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int e = exponent",
+                "line_number": 86,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "e",
+                    "code": "e",
+                    "line_number": 86,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "exponent",
+                    "code": "exponent",
+                    "line_number": 86,
+                    "column_number": 17,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "while (e > 0)",
+                "line_number": 87,
+                "column_number": 9,
+                "control_structure_type": "WHILE",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.greaterThan",
+                    "code": "e > 0",
+                    "line_number": 87,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.greaterThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "e",
+                        "code": "e",
+                        "line_number": 87,
+                        "column_number": 16,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 87,
+                        "column_number": 20,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 87,
+                    "column_number": 23,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if ((e & 1) == 1)",
+                        "line_number": 88,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.equals",
+                            "code": "(e & 1) == 1",
+                            "line_number": 88,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.equals",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.and",
+                                "code": "e & 1",
+                                "line_number": 88,
+                                "column_number": 18,
+                                "method_full_name": "<operator>.and",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "e",
+                                    "code": "e",
+                                    "line_number": 88,
+                                    "column_number": 18,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "1",
+                                    "line_number": 88,
+                                    "column_number": 22,
+                                    "type_full_name": "int",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "LITERAL",
+                                "code": "1",
+                                "line_number": 88,
+                                "column_number": 28,
+                                "type_full_name": "int",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 88,
+                            "column_number": 31,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignmentMultiplication",
+                                "code": "result *= b",
+                                "line_number": 89,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.assignmentMultiplication",
+                                "type_full_name": "long",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "result",
+                                    "code": "result",
+                                    "line_number": 89,
+                                    "column_number": 17,
+                                    "type_full_name": "long",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "b",
+                                    "code": "b",
+                                    "line_number": 89,
+                                    "column_number": 27,
+                                    "type_full_name": "long",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignmentMultiplication",
+                        "code": "b *= b",
+                        "line_number": 91,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignmentMultiplication",
+                        "type_full_name": "long",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 91,
+                            "column_number": 13,
+                            "type_full_name": "long",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "b",
+                            "code": "b",
+                            "line_number": 91,
+                            "column_number": 18,
+                            "type_full_name": "long",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operators>.assignmentArithmeticShiftRight",
+                        "code": "e >>= 1",
+                        "line_number": 92,
+                        "column_number": 13,
+                        "method_full_name": "<operators>.assignmentArithmeticShiftRight",
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "e",
+                            "code": "e",
+                            "line_number": 92,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "1",
+                            "line_number": 92,
+                            "column_number": 19,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return result;",
+                "line_number": 94,
+                "column_number": 9,
+                "order": 9,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "result",
+                    "code": "result",
+                    "line_number": 94,
+                    "column_number": 16,
+                    "type_full_name": "long",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "sqrtNewton",
+          "full_name": "com.example.math.MathUtils.sqrtNewton:double(double)",
+          "signature": "double(double)",
+          "code": "public static double sqrtNewton(double value)",
+          "line_start": 98,
+          "line_end": 114,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 98
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 98,
+            "column_number": 51,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (value < 0)",
+                "line_number": 99,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "value < 0",
+                    "line_number": 99,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "value",
+                        "code": "value",
+                        "line_number": 99,
+                        "column_number": 13,
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 99,
+                        "column_number": 21,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 99,
+                    "column_number": 24,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return Double.NaN;",
+                        "line_number": 100,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "Double.NaN",
+                            "line_number": 100,
+                            "column_number": 20,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Double",
+                                "code": "Double",
+                                "line_number": 100,
+                                "column_number": 20,
+                                "type_full_name": "java.lang.Double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "NaN",
+                                "line_number": 100,
+                                "column_number": 27,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (value == 0)",
+                "line_number": 102,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "value == 0",
+                    "line_number": 102,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "value",
+                        "code": "value",
+                        "line_number": 102,
+                        "column_number": 13,
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 102,
+                        "column_number": 22,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 102,
+                    "column_number": 25,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return 0;",
+                        "line_number": 103,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 103,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "x",
+                "code": "double x",
+                "line_number": 105,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double x = value",
+                "line_number": 105,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "x",
+                    "code": "x",
+                    "line_number": 105,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "value",
+                    "code": "value",
+                    "line_number": 105,
+                    "column_number": 20,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "previous",
+                "code": "double previous",
+                "line_number": 106,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 5
+              },
+              {
+                "kind": "LOCAL",
+                "name": "iterations",
+                "code": "int iterations",
+                "line_number": 107,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 6
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int iterations = 0",
+                "line_number": 107,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "iterations",
+                    "code": "iterations",
+                    "line_number": 107,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 107,
+                    "column_number": 26,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "do {...} while (Math.abs(x - previous) > EPSILON && iterations < 100)",
+                "line_number": 108,
+                "column_number": 9,
+                "control_structure_type": "DO",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 108,
+                    "column_number": 12,
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "previous = x",
+                        "line_number": 109,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "previous",
+                            "code": "previous",
+                            "line_number": 109,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "x",
+                            "code": "x",
+                            "line_number": 109,
+                            "column_number": 24,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "x = 0.5 * (x + value / x)",
+                        "line_number": 110,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "x",
+                            "code": "x",
+                            "line_number": 110,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "0.5 * (x + value / x)",
+                            "line_number": 110,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "LITERAL",
+                                "code": "0.5",
+                                "line_number": 110,
+                                "column_number": 17,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.addition",
+                                "code": "x + value / x",
+                                "line_number": 110,
+                                "column_number": 24,
+                                "method_full_name": "<operator>.addition",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "x",
+                                    "code": "x",
+                                    "line_number": 110,
+                                    "column_number": 24,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.division",
+                                    "code": "value / x",
+                                    "line_number": 110,
+                                    "column_number": 28,
+                                    "method_full_name": "<operator>.division",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "value",
+                                        "code": "value",
+                                        "line_number": 110,
+                                        "column_number": 28,
+                                        "type_full_name": "double",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "x",
+                                        "code": "x",
+                                        "line_number": 110,
+                                        "column_number": 36,
+                                        "type_full_name": "double",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.postIncrement",
+                        "code": "iterations++",
+                        "line_number": 111,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.postIncrement",
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "iterations",
+                            "code": "iterations",
+                            "line_number": 111,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "Math.abs(x - previous) > EPSILON && iterations < 100",
+                    "line_number": 112,
+                    "column_number": 18,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.greaterThan",
+                        "code": "Math.abs(x - previous) > EPSILON",
+                        "line_number": 112,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.greaterThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "abs",
+                            "code": "Math.abs(x - previous)",
+                            "line_number": 112,
+                            "column_number": 18,
+                            "method_full_name": "java.lang.Math.abs:double(double)",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Math",
+                                "code": "Math",
+                                "line_number": 112,
+                                "column_number": 18,
+                                "type_full_name": "java.lang.Math",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.subtraction",
+                                "code": "x - previous",
+                                "line_number": 112,
+                                "column_number": 27,
+                                "method_full_name": "<operator>.subtraction",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "x",
+                                    "code": "x",
+                                    "line_number": 112,
+                                    "column_number": 27,
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "previous",
+                                    "code": "previous",
+                                    "line_number": 112,
+                                    "column_number": 31,
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "MathUtils.EPSILON",
+                            "line_number": 112,
+                            "column_number": 43,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "TYPE_REF",
+                                "code": "MathUtils",
+                                "line_number": 112,
+                                "column_number": 43,
+                                "type_full_name": "com.example.math.MathUtils",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "EPSILON",
+                                "line_number": 112,
+                                "column_number": 43,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessThan",
+                        "code": "iterations < 100",
+                        "line_number": 112,
+                        "column_number": 54,
+                        "method_full_name": "<operator>.lessThan",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "iterations",
+                            "code": "iterations",
+                            "line_number": 112,
+                            "column_number": 54,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "100",
+                            "line_number": 112,
+                            "column_number": 67,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return x;",
+                "line_number": 113,
+                "column_number": 9,
+                "order": 9,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "x",
+                    "code": "x",
+                    "line_number": 113,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "sumOfPrimesBelow",
+          "full_name": "com.example.math.MathUtils.sumOfPrimesBelow:int(int)",
+          "signature": "int(int)",
+          "code": "public static int sumOfPrimesBelow(int limit)",
+          "line_start": 117,
+          "line_end": 126,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "int",
+          "parameters": [
+            {
+              "name": "limit",
+              "type": "int",
+              "index": 1,
+              "varargs": false,
+              "line": 117
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 117,
+            "column_number": 51,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "sum",
+                "code": "int sum",
+                "line_number": 118,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int sum = 0",
+                "line_number": 118,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "sum",
+                    "code": "sum",
+                    "line_number": 118,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 118,
+                    "column_number": 19,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "for (int i = 0; i < limit; i++)",
+                "line_number": 119,
+                "column_number": 9,
+                "control_structure_type": "FOR",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 119,
+                    "type_full_name": "ANY",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "i",
+                        "code": "int i",
+                        "line_number": 119,
+                        "column_number": 14,
+                        "type_full_name": "int",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "code": "int i = 0",
+                        "line_number": 119,
+                        "column_number": 18,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 119,
+                            "column_number": 18,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 119,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "i < limit",
+                    "line_number": 119,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 119,
+                        "column_number": 25,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "limit",
+                        "code": "limit",
+                        "line_number": 119,
+                        "column_number": 29,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.postIncrement",
+                    "code": "i++",
+                    "line_number": 119,
+                    "column_number": 36,
+                    "method_full_name": "<operator>.postIncrement",
+                    "type_full_name": "int",
+                    "order": 3,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "i",
+                        "code": "i",
+                        "line_number": 119,
+                        "column_number": 36,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 119,
+                    "column_number": 41,
+                    "order": 4,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (!isPrime(i))",
+                        "line_number": 120,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.logicalNot",
+                            "code": "!isPrime(i)",
+                            "line_number": 120,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.logicalNot",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "isPrime",
+                                "code": "isPrime(i)",
+                                "line_number": 120,
+                                "column_number": 18,
+                                "method_full_name": "com.example.math.MathUtils.isPrime:boolean(int)",
+                                "type_full_name": "boolean",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "i",
+                                    "code": "i",
+                                    "line_number": 120,
+                                    "column_number": 26,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 120,
+                            "column_number": 30,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "continue;",
+                                "line_number": 121,
+                                "column_number": 17,
+                                "control_structure_type": "CONTINUE",
+                                "order": 1,
+                                "argument_index": -1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignmentPlus",
+                        "code": "sum += i",
+                        "line_number": 123,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignmentPlus",
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "sum",
+                            "code": "sum",
+                            "line_number": 123,
+                            "column_number": 13,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "i",
+                            "code": "i",
+                            "line_number": 123,
+                            "column_number": 20,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return sum;",
+                "line_number": 125,
+                "column_number": 9,
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "sum",
+                    "code": "sum",
+                    "line_number": 125,
+                    "column_number": 16,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "clamp",
+          "full_name": "com.example.math.MathUtils.clamp:double(double,double,double)",
+          "signature": "double(double,double,double)",
+          "code": "public static double clamp(double value, double min, double max)",
+          "line_start": 129,
+          "line_end": 131,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 129
+            },
+            {
+              "name": "min",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 129
+            },
+            {
+              "name": "max",
+              "type": "double",
+              "index": 3,
+              "varargs": false,
+              "line": 129
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 129,
+            "column_number": 70,
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return value < min ? min : (value > max ? max : value);",
+                "line_number": 130,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.conditional",
+                    "code": "value < min ? min : (value > max ? max : value)",
+                    "line_number": 130,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.conditional",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessThan",
+                        "code": "value < min",
+                        "line_number": 130,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.lessThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "value",
+                            "code": "value",
+                            "line_number": 130,
+                            "column_number": 16,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "min",
+                            "code": "min",
+                            "line_number": 130,
+                            "column_number": 24,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "min",
+                        "code": "min",
+                        "line_number": 130,
+                        "column_number": 30,
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.conditional",
+                        "code": "value > max ? max : value",
+                        "line_number": 130,
+                        "column_number": 37,
+                        "method_full_name": "<operator>.conditional",
+                        "type_full_name": "double",
+                        "order": 3,
+                        "argument_index": 3,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.greaterThan",
+                            "code": "value > max",
+                            "line_number": 130,
+                            "column_number": 37,
+                            "method_full_name": "<operator>.greaterThan",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "value",
+                                "code": "value",
+                                "line_number": 130,
+                                "column_number": 37,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "max",
+                                "code": "max",
+                                "line_number": 130,
+                                "column_number": 45,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "max",
+                            "code": "max",
+                            "line_number": 130,
+                            "column_number": 51,
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "value",
+                            "code": "value",
+                            "line_number": 130,
+                            "column_number": 57,
+                            "type_full_name": "double",
+                            "order": 3,
+                            "argument_index": 3
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "almostEqual",
+          "full_name": "com.example.math.MathUtils.almostEqual:boolean(double,double)",
+          "signature": "boolean(double,double)",
+          "code": "public static boolean almostEqual(double a, double b)",
+          "line_start": 133,
+          "line_end": 135,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "a",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 133
+            },
+            {
+              "name": "b",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 133
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 133,
+            "column_number": 59,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return Math.abs(a - b) < EPSILON;",
+                "line_number": 134,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessThan",
+                    "code": "Math.abs(a - b) < EPSILON",
+                    "line_number": 134,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.lessThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "abs",
+                        "code": "Math.abs(a - b)",
+                        "line_number": 134,
+                        "column_number": 16,
+                        "method_full_name": "java.lang.Math.abs:double(double)",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "Math",
+                            "code": "Math",
+                            "line_number": 134,
+                            "column_number": 16,
+                            "type_full_name": "java.lang.Math",
+                            "order": 1,
+                            "argument_index": 0
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "a - b",
+                            "line_number": 134,
+                            "column_number": 25,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "a",
+                                "code": "a",
+                                "line_number": 134,
+                                "column_number": 25,
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "b",
+                                "code": "b",
+                                "line_number": 134,
+                                "column_number": 29,
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "MathUtils.EPSILON",
+                        "line_number": 134,
+                        "column_number": 34,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "TYPE_REF",
+                            "code": "MathUtils",
+                            "line_number": 134,
+                            "column_number": 34,
+                            "type_full_name": "com.example.math.MathUtils",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "EPSILON",
+                            "line_number": 134,
+                            "column_number": 34,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<clinit>",
+          "full_name": "com.example.math.MathUtils.<clinit>:void()",
+          "signature": "void()",
+          "code": "<clinit>",
+          "line_start": 6,
+          "line_end": 136,
+          "modifiers": [
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [],
+          "body": {
+            "kind": "BLOCK",
+            "type_full_name": "ANY",
+            "order": 1,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double MathUtils.EPSILON = 1e-9",
+                "line_number": 8,
+                "column_number": 32,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "MathUtils.EPSILON",
+                    "line_number": 8,
+                    "column_number": 5,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "TYPE_REF",
+                        "code": "MathUtils",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "type_full_name": "com.example.math.MathUtils",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "EPSILON",
+                        "line_number": 8,
+                        "column_number": 5,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "1e-9",
+                    "line_number": 8,
+                    "column_number": 42,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

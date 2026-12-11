@@ -1,0 +1,96 @@
+digraph "fibonacci" {  
+node [shape="rect"];  
+"107374182496" [label = <METHOD, 26<BR/>fibonacci> ]
+"111669149831" [label = <PARAM, 26<BR/>int n> ]
+"25769803971" [label = <BLOCK, 26<BR/>&lt;empty&gt;> ]
+"47244640321" [label = <CONTROL_STRUCTURE, 27<BR/>IF<BR/>if (n &lt;= 0)> ]
+"30064772112" [label = <&lt;operator&gt;.lessEqualsThan, 27<BR/>n &lt;= 0> ]
+"68719477552" [label = <IDENTIFIER, 27<BR/>n<BR/>n &lt;= 0> ]
+"90194313444" [label = <LITERAL, 27<BR/>0<BR/>n &lt;= 0> ]
+"25769803972" [label = <BLOCK, 27<BR/>&lt;empty&gt;> ]
+"141733920845" [label = <RETURN, 28<BR/>return 0;> ]
+"90194313445" [label = <LITERAL, 28<BR/>0<BR/>return 0;> ]
+"94489280643" [label = <LOCAL, 30<BR/>long previous: long> ]
+"30064772113" [label = <&lt;operator&gt;.assignment, 30<BR/>long previous = 0> ]
+"68719477553" [label = <IDENTIFIER, 30<BR/>previous<BR/>long previous = 0> ]
+"90194313446" [label = <LITERAL, 30<BR/>0<BR/>long previous = 0> ]
+"94489280644" [label = <LOCAL, 31<BR/>long current: long> ]
+"30064772114" [label = <&lt;operator&gt;.assignment, 31<BR/>long current = 1> ]
+"68719477554" [label = <IDENTIFIER, 31<BR/>current<BR/>long current = 1> ]
+"90194313447" [label = <LITERAL, 31<BR/>1<BR/>long current = 1> ]
+"47244640322" [label = <CONTROL_STRUCTURE, 32<BR/>FOR<BR/>for (int i = 2; i &lt;= n; i++)> ]
+"25769803973" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"94489280645" [label = <LOCAL, 32<BR/>int i: int> ]
+"30064772115" [label = <&lt;operator&gt;.assignment, 32<BR/>int i = 2> ]
+"68719477555" [label = <IDENTIFIER, 32<BR/>i<BR/>int i = 2> ]
+"90194313448" [label = <LITERAL, 32<BR/>2<BR/>int i = 2> ]
+"30064772116" [label = <&lt;operator&gt;.lessEqualsThan, 32<BR/>i &lt;= n> ]
+"68719477556" [label = <IDENTIFIER, 32<BR/>i<BR/>i &lt;= n> ]
+"68719477557" [label = <IDENTIFIER, 32<BR/>n<BR/>i &lt;= n> ]
+"30064772117" [label = <&lt;operator&gt;.postIncrement, 32<BR/>i++> ]
+"68719477558" [label = <IDENTIFIER, 32<BR/>i<BR/>i++> ]
+"25769803974" [label = <BLOCK, 32<BR/>&lt;empty&gt;> ]
+"94489280646" [label = <LOCAL, 33<BR/>long next: long> ]
+"30064772118" [label = <&lt;operator&gt;.assignment, 33<BR/>long next = previous + current> ]
+"68719477559" [label = <IDENTIFIER, 33<BR/>next<BR/>long next = previous + current> ]
+"30064772119" [label = <&lt;operator&gt;.addition, 33<BR/>previous + current> ]
+"68719477560" [label = <IDENTIFIER, 33<BR/>previous<BR/>previous + current> ]
+"68719477561" [label = <IDENTIFIER, 33<BR/>current<BR/>previous + current> ]
+"30064772120" [label = <&lt;operator&gt;.assignment, 34<BR/>previous = current> ]
+"68719477562" [label = <IDENTIFIER, 34<BR/>previous<BR/>previous = current> ]
+"68719477563" [label = <IDENTIFIER, 34<BR/>current<BR/>previous = current> ]
+"30064772121" [label = <&lt;operator&gt;.assignment, 35<BR/>current = next> ]
+"68719477564" [label = <IDENTIFIER, 35<BR/>current<BR/>current = next> ]
+"68719477565" [label = <IDENTIFIER, 35<BR/>next<BR/>current = next> ]
+"141733920846" [label = <RETURN, 37<BR/>return current;> ]
+"68719477566" [label = <IDENTIFIER, 37<BR/>current<BR/>return current;> ]
+"128849019139" [label = <MODIFIER, 26<BR/>PUBLIC> ]
+"128849019140" [label = <MODIFIER, 26<BR/>STATIC> ]
+"124554051680" [label = <METHOD_RETURN, 26<BR/>long> ]
+  "107374182496" -> "111669149831" 
+  "107374182496" -> "25769803971" 
+  "107374182496" -> "128849019139" 
+  "107374182496" -> "128849019140" 
+  "107374182496" -> "124554051680" 
+  "25769803971" -> "47244640321" 
+  "25769803971" -> "94489280643" 
+  "25769803971" -> "30064772113" 
+  "25769803971" -> "94489280644" 
+  "25769803971" -> "30064772114" 
+  "25769803971" -> "47244640322" 
+  "25769803971" -> "141733920846" 
+  "47244640321" -> "30064772112" 
+  "47244640321" -> "25769803972" 
+  "30064772112" -> "68719477552" 
+  "30064772112" -> "90194313444" 
+  "25769803972" -> "141733920845" 
+  "141733920845" -> "90194313445" 
+  "30064772113" -> "68719477553" 
+  "30064772113" -> "90194313446" 
+  "30064772114" -> "68719477554" 
+  "30064772114" -> "90194313447" 
+  "47244640322" -> "25769803973" 
+  "47244640322" -> "30064772116" 
+  "47244640322" -> "30064772117" 
+  "47244640322" -> "25769803974" 
+  "25769803973" -> "94489280645" 
+  "25769803973" -> "30064772115" 
+  "30064772115" -> "68719477555" 
+  "30064772115" -> "90194313448" 
+  "30064772116" -> "68719477556" 
+  "30064772116" -> "68719477557" 
+  "30064772117" -> "68719477558" 
+  "25769803974" -> "94489280646" 
+  "25769803974" -> "30064772118" 
+  "25769803974" -> "30064772120" 
+  "25769803974" -> "30064772121" 
+  "30064772118" -> "68719477559" 
+  "30064772118" -> "30064772119" 
+  "30064772119" -> "68719477560" 
+  "30064772119" -> "68719477561" 
+  "30064772120" -> "68719477562" 
+  "30064772120" -> "68719477563" 
+  "30064772121" -> "68719477564" 
+  "30064772121" -> "68719477565" 
+  "141733920846" -> "68719477566" 
+}

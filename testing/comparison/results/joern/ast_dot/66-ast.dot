@@ -1,0 +1,14 @@
+digraph "valueOf" {  
+node [shape="rect"];  
+"107374182466" [label = <METHOD, 5<BR/>valueOf> ]
+"111669149787" [label = <PARAM, 5<BR/>java.lang.String name> ]
+"25769803900" [label = <> ]
+"128849019062" [label = <MODIFIER, 5<BR/>PUBLIC> ]
+"128849019063" [label = <MODIFIER, 5<BR/>STATIC> ]
+"124554051650" [label = <METHOD_RETURN, 5<BR/>com.example.geometry.Triangle$Kind> ]
+  "107374182466" -> "111669149787" 
+  "107374182466" -> "25769803900" 
+  "107374182466" -> "128849019062" 
+  "107374182466" -> "128849019063" 
+  "107374182466" -> "124554051650" 
+}

@@ -1,0 +1,22 @@
+digraph "getCenter" {  
+node [shape="rect"];  
+"107374182417" [label = <METHOD, 21<BR/>getCenter> ]
+"111669149711" [label = <PARAM, 21<BR/>this> ]
+"25769803813" [label = <BLOCK, 21<BR/>&lt;empty&gt;> ]
+"141733920773" [label = <RETURN, 22<BR/>return center;> ]
+"30064771385" [label = <&lt;operator&gt;.fieldAccess, 22<BR/>this.center> ]
+"68719476960" [label = <IDENTIFIER, 22<BR/>this<BR/>return center;> ]
+"55834574900" [label = <FIELD_IDENTIFIER, 22<BR/>center> ]
+"128849018924" [label = <MODIFIER, 21<BR/>PUBLIC> ]
+"128849018925" [label = <MODIFIER, 21<BR/>VIRTUAL> ]
+"124554051601" [label = <METHOD_RETURN, 21<BR/>com.example.geometry.Point> ]
+  "107374182417" -> "111669149711" 
+  "107374182417" -> "25769803813" 
+  "107374182417" -> "128849018924" 
+  "107374182417" -> "128849018925" 
+  "107374182417" -> "124554051601" 
+  "25769803813" -> "141733920773" 
+  "141733920773" -> "30064771385" 
+  "30064771385" -> "68719476960" 
+  "30064771385" -> "55834574900" 
+}

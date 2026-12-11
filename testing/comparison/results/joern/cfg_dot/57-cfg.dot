@@ -1,0 +1,20 @@
+digraph "sortByArea" {  
+node [shape="rect"];  
+"30064771732" [label = <&lt;operator&gt;.assignment, 38<BR/>List copy = new ArrayList&lt;&gt;(shapes)> ]
+"30064771734" [label = <&lt;init&gt;, 38<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"30064771735" [label = <sort, 39<BR/>copy.sort(Comparator.comparingDouble(Shape::area))> ]
+"141733920810" [label = <RETURN, 40<BR/>return copy;> ]
+"30064771733" [label = <&lt;operator&gt;.alloc, 38<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"30064771736" [label = <comparingDouble, 39<BR/>Comparator.comparingDouble(Shape::area)> ]
+"120259084289" [label = <METHOD_REF, 39<BR/>Shape::area<BR/>Comparator.comparingDouble(Shape::area)> ]
+"107374182457" [label = <METHOD, 37<BR/>sortByArea> ]
+"124554051641" [label = <METHOD_RETURN, 37<BR/>java.util.List> ]
+  "30064771732" -> "30064771734" 
+  "30064771734" -> "120259084289" 
+  "30064771735" -> "141733920810" 
+  "141733920810" -> "124554051641" 
+  "30064771733" -> "30064771732" 
+  "30064771736" -> "30064771735" 
+  "120259084289" -> "30064771736" 
+  "107374182457" -> "30064771733" 
+}

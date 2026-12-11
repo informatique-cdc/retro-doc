@@ -1,0 +1,22 @@
+digraph "getHeight" {  
+node [shape="rect"];  
+"107374182444" [label = <METHOD, 27<BR/>getHeight> ]
+"111669149755" [label = <PARAM, 27<BR/>this> ]
+"25769803866" [label = <BLOCK, 27<BR/>&lt;empty&gt;> ]
+"141733920800" [label = <RETURN, 28<BR/>return height;> ]
+"30064771667" [label = <&lt;operator&gt;.fieldAccess, 28<BR/>this.height> ]
+"68719477185" [label = <IDENTIFIER, 28<BR/>this<BR/>return height;> ]
+"55834574968" [label = <FIELD_IDENTIFIER, 28<BR/>height> ]
+"128849018995" [label = <MODIFIER, 27<BR/>PUBLIC> ]
+"128849018996" [label = <MODIFIER, 27<BR/>VIRTUAL> ]
+"124554051628" [label = <METHOD_RETURN, 27<BR/>double> ]
+  "107374182444" -> "111669149755" 
+  "107374182444" -> "25769803866" 
+  "107374182444" -> "128849018995" 
+  "107374182444" -> "128849018996" 
+  "107374182444" -> "124554051628" 
+  "25769803866" -> "141733920800" 
+  "141733920800" -> "30064771667" 
+  "30064771667" -> "68719477185" 
+  "30064771667" -> "55834574968" 
+}

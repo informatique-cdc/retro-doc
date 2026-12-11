@@ -1,0 +1,62 @@
+digraph "centroid" {  
+node [shape="rect"];  
+"141733920823" [label = <RETURN, 82<BR/>return new Point((a.getX() + b.getX() + c.getX(...> ]
+"30064771919" [label = <&lt;operator&gt;.assignment, 82<BR/>$obj0 = new Point((a.getX() + b.getX() + c.getX...> ]
+"30064771921" [label = <&lt;init&gt;, 82<BR/>new Point((a.getX() + b.getX() + c.getX()) / 3,...> ]
+"30064771920" [label = <&lt;operator&gt;.alloc, 82<BR/>new Point((a.getX() + b.getX() + c.getX()) / 3,...> ]
+"30064771922" [label = <&lt;operator&gt;.division, 82<BR/>(a.getX() + b.getX() + c.getX()) / 3> ]
+"30064771931" [label = <&lt;operator&gt;.division, 83<BR/>(a.getY() + b.getY() + c.getY()) / 3> ]
+"30064771923" [label = <&lt;operator&gt;.addition, 82<BR/>a.getX() + b.getX() + c.getX()> ]
+"30064771932" [label = <&lt;operator&gt;.addition, 83<BR/>a.getY() + b.getY() + c.getY()> ]
+"30064771924" [label = <&lt;operator&gt;.addition, 82<BR/>a.getX() + b.getX()> ]
+"30064771929" [label = <getX, 82<BR/>this.c.getX()> ]
+"30064771933" [label = <&lt;operator&gt;.addition, 83<BR/>a.getY() + b.getY()> ]
+"30064771938" [label = <getY, 83<BR/>this.c.getY()> ]
+"30064771925" [label = <getX, 82<BR/>this.a.getX()> ]
+"30064771927" [label = <getX, 82<BR/>this.b.getX()> ]
+"30064771930" [label = <&lt;operator&gt;.fieldAccess, 82<BR/>this.c> ]
+"30064771934" [label = <getY, 83<BR/>this.a.getY()> ]
+"30064771936" [label = <getY, 83<BR/>this.b.getY()> ]
+"30064771939" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>this.c> ]
+"30064771926" [label = <&lt;operator&gt;.fieldAccess, 82<BR/>this.a> ]
+"30064771928" [label = <&lt;operator&gt;.fieldAccess, 82<BR/>this.b> ]
+"55834575028" [label = <FIELD_IDENTIFIER, 82<BR/>c> ]
+"30064771935" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>this.a> ]
+"30064771937" [label = <&lt;operator&gt;.fieldAccess, 83<BR/>this.b> ]
+"55834575031" [label = <FIELD_IDENTIFIER, 83<BR/>c> ]
+"55834575026" [label = <FIELD_IDENTIFIER, 82<BR/>a> ]
+"55834575027" [label = <FIELD_IDENTIFIER, 82<BR/>b> ]
+"55834575029" [label = <FIELD_IDENTIFIER, 83<BR/>a> ]
+"55834575030" [label = <FIELD_IDENTIFIER, 83<BR/>b> ]
+"107374182474" [label = <METHOD, 81<BR/>centroid> ]
+"124554051658" [label = <METHOD_RETURN, 81<BR/>com.example.geometry.Point> ]
+  "141733920823" -> "124554051658" 
+  "30064771919" -> "55834575026" 
+  "30064771921" -> "141733920823" 
+  "30064771920" -> "30064771919" 
+  "30064771922" -> "55834575029" 
+  "30064771931" -> "30064771921" 
+  "30064771923" -> "30064771922" 
+  "30064771932" -> "30064771931" 
+  "30064771924" -> "55834575028" 
+  "30064771929" -> "30064771923" 
+  "30064771933" -> "55834575031" 
+  "30064771938" -> "30064771932" 
+  "30064771925" -> "55834575027" 
+  "30064771927" -> "30064771924" 
+  "30064771930" -> "30064771929" 
+  "30064771934" -> "55834575030" 
+  "30064771936" -> "30064771933" 
+  "30064771939" -> "30064771938" 
+  "30064771926" -> "30064771925" 
+  "30064771928" -> "30064771927" 
+  "55834575028" -> "30064771930" 
+  "30064771935" -> "30064771934" 
+  "30064771937" -> "30064771936" 
+  "55834575031" -> "30064771939" 
+  "55834575026" -> "30064771926" 
+  "55834575027" -> "30064771928" 
+  "55834575029" -> "30064771935" 
+  "55834575030" -> "30064771937" 
+  "107374182474" -> "30064771920" 
+}

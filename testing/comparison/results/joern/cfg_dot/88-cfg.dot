@@ -1,0 +1,24 @@
+digraph "negate" {  
+node [shape="rect"];  
+"141733920835" [label = <RETURN, 61<BR/>return new Fraction(-numerator, denominator);> ]
+"30064772057" [label = <&lt;operator&gt;.assignment, 61<BR/>$obj4 = new Fraction(-numerator, denominator)> ]
+"30064772059" [label = <&lt;init&gt;, 61<BR/>new Fraction(-numerator, denominator)> ]
+"30064772058" [label = <&lt;operator&gt;.alloc, 61<BR/>new Fraction(-numerator, denominator)> ]
+"30064772060" [label = <&lt;operator&gt;.minus, 61<BR/>-numerator> ]
+"30064772062" [label = <&lt;operator&gt;.fieldAccess, 61<BR/>this.denominator> ]
+"30064772061" [label = <&lt;operator&gt;.fieldAccess, 61<BR/>this.numerator> ]
+"55834575058" [label = <FIELD_IDENTIFIER, 61<BR/>denominator> ]
+"55834575057" [label = <FIELD_IDENTIFIER, 61<BR/>numerator> ]
+"107374182488" [label = <METHOD, 60<BR/>negate> ]
+"124554051672" [label = <METHOD_RETURN, 60<BR/>com.example.math.Fraction> ]
+  "141733920835" -> "124554051672" 
+  "30064772057" -> "55834575057" 
+  "30064772059" -> "141733920835" 
+  "30064772058" -> "30064772057" 
+  "30064772060" -> "55834575058" 
+  "30064772062" -> "30064772059" 
+  "30064772061" -> "30064772060" 
+  "55834575058" -> "30064772062" 
+  "55834575057" -> "30064772061" 
+  "107374182488" -> "30064772058" 
+}

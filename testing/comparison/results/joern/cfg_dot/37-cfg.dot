@@ -1,0 +1,65 @@
+digraph "area" {  
+node [shape="rect"];  
+"30064771526" [label = <&lt;operator&gt;.assignment, 29<BR/>double sum = 0> ]
+"30064771527" [label = <&lt;operator&gt;.assignment, 30<BR/>int n = vertices.size()> ]
+"141733920794" [label = <RETURN, 36<BR/>return Math.abs(sum) / 2.0;> ]
+"30064771528" [label = <size, 30<BR/>this.vertices.size()> ]
+"30064771531" [label = <&lt;operator&gt;.lessThan, 31<BR/>i &lt; n> ]
+"30064771532" [label = <&lt;operator&gt;.postIncrement, 31<BR/>i++> ]
+"30064771549" [label = <&lt;operator&gt;.division, 36<BR/>Math.abs(sum) / 2.0> ]
+"30064771529" [label = <&lt;operator&gt;.fieldAccess, 30<BR/>this.vertices> ]
+"30064771530" [label = <&lt;operator&gt;.assignment, 31<BR/>int i = 0> ]
+"30064771533" [label = <&lt;operator&gt;.assignment, 32<BR/>Point current = vertices.get(i)> ]
+"30064771536" [label = <&lt;operator&gt;.assignment, 33<BR/>Point next = vertices.get((i + 1) % n)> ]
+"30064771541" [label = <&lt;operator&gt;.assignmentPlus, 34<BR/>sum += current.getX() * next.getY() - next.getX...> ]
+"30064771550" [label = <abs, 36<BR/>Math.abs(sum)> ]
+"55834574951" [label = <FIELD_IDENTIFIER, 30<BR/>vertices> ]
+"30064771534" [label = <get, 32<BR/>this.vertices.get(i)> ]
+"30064771537" [label = <get, 33<BR/>this.vertices.get((i + 1) % n)> ]
+"30064771542" [label = <&lt;operator&gt;.subtraction, 34<BR/>current.getX() * next.getY() - next.getX() * cu...> ]
+"30064771535" [label = <&lt;operator&gt;.fieldAccess, 32<BR/>this.vertices> ]
+"30064771538" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.vertices> ]
+"30064771539" [label = <&lt;operator&gt;.modulo, 33<BR/>(i + 1) % n> ]
+"30064771543" [label = <&lt;operator&gt;.multiplication, 34<BR/>current.getX() * next.getY()> ]
+"30064771546" [label = <&lt;operator&gt;.multiplication, 34<BR/>next.getX() * current.getY()> ]
+"55834574952" [label = <FIELD_IDENTIFIER, 32<BR/>vertices> ]
+"55834574953" [label = <FIELD_IDENTIFIER, 33<BR/>vertices> ]
+"30064771540" [label = <&lt;operator&gt;.addition, 33<BR/>i + 1> ]
+"30064771544" [label = <getX, 34<BR/>current.getX()> ]
+"30064771545" [label = <getY, 34<BR/>next.getY()> ]
+"30064771547" [label = <getX, 34<BR/>next.getX()> ]
+"30064771548" [label = <getY, 34<BR/>current.getY()> ]
+"107374182437" [label = <METHOD, 28<BR/>area> ]
+"124554051621" [label = <METHOD_RETURN, 28<BR/>double> ]
+  "30064771526" -> "55834574951" 
+  "30064771527" -> "30064771530" 
+  "141733920794" -> "124554051621" 
+  "30064771528" -> "30064771527" 
+  "30064771531" -> "55834574952" 
+  "30064771531" -> "30064771550" 
+  "30064771532" -> "30064771531" 
+  "30064771549" -> "141733920794" 
+  "30064771529" -> "30064771528" 
+  "30064771530" -> "30064771531" 
+  "30064771533" -> "55834574953" 
+  "30064771536" -> "30064771544" 
+  "30064771541" -> "30064771532" 
+  "30064771550" -> "30064771549" 
+  "55834574951" -> "30064771529" 
+  "30064771534" -> "30064771533" 
+  "30064771537" -> "30064771536" 
+  "30064771542" -> "30064771541" 
+  "30064771535" -> "30064771534" 
+  "30064771538" -> "30064771540" 
+  "30064771539" -> "30064771537" 
+  "30064771543" -> "30064771547" 
+  "30064771546" -> "30064771542" 
+  "55834574952" -> "30064771535" 
+  "55834574953" -> "30064771538" 
+  "30064771540" -> "30064771539" 
+  "30064771544" -> "30064771545" 
+  "30064771545" -> "30064771543" 
+  "30064771547" -> "30064771548" 
+  "30064771548" -> "30064771546" 
+  "107374182437" -> "30064771526" 
+}

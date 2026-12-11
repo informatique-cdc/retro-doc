@@ -1,0 +1,94 @@
+digraph "add" {  
+node [shape="rect"];  
+"107374182484" [label = <METHOD, 39<BR/>add> ]
+"111669149806" [label = <PARAM, 39<BR/>this> ]
+"111669149819" [label = <PARAM, 39<BR/>Fraction other> ]
+"25769803948" [label = <BLOCK, 39<BR/>&lt;empty&gt;> ]
+"94489280632" [label = <LOCAL, 40<BR/>int num: int> ]
+"30064772017" [label = <&lt;operator&gt;.assignment, 40<BR/>int num = this.numerator * other.denominator + ...> ]
+"68719477490" [label = <IDENTIFIER, 40<BR/>num<BR/>int num = this.numerator * other.denominator + ...> ]
+"30064772018" [label = <&lt;operator&gt;.addition, 40<BR/>this.numerator * other.denominator + other.nume...> ]
+"30064772019" [label = <&lt;operator&gt;.multiplication, 40<BR/>this.numerator * other.denominator> ]
+"30064772020" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>this.numerator> ]
+"68719477454" [label = <IDENTIFIER, 40<BR/>this<BR/>this.numerator * other.denominator> ]
+"55834575042" [label = <FIELD_IDENTIFIER, 40<BR/>numerator> ]
+"30064772021" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>other.denominator> ]
+"68719477491" [label = <IDENTIFIER, 40<BR/>other<BR/>this.numerator * other.denominator> ]
+"55834575043" [label = <FIELD_IDENTIFIER, 40<BR/>denominator> ]
+"30064772022" [label = <&lt;operator&gt;.multiplication, 40<BR/>other.numerator * this.denominator> ]
+"30064772023" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>other.numerator> ]
+"68719477492" [label = <IDENTIFIER, 40<BR/>other<BR/>other.numerator * this.denominator> ]
+"55834575044" [label = <FIELD_IDENTIFIER, 40<BR/>numerator> ]
+"30064772024" [label = <&lt;operator&gt;.fieldAccess, 40<BR/>this.denominator> ]
+"68719477455" [label = <IDENTIFIER, 40<BR/>this<BR/>other.numerator * this.denominator> ]
+"55834575045" [label = <FIELD_IDENTIFIER, 40<BR/>denominator> ]
+"94489280633" [label = <LOCAL, 41<BR/>int den: int> ]
+"30064772025" [label = <&lt;operator&gt;.assignment, 41<BR/>int den = this.denominator * other.denominator> ]
+"68719477493" [label = <IDENTIFIER, 41<BR/>den<BR/>int den = this.denominator * other.denominator> ]
+"30064772026" [label = <&lt;operator&gt;.multiplication, 41<BR/>this.denominator * other.denominator> ]
+"30064772027" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.denominator> ]
+"68719477456" [label = <IDENTIFIER, 41<BR/>this<BR/>this.denominator * other.denominator> ]
+"55834575046" [label = <FIELD_IDENTIFIER, 41<BR/>denominator> ]
+"30064772028" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>other.denominator> ]
+"68719477494" [label = <IDENTIFIER, 41<BR/>other<BR/>this.denominator * other.denominator> ]
+"55834575047" [label = <FIELD_IDENTIFIER, 41<BR/>denominator> ]
+"141733920831" [label = <RETURN, 42<BR/>return new Fraction(num, den);> ]
+"25769803949" [label = <BLOCK, 42<BR/>new Fraction(num, den)> ]
+"94489280634" [label = <LOCAL, 42<BR/>$obj0: com.example.math.Fraction> ]
+"30064772029" [label = <&lt;operator&gt;.assignment, 42<BR/>$obj0 = new Fraction(num, den)> ]
+"68719477495" [label = <IDENTIFIER, 42<BR/>$obj0<BR/>$obj0 = new Fraction(num, den)> ]
+"30064772030" [label = <&lt;operator&gt;.alloc, 42<BR/>new Fraction(num, den)> ]
+"30064772031" [label = <&lt;init&gt;, 42<BR/>new Fraction(num, den)> ]
+"68719477496" [label = <IDENTIFIER, 42<BR/>$obj0<BR/>new Fraction(num, den)> ]
+"68719477497" [label = <IDENTIFIER, 42<BR/>num<BR/>new Fraction(num, den)> ]
+"68719477498" [label = <IDENTIFIER, 42<BR/>den<BR/>new Fraction(num, den)> ]
+"68719477499" [label = <IDENTIFIER, 42<BR/>$obj0<BR/>new Fraction(num, den)> ]
+"128849019111" [label = <MODIFIER, 39<BR/>PUBLIC> ]
+"128849019112" [label = <MODIFIER, 39<BR/>VIRTUAL> ]
+"124554051668" [label = <METHOD_RETURN, 39<BR/>com.example.math.Fraction> ]
+  "107374182484" -> "111669149806" 
+  "107374182484" -> "111669149819" 
+  "107374182484" -> "25769803948" 
+  "107374182484" -> "128849019111" 
+  "107374182484" -> "128849019112" 
+  "107374182484" -> "124554051668" 
+  "25769803948" -> "94489280632" 
+  "25769803948" -> "30064772017" 
+  "25769803948" -> "94489280633" 
+  "25769803948" -> "30064772025" 
+  "25769803948" -> "141733920831" 
+  "30064772017" -> "68719477490" 
+  "30064772017" -> "30064772018" 
+  "30064772018" -> "30064772019" 
+  "30064772018" -> "30064772022" 
+  "30064772019" -> "30064772020" 
+  "30064772019" -> "30064772021" 
+  "30064772020" -> "68719477454" 
+  "30064772020" -> "55834575042" 
+  "30064772021" -> "68719477491" 
+  "30064772021" -> "55834575043" 
+  "30064772022" -> "30064772023" 
+  "30064772022" -> "30064772024" 
+  "30064772023" -> "68719477492" 
+  "30064772023" -> "55834575044" 
+  "30064772024" -> "68719477455" 
+  "30064772024" -> "55834575045" 
+  "30064772025" -> "68719477493" 
+  "30064772025" -> "30064772026" 
+  "30064772026" -> "30064772027" 
+  "30064772026" -> "30064772028" 
+  "30064772027" -> "68719477456" 
+  "30064772027" -> "55834575046" 
+  "30064772028" -> "68719477494" 
+  "30064772028" -> "55834575047" 
+  "141733920831" -> "25769803949" 
+  "25769803949" -> "94489280634" 
+  "25769803949" -> "30064772029" 
+  "25769803949" -> "30064772031" 
+  "25769803949" -> "68719477499" 
+  "30064772029" -> "68719477495" 
+  "30064772029" -> "30064772030" 
+  "30064772031" -> "68719477496" 
+  "30064772031" -> "68719477497" 
+  "30064772031" -> "68719477498" 
+}

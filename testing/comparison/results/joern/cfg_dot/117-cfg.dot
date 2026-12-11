@@ -1,0 +1,80 @@
+digraph "minor" {  
+node [shape="rect"];  
+"30064772372" [label = <&lt;operator&gt;.assignment, 112<BR/>Matrix result = new Matrix(rows - 1, cols - 1)> ]
+"30064772374" [label = <&lt;init&gt;, 112<BR/>new Matrix(rows - 1, cols - 1)> ]
+"30064772379" [label = <&lt;operator&gt;.assignment, 113<BR/>int r = 0> ]
+"141733920872" [label = <RETURN, 128<BR/>return result;> ]
+"30064772373" [label = <&lt;operator&gt;.alloc, 112<BR/>new Matrix(rows - 1, cols - 1)> ]
+"30064772375" [label = <&lt;operator&gt;.subtraction, 112<BR/>rows - 1> ]
+"30064772377" [label = <&lt;operator&gt;.subtraction, 112<BR/>cols - 1> ]
+"30064772381" [label = <&lt;operator&gt;.lessThan, 114<BR/>i &lt; rows> ]
+"30064772383" [label = <&lt;operator&gt;.postIncrement, 114<BR/>i++> ]
+"30064772376" [label = <&lt;operator&gt;.fieldAccess, 112<BR/>this.rows> ]
+"30064772378" [label = <&lt;operator&gt;.fieldAccess, 112<BR/>this.cols> ]
+"30064772380" [label = <&lt;operator&gt;.assignment, 114<BR/>int i = 0> ]
+"30064772382" [label = <&lt;operator&gt;.fieldAccess, 114<BR/>this.rows> ]
+"30064772385" [label = <&lt;operator&gt;.assignment, 118<BR/>int c = 0> ]
+"30064772399" [label = <&lt;operator&gt;.postIncrement, 126<BR/>r++> ]
+"55834575124" [label = <FIELD_IDENTIFIER, 112<BR/>rows> ]
+"55834575125" [label = <FIELD_IDENTIFIER, 112<BR/>cols> ]
+"55834575126" [label = <FIELD_IDENTIFIER, 114<BR/>rows> ]
+"30064772384" [label = <&lt;operator&gt;.equals, 115<BR/>i == excludedRow> ]
+"30064772387" [label = <&lt;operator&gt;.lessThan, 119<BR/>j &lt; cols> ]
+"30064772389" [label = <&lt;operator&gt;.postIncrement, 119<BR/>j++> ]
+"30064772386" [label = <&lt;operator&gt;.assignment, 119<BR/>int j = 0> ]
+"30064772388" [label = <&lt;operator&gt;.fieldAccess, 119<BR/>this.cols> ]
+"30064772391" [label = <&lt;operator&gt;.assignment, 123<BR/>result.data[r][c] = data[i][j]> ]
+"30064772398" [label = <&lt;operator&gt;.postIncrement, 124<BR/>c++> ]
+"55834575127" [label = <FIELD_IDENTIFIER, 119<BR/>cols> ]
+"30064772390" [label = <&lt;operator&gt;.equals, 120<BR/>j == excludedCol> ]
+"30064772392" [label = <&lt;operator&gt;.indexAccess, 123<BR/>result.data[r][c]> ]
+"30064772395" [label = <&lt;operator&gt;.indexAccess, 123<BR/>data[i][j]> ]
+"30064772393" [label = <&lt;operator&gt;.indexAccess, 123<BR/>result.data[r]> ]
+"30064772396" [label = <&lt;operator&gt;.indexAccess, 123<BR/>data[i]> ]
+"30064772394" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>result.data> ]
+"30064772397" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>this.data> ]
+"55834575128" [label = <FIELD_IDENTIFIER, 123<BR/>data> ]
+"55834575129" [label = <FIELD_IDENTIFIER, 123<BR/>data> ]
+"107374182517" [label = <METHOD, 111<BR/>minor> ]
+"124554051701" [label = <METHOD_RETURN, 111<BR/>com.example.math.Matrix> ]
+  "30064772372" -> "55834575124" 
+  "30064772374" -> "30064772379" 
+  "30064772379" -> "30064772380" 
+  "141733920872" -> "124554051701" 
+  "30064772373" -> "30064772372" 
+  "30064772375" -> "55834575125" 
+  "30064772377" -> "30064772374" 
+  "30064772381" -> "30064772384" 
+  "30064772381" -> "141733920872" 
+  "30064772383" -> "55834575126" 
+  "30064772376" -> "30064772375" 
+  "30064772378" -> "30064772377" 
+  "30064772380" -> "55834575126" 
+  "30064772382" -> "30064772381" 
+  "30064772385" -> "30064772386" 
+  "30064772399" -> "30064772383" 
+  "55834575124" -> "30064772376" 
+  "55834575125" -> "30064772378" 
+  "55834575126" -> "30064772382" 
+  "30064772384" -> "30064772383" 
+  "30064772384" -> "30064772385" 
+  "30064772387" -> "30064772390" 
+  "30064772387" -> "30064772399" 
+  "30064772389" -> "55834575127" 
+  "30064772386" -> "55834575127" 
+  "30064772388" -> "30064772387" 
+  "30064772391" -> "30064772398" 
+  "30064772398" -> "30064772389" 
+  "55834575127" -> "30064772388" 
+  "30064772390" -> "30064772389" 
+  "30064772390" -> "55834575128" 
+  "30064772392" -> "55834575129" 
+  "30064772395" -> "30064772391" 
+  "30064772393" -> "30064772392" 
+  "30064772396" -> "30064772395" 
+  "30064772394" -> "30064772393" 
+  "30064772397" -> "30064772396" 
+  "55834575128" -> "30064772394" 
+  "55834575129" -> "30064772397" 
+  "107374182517" -> "30064772373" 
+}

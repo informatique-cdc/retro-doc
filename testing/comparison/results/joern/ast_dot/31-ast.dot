@@ -1,0 +1,104 @@
+digraph "equals" {  
+node [shape="rect"];  
+"107374182431" [label = <METHOD, 62<BR/>equals> ]
+"111669149719" [label = <PARAM, 62<BR/>this> ]
+"111669149734" [label = <PARAM, 62<BR/>Object obj> ]
+"25769803833" [label = <BLOCK, 62<BR/>&lt;empty&gt;> ]
+"47244640266" [label = <CONTROL_STRUCTURE, 63<BR/>IF<BR/>if (this == obj)> ]
+"30064771482" [label = <&lt;operator&gt;.equals, 63<BR/>this == obj> ]
+"68719476980" [label = <IDENTIFIER, 63<BR/>this<BR/>this == obj> ]
+"68719477036" [label = <IDENTIFIER, 63<BR/>obj<BR/>this == obj> ]
+"25769803834" [label = <BLOCK, 63<BR/>&lt;empty&gt;> ]
+"141733920788" [label = <RETURN, 64<BR/>return true;> ]
+"90194313346" [label = <LITERAL, 64<BR/>true<BR/>return true;> ]
+"47244640267" [label = <CONTROL_STRUCTURE, 66<BR/>IF<BR/>if (!(obj instanceof Point))> ]
+"30064771483" [label = <&lt;operator&gt;.logicalNot, 66<BR/>!(obj instanceof Point)> ]
+"30064771484" [label = <&lt;operator&gt;.instanceOf, 66<BR/>obj instanceof Point> ]
+"68719477037" [label = <IDENTIFIER, 66<BR/>obj<BR/>obj instanceof Point> ]
+"176093659139" [label = <TYPE_REF, 66<BR/>Point> ]
+"25769803835" [label = <BLOCK, 66<BR/>&lt;empty&gt;> ]
+"141733920789" [label = <RETURN, 67<BR/>return false;> ]
+"90194313347" [label = <LITERAL, 67<BR/>false<BR/>return false;> ]
+"94489280557" [label = <LOCAL, 69<BR/>Point p: com.example.geometry.Point> ]
+"30064771485" [label = <&lt;operator&gt;.assignment, 69<BR/>Point p = (Point) obj> ]
+"68719477038" [label = <IDENTIFIER, 69<BR/>p<BR/>Point p = (Point) obj> ]
+"30064771486" [label = <&lt;operator&gt;.cast, 69<BR/>(Point) obj> ]
+"176093659140" [label = <TYPE_REF, 69<BR/>Point> ]
+"68719477039" [label = <IDENTIFIER, 69<BR/>obj<BR/>(Point) obj> ]
+"141733920790" [label = <RETURN, 70<BR/>return Double.compare(x, p.x) == 0 &amp;&amp; Double.co...> ]
+"30064771487" [label = <&lt;operator&gt;.logicalAnd, 70<BR/>Double.compare(x, p.x) == 0 &amp;&amp; Double.compare(y...> ]
+"30064771488" [label = <&lt;operator&gt;.equals, 70<BR/>Double.compare(x, p.x) == 0> ]
+"30064771489" [label = <compare, 70<BR/>Double.compare(x, p.x)> ]
+"68719477040" [label = <IDENTIFIER, 70<BR/>Double<BR/>Double.compare(x, p.x)> ]
+"30064771490" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.x> ]
+"68719477041" [label = <IDENTIFIER, 70<BR/>this<BR/>Double.compare(x, p.x)> ]
+"55834574938" [label = <FIELD_IDENTIFIER, 70<BR/>x> ]
+"30064771491" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>p.x> ]
+"68719477042" [label = <IDENTIFIER, 70<BR/>p<BR/>Double.compare(x, p.x)> ]
+"55834574939" [label = <FIELD_IDENTIFIER, 70<BR/>x> ]
+"90194313348" [label = <LITERAL, 70<BR/>0<BR/>Double.compare(x, p.x) == 0> ]
+"30064771492" [label = <&lt;operator&gt;.equals, 70<BR/>Double.compare(y, p.y) == 0> ]
+"30064771493" [label = <compare, 70<BR/>Double.compare(y, p.y)> ]
+"68719477043" [label = <IDENTIFIER, 70<BR/>Double<BR/>Double.compare(y, p.y)> ]
+"30064771494" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.y> ]
+"68719477044" [label = <IDENTIFIER, 70<BR/>this<BR/>Double.compare(y, p.y)> ]
+"55834574940" [label = <FIELD_IDENTIFIER, 70<BR/>y> ]
+"30064771495" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>p.y> ]
+"68719477045" [label = <IDENTIFIER, 70<BR/>p<BR/>Double.compare(y, p.y)> ]
+"55834574941" [label = <FIELD_IDENTIFIER, 70<BR/>y> ]
+"90194313349" [label = <LITERAL, 70<BR/>0<BR/>Double.compare(y, p.y) == 0> ]
+"128849018960" [label = <MODIFIER, 61<BR/>PUBLIC> ]
+"128849018961" [label = <MODIFIER, 61<BR/>VIRTUAL> ]
+"4" [label = <ANNOTATION, 61<BR/>@Override> ]
+"124554051615" [label = <METHOD_RETURN, 62<BR/>boolean> ]
+  "107374182431" -> "111669149719" 
+  "107374182431" -> "111669149734" 
+  "107374182431" -> "25769803833" 
+  "107374182431" -> "128849018960" 
+  "107374182431" -> "128849018961" 
+  "107374182431" -> "4" 
+  "107374182431" -> "124554051615" 
+  "25769803833" -> "47244640266" 
+  "25769803833" -> "47244640267" 
+  "25769803833" -> "94489280557" 
+  "25769803833" -> "30064771485" 
+  "25769803833" -> "141733920790" 
+  "47244640266" -> "30064771482" 
+  "47244640266" -> "25769803834" 
+  "30064771482" -> "68719476980" 
+  "30064771482" -> "68719477036" 
+  "25769803834" -> "141733920788" 
+  "141733920788" -> "90194313346" 
+  "47244640267" -> "30064771483" 
+  "47244640267" -> "25769803835" 
+  "30064771483" -> "30064771484" 
+  "30064771484" -> "68719477037" 
+  "30064771484" -> "176093659139" 
+  "25769803835" -> "141733920789" 
+  "141733920789" -> "90194313347" 
+  "30064771485" -> "68719477038" 
+  "30064771485" -> "30064771486" 
+  "30064771486" -> "176093659140" 
+  "30064771486" -> "68719477039" 
+  "141733920790" -> "30064771487" 
+  "30064771487" -> "30064771488" 
+  "30064771487" -> "30064771492" 
+  "30064771488" -> "30064771489" 
+  "30064771488" -> "90194313348" 
+  "30064771489" -> "68719477040" 
+  "30064771489" -> "30064771490" 
+  "30064771489" -> "30064771491" 
+  "30064771490" -> "68719477041" 
+  "30064771490" -> "55834574938" 
+  "30064771491" -> "68719477042" 
+  "30064771491" -> "55834574939" 
+  "30064771492" -> "30064771493" 
+  "30064771492" -> "90194313349" 
+  "30064771493" -> "68719477043" 
+  "30064771493" -> "30064771494" 
+  "30064771493" -> "30064771495" 
+  "30064771494" -> "68719477044" 
+  "30064771494" -> "55834574940" 
+  "30064771495" -> "68719477045" 
+  "30064771495" -> "55834574941" 
+}

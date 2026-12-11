@@ -1,0 +1,1057 @@
+{
+  "method": "com.example.math.Calculator.evaluateRpn:double(java.lang.String)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public double evaluateRpn(String expression)",
+      "line": 14,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 15,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "CALL",
+      "label": "new ArrayDeque<>()",
+      "line": 15,
+      "column": 31,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "Deque stack = new ArrayDeque<>()",
+      "line": 15,
+      "column": 23,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 15,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "new ArrayDeque<>()",
+      "line": 15,
+      "column": null,
+      "method_full_name": "java.util.ArrayDeque.<init>:void()"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "tokens",
+      "line": 16,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "expression",
+      "line": 16,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "expression.trim()",
+      "line": 16,
+      "column": 27,
+      "method_full_name": "java.lang.String.trim:java.lang.String()"
+    },
+    {
+      "id": 9,
+      "type": "LITERAL",
+      "label": "\"\\\\s+\"",
+      "line": 16,
+      "column": 51,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "expression.trim().split(\"\\\\s+\")",
+      "line": 16,
+      "column": 27,
+      "method_full_name": "java.lang.String.split:java.lang.String[](java.lang.String)"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "String[] tokens = expression.trim().split(\"\\\\s+\")",
+      "line": 16,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "int $idx0 = 0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "tokens",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "tokens.length",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.sizeOf"
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "$idx0 < tokens.length",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "token",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "tokens",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "<empty>",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.indexAccess"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "<empty>",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "token",
+      "line": 19,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "CALL",
+      "label": "isNumber(token)",
+      "line": 19,
+      "column": 17,
+      "method_full_name": "com.example.math.Calculator.isNumber:boolean(java.lang.String)"
+    },
+    {
+      "id": 26,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 20,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "IDENTIFIER",
+      "label": "Double",
+      "line": 20,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "token",
+      "line": 20,
+      "column": 47,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "Double.parseDouble(token)",
+      "line": 20,
+      "column": 28,
+      "method_full_name": "java.lang.Double.parseDouble:double(java.lang.String)"
+    },
+    {
+      "id": 30,
+      "type": "CALL",
+      "label": "stack.push(Double.parseDouble(token))",
+      "line": 20,
+      "column": 17,
+      "method_full_name": "java.util.Deque.push:void(java.lang.Object)"
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "$idx0",
+      "line": 18,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "$idx0++",
+      "line": 18,
+      "column": 9,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 22,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "stack.size()",
+      "line": 22,
+      "column": 21,
+      "method_full_name": "java.util.Deque.size:int()"
+    },
+    {
+      "id": 35,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 22,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "CALL",
+      "label": "stack.size() < 2",
+      "line": 22,
+      "column": 21,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 37,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 23,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Expression invalide près de : \" + token)",
+      "line": 23,
+      "column": 27,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "$obj0 = new IllegalStateException(\"Expression invalide près de : \" + token)",
+      "line": 23,
+      "column": 27,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 40,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 23,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "LITERAL",
+      "label": "\"Expression invalide près de : \"",
+      "line": 23,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "token",
+      "line": 23,
+      "column": 88,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "CALL",
+      "label": "\"Expression invalide près de : \" + token",
+      "line": 23,
+      "column": 53,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Expression invalide près de : \" + token)",
+      "line": 23,
+      "column": null,
+      "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 45,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 23,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalStateException(\"Expression invalide près de : \" + token);",
+      "line": 23,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "exit",
+      "label": "RET",
+      "line": 14,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 48,
+      "type": "IDENTIFIER",
+      "label": "right",
+      "line": 25,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 25,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "CALL",
+      "label": "stack.pop()",
+      "line": 25,
+      "column": 32,
+      "method_full_name": "java.util.Deque.pop:java.lang.Object()"
+    },
+    {
+      "id": 51,
+      "type": "CALL",
+      "label": "double right = stack.pop()",
+      "line": 25,
+      "column": 24,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 52,
+      "type": "IDENTIFIER",
+      "label": "left",
+      "line": 26,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 53,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 26,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 54,
+      "type": "CALL",
+      "label": "stack.pop()",
+      "line": 26,
+      "column": 31,
+      "method_full_name": "java.util.Deque.pop:java.lang.Object()"
+    },
+    {
+      "id": 55,
+      "type": "CALL",
+      "label": "double left = stack.pop()",
+      "line": 26,
+      "column": 24,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 56,
+      "type": "IDENTIFIER",
+      "label": "op",
+      "line": 27,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 57,
+      "type": "IDENTIFIER",
+      "label": "Operation",
+      "line": 27,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 58,
+      "type": "IDENTIFIER",
+      "label": "token",
+      "line": 27,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 59,
+      "type": "CALL",
+      "label": "Operation.fromSymbol(token)",
+      "line": 27,
+      "column": 32,
+      "method_full_name": "com.example.math.Operation.fromSymbol:com.example.math.Operation(java.lang.String)"
+    },
+    {
+      "id": 60,
+      "type": "CALL",
+      "label": "Operation op = Operation.fromSymbol(token)",
+      "line": 27,
+      "column": 27,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 61,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 28,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 62,
+      "type": "IDENTIFIER",
+      "label": "op",
+      "line": 28,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 63,
+      "type": "IDENTIFIER",
+      "label": "left",
+      "line": 28,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 64,
+      "type": "IDENTIFIER",
+      "label": "right",
+      "line": 28,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 65,
+      "type": "CALL",
+      "label": "op.apply(left, right)",
+      "line": 28,
+      "column": 28,
+      "method_full_name": "com.example.math.Operation.apply:double(double,double)"
+    },
+    {
+      "id": 66,
+      "type": "CALL",
+      "label": "stack.push(op.apply(left, right))",
+      "line": 28,
+      "column": 17,
+      "method_full_name": "java.util.Deque.push:void(java.lang.Object)"
+    },
+    {
+      "id": 67,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 32,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 68,
+      "type": "CALL",
+      "label": "stack.size()",
+      "line": 32,
+      "column": 13,
+      "method_full_name": "java.util.Deque.size:int()"
+    },
+    {
+      "id": 69,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 32,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 70,
+      "type": "CALL",
+      "label": "stack.size() != 1",
+      "line": 32,
+      "column": 13,
+      "method_full_name": "<operator>.notEquals"
+    },
+    {
+      "id": 71,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 33,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 72,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Expression mal formée\")",
+      "line": 33,
+      "column": 19,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 73,
+      "type": "CALL",
+      "label": "$obj1 = new IllegalStateException(\"Expression mal formée\")",
+      "line": 33,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 74,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 33,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 75,
+      "type": "LITERAL",
+      "label": "\"Expression mal formée\"",
+      "line": 33,
+      "column": 45,
+      "method_full_name": null
+    },
+    {
+      "id": 76,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Expression mal formée\")",
+      "line": 33,
+      "column": null,
+      "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 77,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 33,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 78,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalStateException(\"Expression mal formée\");",
+      "line": 33,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 79,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 35,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 80,
+      "type": "FIELD_IDENTIFIER",
+      "label": "evaluationCount",
+      "line": 35,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 81,
+      "type": "CALL",
+      "label": "this.evaluationCount",
+      "line": 35,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 82,
+      "type": "CALL",
+      "label": "evaluationCount++",
+      "line": 35,
+      "column": 9,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 83,
+      "type": "IDENTIFIER",
+      "label": "stack",
+      "line": 36,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 84,
+      "type": "CALL",
+      "label": "stack.pop()",
+      "line": 36,
+      "column": 16,
+      "method_full_name": "java.util.Deque.pop:java.lang.Object()"
+    },
+    {
+      "id": 85,
+      "type": "RETURN",
+      "label": "return stack.pop();",
+      "line": 36,
+      "column": 9,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 67
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 33
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 15
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 36,
+      "to": 48
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 60,
+      "to": 61
+    },
+    {
+      "from": 61,
+      "to": 62
+    },
+    {
+      "from": 62,
+      "to": 63
+    },
+    {
+      "from": 63,
+      "to": 64
+    },
+    {
+      "from": 64,
+      "to": 65
+    },
+    {
+      "from": 65,
+      "to": 66
+    },
+    {
+      "from": 66,
+      "to": 31
+    },
+    {
+      "from": 67,
+      "to": 68
+    },
+    {
+      "from": 68,
+      "to": 69
+    },
+    {
+      "from": 69,
+      "to": 70
+    },
+    {
+      "from": 70,
+      "to": 71
+    },
+    {
+      "from": 70,
+      "to": 79
+    },
+    {
+      "from": 71,
+      "to": 72
+    },
+    {
+      "from": 72,
+      "to": 73
+    },
+    {
+      "from": 73,
+      "to": 74
+    },
+    {
+      "from": 74,
+      "to": 75
+    },
+    {
+      "from": 75,
+      "to": 76
+    },
+    {
+      "from": 76,
+      "to": 77
+    },
+    {
+      "from": 77,
+      "to": 78
+    },
+    {
+      "from": 78,
+      "to": 47
+    },
+    {
+      "from": 79,
+      "to": 80
+    },
+    {
+      "from": 80,
+      "to": 81
+    },
+    {
+      "from": 81,
+      "to": 82
+    },
+    {
+      "from": 82,
+      "to": 83
+    },
+    {
+      "from": 83,
+      "to": 84
+    },
+    {
+      "from": 84,
+      "to": 85
+    },
+    {
+      "from": 85,
+      "to": 47
+    }
+  ],
+  "metrics": {
+    "nodes_count": 86,
+    "edges_count": 89,
+    "cyclomatic_complexity": 5,
+    "branch_nodes": 4
+  }
+}

@@ -1,0 +1,25 @@
+digraph "totalArea" {  
+node [shape="rect"];  
+"30064771714" [label = <&lt;operator&gt;.assignment, 17<BR/>double total = 0> ]
+"30064771715" [label = <&lt;operator&gt;.assignment, 18<BR/>shapes> ]
+"141733920807" [label = <RETURN, 21<BR/>return total;> ]
+"30064771716" [label = <iterator, 18<BR/>shapes> ]
+"30064771717" [label = <hasNext, 18<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"30064771718" [label = <&lt;operator&gt;.assignment, 18<BR/>&lt;empty&gt;> ]
+"30064771720" [label = <&lt;operator&gt;.assignmentPlus, 19<BR/>total += s.area()> ]
+"30064771719" [label = <next, 18<BR/>for (Shape s : shapes) { total += s.area(); }> ]
+"30064771721" [label = <area, 19<BR/>s.area()> ]
+"107374182455" [label = <METHOD, 16<BR/>totalArea> ]
+"124554051639" [label = <METHOD_RETURN, 16<BR/>double> ]
+  "30064771714" -> "30064771716" 
+  "30064771715" -> "30064771717" 
+  "141733920807" -> "124554051639" 
+  "30064771716" -> "30064771715" 
+  "30064771717" -> "30064771719" 
+  "30064771717" -> "141733920807" 
+  "30064771718" -> "30064771721" 
+  "30064771720" -> "30064771717" 
+  "30064771719" -> "30064771718" 
+  "30064771721" -> "30064771720" 
+  "107374182455" -> "30064771714" 
+}

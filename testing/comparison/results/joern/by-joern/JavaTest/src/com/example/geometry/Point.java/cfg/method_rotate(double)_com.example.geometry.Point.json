@@ -1,0 +1,585 @@
+{
+  "method": "com.example.geometry.Point.rotate:com.example.geometry.Point(double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Point rotate(double angle)",
+      "line": 41,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "cos",
+      "line": 42,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 42,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "IDENTIFIER",
+      "label": "angle",
+      "line": 42,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "Math.cos(angle)",
+      "line": 42,
+      "column": 22,
+      "method_full_name": "java.lang.Math.cos:double(double)"
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "double cos = Math.cos(angle)",
+      "line": 42,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "sin",
+      "line": 43,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 43,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "angle",
+      "line": 43,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "Math.sin(angle)",
+      "line": 43,
+      "column": 22,
+      "method_full_name": "java.lang.Math.sin:double(double)"
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "double sin = Math.sin(angle)",
+      "line": 43,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 11,
+      "type": "IDENTIFIER",
+      "label": "newX",
+      "line": 44,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 44,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 44,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 44,
+      "column": 23,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 15,
+      "type": "IDENTIFIER",
+      "label": "cos",
+      "line": 44,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "x * cos",
+      "line": 44,
+      "column": 23,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 44,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 44,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 44,
+      "column": 33,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "sin",
+      "line": 44,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "y * sin",
+      "line": 44,
+      "column": 33,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "x * cos - y * sin",
+      "line": 44,
+      "column": 23,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "double newX = x * cos - y * sin",
+      "line": 44,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "newY",
+      "line": 45,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 45,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 45,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 45,
+      "column": 23,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "sin",
+      "line": 45,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "x * sin",
+      "line": 45,
+      "column": 23,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 30,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 45,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 45,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 45,
+      "column": 33,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "cos",
+      "line": 45,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "y * cos",
+      "line": 45,
+      "column": 33,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "x * sin + y * cos",
+      "line": 45,
+      "column": 23,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 36,
+      "type": "CALL",
+      "label": "double newY = x * sin + y * cos",
+      "line": 45,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 37,
+      "type": "IDENTIFIER",
+      "label": "$obj2",
+      "line": 46,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "new Point(newX, newY)",
+      "line": 46,
+      "column": 16,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "$obj2 = new Point(newX, newY)",
+      "line": 46,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 40,
+      "type": "IDENTIFIER",
+      "label": "$obj2",
+      "line": 46,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "IDENTIFIER",
+      "label": "newX",
+      "line": 46,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "newY",
+      "line": 46,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "CALL",
+      "label": "new Point(newX, newY)",
+      "line": 46,
+      "column": null,
+      "method_full_name": "com.example.geometry.Point.<init>:void(double,double)"
+    },
+    {
+      "id": 44,
+      "type": "IDENTIFIER",
+      "label": "$obj2",
+      "line": 46,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 45,
+      "type": "BLOCK",
+      "label": "new Point(newX, newY)",
+      "line": 46,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "RETURN",
+      "label": "return new Point(newX, newY);",
+      "line": 46,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "exit",
+      "label": "RET",
+      "line": 41,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    }
+  ],
+  "metrics": {
+    "nodes_count": 48,
+    "edges_count": 47,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

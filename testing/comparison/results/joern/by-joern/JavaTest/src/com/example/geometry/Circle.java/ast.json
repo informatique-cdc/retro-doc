@@ -1,0 +1,1487 @@
+{
+  "file": "src\\com\\example\\geometry\\Circle.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "Circle",
+      "full_name": "com.example.geometry.Circle",
+      "line_start": 3,
+      "code": "public class Circle",
+      "inherits_from": "com.example.geometry.AbstractShape",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "center",
+          "type": "com.example.geometry.Point",
+          "line": 5,
+          "code": "Point center",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "radius",
+          "type": "double",
+          "line": 6,
+          "code": "double radius",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Circle.<init>:void(com.example.geometry.Point,double)",
+          "signature": "void(com.example.geometry.Point,double)",
+          "code": "public Circle(Point center, double radius)",
+          "line_start": 8,
+          "line_end": 15,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 8
+            },
+            {
+              "name": "center",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 8
+            },
+            {
+              "name": "radius",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 8
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 8,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 4,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "super(\"Cercle\");",
+                "line_number": 9,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.AbstractShape.<init>:void(java.lang.String)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 9,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.AbstractShape",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"Cercle\"",
+                    "line_number": 9,
+                    "column_number": 15,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (radius <= 0)",
+                "line_number": 10,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "radius <= 0",
+                    "line_number": 10,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "radius",
+                        "code": "radius",
+                        "line_number": 10,
+                        "column_number": 13,
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 10,
+                        "column_number": 23,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 10,
+                    "column_number": 26,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalArgumentException(\"Le rayon doit être strictement positif\");",
+                        "line_number": 11,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+                            "line_number": 11,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 11,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj0 = new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+                                "line_number": 11,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 11,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+                                    "line_number": 11,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalArgumentException(\"Le rayon doit être strictement positif\")",
+                                "line_number": 11,
+                                "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 11,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Le rayon doit être strictement positif\"",
+                                    "line_number": 11,
+                                    "column_number": 48,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 11,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.center = center",
+                "line_number": 13,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.geometry.Point",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.center",
+                    "line_number": 13,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 13,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "center",
+                        "line_number": 13,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "center",
+                    "code": "center",
+                    "line_number": 13,
+                    "column_number": 23,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.radius = radius",
+                "line_number": 14,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.radius",
+                    "line_number": 14,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 14,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "radius",
+                        "line_number": 14,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "radius",
+                    "code": "radius",
+                    "line_number": 14,
+                    "column_number": 23,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Circle.<init>:void(double)",
+          "signature": "void(double)",
+          "code": "public Circle(double radius)",
+          "line_start": 17,
+          "line_end": 19,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 17
+            },
+            {
+              "name": "radius",
+              "type": "double",
+              "index": 1,
+              "varargs": false,
+              "line": 17
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 17,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "this(Point.ORIGIN, radius);",
+                "line_number": 18,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.Circle.<init>:void(com.example.geometry.Point,double)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.Circle",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "Point.ORIGIN",
+                    "line_number": 18,
+                    "column_number": 14,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 2,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Point",
+                        "code": "Point",
+                        "line_number": 18,
+                        "column_number": 14,
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "ORIGIN",
+                        "line_number": 18,
+                        "column_number": 20,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "radius",
+                    "code": "radius",
+                    "line_number": 18,
+                    "column_number": 28,
+                    "type_full_name": "double",
+                    "order": 3,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getCenter",
+          "full_name": "com.example.geometry.Circle.getCenter:com.example.geometry.Point()",
+          "signature": "com.example.geometry.Point()",
+          "code": "public Point getCenter()",
+          "line_start": 21,
+          "line_end": 23,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Point",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 21
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 21,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return center;",
+                "line_number": 22,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.center",
+                    "line_number": 22,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 22,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "center",
+                        "line_number": 22,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getRadius",
+          "full_name": "com.example.geometry.Circle.getRadius:double()",
+          "signature": "double()",
+          "code": "public double getRadius()",
+          "line_start": 25,
+          "line_end": 27,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 25
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 25,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return radius;",
+                "line_number": 26,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.radius",
+                    "line_number": 26,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 26,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Circle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "radius",
+                        "line_number": 26,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "area",
+          "full_name": "com.example.geometry.Circle.area:double()",
+          "signature": "double()",
+          "code": "public double area()",
+          "line_start": 30,
+          "line_end": 32,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 29
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 30
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 30,
+            "column_number": 26,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return Math.PI * radius * radius;",
+                "line_number": 31,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "Math.PI * radius * radius",
+                    "line_number": 31,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "Math.PI * radius",
+                        "line_number": 31,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "Math.PI",
+                            "line_number": 31,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Math",
+                                "code": "Math",
+                                "line_number": 31,
+                                "column_number": 16,
+                                "type_full_name": "java.lang.Math",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "PI",
+                                "line_number": 31,
+                                "column_number": 21,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.radius",
+                            "line_number": 31,
+                            "column_number": 26,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 31,
+                                "column_number": 26,
+                                "type_full_name": "com.example.geometry.Circle",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "radius",
+                                "line_number": 31,
+                                "column_number": 26,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.radius",
+                        "line_number": 31,
+                        "column_number": 35,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 31,
+                            "column_number": 35,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "radius",
+                            "line_number": 31,
+                            "column_number": 35,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "perimeter",
+          "full_name": "com.example.geometry.Circle.perimeter:double()",
+          "signature": "double()",
+          "code": "public double perimeter()",
+          "line_start": 35,
+          "line_end": 37,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 34
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 35
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 35,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return 2 * Math.PI * radius;",
+                "line_number": 36,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "2 * Math.PI * radius",
+                    "line_number": 36,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.multiplication",
+                        "code": "2 * Math.PI",
+                        "line_number": 36,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.multiplication",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "2",
+                            "line_number": 36,
+                            "column_number": 16,
+                            "type_full_name": "int",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "Math.PI",
+                            "line_number": 36,
+                            "column_number": 20,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Math",
+                                "code": "Math",
+                                "line_number": 36,
+                                "column_number": 20,
+                                "type_full_name": "java.lang.Math",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "PI",
+                                "line_number": 36,
+                                "column_number": 25,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.radius",
+                        "line_number": 36,
+                        "column_number": 30,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 36,
+                            "column_number": 30,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "radius",
+                            "line_number": 36,
+                            "column_number": 30,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "contains",
+          "full_name": "com.example.geometry.Circle.contains:boolean(com.example.geometry.Point)",
+          "signature": "boolean(com.example.geometry.Point)",
+          "code": "public boolean contains(Point p)",
+          "line_start": 39,
+          "line_end": 41,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 39
+            },
+            {
+              "name": "p",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 39
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 39,
+            "column_number": 38,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return center.distanceTo(p) <= radius;",
+                "line_number": 40,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.lessEqualsThan",
+                    "code": "center.distanceTo(p) <= radius",
+                    "line_number": 40,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.lessEqualsThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "distanceTo",
+                        "code": "this.center.distanceTo(p)",
+                        "line_number": 40,
+                        "column_number": 16,
+                        "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.center",
+                            "line_number": 40,
+                            "column_number": 16,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 1,
+                            "argument_index": 0,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 40,
+                                "column_number": 16,
+                                "type_full_name": "com.example.geometry.Circle",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "center",
+                                "line_number": 40,
+                                "column_number": 16,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "p",
+                            "code": "p",
+                            "line_number": 40,
+                            "column_number": 34,
+                            "type_full_name": "com.example.geometry.Point",
+                            "order": 2,
+                            "argument_index": 1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.radius",
+                        "line_number": 40,
+                        "column_number": 40,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 40,
+                            "column_number": 40,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "radius",
+                            "line_number": 40,
+                            "column_number": 40,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "intersects",
+          "full_name": "com.example.geometry.Circle.intersects:boolean(com.example.geometry.Circle)",
+          "signature": "boolean(com.example.geometry.Circle)",
+          "code": "public boolean intersects(Circle other)",
+          "line_start": 43,
+          "line_end": 47,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Circle",
+              "index": 0,
+              "varargs": false,
+              "line": 43
+            },
+            {
+              "name": "other",
+              "type": "com.example.geometry.Circle",
+              "index": 1,
+              "varargs": false,
+              "line": 43
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 43,
+            "column_number": 45,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "distance",
+                "code": "double distance",
+                "line_number": 44,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double distance = center.distanceTo(other.center)",
+                "line_number": 44,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "distance",
+                    "code": "distance",
+                    "line_number": 44,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "distanceTo",
+                    "code": "this.center.distanceTo(other.center)",
+                    "line_number": 44,
+                    "column_number": 27,
+                    "method_full_name": "com.example.geometry.Point.distanceTo:double(com.example.geometry.Point)",
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.center",
+                        "line_number": 44,
+                        "column_number": 27,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 44,
+                            "column_number": 27,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "center",
+                            "line_number": 44,
+                            "column_number": 27,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "other.center",
+                        "line_number": 44,
+                        "column_number": 45,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "com.example.geometry.Point",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "other",
+                            "code": "other",
+                            "line_number": 44,
+                            "column_number": 45,
+                            "type_full_name": "com.example.geometry.Circle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "center",
+                            "line_number": 44,
+                            "column_number": 51,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return distance <= this.radius + other.radius && distance >= Math.abs(this.radius - other.radius);",
+                "line_number": 45,
+                "column_number": 9,
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "distance <= this.radius + other.radius && distance >= Math.abs(this.radius - other.radius)",
+                    "line_number": 45,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessEqualsThan",
+                        "code": "distance <= this.radius + other.radius",
+                        "line_number": 45,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.lessEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "distance",
+                            "code": "distance",
+                            "line_number": 45,
+                            "column_number": 16,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "this.radius + other.radius",
+                            "line_number": 45,
+                            "column_number": 28,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.radius",
+                                "line_number": 45,
+                                "column_number": 28,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 45,
+                                    "column_number": 28,
+                                    "type_full_name": "com.example.geometry.Circle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "radius",
+                                    "line_number": 45,
+                                    "column_number": 33,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "other.radius",
+                                "line_number": 45,
+                                "column_number": 42,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "other",
+                                    "code": "other",
+                                    "line_number": 45,
+                                    "column_number": 42,
+                                    "type_full_name": "com.example.geometry.Circle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "radius",
+                                    "line_number": 45,
+                                    "column_number": 48,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.greaterEqualsThan",
+                        "code": "distance >= Math.abs(this.radius - other.radius)",
+                        "line_number": 46,
+                        "column_number": 20,
+                        "method_full_name": "<operator>.greaterEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "distance",
+                            "code": "distance",
+                            "line_number": 46,
+                            "column_number": 20,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "abs",
+                            "code": "Math.abs(this.radius - other.radius)",
+                            "line_number": 46,
+                            "column_number": 32,
+                            "method_full_name": "java.lang.Math.abs:double(double)",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "Math",
+                                "code": "Math",
+                                "line_number": 46,
+                                "column_number": 32,
+                                "type_full_name": "java.lang.Math",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.subtraction",
+                                "code": "this.radius - other.radius",
+                                "line_number": 46,
+                                "column_number": 41,
+                                "method_full_name": "<operator>.subtraction",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.radius",
+                                    "line_number": 46,
+                                    "column_number": 41,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 1,
+                                    "argument_index": 1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 46,
+                                        "column_number": 41,
+                                        "type_full_name": "com.example.geometry.Circle",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "radius",
+                                        "line_number": 46,
+                                        "column_number": 46,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "other.radius",
+                                    "line_number": 46,
+                                    "column_number": 55,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "double",
+                                    "order": 2,
+                                    "argument_index": 2,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "other",
+                                        "code": "other",
+                                        "line_number": 46,
+                                        "column_number": 55,
+                                        "type_full_name": "com.example.geometry.Circle",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "radius",
+                                        "line_number": 46,
+                                        "column_number": 61,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

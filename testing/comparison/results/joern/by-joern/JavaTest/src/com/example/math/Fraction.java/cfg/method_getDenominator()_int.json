@@ -1,0 +1,81 @@
+{
+  "method": "com.example.math.Fraction.getDenominator:int()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public int getDenominator()",
+      "line": 35,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 36,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "FIELD_IDENTIFIER",
+      "label": "denominator",
+      "line": 36,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "this.denominator",
+      "line": 36,
+      "column": 16,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 4,
+      "type": "RETURN",
+      "label": "return denominator;",
+      "line": 36,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "exit",
+      "label": "RET",
+      "line": 35,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ],
+  "metrics": {
+    "nodes_count": 6,
+    "edges_count": 5,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

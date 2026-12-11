@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# Full, reproducible pipeline: deletes results/ and regenerates everything from scratch.
+#
+# Usage (Git Bash, from any folder):   bash scripts/run_all.sh
+#
+# Optional environment variables:
+#   JOERN_HOME        Joern installation folder        (default: /c/Developpement/Joern-cli)
+#   JAVATEST_SRC      analysed Java project            (default: see scripts/config.py)
+#   RETRO_DOC_EXPORT  retro-doc export of that project (default: see scripts/config.py)
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"     # comparison/
+WORKSPACE="$(cd "$ROOT/../.." && pwd)"                        # _MON_DOSSIER/
+JOERN_HOME="${JOERN_HOME:-/c/Developpement/Joern-cli}"
+export JAVATEST_SRC="${JAVATEST_SRC:-$WORKSPACE/retro-doc/testing/repos-test/JavaTest}"
+RES="$ROOT/results"
+export PYTHONDONTWRITEBYTECODE=1                                # no __pycache__ in scripts/
+
+win() { cygpath -w "$1"; }   # Joern's .bat scripts expect Windows paths
+
+echo "== 0. Clean results/"
+rm -rf "$RES"
+mkdir -p "$RES/joern" "$RES/reference/javap" "$RES/analysis"
+{
+  echo "joern: $(ls "$JOERN_HOME/lib" | sed -n 's/^io\.joern\.joern-cli-\(.*\)\.jar$/\1/p')"
+  echo "javac: $(javac -version 2>&1)"
+  echo "python: $(python --version 2>&1)"
+  echo "sources: $JAVATEST_SRC"
+} > "$RES/versions.txt"
+
+echo "== 1. Joern: build the Code Property Graph (cpg.bin)"
+"$JOERN_HOME/joern-parse.bat" "$(win "$JAVATEST_SRC")" --language javasrc -o "$(win "$RES/joern/cpg.bin")"
+
+echo "== 2. Joern: export the native AST and CFG (one DOT file per method)"
+"$JOERN_HOME/joern-export.bat" "$(win "$RES/joern/cpg.bin")" --repr ast --format dot -o "$(win "$RES/joern/ast_dot")"
+"$JOERN_HOME/joern-export.bat" "$(win "$RES/joern/cpg.bin")" --repr cfg --format dot -o "$(win "$RES/joern/cfg_dot")"
+
+echo "== 3. Joern: export the full graph as JSON (input of the comparison)"
+"$JOERN_HOME/joern-export.bat" "$(win "$RES/joern/cpg.bin")" --repr all --format graphson -o "$(win "$RES/joern/graphson")"
+
+echo "== 4. Joern: copy laid out like the retro-doc export (for side-by-side reading)"
+python "$ROOT/scripts/export_by_joern.py"
+
+echo "== 5. Reference: compile with javac, disassemble with javap"
+CLASSES="$(mktemp -d)"
+javac -g -parameters -encoding UTF-8 -d "$CLASSES" $(find "$JAVATEST_SRC" -name "*.java")
+for f in $(find "$CLASSES" -name "*.class"); do
+  javap -p -v -c -l "$f" | grep -v -E "^Classfile |^  Last modified |^  SHA-256 checksum " \
+    > "$RES/reference/javap/$(basename "$f" .class).txt"
+done
+rm -rf "$CLASSES"
+
+echo "== 6. Compare Joern, retro-doc and the reference"
+python "$ROOT/scripts/compare.py"
+
+echo "== 7. Write the report and the human review sheet"
+python "$ROOT/scripts/report.py"
+
+echo "== Done. Results in $RES"

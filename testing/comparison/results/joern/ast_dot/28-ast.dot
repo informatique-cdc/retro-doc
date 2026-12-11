@@ -1,0 +1,70 @@
+digraph "midpoint" {  
+node [shape="rect"];  
+"107374182428" [label = <METHOD, 36<BR/>midpoint> ]
+"111669149729" [label = <PARAM, 36<BR/>this> ]
+"111669149730" [label = <PARAM, 36<BR/>Point other> ]
+"25769803825" [label = <BLOCK, 36<BR/>&lt;empty&gt;> ]
+"141733920783" [label = <RETURN, 37<BR/>return new Point((x + other.x) / 2, (y + other....> ]
+"25769803826" [label = <BLOCK, 37<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"94489280551" [label = <LOCAL, 37<BR/>$obj1: com.example.geometry.Point> ]
+"30064771439" [label = <&lt;operator&gt;.assignment, 37<BR/>$obj1 = new Point((x + other.x) / 2, (y + other...> ]
+"68719477003" [label = <IDENTIFIER, 37<BR/>$obj1<BR/>$obj1 = new Point((x + other.x) / 2, (y + other...> ]
+"30064771440" [label = <&lt;operator&gt;.alloc, 37<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"30064771441" [label = <&lt;init&gt;, 37<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"68719477004" [label = <IDENTIFIER, 37<BR/>$obj1<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"30064771442" [label = <&lt;operator&gt;.division, 37<BR/>(x + other.x) / 2> ]
+"30064771443" [label = <&lt;operator&gt;.addition, 37<BR/>x + other.x> ]
+"30064771444" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>this.x> ]
+"68719477005" [label = <IDENTIFIER, 37<BR/>this<BR/>x + other.x> ]
+"55834574925" [label = <FIELD_IDENTIFIER, 37<BR/>x> ]
+"30064771445" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>other.x> ]
+"68719477006" [label = <IDENTIFIER, 37<BR/>other<BR/>x + other.x> ]
+"55834574926" [label = <FIELD_IDENTIFIER, 37<BR/>x> ]
+"90194313334" [label = <LITERAL, 37<BR/>2<BR/>(x + other.x) / 2> ]
+"30064771446" [label = <&lt;operator&gt;.division, 37<BR/>(y + other.y) / 2> ]
+"30064771447" [label = <&lt;operator&gt;.addition, 37<BR/>y + other.y> ]
+"30064771448" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>this.y> ]
+"68719477007" [label = <IDENTIFIER, 37<BR/>this<BR/>y + other.y> ]
+"55834574927" [label = <FIELD_IDENTIFIER, 37<BR/>y> ]
+"30064771449" [label = <&lt;operator&gt;.fieldAccess, 37<BR/>other.y> ]
+"68719477008" [label = <IDENTIFIER, 37<BR/>other<BR/>y + other.y> ]
+"55834574928" [label = <FIELD_IDENTIFIER, 37<BR/>y> ]
+"90194313335" [label = <LITERAL, 37<BR/>2<BR/>(y + other.y) / 2> ]
+"68719477009" [label = <IDENTIFIER, 37<BR/>$obj1<BR/>new Point((x + other.x) / 2, (y + other.y) / 2)> ]
+"128849018954" [label = <MODIFIER, 36<BR/>PUBLIC> ]
+"128849018955" [label = <MODIFIER, 36<BR/>VIRTUAL> ]
+"124554051612" [label = <METHOD_RETURN, 36<BR/>com.example.geometry.Point> ]
+  "107374182428" -> "111669149729" 
+  "107374182428" -> "111669149730" 
+  "107374182428" -> "25769803825" 
+  "107374182428" -> "128849018954" 
+  "107374182428" -> "128849018955" 
+  "107374182428" -> "124554051612" 
+  "25769803825" -> "141733920783" 
+  "141733920783" -> "25769803826" 
+  "25769803826" -> "94489280551" 
+  "25769803826" -> "30064771439" 
+  "25769803826" -> "30064771441" 
+  "25769803826" -> "68719477009" 
+  "30064771439" -> "68719477003" 
+  "30064771439" -> "30064771440" 
+  "30064771441" -> "68719477004" 
+  "30064771441" -> "30064771442" 
+  "30064771441" -> "30064771446" 
+  "30064771442" -> "30064771443" 
+  "30064771442" -> "90194313334" 
+  "30064771443" -> "30064771444" 
+  "30064771443" -> "30064771445" 
+  "30064771444" -> "68719477005" 
+  "30064771444" -> "55834574925" 
+  "30064771445" -> "68719477006" 
+  "30064771445" -> "55834574926" 
+  "30064771446" -> "30064771447" 
+  "30064771446" -> "90194313335" 
+  "30064771447" -> "30064771448" 
+  "30064771447" -> "30064771449" 
+  "30064771448" -> "68719477007" 
+  "30064771448" -> "55834574927" 
+  "30064771449" -> "68719477008" 
+  "30064771449" -> "55834574928" 
+}

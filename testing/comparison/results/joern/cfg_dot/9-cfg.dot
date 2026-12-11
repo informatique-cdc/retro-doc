@@ -1,0 +1,20 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771360" [label = <&lt;operator&gt;.assignment, 13<BR/>this.name = name> ]
+"30064771362" [label = <&lt;operator&gt;.postIncrement, 14<BR/>instanceCount++> ]
+"30064771361" [label = <&lt;operator&gt;.fieldAccess, 13<BR/>this.name> ]
+"30064771363" [label = <&lt;operator&gt;.fieldAccess, 14<BR/>AbstractShape.instanceCount> ]
+"55834574891" [label = <FIELD_IDENTIFIER, 13<BR/>name> ]
+"176093659136" [label = <TYPE_REF, 14<BR/>AbstractShape> ]
+"55834574892" [label = <FIELD_IDENTIFIER, 14<BR/>instanceCount> ]
+"107374182409" [label = <METHOD, 12<BR/>&lt;init&gt;> ]
+"124554051593" [label = <METHOD_RETURN, 12<BR/>void> ]
+  "30064771360" -> "176093659136" 
+  "30064771362" -> "124554051593" 
+  "30064771361" -> "30064771360" 
+  "30064771363" -> "30064771362" 
+  "55834574891" -> "30064771361" 
+  "176093659136" -> "55834574892" 
+  "55834574892" -> "30064771363" 
+  "107374182409" -> "55834574891" 
+}

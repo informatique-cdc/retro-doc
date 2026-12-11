@@ -1,0 +1,513 @@
+{
+  "method": "com.example.math.MathUtils.power:long(long,int)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public static long power(long base, int exponent)",
+      "line": 80,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "exponent",
+      "line": 81,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 81,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "exponent < 0",
+      "line": 81,
+      "column": 13,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 82,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"exposant négatif\")",
+      "line": 82,
+      "column": 19,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "$obj1 = new IllegalArgumentException(\"exposant négatif\")",
+      "line": 82,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 82,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "LITERAL",
+      "label": "\"exposant négatif\"",
+      "line": 82,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "new IllegalArgumentException(\"exposant négatif\")",
+      "line": 82,
+      "column": null,
+      "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 82,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalArgumentException(\"exposant négatif\");",
+      "line": 82,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "exit",
+      "label": "RET",
+      "line": 80,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 84,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 84,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "CALL",
+      "label": "long result = 1",
+      "line": 84,
+      "column": 14,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 16,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 85,
+      "column": 14,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "IDENTIFIER",
+      "label": "base",
+      "line": 85,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "long b = base",
+      "line": 85,
+      "column": 14,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 86,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "exponent",
+      "line": 86,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "int e = exponent",
+      "line": 86,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 87,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 87,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "e > 0",
+      "line": 87,
+      "column": 16,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 88,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 88,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "e & 1",
+      "line": 88,
+      "column": 18,
+      "method_full_name": "<operator>.and"
+    },
+    {
+      "id": 28,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 88,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "CALL",
+      "label": "(e & 1) == 1",
+      "line": 88,
+      "column": 17,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 30,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 89,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 89,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "result *= b",
+      "line": 89,
+      "column": 17,
+      "method_full_name": "<operator>.assignmentMultiplication"
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 91,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 91,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "b *= b",
+      "line": 91,
+      "column": 13,
+      "method_full_name": "<operator>.assignmentMultiplication"
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "e",
+      "line": 92,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 92,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "e >>= 1",
+      "line": 92,
+      "column": 13,
+      "method_full_name": "<operators>.assignmentArithmeticShiftRight"
+    },
+    {
+      "id": 39,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 94,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 40,
+      "type": "RETURN",
+      "label": "return result;",
+      "line": 94,
+      "column": 9,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 13
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 24,
+      "to": 39
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 29,
+      "to": 33
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 22
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 12
+    }
+  ],
+  "metrics": {
+    "nodes_count": 41,
+    "edges_count": 43,
+    "cyclomatic_complexity": 4,
+    "branch_nodes": 3
+  }
+}

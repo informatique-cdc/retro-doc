@@ -1,0 +1,44 @@
+digraph "isDegenerate" {  
+node [shape="rect"];  
+"30064771802" [label = <&lt;operator&gt;.assignment, 24<BR/>double cross = (b.getX() - a.getX()) * (c.getY(...> ]
+"141733920816" [label = <RETURN, 26<BR/>return Math.abs(cross) &lt; 1e-9;> ]
+"30064771803" [label = <&lt;operator&gt;.subtraction, 24<BR/>(b.getX() - a.getX()) * (c.getY() - a.getY()) -...> ]
+"30064771818" [label = <&lt;operator&gt;.lessThan, 26<BR/>Math.abs(cross) &lt; 1e-9> ]
+"30064771804" [label = <&lt;operator&gt;.multiplication, 24<BR/>(b.getX() - a.getX()) * (c.getY() - a.getY())> ]
+"30064771811" [label = <&lt;operator&gt;.multiplication, 25<BR/>(b.getY() - a.getY()) * (c.getX() - a.getX())> ]
+"30064771819" [label = <abs, 26<BR/>Math.abs(cross)> ]
+"30064771805" [label = <&lt;operator&gt;.subtraction, 24<BR/>b.getX() - a.getX()> ]
+"30064771808" [label = <&lt;operator&gt;.subtraction, 24<BR/>c.getY() - a.getY()> ]
+"30064771812" [label = <&lt;operator&gt;.subtraction, 25<BR/>b.getY() - a.getY()> ]
+"30064771815" [label = <&lt;operator&gt;.subtraction, 25<BR/>c.getX() - a.getX()> ]
+"30064771806" [label = <getX, 24<BR/>b.getX()> ]
+"30064771807" [label = <getX, 24<BR/>a.getX()> ]
+"30064771809" [label = <getY, 24<BR/>c.getY()> ]
+"30064771810" [label = <getY, 24<BR/>a.getY()> ]
+"30064771813" [label = <getY, 25<BR/>b.getY()> ]
+"30064771814" [label = <getY, 25<BR/>a.getY()> ]
+"30064771816" [label = <getX, 25<BR/>c.getX()> ]
+"30064771817" [label = <getX, 25<BR/>a.getX()> ]
+"107374182469" [label = <METHOD, 23<BR/>isDegenerate> ]
+"124554051653" [label = <METHOD_RETURN, 23<BR/>boolean> ]
+  "30064771802" -> "30064771819" 
+  "141733920816" -> "124554051653" 
+  "30064771803" -> "30064771802" 
+  "30064771818" -> "141733920816" 
+  "30064771804" -> "30064771813" 
+  "30064771811" -> "30064771803" 
+  "30064771819" -> "30064771818" 
+  "30064771805" -> "30064771809" 
+  "30064771808" -> "30064771804" 
+  "30064771812" -> "30064771816" 
+  "30064771815" -> "30064771811" 
+  "30064771806" -> "30064771807" 
+  "30064771807" -> "30064771805" 
+  "30064771809" -> "30064771810" 
+  "30064771810" -> "30064771808" 
+  "30064771813" -> "30064771814" 
+  "30064771814" -> "30064771812" 
+  "30064771816" -> "30064771817" 
+  "30064771817" -> "30064771815" 
+  "107374182469" -> "30064771806" 
+}

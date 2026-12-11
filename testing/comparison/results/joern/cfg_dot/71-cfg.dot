@@ -1,0 +1,42 @@
+digraph "perimeter" {  
+node [shape="rect"];  
+"141733920818" [label = <RETURN, 41<BR/>return a.distanceTo(b) + b.distanceTo(c) + c.di...> ]
+"30064771842" [label = <&lt;operator&gt;.addition, 41<BR/>a.distanceTo(b) + b.distanceTo(c) + c.distanceT...> ]
+"30064771843" [label = <&lt;operator&gt;.addition, 41<BR/>a.distanceTo(b) + b.distanceTo(c)> ]
+"30064771850" [label = <distanceTo, 41<BR/>this.c.distanceTo(a)> ]
+"30064771844" [label = <distanceTo, 41<BR/>this.a.distanceTo(b)> ]
+"30064771847" [label = <distanceTo, 41<BR/>this.b.distanceTo(c)> ]
+"30064771851" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.c> ]
+"30064771852" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.a> ]
+"30064771845" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.a> ]
+"30064771846" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.b> ]
+"30064771848" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.b> ]
+"30064771849" [label = <&lt;operator&gt;.fieldAccess, 41<BR/>this.c> ]
+"55834575009" [label = <FIELD_IDENTIFIER, 41<BR/>c> ]
+"55834575010" [label = <FIELD_IDENTIFIER, 41<BR/>a> ]
+"55834575005" [label = <FIELD_IDENTIFIER, 41<BR/>a> ]
+"55834575006" [label = <FIELD_IDENTIFIER, 41<BR/>b> ]
+"55834575007" [label = <FIELD_IDENTIFIER, 41<BR/>b> ]
+"55834575008" [label = <FIELD_IDENTIFIER, 41<BR/>c> ]
+"107374182471" [label = <METHOD, 40<BR/>perimeter> ]
+"124554051655" [label = <METHOD_RETURN, 40<BR/>double> ]
+  "141733920818" -> "124554051655" 
+  "30064771842" -> "141733920818" 
+  "30064771843" -> "55834575009" 
+  "30064771850" -> "30064771842" 
+  "30064771844" -> "55834575007" 
+  "30064771847" -> "30064771843" 
+  "30064771851" -> "55834575010" 
+  "30064771852" -> "30064771850" 
+  "30064771845" -> "55834575006" 
+  "30064771846" -> "30064771844" 
+  "30064771848" -> "55834575008" 
+  "30064771849" -> "30064771847" 
+  "55834575009" -> "30064771851" 
+  "55834575010" -> "30064771852" 
+  "55834575005" -> "30064771845" 
+  "55834575006" -> "30064771846" 
+  "55834575007" -> "30064771848" 
+  "55834575008" -> "30064771849" 
+  "107374182471" -> "55834575005" 
+}

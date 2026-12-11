@@ -1,0 +1,20 @@
+digraph "perimeter" {  
+node [shape="rect"];  
+"141733920802" [label = <RETURN, 38<BR/>return 2 * (width + height);> ]
+"30064771671" [label = <&lt;operator&gt;.multiplication, 38<BR/>2 * (width + height)> ]
+"30064771672" [label = <&lt;operator&gt;.addition, 38<BR/>width + height> ]
+"30064771673" [label = <&lt;operator&gt;.fieldAccess, 38<BR/>this.width> ]
+"30064771674" [label = <&lt;operator&gt;.fieldAccess, 38<BR/>this.height> ]
+"55834574971" [label = <FIELD_IDENTIFIER, 38<BR/>width> ]
+"55834574972" [label = <FIELD_IDENTIFIER, 38<BR/>height> ]
+"107374182446" [label = <METHOD, 37<BR/>perimeter> ]
+"124554051630" [label = <METHOD_RETURN, 37<BR/>double> ]
+  "141733920802" -> "124554051630" 
+  "30064771671" -> "141733920802" 
+  "30064771672" -> "30064771671" 
+  "30064771673" -> "55834574972" 
+  "30064771674" -> "30064771672" 
+  "55834574971" -> "30064771673" 
+  "55834574972" -> "30064771674" 
+  "107374182446" -> "55834574971" 
+}

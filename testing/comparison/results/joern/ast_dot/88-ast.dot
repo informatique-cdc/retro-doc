@@ -1,0 +1,46 @@
+digraph "negate" {  
+node [shape="rect"];  
+"107374182488" [label = <METHOD, 60<BR/>negate> ]
+"111669149823" [label = <PARAM, 60<BR/>this> ]
+"25769803957" [label = <BLOCK, 60<BR/>&lt;empty&gt;> ]
+"141733920835" [label = <RETURN, 61<BR/>return new Fraction(-numerator, denominator);> ]
+"25769803958" [label = <BLOCK, 61<BR/>new Fraction(-numerator, denominator)> ]
+"94489280638" [label = <LOCAL, 61<BR/>$obj4: com.example.math.Fraction> ]
+"30064772057" [label = <&lt;operator&gt;.assignment, 61<BR/>$obj4 = new Fraction(-numerator, denominator)> ]
+"68719477515" [label = <IDENTIFIER, 61<BR/>$obj4<BR/>$obj4 = new Fraction(-numerator, denominator)> ]
+"30064772058" [label = <&lt;operator&gt;.alloc, 61<BR/>new Fraction(-numerator, denominator)> ]
+"30064772059" [label = <&lt;init&gt;, 61<BR/>new Fraction(-numerator, denominator)> ]
+"68719477516" [label = <IDENTIFIER, 61<BR/>$obj4<BR/>new Fraction(-numerator, denominator)> ]
+"30064772060" [label = <&lt;operator&gt;.minus, 61<BR/>-numerator> ]
+"30064772061" [label = <&lt;operator&gt;.fieldAccess, 61<BR/>this.numerator> ]
+"68719477517" [label = <IDENTIFIER, 61<BR/>this<BR/>-numerator> ]
+"55834575057" [label = <FIELD_IDENTIFIER, 61<BR/>numerator> ]
+"30064772062" [label = <&lt;operator&gt;.fieldAccess, 61<BR/>this.denominator> ]
+"68719477518" [label = <IDENTIFIER, 61<BR/>this<BR/>new Fraction(-numerator, denominator)> ]
+"55834575058" [label = <FIELD_IDENTIFIER, 61<BR/>denominator> ]
+"68719477519" [label = <IDENTIFIER, 61<BR/>$obj4<BR/>new Fraction(-numerator, denominator)> ]
+"128849019119" [label = <MODIFIER, 60<BR/>PUBLIC> ]
+"128849019120" [label = <MODIFIER, 60<BR/>VIRTUAL> ]
+"124554051672" [label = <METHOD_RETURN, 60<BR/>com.example.math.Fraction> ]
+  "107374182488" -> "111669149823" 
+  "107374182488" -> "25769803957" 
+  "107374182488" -> "128849019119" 
+  "107374182488" -> "128849019120" 
+  "107374182488" -> "124554051672" 
+  "25769803957" -> "141733920835" 
+  "141733920835" -> "25769803958" 
+  "25769803958" -> "94489280638" 
+  "25769803958" -> "30064772057" 
+  "25769803958" -> "30064772059" 
+  "25769803958" -> "68719477519" 
+  "30064772057" -> "68719477515" 
+  "30064772057" -> "30064772058" 
+  "30064772059" -> "68719477516" 
+  "30064772059" -> "30064772060" 
+  "30064772059" -> "30064772062" 
+  "30064772060" -> "30064772061" 
+  "30064772061" -> "68719477517" 
+  "30064772061" -> "55834575057" 
+  "30064772062" -> "68719477518" 
+  "30064772062" -> "55834575058" 
+}

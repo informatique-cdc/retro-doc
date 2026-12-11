@@ -1,0 +1,491 @@
+  Compiled from "Calculator.java"
+public class com.example.math.Calculator
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // com/example/math/Calculator
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 5, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Fieldref           #8.#9         // com/example/math/Calculator.evaluationCount:I
+    #8 = Class              #10           // com/example/math/Calculator
+    #9 = NameAndType        #11:#12       // evaluationCount:I
+   #10 = Utf8               com/example/math/Calculator
+   #11 = Utf8               evaluationCount
+   #12 = Utf8               I
+   #13 = Class              #14           // java/util/ArrayDeque
+   #14 = Utf8               java/util/ArrayDeque
+   #15 = Methodref          #13.#3        // java/util/ArrayDeque."<init>":()V
+   #16 = Methodref          #17.#18       // java/lang/String.trim:()Ljava/lang/String;
+   #17 = Class              #19           // java/lang/String
+   #18 = NameAndType        #20:#21       // trim:()Ljava/lang/String;
+   #19 = Utf8               java/lang/String
+   #20 = Utf8               trim
+   #21 = Utf8               ()Ljava/lang/String;
+   #22 = String             #23           // \\s+
+   #23 = Utf8               \\s+
+   #24 = Methodref          #17.#25       // java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+   #25 = NameAndType        #26:#27       // split:(Ljava/lang/String;)[Ljava/lang/String;
+   #26 = Utf8               split
+   #27 = Utf8               (Ljava/lang/String;)[Ljava/lang/String;
+   #28 = Methodref          #8.#29        // com/example/math/Calculator.isNumber:(Ljava/lang/String;)Z
+   #29 = NameAndType        #30:#31       // isNumber:(Ljava/lang/String;)Z
+   #30 = Utf8               isNumber
+   #31 = Utf8               (Ljava/lang/String;)Z
+   #32 = Methodref          #33.#34       // java/lang/Double.parseDouble:(Ljava/lang/String;)D
+   #33 = Class              #35           // java/lang/Double
+   #34 = NameAndType        #36:#37       // parseDouble:(Ljava/lang/String;)D
+   #35 = Utf8               java/lang/Double
+   #36 = Utf8               parseDouble
+   #37 = Utf8               (Ljava/lang/String;)D
+   #38 = Methodref          #33.#39       // java/lang/Double.valueOf:(D)Ljava/lang/Double;
+   #39 = NameAndType        #40:#41       // valueOf:(D)Ljava/lang/Double;
+   #40 = Utf8               valueOf
+   #41 = Utf8               (D)Ljava/lang/Double;
+   #42 = InterfaceMethodref #43.#44       // java/util/Deque.push:(Ljava/lang/Object;)V
+   #43 = Class              #45           // java/util/Deque
+   #44 = NameAndType        #46:#47       // push:(Ljava/lang/Object;)V
+   #45 = Utf8               java/util/Deque
+   #46 = Utf8               push
+   #47 = Utf8               (Ljava/lang/Object;)V
+   #48 = InterfaceMethodref #43.#49       // java/util/Deque.size:()I
+   #49 = NameAndType        #50:#51       // size:()I
+   #50 = Utf8               size
+   #51 = Utf8               ()I
+   #52 = Class              #53           // java/lang/IllegalStateException
+   #53 = Utf8               java/lang/IllegalStateException
+   #54 = InvokeDynamic      #0:#55        // #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #55 = NameAndType        #56:#57       // makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #56 = Utf8               makeConcatWithConstants
+   #57 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+   #58 = Methodref          #52.#59       // java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+   #59 = NameAndType        #5:#60        // "<init>":(Ljava/lang/String;)V
+   #60 = Utf8               (Ljava/lang/String;)V
+   #61 = InterfaceMethodref #43.#62       // java/util/Deque.pop:()Ljava/lang/Object;
+   #62 = NameAndType        #63:#64       // pop:()Ljava/lang/Object;
+   #63 = Utf8               pop
+   #64 = Utf8               ()Ljava/lang/Object;
+   #65 = Methodref          #33.#66       // java/lang/Double.doubleValue:()D
+   #66 = NameAndType        #67:#68       // doubleValue:()D
+   #67 = Utf8               doubleValue
+   #68 = Utf8               ()D
+   #69 = Methodref          #70.#71       // com/example/math/Operation.fromSymbol:(Ljava/lang/String;)Lcom/example/math/Operation;
+   #70 = Class              #72           // com/example/math/Operation
+   #71 = NameAndType        #73:#74       // fromSymbol:(Ljava/lang/String;)Lcom/example/math/Operation;
+   #72 = Utf8               com/example/math/Operation
+   #73 = Utf8               fromSymbol
+   #74 = Utf8               (Ljava/lang/String;)Lcom/example/math/Operation;
+   #75 = Methodref          #70.#76       // com/example/math/Operation.apply:(DD)D
+   #76 = NameAndType        #77:#78       // apply:(DD)D
+   #77 = Utf8               apply
+   #78 = Utf8               (DD)D
+   #79 = String             #80           // Expression mal formée
+   #80 = Utf8               Expression mal formée
+   #81 = Methodref          #8.#82        // com/example/math/Calculator.evaluateRpn:(Ljava/lang/String;)D
+   #82 = NameAndType        #83:#37       // evaluateRpn:(Ljava/lang/String;)D
+   #83 = Utf8               evaluateRpn
+   #84 = Fieldref           #85.#86       // java/lang/System.out:Ljava/io/PrintStream;
+   #85 = Class              #87           // java/lang/System
+   #86 = NameAndType        #88:#89       // out:Ljava/io/PrintStream;
+   #87 = Utf8               java/lang/System
+   #88 = Utf8               out
+   #89 = Utf8               Ljava/io/PrintStream;
+   #90 = InvokeDynamic      #1:#55        // #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+   #91 = Methodref          #92.#93       // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #92 = Class              #94           // java/io/PrintStream
+   #93 = NameAndType        #95:#60       // println:(Ljava/lang/String;)V
+   #94 = Utf8               java/io/PrintStream
+   #95 = Utf8               println
+   #96 = Class              #97           // java/lang/ArithmeticException
+   #97 = Utf8               java/lang/ArithmeticException
+   #98 = Methodref          #96.#99       // java/lang/ArithmeticException.getMessage:()Ljava/lang/String;
+   #99 = NameAndType        #100:#21      // getMessage:()Ljava/lang/String;
+  #100 = Utf8               getMessage
+  #101 = InvokeDynamic      #2:#55        // #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #102 = Class              #103          // java/lang/IllegalArgumentException
+  #103 = Utf8               java/lang/IllegalArgumentException
+  #104 = Methodref          #105.#99      // java/lang/RuntimeException.getMessage:()Ljava/lang/String;
+  #105 = Class              #106          // java/lang/RuntimeException
+  #106 = Utf8               java/lang/RuntimeException
+  #107 = InvokeDynamic      #3:#55        // #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #108 = Class              #109          // java/lang/NumberFormatException
+  #109 = Utf8               java/lang/NumberFormatException
+  #110 = Utf8               Code
+  #111 = Utf8               LineNumberTable
+  #112 = Utf8               LocalVariableTable
+  #113 = Utf8               this
+  #114 = Utf8               Lcom/example/math/Calculator;
+  #115 = Utf8               right
+  #116 = Utf8               D
+  #117 = Utf8               left
+  #118 = Utf8               op
+  #119 = Utf8               Lcom/example/math/Operation;
+  #120 = Utf8               token
+  #121 = Utf8               Ljava/lang/String;
+  #122 = Utf8               expression
+  #123 = Utf8               stack
+  #124 = Utf8               Ljava/util/Deque;
+  #125 = Utf8               tokens
+  #126 = Utf8               [Ljava/lang/String;
+  #127 = Utf8               LocalVariableTypeTable
+  #128 = Utf8               Ljava/util/Deque<Ljava/lang/Double;>;
+  #129 = Utf8               StackMapTable
+  #130 = Class              #126          // "[Ljava/lang/String;"
+  #131 = Utf8               MethodParameters
+  #132 = Utf8               safeEvaluate
+  #133 = Utf8               (Ljava/lang/String;D)D
+  #134 = Utf8               e
+  #135 = Utf8               Ljava/lang/ArithmeticException;
+  #136 = Utf8               Ljava/lang/RuntimeException;
+  #137 = Utf8               defaultValue
+  #138 = Utf8               result
+  #139 = Class              #140          // java/lang/Throwable
+  #140 = Utf8               java/lang/Throwable
+  #141 = Utf8               getEvaluationCount
+  #142 = Utf8               Ljava/lang/NumberFormatException;
+  #143 = Utf8               SourceFile
+  #144 = Utf8               Calculator.java
+  #145 = Utf8               BootstrapMethods
+  #146 = String             #147          // Expression invalide près de : \u0001
+  #147 = Utf8               Expression invalide près de : \u0001
+  #148 = String             #149          // Évaluation terminée pour : \u0001
+  #149 = Utf8               Évaluation terminée pour : \u0001
+  #150 = String             #151          // Erreur arithmétique : \u0001
+  #151 = Utf8               Erreur arithmétique : \u0001
+  #152 = String             #153          // Expression invalide : \u0001
+  #153 = Utf8               Expression invalide : \u0001
+  #154 = MethodHandle       6:#155        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #155 = Methodref          #156.#157     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #156 = Class              #158          // java/lang/invoke/StringConcatFactory
+  #157 = NameAndType        #56:#159      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #158 = Utf8               java/lang/invoke/StringConcatFactory
+  #159 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #160 = Utf8               InnerClasses
+  #161 = Class              #162          // java/lang/invoke/MethodHandles$Lookup
+  #162 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #163 = Class              #164          // java/lang/invoke/MethodHandles
+  #164 = Utf8               java/lang/invoke/MethodHandles
+  #165 = Utf8               Lookup
+{
+  private int evaluationCount;
+    descriptor: I
+    flags: (0x0002) ACC_PRIVATE
+
+  public com.example.math.Calculator();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iconst_0
+         6: putfield      #7                  // Field evaluationCount:I
+         9: return
+      LineNumberTable:
+        line 10: 0
+        line 12: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      10     0  this   Lcom/example/math/Calculator;
+
+  public double evaluateRpn(java.lang.String);
+    descriptor: (Ljava/lang/String;)D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=13, args_size=2
+         0: new           #13                 // class java/util/ArrayDeque
+         3: dup
+         4: invokespecial #15                 // Method java/util/ArrayDeque."<init>":()V
+         7: astore_2
+         8: aload_1
+         9: invokevirtual #16                 // Method java/lang/String.trim:()Ljava/lang/String;
+        12: ldc           #22                 // String \\s+
+        14: invokevirtual #24                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+        17: astore_3
+        18: aload_3
+        19: astore        4
+        21: aload         4
+        23: arraylength
+        24: istore        5
+        26: iconst_0
+        27: istore        6
+        29: iload         6
+        31: iload         5
+        33: if_icmpge     152
+        36: aload         4
+        38: iload         6
+        40: aaload
+        41: astore        7
+        43: aload         7
+        45: invokestatic  #28                 // Method isNumber:(Ljava/lang/String;)Z
+        48: ifeq          68
+        51: aload_2
+        52: aload         7
+        54: invokestatic  #32                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+        57: invokestatic  #38                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+        60: invokeinterface #42,  2           // InterfaceMethod java/util/Deque.push:(Ljava/lang/Object;)V
+        65: goto          146
+        68: aload_2
+        69: invokeinterface #48,  1           // InterfaceMethod java/util/Deque.size:()I
+        74: iconst_2
+        75: if_icmpge     93
+        78: new           #52                 // class java/lang/IllegalStateException
+        81: dup
+        82: aload         7
+        84: invokedynamic #54,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        89: invokespecial #58                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+        92: athrow
+        93: aload_2
+        94: invokeinterface #61,  1           // InterfaceMethod java/util/Deque.pop:()Ljava/lang/Object;
+        99: checkcast     #33                 // class java/lang/Double
+       102: invokevirtual #65                 // Method java/lang/Double.doubleValue:()D
+       105: dstore        8
+       107: aload_2
+       108: invokeinterface #61,  1           // InterfaceMethod java/util/Deque.pop:()Ljava/lang/Object;
+       113: checkcast     #33                 // class java/lang/Double
+       116: invokevirtual #65                 // Method java/lang/Double.doubleValue:()D
+       119: dstore        10
+       121: aload         7
+       123: invokestatic  #69                 // Method com/example/math/Operation.fromSymbol:(Ljava/lang/String;)Lcom/example/math/Operation;
+       126: astore        12
+       128: aload_2
+       129: aload         12
+       131: dload         10
+       133: dload         8
+       135: invokevirtual #75                 // Method com/example/math/Operation.apply:(DD)D
+       138: invokestatic  #38                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+       141: invokeinterface #42,  2           // InterfaceMethod java/util/Deque.push:(Ljava/lang/Object;)V
+       146: iinc          6, 1
+       149: goto          29
+       152: aload_2
+       153: invokeinterface #48,  1           // InterfaceMethod java/util/Deque.size:()I
+       158: iconst_1
+       159: if_icmpeq     172
+       162: new           #52                 // class java/lang/IllegalStateException
+       165: dup
+       166: ldc           #79                 // String Expression mal formée
+       168: invokespecial #58                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+       171: athrow
+       172: aload_0
+       173: dup
+       174: getfield      #7                  // Field evaluationCount:I
+       177: iconst_1
+       178: iadd
+       179: putfield      #7                  // Field evaluationCount:I
+       182: aload_2
+       183: invokeinterface #61,  1           // InterfaceMethod java/util/Deque.pop:()Ljava/lang/Object;
+       188: checkcast     #33                 // class java/lang/Double
+       191: invokevirtual #65                 // Method java/lang/Double.doubleValue:()D
+       194: dreturn
+      LineNumberTable:
+        line 15: 0
+        line 16: 8
+        line 18: 18
+        line 19: 43
+        line 20: 51
+        line 22: 68
+        line 23: 78
+        line 25: 93
+        line 26: 107
+        line 27: 121
+        line 28: 128
+        line 18: 146
+        line 32: 152
+        line 33: 162
+        line 35: 172
+        line 36: 182
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+          107      39     8 right   D
+          121      25    10  left   D
+          128      18    12    op   Lcom/example/math/Operation;
+           43     103     7 token   Ljava/lang/String;
+            0     195     0  this   Lcom/example/math/Calculator;
+            0     195     1 expression   Ljava/lang/String;
+            8     187     2 stack   Ljava/util/Deque;
+           18     177     3 tokens   [Ljava/lang/String;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            8     187     2 stack   Ljava/util/Deque<Ljava/lang/Double;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 255 /* full_frame */
+          offset_delta = 29
+          locals = [ class com/example/math/Calculator, class java/lang/String, class java/util/Deque, class "[Ljava/lang/String;", class "[Ljava/lang/String;", int, int ]
+          stack = []
+        frame_type = 252 /* append */
+          offset_delta = 38
+          locals = [ class java/lang/String ]
+        frame_type = 24 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 52
+        frame_type = 248 /* chop */
+          offset_delta = 5
+        frame_type = 19 /* same */
+    MethodParameters:
+      Name                           Flags
+      expression
+
+  public double safeEvaluate(java.lang.String, double);
+    descriptor: (Ljava/lang/String;D)D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=8, args_size=3
+         0: dload_2
+         1: dstore        4
+         3: aload_0
+         4: aload_1
+         5: invokevirtual #81                 // Method evaluateRpn:(Ljava/lang/String;)D
+         8: dstore        4
+        10: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        13: aload_1
+        14: invokedynamic #90,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        19: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        22: goto          108
+        25: astore        6
+        27: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        30: aload         6
+        32: invokevirtual #98                 // Method java/lang/ArithmeticException.getMessage:()Ljava/lang/String;
+        35: invokedynamic #101,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        40: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        43: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        46: aload_1
+        47: invokedynamic #90,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        52: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        55: goto          108
+        58: astore        6
+        60: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        63: aload         6
+        65: invokevirtual #104                // Method java/lang/RuntimeException.getMessage:()Ljava/lang/String;
+        68: invokedynamic #107,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        73: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        76: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        79: aload_1
+        80: invokedynamic #90,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        85: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        88: goto          108
+        91: astore        7
+        93: getstatic     #84                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        96: aload_1
+        97: invokedynamic #90,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       102: invokevirtual #91                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       105: aload         7
+       107: athrow
+       108: dload         4
+       110: dreturn
+      Exception table:
+         from    to  target type
+             3    10    25   Class java/lang/ArithmeticException
+             3    10    58   Class java/lang/IllegalArgumentException
+             3    10    58   Class java/lang/IllegalStateException
+             3    10    91   any
+            25    43    91   any
+            58    76    91   any
+            91    93    91   any
+      LineNumberTable:
+        line 41: 0
+        line 43: 3
+        line 49: 10
+        line 50: 22
+        line 44: 25
+        line 45: 27
+        line 49: 43
+        line 50: 55
+        line 46: 58
+        line 47: 60
+        line 49: 76
+        line 50: 88
+        line 49: 91
+        line 50: 105
+        line 51: 108
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           27      16     6     e   Ljava/lang/ArithmeticException;
+           60      16     6     e   Ljava/lang/RuntimeException;
+            0     111     0  this   Lcom/example/math/Calculator;
+            0     111     1 expression   Ljava/lang/String;
+            0     111     2 defaultValue   D
+            3     108     4 result   D
+      StackMapTable: number_of_entries = 4
+        frame_type = 255 /* full_frame */
+          offset_delta = 25
+          locals = [ class com/example/math/Calculator, class java/lang/String, double, double ]
+          stack = [ class java/lang/ArithmeticException ]
+        frame_type = 96 /* same_locals_1_stack_item */
+          stack = [ class java/lang/RuntimeException ]
+        frame_type = 96 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+        frame_type = 16 /* same */
+    MethodParameters:
+      Name                           Flags
+      expression
+      defaultValue
+
+  public int getEvaluationCount();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field evaluationCount:I
+         4: ireturn
+      LineNumberTable:
+        line 55: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcom/example/math/Calculator;
+
+  private static boolean isNumber(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    flags: (0x000a) ACC_PRIVATE, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: aload_0
+         1: invokestatic  #32                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+         4: pop2
+         5: iconst_1
+         6: ireturn
+         7: astore_1
+         8: iconst_0
+         9: ireturn
+      Exception table:
+         from    to  target type
+             0     6     7   Class java/lang/NumberFormatException
+      LineNumberTable:
+        line 60: 0
+        line 61: 5
+        line 62: 7
+        line 63: 8
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            8       2     1     e   Ljava/lang/NumberFormatException;
+            0      10     0 token   Ljava/lang/String;
+      StackMapTable: number_of_entries = 1
+        frame_type = 71 /* same_locals_1_stack_item */
+          stack = [ class java/lang/NumberFormatException ]
+    MethodParameters:
+      Name                           Flags
+      token
+}
+SourceFile: "Calculator.java"
+BootstrapMethods:
+  0: #154 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #146 Expression invalide près de : \u0001
+  1: #154 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #148 Évaluation terminée pour : \u0001
+  2: #154 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #150 Erreur arithmétique : \u0001
+  3: #154 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #152 Expression invalide : \u0001
+InnerClasses:
+  public static final #165= #161 of #163; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

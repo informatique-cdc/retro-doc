@@ -1,0 +1,32 @@
+digraph "&lt;clinit&gt;" {  
+node [shape="rect"];  
+"107374182434" [label = <METHOD, 6<BR/>&lt;clinit&gt;> ]
+"25769803838" [label = <> ]
+"30064771508" [label = <&lt;operator&gt;.assignment, 8<BR/>Point Point.ORIGIN = new Point(0, 0)> ]
+"30064771509" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Point.ORIGIN> ]
+"176093659141" [label = <TYPE_REF, 8<BR/>Point> ]
+"55834574946" [label = <FIELD_IDENTIFIER, 8<BR/>ORIGIN> ]
+"30064771510" [label = <&lt;operator&gt;.alloc, 8<BR/>new Point(0, 0)> ]
+"30064771511" [label = <&lt;init&gt;, 8<BR/>new Point(0, 0)> ]
+"30064771512" [label = <&lt;operator&gt;.fieldAccess, 8<BR/>Point.ORIGIN> ]
+"176093659142" [label = <TYPE_REF, 8<BR/>Point> ]
+"55834574947" [label = <FIELD_IDENTIFIER, 8<BR/>ORIGIN> ]
+"90194313354" [label = <LITERAL, 8<BR/>0<BR/>new Point(0, 0)> ]
+"90194313355" [label = <LITERAL, 8<BR/>0<BR/>new Point(0, 0)> ]
+"128849018966" [label = <> ]
+"124554051618" [label = <METHOD_RETURN, 6<BR/>void> ]
+  "107374182434" -> "25769803838" 
+  "107374182434" -> "128849018966" 
+  "107374182434" -> "124554051618" 
+  "25769803838" -> "30064771508" 
+  "25769803838" -> "30064771511" 
+  "30064771508" -> "30064771509" 
+  "30064771508" -> "30064771510" 
+  "30064771509" -> "176093659141" 
+  "30064771509" -> "55834574946" 
+  "30064771511" -> "30064771512" 
+  "30064771511" -> "90194313354" 
+  "30064771511" -> "90194313355" 
+  "30064771512" -> "176093659142" 
+  "30064771512" -> "55834574947" 
+}

@@ -1,0 +1,12 @@
+digraph "subtract" {  
+node [shape="rect"];  
+"141733920832" [label = <RETURN, 46<BR/>return add(other.negate());> ]
+"30064772032" [label = <add, 46<BR/>this.add(other.negate())> ]
+"30064772033" [label = <negate, 46<BR/>other.negate()> ]
+"107374182485" [label = <METHOD, 45<BR/>subtract> ]
+"124554051669" [label = <METHOD_RETURN, 45<BR/>com.example.math.Fraction> ]
+  "141733920832" -> "124554051669" 
+  "30064772032" -> "141733920832" 
+  "30064772033" -> "30064772032" 
+  "107374182485" -> "30064772033" 
+}

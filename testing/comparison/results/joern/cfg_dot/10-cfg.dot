@@ -1,0 +1,12 @@
+digraph "getName" {  
+node [shape="rect"];  
+"141733920769" [label = <RETURN, 19<BR/>return name;> ]
+"30064771364" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.name> ]
+"55834574893" [label = <FIELD_IDENTIFIER, 19<BR/>name> ]
+"107374182410" [label = <METHOD, 18<BR/>getName> ]
+"124554051594" [label = <METHOD_RETURN, 18<BR/>java.lang.String> ]
+  "141733920769" -> "124554051594" 
+  "30064771364" -> "141733920769" 
+  "55834574893" -> "30064771364" 
+  "107374182410" -> "55834574893" 
+}

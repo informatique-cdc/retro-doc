@@ -1,0 +1,1053 @@
+{
+  "method": "com.example.geometry.Polygon.contains:boolean(com.example.geometry.Point)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public boolean contains(Point p)",
+      "line": 73,
+      "column": 20,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "inside",
+      "line": 74,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "false",
+      "line": 74,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "boolean inside = false",
+      "line": 74,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 75,
+      "column": 13,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 75,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 75,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 75,
+      "column": 17,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "this.vertices.size()",
+      "line": 75,
+      "column": 17,
+      "method_full_name": "java.util.List.size:int()"
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "int n = vertices.size()",
+      "line": 75,
+      "column": 13,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 10,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 76,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 76,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "CALL",
+      "label": "int i = 0",
+      "line": 76,
+      "column": 18,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 13,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 76,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 76,
+      "column": 29,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 76,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "CALL",
+      "label": "n - 1",
+      "line": 76,
+      "column": 29,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "int j = n - 1",
+      "line": 76,
+      "column": 25,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 18,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 76,
+      "column": 36,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "n",
+      "line": 76,
+      "column": 40,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "CALL",
+      "label": "i < n",
+      "line": 76,
+      "column": 36,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 77,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 77,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 23,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 77,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 24,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 77,
+      "column": 24,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 77,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "CALL",
+      "label": "this.vertices.get(i)",
+      "line": 77,
+      "column": 24,
+      "method_full_name": "java.util.List.get:java.lang.Object(int)"
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "Point vi = vertices.get(i)",
+      "line": 77,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 28,
+      "type": "IDENTIFIER",
+      "label": "vj",
+      "line": 78,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 78,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "FIELD_IDENTIFIER",
+      "label": "vertices",
+      "line": 78,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "this.vertices",
+      "line": 78,
+      "column": 24,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 32,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 78,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "this.vertices.get(j)",
+      "line": 78,
+      "column": 24,
+      "method_full_name": "java.util.List.get:java.lang.Object(int)"
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "Point vj = vertices.get(j)",
+      "line": 78,
+      "column": 19,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 35,
+      "type": "IDENTIFIER",
+      "label": "crosses",
+      "line": 79,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 79,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "CALL",
+      "label": "vi.getY()",
+      "line": 79,
+      "column": 32,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 38,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 79,
+      "column": 44,
+      "method_full_name": null
+    },
+    {
+      "id": 39,
+      "type": "CALL",
+      "label": "p.getY()",
+      "line": 79,
+      "column": 44,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 40,
+      "type": "CALL",
+      "label": "vi.getY() > p.getY()",
+      "line": 79,
+      "column": 32,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 41,
+      "type": "IDENTIFIER",
+      "label": "vj",
+      "line": 79,
+      "column": 58,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "CALL",
+      "label": "vj.getY()",
+      "line": 79,
+      "column": 58,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 43,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 79,
+      "column": 70,
+      "method_full_name": null
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "p.getY()",
+      "line": 79,
+      "column": 70,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 45,
+      "type": "CALL",
+      "label": "vj.getY() > p.getY()",
+      "line": 79,
+      "column": 58,
+      "method_full_name": "<operator>.greaterThan"
+    },
+    {
+      "id": 46,
+      "type": "CALL",
+      "label": "(vi.getY() > p.getY()) != (vj.getY() > p.getY())",
+      "line": 79,
+      "column": 31,
+      "method_full_name": "<operator>.notEquals"
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "boolean crosses = (vi.getY() > p.getY()) != (vj.getY() > p.getY())",
+      "line": 79,
+      "column": 21,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 48,
+      "type": "IDENTIFIER",
+      "label": "crosses",
+      "line": 80,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "IDENTIFIER",
+      "label": "xIntersect",
+      "line": 81,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "IDENTIFIER",
+      "label": "vj",
+      "line": 81,
+      "column": 38,
+      "method_full_name": null
+    },
+    {
+      "id": 51,
+      "type": "CALL",
+      "label": "vj.getX()",
+      "line": 81,
+      "column": 38,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 52,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 81,
+      "column": 50,
+      "method_full_name": null
+    },
+    {
+      "id": 53,
+      "type": "CALL",
+      "label": "vi.getX()",
+      "line": 81,
+      "column": 50,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 54,
+      "type": "CALL",
+      "label": "vj.getX() - vi.getX()",
+      "line": 81,
+      "column": 38,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 55,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 81,
+      "column": 64,
+      "method_full_name": null
+    },
+    {
+      "id": 56,
+      "type": "CALL",
+      "label": "p.getY()",
+      "line": 81,
+      "column": 64,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 57,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 81,
+      "column": 75,
+      "method_full_name": null
+    },
+    {
+      "id": 58,
+      "type": "CALL",
+      "label": "vi.getY()",
+      "line": 81,
+      "column": 75,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 59,
+      "type": "CALL",
+      "label": "p.getY() - vi.getY()",
+      "line": 81,
+      "column": 64,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 60,
+      "type": "CALL",
+      "label": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY())",
+      "line": 81,
+      "column": 37,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 61,
+      "type": "IDENTIFIER",
+      "label": "vj",
+      "line": 82,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 62,
+      "type": "CALL",
+      "label": "vj.getY()",
+      "line": 82,
+      "column": 28,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 63,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 82,
+      "column": 40,
+      "method_full_name": null
+    },
+    {
+      "id": 64,
+      "type": "CALL",
+      "label": "vi.getY()",
+      "line": 82,
+      "column": 40,
+      "method_full_name": "com.example.geometry.Point.getY:double()"
+    },
+    {
+      "id": 65,
+      "type": "CALL",
+      "label": "vj.getY() - vi.getY()",
+      "line": 82,
+      "column": 28,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 66,
+      "type": "CALL",
+      "label": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY())",
+      "line": 81,
+      "column": 37,
+      "method_full_name": "<operator>.division"
+    },
+    {
+      "id": 67,
+      "type": "IDENTIFIER",
+      "label": "vi",
+      "line": 82,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 68,
+      "type": "CALL",
+      "label": "vi.getX()",
+      "line": 82,
+      "column": 53,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 69,
+      "type": "CALL",
+      "label": "(vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY()) + vi.getX()",
+      "line": 81,
+      "column": 37,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 70,
+      "type": "CALL",
+      "label": "double xIntersect = (vj.getX() - vi.getX()) * (p.getY() - vi.getY()) / (vj.getY() - vi.getY()) + vi.getX()",
+      "line": 81,
+      "column": 24,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 71,
+      "type": "IDENTIFIER",
+      "label": "p",
+      "line": 83,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 72,
+      "type": "CALL",
+      "label": "p.getX()",
+      "line": 83,
+      "column": 21,
+      "method_full_name": "com.example.geometry.Point.getX:double()"
+    },
+    {
+      "id": 73,
+      "type": "IDENTIFIER",
+      "label": "xIntersect",
+      "line": 83,
+      "column": 32,
+      "method_full_name": null
+    },
+    {
+      "id": 74,
+      "type": "CALL",
+      "label": "p.getX() < xIntersect",
+      "line": 83,
+      "column": 21,
+      "method_full_name": "<operator>.lessThan"
+    },
+    {
+      "id": 75,
+      "type": "IDENTIFIER",
+      "label": "inside",
+      "line": 84,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 76,
+      "type": "IDENTIFIER",
+      "label": "inside",
+      "line": 84,
+      "column": 31,
+      "method_full_name": null
+    },
+    {
+      "id": 77,
+      "type": "CALL",
+      "label": "!inside",
+      "line": 84,
+      "column": 30,
+      "method_full_name": "<operator>.logicalNot"
+    },
+    {
+      "id": 78,
+      "type": "CALL",
+      "label": "inside = !inside",
+      "line": 84,
+      "column": 21,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 79,
+      "type": "IDENTIFIER",
+      "label": "j",
+      "line": 76,
+      "column": 43,
+      "method_full_name": null
+    },
+    {
+      "id": 80,
+      "type": "IDENTIFIER",
+      "label": "i",
+      "line": 76,
+      "column": 47,
+      "method_full_name": null
+    },
+    {
+      "id": 81,
+      "type": "CALL",
+      "label": "i++",
+      "line": 76,
+      "column": 47,
+      "method_full_name": "<operator>.postIncrement"
+    },
+    {
+      "id": 82,
+      "type": "CALL",
+      "label": "j = i++",
+      "line": 76,
+      "column": 43,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 83,
+      "type": "IDENTIFIER",
+      "label": "inside",
+      "line": 88,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 84,
+      "type": "RETURN",
+      "label": "return inside;",
+      "line": 88,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 85,
+      "type": "exit",
+      "label": "RET",
+      "line": 73,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 83
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 48,
+      "to": 79
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 60,
+      "to": 61
+    },
+    {
+      "from": 61,
+      "to": 62
+    },
+    {
+      "from": 62,
+      "to": 63
+    },
+    {
+      "from": 63,
+      "to": 64
+    },
+    {
+      "from": 64,
+      "to": 65
+    },
+    {
+      "from": 65,
+      "to": 66
+    },
+    {
+      "from": 66,
+      "to": 67
+    },
+    {
+      "from": 67,
+      "to": 68
+    },
+    {
+      "from": 68,
+      "to": 69
+    },
+    {
+      "from": 69,
+      "to": 70
+    },
+    {
+      "from": 70,
+      "to": 71
+    },
+    {
+      "from": 71,
+      "to": 72
+    },
+    {
+      "from": 72,
+      "to": 73
+    },
+    {
+      "from": 73,
+      "to": 74
+    },
+    {
+      "from": 74,
+      "to": 75
+    },
+    {
+      "from": 74,
+      "to": 79
+    },
+    {
+      "from": 75,
+      "to": 76
+    },
+    {
+      "from": 76,
+      "to": 77
+    },
+    {
+      "from": 77,
+      "to": 78
+    },
+    {
+      "from": 78,
+      "to": 79
+    },
+    {
+      "from": 79,
+      "to": 80
+    },
+    {
+      "from": 80,
+      "to": 81
+    },
+    {
+      "from": 81,
+      "to": 82
+    },
+    {
+      "from": 82,
+      "to": 18
+    },
+    {
+      "from": 83,
+      "to": 84
+    },
+    {
+      "from": 84,
+      "to": 85
+    }
+  ],
+  "metrics": {
+    "nodes_count": 86,
+    "edges_count": 88,
+    "cyclomatic_complexity": 4,
+    "branch_nodes": 3
+  }
+}

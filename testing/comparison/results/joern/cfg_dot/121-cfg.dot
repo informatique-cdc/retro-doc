@@ -1,0 +1,12 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064772454" [label = <&lt;operator&gt;.assignment, 17<BR/>this.symbol = symbol> ]
+"30064772455" [label = <&lt;operator&gt;.fieldAccess, 17<BR/>this.symbol> ]
+"55834575140" [label = <FIELD_IDENTIFIER, 17<BR/>symbol> ]
+"107374182521" [label = <METHOD, 16<BR/>&lt;init&gt;> ]
+"124554051705" [label = <METHOD_RETURN, 16<BR/>void> ]
+  "30064772454" -> "124554051705" 
+  "30064772455" -> "30064772454" 
+  "55834575140" -> "30064772455" 
+  "107374182521" -> "55834575140" 
+}

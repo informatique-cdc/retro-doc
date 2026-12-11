@@ -1,0 +1,88 @@
+digraph "evaluateRpn" {  
+node [shape="rect"];  
+"30064771940" [label = <&lt;operator&gt;.assignment, 15<BR/>Deque stack = new ArrayDeque&lt;&gt;()> ]
+"30064771942" [label = <&lt;init&gt;, 15<BR/>new ArrayDeque&lt;&gt;()> ]
+"30064771943" [label = <&lt;operator&gt;.assignment, 16<BR/>String[] tokens = expression.trim().split(&quot;\\s+&quot;)> ]
+"30064771974" [label = <&lt;operator&gt;.postIncrement, 35<BR/>evaluationCount++> ]
+"141733920824" [label = <RETURN, 36<BR/>return stack.pop();> ]
+"30064771941" [label = <&lt;operator&gt;.alloc, 15<BR/>new ArrayDeque&lt;&gt;()> ]
+"30064771944" [label = <split, 16<BR/>expression.trim().split(&quot;\\s+&quot;)> ]
+"30064771946" [label = <&lt;operator&gt;.assignment, 18<BR/>int $idx0 = 0> ]
+"30064771947" [label = <&lt;operator&gt;.lessThan, 18<BR/>$idx0 &lt; tokens.length> ]
+"30064771949" [label = <&lt;operator&gt;.postIncrement, 18<BR/>$idx0++> ]
+"30064771969" [label = <&lt;operator&gt;.notEquals, 32<BR/>stack.size() != 1> ]
+"30064771975" [label = <&lt;operator&gt;.fieldAccess, 35<BR/>this.evaluationCount> ]
+"30064771976" [label = <pop, 36<BR/>stack.pop()> ]
+"30064771945" [label = <trim, 16<BR/>expression.trim()> ]
+"30064771948" [label = <&lt;operator&gt;.sizeOf, 18<BR/>tokens.length> ]
+"30064771950" [label = <&lt;operator&gt;.assignment, 18<BR/>&lt;empty&gt;> ]
+"30064771970" [label = <size, 32<BR/>stack.size()> ]
+"55834575032" [label = <FIELD_IDENTIFIER, 35<BR/>evaluationCount> ]
+"30064771951" [label = <&lt;operator&gt;.indexAccess, 18<BR/>&lt;empty&gt;> ]
+"30064771952" [label = <isNumber, 19<BR/>isNumber(token)> ]
+"30064771953" [label = <push, 20<BR/>stack.push(Double.parseDouble(token))> ]
+"30064771961" [label = <&lt;operator&gt;.assignment, 25<BR/>double right = stack.pop()> ]
+"30064771963" [label = <&lt;operator&gt;.assignment, 26<BR/>double left = stack.pop()> ]
+"30064771965" [label = <&lt;operator&gt;.assignment, 27<BR/>Operation op = Operation.fromSymbol(token)> ]
+"30064771967" [label = <push, 28<BR/>stack.push(op.apply(left, right))> ]
+"30064771971" [label = <&lt;operator&gt;.assignment, 33<BR/>$obj1 = new IllegalStateException(&quot;Expression m...> ]
+"30064771973" [label = <&lt;init&gt;, 33<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"30064771954" [label = <parseDouble, 20<BR/>Double.parseDouble(token)> ]
+"30064771955" [label = <&lt;operator&gt;.lessThan, 22<BR/>stack.size() &lt; 2> ]
+"30064771962" [label = <pop, 25<BR/>stack.pop()> ]
+"30064771964" [label = <pop, 26<BR/>stack.pop()> ]
+"30064771966" [label = <fromSymbol, 27<BR/>Operation.fromSymbol(token)> ]
+"30064771968" [label = <apply, 28<BR/>op.apply(left, right)> ]
+"30064771972" [label = <&lt;operator&gt;.alloc, 33<BR/>new IllegalStateException(&quot;Expression mal form&eacute;e&quot;)> ]
+"30064771956" [label = <size, 22<BR/>stack.size()> ]
+"30064771957" [label = <&lt;operator&gt;.assignment, 23<BR/>$obj0 = new IllegalStateException(&quot;Expression i...> ]
+"30064771959" [label = <&lt;init&gt;, 23<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"30064771958" [label = <&lt;operator&gt;.alloc, 23<BR/>new IllegalStateException(&quot;Expression invalide ...> ]
+"30064771960" [label = <&lt;operator&gt;.addition, 23<BR/>&quot;Expression invalide pr&egrave;s de : &quot; + token> ]
+"107374182475" [label = <METHOD, 14<BR/>evaluateRpn> ]
+"124554051659" [label = <METHOD_RETURN, 14<BR/>double> ]
+  "30064771940" -> "30064771942" 
+  "30064771942" -> "30064771945" 
+  "30064771943" -> "30064771946" 
+  "30064771974" -> "30064771976" 
+  "141733920824" -> "124554051659" 
+  "30064771941" -> "30064771940" 
+  "30064771944" -> "30064771943" 
+  "30064771946" -> "30064771948" 
+  "30064771947" -> "30064771951" 
+  "30064771947" -> "30064771970" 
+  "30064771949" -> "30064771948" 
+  "30064771969" -> "30064771972" 
+  "30064771969" -> "55834575032" 
+  "30064771975" -> "30064771974" 
+  "30064771976" -> "141733920824" 
+  "30064771945" -> "30064771944" 
+  "30064771948" -> "30064771947" 
+  "30064771950" -> "30064771952" 
+  "30064771970" -> "30064771969" 
+  "55834575032" -> "30064771975" 
+  "30064771951" -> "30064771950" 
+  "30064771952" -> "30064771954" 
+  "30064771952" -> "30064771956" 
+  "30064771953" -> "30064771949" 
+  "30064771961" -> "30064771964" 
+  "30064771963" -> "30064771966" 
+  "30064771965" -> "30064771968" 
+  "30064771967" -> "30064771949" 
+  "30064771971" -> "30064771973" 
+  "30064771973" -> "124554051659" 
+  "30064771954" -> "30064771953" 
+  "30064771955" -> "30064771958" 
+  "30064771955" -> "30064771962" 
+  "30064771962" -> "30064771961" 
+  "30064771964" -> "30064771963" 
+  "30064771966" -> "30064771965" 
+  "30064771968" -> "30064771967" 
+  "30064771972" -> "30064771971" 
+  "30064771956" -> "30064771955" 
+  "30064771957" -> "30064771960" 
+  "30064771959" -> "124554051659" 
+  "30064771958" -> "30064771957" 
+  "30064771960" -> "30064771959" 
+  "107374182475" -> "30064771941" 
+}

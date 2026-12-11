@@ -1,0 +1,138 @@
+digraph "countByType" {  
+node [shape="rect"];  
+"107374182459" [label = <METHOD, 51<BR/>countByType> ]
+"111669149773" [label = <PARAM, 51<BR/>List&lt;? extends Shape&gt; shapes> ]
+"25769803885" [label = <BLOCK, 51<BR/>&lt;empty&gt;> ]
+"94489280593" [label = <LOCAL, 52<BR/>int circles: int> ]
+"30064771742" [label = <&lt;operator&gt;.assignment, 52<BR/>int circles = 0> ]
+"68719477243" [label = <IDENTIFIER, 52<BR/>circles<BR/>int circles = 0> ]
+"90194313388" [label = <LITERAL, 52<BR/>0<BR/>int circles = 0> ]
+"94489280594" [label = <LOCAL, 53<BR/>int squares: int> ]
+"30064771743" [label = <&lt;operator&gt;.assignment, 53<BR/>int squares = 0> ]
+"68719477244" [label = <IDENTIFIER, 53<BR/>squares<BR/>int squares = 0> ]
+"90194313389" [label = <LITERAL, 53<BR/>0<BR/>int squares = 0> ]
+"94489280595" [label = <LOCAL, 54<BR/>int rectangles: int> ]
+"30064771744" [label = <&lt;operator&gt;.assignment, 54<BR/>int rectangles = 0> ]
+"68719477245" [label = <IDENTIFIER, 54<BR/>rectangles<BR/>int rectangles = 0> ]
+"90194313390" [label = <LITERAL, 54<BR/>0<BR/>int rectangles = 0> ]
+"94489280596" [label = <LOCAL, 55<BR/>int others: int> ]
+"30064771745" [label = <&lt;operator&gt;.assignment, 55<BR/>int others = 0> ]
+"68719477246" [label = <IDENTIFIER, 55<BR/>others<BR/>int others = 0> ]
+"90194313391" [label = <LITERAL, 55<BR/>0<BR/>int others = 0> ]
+"94489280597" [label = <LOCAL, 56<BR/>$iterLocal2: java.util.Iterator> ]
+"30064771746" [label = <&lt;operator&gt;.assignment, 56<BR/>shapes> ]
+"68719477247" [label = <IDENTIFIER, 56<BR/>$iterLocal2<BR/>shapes> ]
+"30064771747" [label = <iterator, 56<BR/>shapes> ]
+"68719477248" [label = <IDENTIFIER, 56<BR/>shapes> ]
+"47244640286" [label = <CONTROL_STRUCTURE, 56<BR/>WHILE<BR/>FOR> ]
+"30064771748" [label = <hasNext, 56<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"68719477249" [label = <IDENTIFIER, 56<BR/>$iterLocal2<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"25769803886" [label = <BLOCK, 56<BR/>&lt;empty&gt;> ]
+"94489280598" [label = <LOCAL, 56<BR/>s: com.example.geometry.Shape> ]
+"30064771749" [label = <&lt;operator&gt;.assignment, 56<BR/>&lt;empty&gt;> ]
+"68719477250" [label = <IDENTIFIER, 56<BR/>s<BR/>&lt;empty&gt;> ]
+"30064771750" [label = <next, 56<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"68719477251" [label = <IDENTIFIER, 56<BR/>$iterLocal2<BR/>for (Shape s : shapes) { if (s instanceof C...> ]
+"47244640287" [label = <CONTROL_STRUCTURE, 57<BR/>IF<BR/>if (s instanceof Circle)> ]
+"30064771751" [label = <&lt;operator&gt;.instanceOf, 57<BR/>s instanceof Circle> ]
+"68719477252" [label = <IDENTIFIER, 57<BR/>s<BR/>s instanceof Circle> ]
+"176093659143" [label = <TYPE_REF, 57<BR/>Circle> ]
+"25769803887" [label = <BLOCK, 57<BR/>&lt;empty&gt;> ]
+"30064771752" [label = <&lt;operator&gt;.postIncrement, 58<BR/>circles++> ]
+"68719477253" [label = <IDENTIFIER, 58<BR/>circles<BR/>circles++> ]
+"25769803888" [label = <BLOCK, 59<BR/>&lt;empty&gt;> ]
+"47244640288" [label = <CONTROL_STRUCTURE, 59<BR/>IF<BR/>if (s instanceof Square)> ]
+"30064771753" [label = <&lt;operator&gt;.instanceOf, 59<BR/>s instanceof Square> ]
+"68719477254" [label = <IDENTIFIER, 59<BR/>s<BR/>s instanceof Square> ]
+"176093659144" [label = <TYPE_REF, 59<BR/>Square> ]
+"25769803889" [label = <BLOCK, 59<BR/>&lt;empty&gt;> ]
+"30064771754" [label = <&lt;operator&gt;.postIncrement, 60<BR/>squares++> ]
+"68719477255" [label = <IDENTIFIER, 60<BR/>squares<BR/>squares++> ]
+"25769803890" [label = <BLOCK, 61<BR/>&lt;empty&gt;> ]
+"47244640289" [label = <CONTROL_STRUCTURE, 61<BR/>IF<BR/>if (s instanceof Rectangle)> ]
+"30064771755" [label = <&lt;operator&gt;.instanceOf, 61<BR/>s instanceof Rectangle> ]
+"68719477256" [label = <IDENTIFIER, 61<BR/>s<BR/>s instanceof Rectangle> ]
+"176093659145" [label = <TYPE_REF, 61<BR/>Rectangle> ]
+"25769803891" [label = <BLOCK, 61<BR/>&lt;empty&gt;> ]
+"30064771756" [label = <&lt;operator&gt;.postIncrement, 62<BR/>rectangles++> ]
+"68719477257" [label = <IDENTIFIER, 62<BR/>rectangles<BR/>rectangles++> ]
+"25769803892" [label = <BLOCK, 63<BR/>&lt;empty&gt;> ]
+"30064771757" [label = <&lt;operator&gt;.postIncrement, 64<BR/>others++> ]
+"68719477258" [label = <IDENTIFIER, 64<BR/>others<BR/>others++> ]
+"141733920812" [label = <RETURN, 67<BR/>return new int[] { circles, squares, rectangles...> ]
+"30064771758" [label = <&lt;operator&gt;.arrayInitializer, 67<BR/>new int[] { circles, squares, rectangles, others }> ]
+"68719477259" [label = <IDENTIFIER, 67<BR/>circles<BR/>new int[] { circles, squares, rectangles, others }> ]
+"68719477260" [label = <IDENTIFIER, 67<BR/>squares<BR/>new int[] { circles, squares, rectangles, others }> ]
+"68719477261" [label = <IDENTIFIER, 67<BR/>rectangles<BR/>new int[] { circles, squares, rectangles, others }> ]
+"68719477262" [label = <IDENTIFIER, 67<BR/>others<BR/>new int[] { circles, squares, rectangles, others }> ]
+"128849019031" [label = <MODIFIER, 51<BR/>PUBLIC> ]
+"128849019032" [label = <MODIFIER, 51<BR/>STATIC> ]
+"124554051643" [label = <METHOD_RETURN, 51<BR/>int[]> ]
+  "107374182459" -> "111669149773" 
+  "107374182459" -> "25769803885" 
+  "107374182459" -> "128849019031" 
+  "107374182459" -> "128849019032" 
+  "107374182459" -> "124554051643" 
+  "25769803885" -> "94489280593" 
+  "25769803885" -> "30064771742" 
+  "25769803885" -> "94489280594" 
+  "25769803885" -> "30064771743" 
+  "25769803885" -> "94489280595" 
+  "25769803885" -> "30064771744" 
+  "25769803885" -> "94489280596" 
+  "25769803885" -> "30064771745" 
+  "25769803885" -> "94489280597" 
+  "25769803885" -> "30064771746" 
+  "25769803885" -> "47244640286" 
+  "25769803885" -> "141733920812" 
+  "30064771742" -> "68719477243" 
+  "30064771742" -> "90194313388" 
+  "30064771743" -> "68719477244" 
+  "30064771743" -> "90194313389" 
+  "30064771744" -> "68719477245" 
+  "30064771744" -> "90194313390" 
+  "30064771745" -> "68719477246" 
+  "30064771745" -> "90194313391" 
+  "30064771746" -> "68719477247" 
+  "30064771746" -> "30064771747" 
+  "30064771747" -> "68719477248" 
+  "47244640286" -> "30064771748" 
+  "47244640286" -> "25769803886" 
+  "30064771748" -> "68719477249" 
+  "25769803886" -> "94489280598" 
+  "25769803886" -> "30064771749" 
+  "25769803886" -> "47244640287" 
+  "30064771749" -> "68719477250" 
+  "30064771749" -> "30064771750" 
+  "30064771750" -> "68719477251" 
+  "47244640287" -> "30064771751" 
+  "47244640287" -> "25769803887" 
+  "47244640287" -> "25769803888" 
+  "30064771751" -> "68719477252" 
+  "30064771751" -> "176093659143" 
+  "25769803887" -> "30064771752" 
+  "30064771752" -> "68719477253" 
+  "25769803888" -> "47244640288" 
+  "47244640288" -> "30064771753" 
+  "47244640288" -> "25769803889" 
+  "47244640288" -> "25769803890" 
+  "30064771753" -> "68719477254" 
+  "30064771753" -> "176093659144" 
+  "25769803889" -> "30064771754" 
+  "30064771754" -> "68719477255" 
+  "25769803890" -> "47244640289" 
+  "47244640289" -> "30064771755" 
+  "47244640289" -> "25769803891" 
+  "47244640289" -> "25769803892" 
+  "30064771755" -> "68719477256" 
+  "30064771755" -> "176093659145" 
+  "25769803891" -> "30064771756" 
+  "30064771756" -> "68719477257" 
+  "25769803892" -> "30064771757" 
+  "30064771757" -> "68719477258" 
+  "141733920812" -> "30064771758" 
+  "30064771758" -> "68719477259" 
+  "30064771758" -> "68719477260" 
+  "30064771758" -> "68719477261" 
+  "30064771758" -> "68719477262" 
+}

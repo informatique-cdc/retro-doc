@@ -1,0 +1,42 @@
+digraph "sortByArea" {  
+node [shape="rect"];  
+"107374182457" [label = <METHOD, 37<BR/>sortByArea> ]
+"111669149771" [label = <PARAM, 37<BR/>List&lt;? extends Shape&gt; shapes> ]
+"25769803883" [label = <BLOCK, 37<BR/>&lt;empty&gt;> ]
+"94489280592" [label = <LOCAL, 38<BR/>List&lt;Shape&gt; copy: java.util.List> ]
+"30064771732" [label = <&lt;operator&gt;.assignment, 38<BR/>List copy = new ArrayList&lt;&gt;(shapes)> ]
+"68719477235" [label = <IDENTIFIER, 38<BR/>copy<BR/>List copy = new ArrayList&lt;&gt;(shapes)> ]
+"30064771733" [label = <&lt;operator&gt;.alloc, 38<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"30064771734" [label = <&lt;init&gt;, 38<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"68719477236" [label = <IDENTIFIER, 38<BR/>copy<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"68719477237" [label = <IDENTIFIER, 38<BR/>shapes<BR/>new ArrayList&lt;&gt;(shapes)> ]
+"30064771735" [label = <sort, 39<BR/>copy.sort(Comparator.comparingDouble(Shape::area))> ]
+"68719477238" [label = <IDENTIFIER, 39<BR/>copy<BR/>copy.sort(Comparator.comparingDouble(Shape::area))> ]
+"30064771736" [label = <comparingDouble, 39<BR/>Comparator.comparingDouble(Shape::area)> ]
+"68719477239" [label = <IDENTIFIER, 39<BR/>Comparator<BR/>Comparator.comparingDouble(Shape::area)> ]
+"120259084289" [label = <METHOD_REF, 39<BR/>Shape::area<BR/>Comparator.comparingDouble(Shape::area)> ]
+"141733920810" [label = <RETURN, 40<BR/>return copy;> ]
+"68719477240" [label = <IDENTIFIER, 40<BR/>copy<BR/>return copy;> ]
+"128849019027" [label = <MODIFIER, 37<BR/>PUBLIC> ]
+"128849019028" [label = <MODIFIER, 37<BR/>STATIC> ]
+"124554051641" [label = <METHOD_RETURN, 37<BR/>java.util.List> ]
+  "107374182457" -> "111669149771" 
+  "107374182457" -> "25769803883" 
+  "107374182457" -> "128849019027" 
+  "107374182457" -> "128849019028" 
+  "107374182457" -> "124554051641" 
+  "25769803883" -> "94489280592" 
+  "25769803883" -> "30064771732" 
+  "25769803883" -> "30064771734" 
+  "25769803883" -> "30064771735" 
+  "25769803883" -> "141733920810" 
+  "30064771732" -> "68719477235" 
+  "30064771732" -> "30064771733" 
+  "30064771734" -> "68719477236" 
+  "30064771734" -> "68719477237" 
+  "30064771735" -> "68719477238" 
+  "30064771735" -> "30064771736" 
+  "30064771736" -> "68719477239" 
+  "30064771736" -> "120259084289" 
+  "141733920810" -> "68719477240" 
+}

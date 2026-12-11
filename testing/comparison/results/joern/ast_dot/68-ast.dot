@@ -1,0 +1,88 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182468" [label = <METHOD, 13<BR/>&lt;init&gt;> ]
+"111669149784" [label = <PARAM, 13<BR/>this> ]
+"111669149788" [label = <PARAM, 13<BR/>Point a> ]
+"111669149789" [label = <PARAM, 13<BR/>Point b> ]
+"111669149790" [label = <PARAM, 13<BR/>Point c> ]
+"25769803902" [label = <BLOCK, 13<BR/>&lt;empty&gt;> ]
+"30064771768" [label = <&lt;init&gt;, 14<BR/>super(&quot;Triangle&quot;);> ]
+"68719477278" [label = <IDENTIFIER, 14<BR/>this<BR/>super(&quot;Triangle&quot;);> ]
+"90194313394" [label = <LITERAL, 14<BR/>&quot;Triangle&quot;<BR/>super(&quot;Triangle&quot;);> ]
+"47244640290" [label = <CONTROL_STRUCTURE, 15<BR/>IF<BR/>if (isDegenerate(a, b, c))> ]
+"30064771792" [label = <isDegenerate, 15<BR/>isDegenerate(a, b, c)> ]
+"68719477282" [label = <IDENTIFIER, 15<BR/>a<BR/>isDegenerate(a, b, c)> ]
+"68719477283" [label = <IDENTIFIER, 15<BR/>b<BR/>isDegenerate(a, b, c)> ]
+"68719477284" [label = <IDENTIFIER, 15<BR/>c<BR/>isDegenerate(a, b, c)> ]
+"25769803903" [label = <BLOCK, 15<BR/>&lt;empty&gt;> ]
+"47244640291" [label = <CONTROL_STRUCTURE, 16<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;Les trois p...> ]
+"25769803904" [label = <BLOCK, 16<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"94489280601" [label = <LOCAL, 16<BR/>$obj1: java.lang.IllegalArgumentException> ]
+"30064771793" [label = <&lt;operator&gt;.assignment, 16<BR/>$obj1 = new IllegalArgumentException(&quot;Les trois...> ]
+"68719477285" [label = <IDENTIFIER, 16<BR/>$obj1<BR/>$obj1 = new IllegalArgumentException(&quot;Les trois...> ]
+"30064771794" [label = <&lt;operator&gt;.alloc, 16<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"30064771795" [label = <&lt;init&gt;, 16<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"68719477286" [label = <IDENTIFIER, 16<BR/>$obj1<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"90194313401" [label = <LITERAL, 16<BR/>&quot;Les trois points sont align&eacute;s&quot;<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"68719477287" [label = <IDENTIFIER, 16<BR/>$obj1<BR/>new IllegalArgumentException(&quot;Les trois points ...> ]
+"30064771796" [label = <&lt;operator&gt;.assignment, 18<BR/>this.a = a> ]
+"30064771797" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>this.a> ]
+"68719477279" [label = <IDENTIFIER, 18<BR/>this<BR/>this.a = a> ]
+"55834574996" [label = <FIELD_IDENTIFIER, 18<BR/>a> ]
+"68719477288" [label = <IDENTIFIER, 18<BR/>a<BR/>this.a = a> ]
+"30064771798" [label = <&lt;operator&gt;.assignment, 19<BR/>this.b = b> ]
+"30064771799" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.b> ]
+"68719477280" [label = <IDENTIFIER, 19<BR/>this<BR/>this.b = b> ]
+"55834574997" [label = <FIELD_IDENTIFIER, 19<BR/>b> ]
+"68719477289" [label = <IDENTIFIER, 19<BR/>b<BR/>this.b = b> ]
+"30064771800" [label = <&lt;operator&gt;.assignment, 20<BR/>this.c = c> ]
+"30064771801" [label = <&lt;operator&gt;.fieldAccess, 20<BR/>this.c> ]
+"68719477281" [label = <IDENTIFIER, 20<BR/>this<BR/>this.c = c> ]
+"55834574998" [label = <FIELD_IDENTIFIER, 20<BR/>c> ]
+"68719477290" [label = <IDENTIFIER, 20<BR/>c<BR/>this.c = c> ]
+"128849019072" [label = <> ]
+"128849019073" [label = <MODIFIER, 13<BR/>PUBLIC> ]
+"124554051652" [label = <METHOD_RETURN, 13<BR/>void> ]
+  "107374182468" -> "111669149784" 
+  "107374182468" -> "111669149788" 
+  "107374182468" -> "111669149789" 
+  "107374182468" -> "111669149790" 
+  "107374182468" -> "25769803902" 
+  "107374182468" -> "128849019072" 
+  "107374182468" -> "128849019073" 
+  "107374182468" -> "124554051652" 
+  "25769803902" -> "30064771768" 
+  "25769803902" -> "47244640290" 
+  "25769803902" -> "30064771796" 
+  "25769803902" -> "30064771798" 
+  "25769803902" -> "30064771800" 
+  "30064771768" -> "68719477278" 
+  "30064771768" -> "90194313394" 
+  "47244640290" -> "30064771792" 
+  "47244640290" -> "25769803903" 
+  "30064771792" -> "68719477282" 
+  "30064771792" -> "68719477283" 
+  "30064771792" -> "68719477284" 
+  "25769803903" -> "47244640291" 
+  "47244640291" -> "25769803904" 
+  "25769803904" -> "94489280601" 
+  "25769803904" -> "30064771793" 
+  "25769803904" -> "30064771795" 
+  "25769803904" -> "68719477287" 
+  "30064771793" -> "68719477285" 
+  "30064771793" -> "30064771794" 
+  "30064771795" -> "68719477286" 
+  "30064771795" -> "90194313401" 
+  "30064771796" -> "30064771797" 
+  "30064771796" -> "68719477288" 
+  "30064771797" -> "68719477279" 
+  "30064771797" -> "55834574996" 
+  "30064771798" -> "30064771799" 
+  "30064771798" -> "68719477289" 
+  "30064771799" -> "68719477280" 
+  "30064771799" -> "55834574997" 
+  "30064771800" -> "30064771801" 
+  "30064771800" -> "68719477290" 
+  "30064771801" -> "68719477281" 
+  "30064771801" -> "55834574998" 
+}

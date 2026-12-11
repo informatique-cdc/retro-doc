@@ -1,0 +1,27 @@
+digraph "gcd" {  
+node [shape="rect"];  
+"30064772122" [label = <&lt;operator&gt;.assignment, 42<BR/>a = Math.abs(a)> ]
+"30064772124" [label = <&lt;operator&gt;.assignment, 43<BR/>b = Math.abs(b)> ]
+"141733920847" [label = <RETURN, 49<BR/>return a;> ]
+"30064772123" [label = <abs, 42<BR/>Math.abs(a)> ]
+"30064772125" [label = <abs, 43<BR/>Math.abs(b)> ]
+"30064772126" [label = <&lt;operator&gt;.notEquals, 44<BR/>b != 0> ]
+"30064772127" [label = <&lt;operator&gt;.assignment, 45<BR/>int temp = b> ]
+"30064772128" [label = <&lt;operator&gt;.assignment, 46<BR/>b = a % b> ]
+"30064772130" [label = <&lt;operator&gt;.assignment, 47<BR/>a = temp> ]
+"30064772129" [label = <&lt;operator&gt;.modulo, 46<BR/>a % b> ]
+"107374182497" [label = <METHOD, 41<BR/>gcd> ]
+"124554051681" [label = <METHOD_RETURN, 41<BR/>int> ]
+  "30064772122" -> "30064772125" 
+  "30064772124" -> "30064772126" 
+  "141733920847" -> "124554051681" 
+  "30064772123" -> "30064772122" 
+  "30064772125" -> "30064772124" 
+  "30064772126" -> "30064772127" 
+  "30064772126" -> "141733920847" 
+  "30064772127" -> "30064772129" 
+  "30064772128" -> "30064772130" 
+  "30064772130" -> "30064772126" 
+  "30064772129" -> "30064772128" 
+  "107374182497" -> "30064772123" 
+}

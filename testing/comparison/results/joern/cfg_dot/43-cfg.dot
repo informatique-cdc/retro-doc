@@ -1,0 +1,12 @@
+digraph "getWidth" {  
+node [shape="rect"];  
+"141733920799" [label = <RETURN, 24<BR/>return width;> ]
+"30064771666" [label = <&lt;operator&gt;.fieldAccess, 24<BR/>this.width> ]
+"55834574967" [label = <FIELD_IDENTIFIER, 24<BR/>width> ]
+"107374182443" [label = <METHOD, 23<BR/>getWidth> ]
+"124554051627" [label = <METHOD_RETURN, 23<BR/>double> ]
+  "141733920799" -> "124554051627" 
+  "30064771666" -> "141733920799" 
+  "55834574967" -> "30064771666" 
+  "107374182443" -> "55834574967" 
+}

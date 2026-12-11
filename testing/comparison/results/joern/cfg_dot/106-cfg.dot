@@ -1,0 +1,40 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064772205" [label = <&lt;operator&gt;.assignment, 16<BR/>this.rows = rows> ]
+"30064772207" [label = <&lt;operator&gt;.assignment, 17<BR/>this.cols = cols> ]
+"30064772209" [label = <&lt;operator&gt;.assignment, 18<BR/>this.data = new double[rows][cols]> ]
+"30064772199" [label = <&lt;operator&gt;.logicalOr, 13<BR/>rows &lt;= 0 || cols &lt;= 0> ]
+"30064772206" [label = <&lt;operator&gt;.fieldAccess, 16<BR/>this.rows> ]
+"30064772208" [label = <&lt;operator&gt;.fieldAccess, 17<BR/>this.cols> ]
+"30064772210" [label = <&lt;operator&gt;.fieldAccess, 18<BR/>this.data> ]
+"30064772211" [label = <&lt;operator&gt;.alloc, 18<BR/>new double[rows][cols]> ]
+"30064772200" [label = <&lt;operator&gt;.lessEqualsThan, 13<BR/>rows &lt;= 0> ]
+"30064772201" [label = <&lt;operator&gt;.lessEqualsThan, 13<BR/>cols &lt;= 0> ]
+"55834575079" [label = <FIELD_IDENTIFIER, 16<BR/>rows> ]
+"55834575080" [label = <FIELD_IDENTIFIER, 17<BR/>cols> ]
+"55834575081" [label = <FIELD_IDENTIFIER, 18<BR/>data> ]
+"30064772202" [label = <&lt;operator&gt;.assignment, 14<BR/>$obj3 = new IllegalArgumentException(&quot;Dimension...> ]
+"30064772204" [label = <&lt;init&gt;, 14<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"30064772203" [label = <&lt;operator&gt;.alloc, 14<BR/>new IllegalArgumentException(&quot;Dimensions invali...> ]
+"107374182506" [label = <METHOD, 12<BR/>&lt;init&gt;> ]
+"124554051690" [label = <METHOD_RETURN, 12<BR/>void> ]
+  "30064772205" -> "55834575080" 
+  "30064772207" -> "55834575081" 
+  "30064772209" -> "124554051690" 
+  "30064772199" -> "30064772203" 
+  "30064772199" -> "55834575079" 
+  "30064772206" -> "30064772205" 
+  "30064772208" -> "30064772207" 
+  "30064772210" -> "30064772211" 
+  "30064772211" -> "30064772209" 
+  "30064772200" -> "30064772199" 
+  "30064772200" -> "30064772201" 
+  "30064772201" -> "30064772199" 
+  "55834575079" -> "30064772206" 
+  "55834575080" -> "30064772208" 
+  "55834575081" -> "30064772210" 
+  "30064772202" -> "30064772204" 
+  "30064772204" -> "124554051690" 
+  "30064772203" -> "30064772202" 
+  "107374182506" -> "30064772200" 
+}

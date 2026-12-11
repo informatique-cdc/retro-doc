@@ -1,0 +1,18 @@
+digraph "inscribedCircle" {  
+node [shape="rect"];  
+"141733920815" [label = <RETURN, 17<BR/>return new Circle(center, getSide() / 2);> ]
+"30064771763" [label = <&lt;operator&gt;.assignment, 17<BR/>$obj0 = new Circle(center, getSide() / 2)> ]
+"30064771765" [label = <&lt;init&gt;, 17<BR/>new Circle(center, getSide() / 2)> ]
+"30064771764" [label = <&lt;operator&gt;.alloc, 17<BR/>new Circle(center, getSide() / 2)> ]
+"30064771766" [label = <&lt;operator&gt;.division, 17<BR/>getSide() / 2> ]
+"30064771767" [label = <getSide, 17<BR/>this.getSide()> ]
+"107374182463" [label = <METHOD, 16<BR/>inscribedCircle> ]
+"124554051647" [label = <METHOD_RETURN, 16<BR/>com.example.geometry.Circle> ]
+  "141733920815" -> "124554051647" 
+  "30064771763" -> "30064771767" 
+  "30064771765" -> "141733920815" 
+  "30064771764" -> "30064771763" 
+  "30064771766" -> "30064771765" 
+  "30064771767" -> "30064771766" 
+  "107374182463" -> "30064771764" 
+}

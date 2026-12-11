@@ -1,0 +1,1917 @@
+{
+  "file": "src\\com\\example\\geometry\\ShapeUtils.java",
+  "namespace": "com.example.geometry",
+  "imports": [
+    {
+      "entity": "java.util.ArrayList",
+      "as": "ArrayList",
+      "wildcard": false,
+      "line": 3
+    },
+    {
+      "entity": "java.util.Comparator",
+      "as": "Comparator",
+      "wildcard": false,
+      "line": 4
+    },
+    {
+      "entity": "java.util.List",
+      "as": "List",
+      "wildcard": false,
+      "line": 5
+    },
+    {
+      "entity": "java.util.stream.Collectors",
+      "as": "Collectors",
+      "wildcard": false,
+      "line": 6
+    }
+  ],
+  "types": [
+    {
+      "name": "ShapeUtils",
+      "full_name": "com.example.geometry.ShapeUtils",
+      "line_start": 11,
+      "code": "public final class ShapeUtils",
+      "inherits_from": "java.lang.Object",
+      "modifiers": [
+        "final",
+        "public"
+      ],
+      "annotations": [],
+      "members": [],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.ShapeUtils.<init>:void()",
+          "signature": "void()",
+          "code": "private ShapeUtils()",
+          "line_start": 13,
+          "line_end": 14,
+          "modifiers": [
+            "constructor",
+            "private"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.ShapeUtils",
+              "index": 0,
+              "varargs": false,
+              "line": 13
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 13,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 2,
+            "argument_index": -1
+          }
+        },
+        {
+          "name": "totalArea",
+          "full_name": "com.example.geometry.ShapeUtils.totalArea:double(java.util.List)",
+          "signature": "double(java.util.List)",
+          "code": "public static double totalArea(List<? extends Shape> shapes)",
+          "line_start": 16,
+          "line_end": 22,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 16
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 16,
+            "column_number": 66,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "total",
+                "code": "double total",
+                "line_number": 17,
+                "column_number": 9,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "double total = 0",
+                "line_number": 17,
+                "column_number": 16,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "total",
+                    "code": "total",
+                    "line_number": 17,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 17,
+                    "column_number": 24,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "$iterLocal0",
+                "code": "$iterLocal0",
+                "line_number": 18,
+                "type_full_name": "java.util.Iterator",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "shapes",
+                "line_number": 18,
+                "column_number": 24,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.Iterator",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "$iterLocal0",
+                    "code": "$iterLocal0",
+                    "line_number": 18,
+                    "column_number": 24,
+                    "type_full_name": "java.util.Iterator",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "iterator",
+                    "code": "shapes",
+                    "line_number": 18,
+                    "column_number": 24,
+                    "method_full_name": "java.util.List.iterator:java.util.Iterator()",
+                    "type_full_name": "java.util.Iterator",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "shapes",
+                        "code": "shapes",
+                        "line_number": 18,
+                        "column_number": 24,
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "FOR",
+                "line_number": 18,
+                "column_number": 9,
+                "control_structure_type": "WHILE",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "hasNext",
+                    "code": "for (Shape s : shapes) {\n    total += s.area();\n}",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "method_full_name": "java.util.Iterator.hasNext:boolean()",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$iterLocal0",
+                        "code": "$iterLocal0",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "java.util.Iterator",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 18,
+                    "column_number": 32,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "s",
+                        "code": "s",
+                        "line_number": 18,
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "s",
+                            "code": "s",
+                            "line_number": 18,
+                            "column_number": 9,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "next",
+                            "code": "for (Shape s : shapes) {\n    total += s.area();\n}",
+                            "line_number": 18,
+                            "column_number": 9,
+                            "method_full_name": "java.util.Iterator.next:java.lang.Object()",
+                            "type_full_name": "java.lang.Object",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$iterLocal0",
+                                "code": "$iterLocal0",
+                                "line_number": 18,
+                                "column_number": 9,
+                                "type_full_name": "java.util.Iterator",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignmentPlus",
+                        "code": "total += s.area()",
+                        "line_number": 19,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.assignmentPlus",
+                        "type_full_name": "double",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "total",
+                            "code": "total",
+                            "line_number": 19,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "area",
+                            "code": "s.area()",
+                            "line_number": 19,
+                            "column_number": 22,
+                            "method_full_name": "com.example.geometry.Shape.area:double()",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "s",
+                                "code": "s",
+                                "line_number": 19,
+                                "column_number": 22,
+                                "type_full_name": "com.example.geometry.Shape",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return total;",
+                "line_number": 21,
+                "column_number": 9,
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "total",
+                    "code": "total",
+                    "line_number": 21,
+                    "column_number": 16,
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "largest",
+          "full_name": "com.example.geometry.ShapeUtils.largest:com.example.geometry.Shape(java.util.List)",
+          "signature": "com.example.geometry.Shape(java.util.List)",
+          "code": "public static Shape largest(List<? extends Shape> shapes)",
+          "line_start": 24,
+          "line_end": 35,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "com.example.geometry.Shape",
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 24
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 24,
+            "column_number": 63,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (shapes.isEmpty())",
+                "line_number": 25,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "isEmpty",
+                    "code": "shapes.isEmpty()",
+                    "line_number": 25,
+                    "column_number": 13,
+                    "method_full_name": "java.util.List.isEmpty:boolean()",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "shapes",
+                        "code": "shapes",
+                        "line_number": 25,
+                        "column_number": 13,
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 25,
+                    "column_number": 31,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "RETURN",
+                        "code": "return null;",
+                        "line_number": 26,
+                        "column_number": 13,
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "LITERAL",
+                            "code": "null",
+                            "line_number": 26,
+                            "column_number": 20,
+                            "type_full_name": "null",
+                            "order": 1,
+                            "argument_index": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "best",
+                "code": "Shape best",
+                "line_number": 28,
+                "column_number": 9,
+                "type_full_name": "com.example.geometry.Shape",
+                "order": 2
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "Shape best = shapes.get(0)",
+                "line_number": 28,
+                "column_number": 15,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.geometry.Shape",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "best",
+                    "code": "best",
+                    "line_number": 28,
+                    "column_number": 15,
+                    "type_full_name": "com.example.geometry.Shape",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "get",
+                    "code": "shapes.get(0)",
+                    "line_number": 28,
+                    "column_number": 22,
+                    "method_full_name": "java.util.List.get:java.lang.Object(int)",
+                    "type_full_name": "com.example.geometry.Shape",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "shapes",
+                        "code": "shapes",
+                        "line_number": 28,
+                        "column_number": 22,
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "LITERAL",
+                        "code": "0",
+                        "line_number": 28,
+                        "column_number": 33,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "$iterLocal1",
+                "code": "$iterLocal1",
+                "line_number": 29,
+                "type_full_name": "java.util.Iterator",
+                "order": 4
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "shapes",
+                "line_number": 29,
+                "column_number": 24,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.Iterator",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "$iterLocal1",
+                    "code": "$iterLocal1",
+                    "line_number": 29,
+                    "column_number": 24,
+                    "type_full_name": "java.util.Iterator",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "iterator",
+                    "code": "shapes",
+                    "line_number": 29,
+                    "column_number": 24,
+                    "method_full_name": "java.util.List.iterator:java.util.Iterator()",
+                    "type_full_name": "java.util.Iterator",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "shapes",
+                        "code": "shapes",
+                        "line_number": 29,
+                        "column_number": 24,
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "FOR",
+                "line_number": 29,
+                "column_number": 9,
+                "control_structure_type": "WHILE",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "hasNext",
+                    "code": "for (Shape s : shapes) {\n    if (s.isLargerThan(best)) {\n        best = s;\n    }\n}",
+                    "line_number": 29,
+                    "column_number": 9,
+                    "method_full_name": "java.util.Iterator.hasNext:boolean()",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$iterLocal1",
+                        "code": "$iterLocal1",
+                        "line_number": 29,
+                        "column_number": 9,
+                        "type_full_name": "java.util.Iterator",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 29,
+                    "column_number": 32,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "s",
+                        "code": "s",
+                        "line_number": 29,
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "line_number": 29,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "s",
+                            "code": "s",
+                            "line_number": 29,
+                            "column_number": 9,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "next",
+                            "code": "for (Shape s : shapes) {\n    if (s.isLargerThan(best)) {\n        best = s;\n    }\n}",
+                            "line_number": 29,
+                            "column_number": 9,
+                            "method_full_name": "java.util.Iterator.next:java.lang.Object()",
+                            "type_full_name": "java.lang.Object",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$iterLocal1",
+                                "code": "$iterLocal1",
+                                "line_number": 29,
+                                "column_number": 9,
+                                "type_full_name": "java.util.Iterator",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (s.isLargerThan(best))",
+                        "line_number": 30,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "isLargerThan",
+                            "code": "s.isLargerThan(best)",
+                            "line_number": 30,
+                            "column_number": 17,
+                            "method_full_name": "com.example.geometry.Shape.isLargerThan:boolean(com.example.geometry.Shape)",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "s",
+                                "code": "s",
+                                "line_number": 30,
+                                "column_number": 17,
+                                "type_full_name": "com.example.geometry.Shape",
+                                "order": 1,
+                                "argument_index": 0
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "best",
+                                "code": "best",
+                                "line_number": 30,
+                                "column_number": 32,
+                                "type_full_name": "com.example.geometry.Shape",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 30,
+                            "column_number": 39,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "best = s",
+                                "line_number": 31,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "com.example.geometry.Shape",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "best",
+                                    "code": "best",
+                                    "line_number": 31,
+                                    "column_number": 17,
+                                    "type_full_name": "com.example.geometry.Shape",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "s",
+                                    "code": "s",
+                                    "line_number": 31,
+                                    "column_number": 24,
+                                    "type_full_name": "com.example.geometry.Shape",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return best;",
+                "line_number": 34,
+                "column_number": 9,
+                "order": 7,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "best",
+                    "code": "best",
+                    "line_number": 34,
+                    "column_number": 16,
+                    "type_full_name": "com.example.geometry.Shape",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "sortByArea",
+          "full_name": "com.example.geometry.ShapeUtils.sortByArea:java.util.List(java.util.List)",
+          "signature": "java.util.List(java.util.List)",
+          "code": "public static List<Shape> sortByArea(List<? extends Shape> shapes)",
+          "line_start": 37,
+          "line_end": 41,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "java.util.List",
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 37
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 37,
+            "column_number": 72,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "copy",
+                "code": "List<Shape> copy",
+                "line_number": 38,
+                "column_number": 9,
+                "type_full_name": "java.util.List",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "List copy = new ArrayList<>(shapes)",
+                "line_number": 38,
+                "column_number": 21,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.List",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "copy",
+                    "code": "copy",
+                    "line_number": 38,
+                    "column_number": 21,
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.alloc",
+                    "code": "new ArrayList<>(shapes)",
+                    "line_number": 38,
+                    "column_number": 28,
+                    "method_full_name": "<operator>.alloc",
+                    "type_full_name": "java.util.ArrayList",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "new ArrayList<>(shapes)",
+                "line_number": 38,
+                "method_full_name": "java.util.ArrayList.<init>:void(java.util.Collection)",
+                "type_full_name": "void",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "copy",
+                    "code": "copy",
+                    "line_number": 38,
+                    "column_number": 21,
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "shapes",
+                    "code": "shapes",
+                    "line_number": 38,
+                    "column_number": 44,
+                    "type_full_name": "java.util.List",
+                    "order": 2,
+                    "argument_index": 1
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "sort",
+                "code": "copy.sort(Comparator.comparingDouble(Shape::area))",
+                "line_number": 39,
+                "column_number": 9,
+                "method_full_name": "java.util.List.sort:void(java.util.Comparator)",
+                "type_full_name": "void",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "copy",
+                    "code": "copy",
+                    "line_number": 39,
+                    "column_number": 9,
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "comparingDouble",
+                    "code": "Comparator.comparingDouble(Shape::area)",
+                    "line_number": 39,
+                    "column_number": 19,
+                    "method_full_name": "java.util.Comparator.comparingDouble:java.util.Comparator(java.util.function.ToDoubleFunction)",
+                    "type_full_name": "java.util.Comparator",
+                    "order": 2,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Comparator",
+                        "code": "Comparator",
+                        "line_number": 39,
+                        "column_number": 19,
+                        "type_full_name": "java.util.Comparator",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "METHOD_REF",
+                        "code": "Shape::area",
+                        "line_number": 39,
+                        "column_number": 46,
+                        "method_full_name": "com.example.geometry.Shape.area:double()",
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 2,
+                        "argument_index": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return copy;",
+                "line_number": 40,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "copy",
+                    "code": "copy",
+                    "line_number": 40,
+                    "column_number": 16,
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "namesOfShapesBiggerThan",
+          "full_name": "com.example.geometry.ShapeUtils.namesOfShapesBiggerThan:java.util.List(java.util.List,double)",
+          "signature": "java.util.List(java.util.List,double)",
+          "code": "public static List<String> namesOfShapesBiggerThan(List<? extends Shape> shapes, double minArea)",
+          "line_start": 43,
+          "line_end": 48,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "java.util.List",
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 43
+            },
+            {
+              "name": "minArea",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 43
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 43,
+            "column_number": 102,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return shapes.stream().filter(s -> s.area() > minArea).map(Shape::getName).collect(Collectors.toList());",
+                "line_number": 44,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "collect",
+                    "code": "shapes.stream().filter(<lambda>).map(Shape::getName).collect(Collectors.toList())",
+                    "line_number": 44,
+                    "column_number": 16,
+                    "method_full_name": "java.util.stream.Stream.collect:java.lang.Object(java.util.stream.Collector)",
+                    "type_full_name": "java.util.List",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "map",
+                        "code": "shapes.stream().filter(<lambda>).map(Shape::getName)",
+                        "line_number": 44,
+                        "column_number": 16,
+                        "method_full_name": "java.util.stream.Stream.map:java.util.stream.Stream(java.util.function.Function)",
+                        "type_full_name": "java.util.stream.Stream",
+                        "order": 1,
+                        "argument_index": 0,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "filter",
+                            "code": "shapes.stream().filter(<lambda>)",
+                            "line_number": 44,
+                            "column_number": 16,
+                            "method_full_name": "java.util.stream.Stream.filter:java.util.stream.Stream(java.util.function.Predicate)",
+                            "type_full_name": "java.util.stream.Stream",
+                            "order": 1,
+                            "argument_index": 0,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "stream",
+                                "code": "shapes.stream()",
+                                "line_number": 44,
+                                "column_number": 16,
+                                "method_full_name": "java.util.List.stream:java.util.stream.Stream()",
+                                "type_full_name": "java.util.stream.Stream",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "shapes",
+                                    "code": "shapes",
+                                    "line_number": 44,
+                                    "column_number": 16,
+                                    "type_full_name": "java.util.List",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "METHOD_REF",
+                                "code": "com.example.geometry.ShapeUtils.<lambda>0:boolean(java.lang.Object)",
+                                "method_full_name": "com.example.geometry.ShapeUtils.<lambda>0:boolean(java.lang.Object)",
+                                "type_full_name": "com.example.geometry.ShapeUtils.<lambda>0:boolean(java.lang.Object)",
+                                "order": 2,
+                                "argument_index": 1
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "METHOD_REF",
+                            "code": "Shape::getName",
+                            "line_number": 46,
+                            "column_number": 22,
+                            "method_full_name": "com.example.geometry.Shape.getName:java.lang.String()",
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 2,
+                            "argument_index": 1
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "toList",
+                        "code": "Collectors.toList()",
+                        "line_number": 47,
+                        "column_number": 26,
+                        "method_full_name": "java.util.stream.Collectors.toList:java.util.stream.Collector()",
+                        "type_full_name": "java.util.stream.Collector",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "Collectors",
+                            "code": "Collectors",
+                            "line_number": 47,
+                            "column_number": 26,
+                            "type_full_name": "java.util.stream.Collectors",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "countByType",
+          "full_name": "com.example.geometry.ShapeUtils.countByType:int[](java.util.List)",
+          "signature": "int[](java.util.List)",
+          "code": "public static int[] countByType(List<? extends Shape> shapes)",
+          "line_start": 51,
+          "line_end": 68,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "annotations": [],
+          "return_type": "int[]",
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "java.util.List",
+              "index": 1,
+              "varargs": false,
+              "line": 51
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 51,
+            "column_number": 67,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "circles",
+                "code": "int circles",
+                "line_number": 52,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int circles = 0",
+                "line_number": 52,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "circles",
+                    "code": "circles",
+                    "line_number": 52,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 52,
+                    "column_number": 23,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "squares",
+                "code": "int squares",
+                "line_number": 53,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int squares = 0",
+                "line_number": 53,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "squares",
+                    "code": "squares",
+                    "line_number": 53,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 53,
+                    "column_number": 23,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "rectangles",
+                "code": "int rectangles",
+                "line_number": 54,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 5
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int rectangles = 0",
+                "line_number": 54,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 6,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "rectangles",
+                    "code": "rectangles",
+                    "line_number": 54,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 54,
+                    "column_number": 26,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "others",
+                "code": "int others",
+                "line_number": 55,
+                "column_number": 9,
+                "type_full_name": "int",
+                "order": 7
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "int others = 0",
+                "line_number": 55,
+                "column_number": 13,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "int",
+                "order": 8,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "others",
+                    "code": "others",
+                    "line_number": 55,
+                    "column_number": 13,
+                    "type_full_name": "int",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "0",
+                    "line_number": 55,
+                    "column_number": 22,
+                    "type_full_name": "int",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "$iterLocal2",
+                "code": "$iterLocal2",
+                "line_number": 56,
+                "type_full_name": "java.util.Iterator",
+                "order": 9
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "shapes",
+                "line_number": 56,
+                "column_number": 24,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "java.util.Iterator",
+                "order": 10,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "$iterLocal2",
+                    "code": "$iterLocal2",
+                    "line_number": 56,
+                    "column_number": 24,
+                    "type_full_name": "java.util.Iterator",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "iterator",
+                    "code": "shapes",
+                    "line_number": 56,
+                    "column_number": 24,
+                    "method_full_name": "java.util.List.iterator:java.util.Iterator()",
+                    "type_full_name": "java.util.Iterator",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "shapes",
+                        "code": "shapes",
+                        "line_number": 56,
+                        "column_number": 24,
+                        "type_full_name": "java.util.List",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "FOR",
+                "line_number": 56,
+                "column_number": 9,
+                "control_structure_type": "WHILE",
+                "order": 11,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "hasNext",
+                    "code": "for (Shape s : shapes) {\n    if (s instanceof Circle) {\n        circles++;\n    } else if (s instanceof Square) {\n        squares++;\n    } else if (s instanceof Rectangle) {\n        rectangles++;\n    } else {\n        others++;\n    }\n}",
+                    "line_number": 56,
+                    "column_number": 9,
+                    "method_full_name": "java.util.Iterator.hasNext:boolean()",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "$iterLocal2",
+                        "code": "$iterLocal2",
+                        "line_number": 56,
+                        "column_number": 9,
+                        "type_full_name": "java.util.Iterator",
+                        "order": 1,
+                        "argument_index": 0
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 56,
+                    "column_number": 32,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "LOCAL",
+                        "name": "s",
+                        "code": "s",
+                        "line_number": 56,
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.assignment",
+                        "line_number": 56,
+                        "column_number": 9,
+                        "method_full_name": "<operator>.assignment",
+                        "type_full_name": "com.example.geometry.Shape",
+                        "order": 2,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "s",
+                            "code": "s",
+                            "line_number": 56,
+                            "column_number": 9,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "next",
+                            "code": "for (Shape s : shapes) {\n    if (s instanceof Circle) {\n        circles++;\n    } else if (s instanceof Square) {\n        squares++;\n    } else if (s instanceof Rectangle) {\n        rectangles++;\n    } else {\n        others++;\n    }\n}",
+                            "line_number": 56,
+                            "column_number": 9,
+                            "method_full_name": "java.util.Iterator.next:java.lang.Object()",
+                            "type_full_name": "java.lang.Object",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$iterLocal2",
+                                "code": "$iterLocal2",
+                                "line_number": 56,
+                                "column_number": 9,
+                                "type_full_name": "java.util.Iterator",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "if (s instanceof Circle)",
+                        "line_number": 57,
+                        "column_number": 13,
+                        "control_structure_type": "IF",
+                        "order": 3,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.instanceOf",
+                            "code": "s instanceof Circle",
+                            "line_number": 57,
+                            "column_number": 17,
+                            "method_full_name": "<operator>.instanceOf",
+                            "type_full_name": "boolean",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "s",
+                                "code": "s",
+                                "line_number": 57,
+                                "column_number": 17,
+                                "type_full_name": "com.example.geometry.Shape",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "TYPE_REF",
+                                "code": "Circle",
+                                "line_number": 57,
+                                "column_number": 30,
+                                "type_full_name": "com.example.geometry.Circle",
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 57,
+                            "column_number": 38,
+                            "order": 2,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.postIncrement",
+                                "code": "circles++",
+                                "line_number": 58,
+                                "column_number": 17,
+                                "method_full_name": "<operator>.postIncrement",
+                                "type_full_name": "int",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "circles",
+                                    "code": "circles",
+                                    "line_number": 58,
+                                    "column_number": 17,
+                                    "type_full_name": "int",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "BLOCK",
+                            "line_number": 59,
+                            "column_number": 20,
+                            "type_full_name": "ANY",
+                            "order": 3,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "CONTROL_STRUCTURE",
+                                "code": "if (s instanceof Square)",
+                                "line_number": 59,
+                                "column_number": 20,
+                                "control_structure_type": "IF",
+                                "order": 1,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.instanceOf",
+                                    "code": "s instanceof Square",
+                                    "line_number": 59,
+                                    "column_number": 24,
+                                    "method_full_name": "<operator>.instanceOf",
+                                    "type_full_name": "boolean",
+                                    "order": 1,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "s",
+                                        "code": "s",
+                                        "line_number": 59,
+                                        "column_number": 24,
+                                        "type_full_name": "com.example.geometry.Shape",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "TYPE_REF",
+                                        "code": "Square",
+                                        "line_number": 59,
+                                        "column_number": 37,
+                                        "type_full_name": "com.example.geometry.Square",
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "BLOCK",
+                                    "line_number": 59,
+                                    "column_number": 45,
+                                    "order": 2,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CALL",
+                                        "name": "<operator>.postIncrement",
+                                        "code": "squares++",
+                                        "line_number": 60,
+                                        "column_number": 17,
+                                        "method_full_name": "<operator>.postIncrement",
+                                        "type_full_name": "int",
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "IDENTIFIER",
+                                            "name": "squares",
+                                            "code": "squares",
+                                            "line_number": 60,
+                                            "column_number": 17,
+                                            "type_full_name": "int",
+                                            "order": 1,
+                                            "argument_index": 1
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "kind": "BLOCK",
+                                    "line_number": 61,
+                                    "column_number": 20,
+                                    "type_full_name": "ANY",
+                                    "order": 3,
+                                    "argument_index": -1,
+                                    "children": [
+                                      {
+                                        "kind": "CONTROL_STRUCTURE",
+                                        "code": "if (s instanceof Rectangle)",
+                                        "line_number": 61,
+                                        "column_number": 20,
+                                        "control_structure_type": "IF",
+                                        "order": 1,
+                                        "argument_index": -1,
+                                        "children": [
+                                          {
+                                            "kind": "CALL",
+                                            "name": "<operator>.instanceOf",
+                                            "code": "s instanceof Rectangle",
+                                            "line_number": 61,
+                                            "column_number": 24,
+                                            "method_full_name": "<operator>.instanceOf",
+                                            "type_full_name": "boolean",
+                                            "order": 1,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "IDENTIFIER",
+                                                "name": "s",
+                                                "code": "s",
+                                                "line_number": 61,
+                                                "column_number": 24,
+                                                "type_full_name": "com.example.geometry.Shape",
+                                                "order": 1,
+                                                "argument_index": 1
+                                              },
+                                              {
+                                                "kind": "TYPE_REF",
+                                                "code": "Rectangle",
+                                                "line_number": 61,
+                                                "column_number": 37,
+                                                "type_full_name": "com.example.geometry.Rectangle",
+                                                "order": 2,
+                                                "argument_index": 2
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "kind": "BLOCK",
+                                            "line_number": 61,
+                                            "column_number": 48,
+                                            "order": 2,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.postIncrement",
+                                                "code": "rectangles++",
+                                                "line_number": 62,
+                                                "column_number": 17,
+                                                "method_full_name": "<operator>.postIncrement",
+                                                "type_full_name": "int",
+                                                "order": 1,
+                                                "argument_index": -1,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "rectangles",
+                                                    "code": "rectangles",
+                                                    "line_number": 62,
+                                                    "column_number": 17,
+                                                    "type_full_name": "int",
+                                                    "order": 1,
+                                                    "argument_index": 1
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "kind": "BLOCK",
+                                            "line_number": 63,
+                                            "column_number": 20,
+                                            "type_full_name": "ANY",
+                                            "order": 3,
+                                            "argument_index": -1,
+                                            "children": [
+                                              {
+                                                "kind": "CALL",
+                                                "name": "<operator>.postIncrement",
+                                                "code": "others++",
+                                                "line_number": 64,
+                                                "column_number": 17,
+                                                "method_full_name": "<operator>.postIncrement",
+                                                "type_full_name": "int",
+                                                "order": 1,
+                                                "argument_index": -1,
+                                                "children": [
+                                                  {
+                                                    "kind": "IDENTIFIER",
+                                                    "name": "others",
+                                                    "code": "others",
+                                                    "line_number": 64,
+                                                    "column_number": 17,
+                                                    "type_full_name": "int",
+                                                    "order": 1,
+                                                    "argument_index": 1
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return new int[] { circles, squares, rectangles, others };",
+                "line_number": 67,
+                "column_number": 9,
+                "order": 12,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.arrayInitializer",
+                    "code": "new int[] { circles, squares, rectangles, others }",
+                    "line_number": 67,
+                    "column_number": 25,
+                    "method_full_name": "<operator>.arrayInitializer",
+                    "type_full_name": "int[]",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "circles",
+                        "code": "circles",
+                        "line_number": 67,
+                        "column_number": 26,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "squares",
+                        "code": "squares",
+                        "line_number": 67,
+                        "column_number": 35,
+                        "type_full_name": "int",
+                        "order": 2,
+                        "argument_index": 2
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "rectangles",
+                        "code": "rectangles",
+                        "line_number": 67,
+                        "column_number": 44,
+                        "type_full_name": "int",
+                        "order": 3,
+                        "argument_index": 3
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "others",
+                        "code": "others",
+                        "line_number": 67,
+                        "column_number": 56,
+                        "type_full_name": "int",
+                        "order": 4,
+                        "argument_index": 4
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<lambda>0",
+          "full_name": "com.example.geometry.ShapeUtils.<lambda>0:boolean(java.lang.Object)",
+          "signature": "boolean(java.lang.Object)",
+          "code": "<lambda>",
+          "line_start": 45,
+          "line_end": 45,
+          "modifiers": [
+            "lambda",
+            "private",
+            "static",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "s",
+              "type": "java.lang.Object",
+              "index": 1,
+              "varargs": false,
+              "line": 45
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 45,
+            "column_number": 30,
+            "type_full_name": "ANY",
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "minArea",
+                "code": "minArea",
+                "line_number": 45,
+                "column_number": 25,
+                "type_full_name": "double",
+                "order": 1
+              },
+              {
+                "kind": "RETURN",
+                "code": "return s.area() > minArea;",
+                "line_number": 45,
+                "column_number": 30,
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.greaterThan",
+                    "code": "s.area() > minArea",
+                    "line_number": 45,
+                    "column_number": 30,
+                    "method_full_name": "<operator>.greaterThan",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "area",
+                        "code": "s.area()",
+                        "line_number": 45,
+                        "column_number": 30,
+                        "method_full_name": "com.example.geometry.Shape.area:double()",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "s",
+                            "code": "s",
+                            "line_number": 45,
+                            "column_number": 30,
+                            "type_full_name": "com.example.geometry.Shape",
+                            "order": 1,
+                            "argument_index": 0
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "minArea",
+                        "code": "minArea",
+                        "line_number": 45,
+                        "column_number": 41,
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": [
+        {
+          "name": "<lambda>0",
+          "full_name": "com.example.geometry.ShapeUtils.<lambda>0:boolean(java.lang.Object)",
+          "line_start": null,
+          "code": "<empty>",
+          "inherits_from": "java.util.function.Predicate",
+          "modifiers": [],
+          "annotations": [],
+          "members": [],
+          "methods": [],
+          "nested_types": []
+        }
+      ]
+    }
+  ]
+}

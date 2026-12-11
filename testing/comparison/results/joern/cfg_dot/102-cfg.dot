@@ -1,0 +1,24 @@
+digraph "sumOfPrimesBelow" {  
+node [shape="rect"];  
+"30064772178" [label = <&lt;operator&gt;.assignment, 118<BR/>int sum = 0> ]
+"141733920859" [label = <RETURN, 125<BR/>return sum;> ]
+"30064772180" [label = <&lt;operator&gt;.lessThan, 119<BR/>i &lt; limit> ]
+"30064772181" [label = <&lt;operator&gt;.postIncrement, 119<BR/>i++> ]
+"30064772179" [label = <&lt;operator&gt;.assignment, 119<BR/>int i = 0> ]
+"30064772184" [label = <&lt;operator&gt;.assignmentPlus, 123<BR/>sum += i> ]
+"30064772182" [label = <&lt;operator&gt;.logicalNot, 120<BR/>!isPrime(i)> ]
+"30064772183" [label = <isPrime, 120<BR/>isPrime(i)> ]
+"107374182502" [label = <METHOD, 117<BR/>sumOfPrimesBelow> ]
+"124554051686" [label = <METHOD_RETURN, 117<BR/>int> ]
+  "30064772178" -> "30064772179" 
+  "141733920859" -> "124554051686" 
+  "30064772180" -> "30064772183" 
+  "30064772180" -> "141733920859" 
+  "30064772181" -> "30064772180" 
+  "30064772179" -> "30064772180" 
+  "30064772184" -> "30064772181" 
+  "30064772182" -> "30064772181" 
+  "30064772182" -> "30064772184" 
+  "30064772183" -> "30064772182" 
+  "107374182502" -> "30064772178" 
+}

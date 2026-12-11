@@ -1,0 +1,12 @@
+digraph "getDenominator" {  
+node [shape="rect"];  
+"141733920830" [label = <RETURN, 36<BR/>return denominator;> ]
+"30064772016" [label = <&lt;operator&gt;.fieldAccess, 36<BR/>this.denominator> ]
+"55834575041" [label = <FIELD_IDENTIFIER, 36<BR/>denominator> ]
+"107374182483" [label = <METHOD, 35<BR/>getDenominator> ]
+"124554051667" [label = <METHOD_RETURN, 35<BR/>int> ]
+  "141733920830" -> "124554051667" 
+  "30064772016" -> "141733920830" 
+  "55834575041" -> "30064772016" 
+  "107374182483" -> "55834575041" 
+}

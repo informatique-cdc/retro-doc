@@ -1,0 +1,849 @@
+{
+  "method": "com.example.Main.demoMatrix:void()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "private static void demoMatrix()",
+      "line": 67,
+      "column": 25,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 68,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 68,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 68,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 4,
+      "type": "LITERAL",
+      "label": "\"\\n=== Matrices ===\"",
+      "line": 68,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "System.out.println(\"\\n=== Matrices ===\")",
+      "line": 68,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 69,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1, 1, 1 } })",
+      "line": 69,
+      "column": 20,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 8,
+      "type": "CALL",
+      "label": "Matrix a = new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1, 1, 1 } })",
+      "line": 69,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 9,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 69,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 70,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 11,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 70,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 70,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "{ 2, 0, 1 }",
+      "line": 70,
+      "column": 17,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 14,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 71,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "LITERAL",
+      "label": "3",
+      "line": 71,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "LITERAL",
+      "label": "2",
+      "line": 71,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "CALL",
+      "label": "{ 1, 3, 2 }",
+      "line": 71,
+      "column": 17,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 18,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 72,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 19,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 72,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "LITERAL",
+      "label": "1",
+      "line": 72,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "CALL",
+      "label": "{ 1, 1, 1 }",
+      "line": 72,
+      "column": 17,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1, 1, 1 } }",
+      "line": 69,
+      "column": 45,
+      "method_full_name": "<operator>.arrayInitializer"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "new Matrix(new double[][] { { 2, 0, 1 }, { 1, 3, 2 }, { 1, 1, 1 } })",
+      "line": 69,
+      "column": null,
+      "method_full_name": "com.example.math.Matrix.<init>:void(double[][])"
+    },
+    {
+      "id": 24,
+      "type": "IDENTIFIER",
+      "label": "id",
+      "line": 74,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "IDENTIFIER",
+      "label": "Matrix",
+      "line": 74,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "LITERAL",
+      "label": "3",
+      "line": 74,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "CALL",
+      "label": "Matrix.identity(3)",
+      "line": 74,
+      "column": 21,
+      "method_full_name": "com.example.math.Matrix.identity:com.example.math.Matrix(int)"
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "Matrix id = Matrix.identity(3)",
+      "line": 74,
+      "column": 16,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 75,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 75,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 75,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 32,
+      "type": "LITERAL",
+      "label": "\"A =\\n\"",
+      "line": 75,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 33,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 75,
+      "column": 38,
+      "method_full_name": null
+    },
+    {
+      "id": 34,
+      "type": "CALL",
+      "label": "\"A =\\n\" + a",
+      "line": 75,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 35,
+      "type": "CALL",
+      "label": "System.out.println(\"A =\\n\" + a)",
+      "line": 75,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 36,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 76,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 76,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 76,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 39,
+      "type": "LITERAL",
+      "label": "\"A * I =\\n\"",
+      "line": 76,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 40,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 76,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "IDENTIFIER",
+      "label": "id",
+      "line": 76,
+      "column": 53,
+      "method_full_name": null
+    },
+    {
+      "id": 42,
+      "type": "CALL",
+      "label": "a.multiply(id)",
+      "line": 76,
+      "column": 42,
+      "method_full_name": "com.example.math.Matrix.multiply:com.example.math.Matrix(com.example.math.Matrix)"
+    },
+    {
+      "id": 43,
+      "type": "CALL",
+      "label": "\"A * I =\\n\" + a.multiply(id)",
+      "line": 76,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "System.out.println(\"A * I =\\n\" + a.multiply(id))",
+      "line": 76,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 45,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 77,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 77,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 77,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 48,
+      "type": "LITERAL",
+      "label": "\"A^T =\\n\"",
+      "line": 77,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 77,
+      "column": 40,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "CALL",
+      "label": "a.transpose()",
+      "line": 77,
+      "column": 40,
+      "method_full_name": "com.example.math.Matrix.transpose:com.example.math.Matrix()"
+    },
+    {
+      "id": 51,
+      "type": "CALL",
+      "label": "\"A^T =\\n\" + a.transpose()",
+      "line": 77,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 52,
+      "type": "CALL",
+      "label": "System.out.println(\"A^T =\\n\" + a.transpose())",
+      "line": 77,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 53,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 78,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 54,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 78,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 55,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 78,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 56,
+      "type": "LITERAL",
+      "label": "\"det(A) = \"",
+      "line": 78,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 57,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 78,
+      "column": 42,
+      "method_full_name": null
+    },
+    {
+      "id": 58,
+      "type": "CALL",
+      "label": "a.determinant()",
+      "line": 78,
+      "column": 42,
+      "method_full_name": "com.example.math.Matrix.determinant:double()"
+    },
+    {
+      "id": 59,
+      "type": "CALL",
+      "label": "\"det(A) = \" + a.determinant()",
+      "line": 78,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 60,
+      "type": "CALL",
+      "label": "System.out.println(\"det(A) = \" + a.determinant())",
+      "line": 78,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 61,
+      "type": "IDENTIFIER",
+      "label": "System",
+      "line": 79,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 62,
+      "type": "FIELD_IDENTIFIER",
+      "label": "out",
+      "line": 79,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 63,
+      "type": "CALL",
+      "label": "System.out",
+      "line": 79,
+      "column": 9,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 64,
+      "type": "LITERAL",
+      "label": "\"A symétrique ? \"",
+      "line": 79,
+      "column": 28,
+      "method_full_name": null
+    },
+    {
+      "id": 65,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 79,
+      "column": 48,
+      "method_full_name": null
+    },
+    {
+      "id": 66,
+      "type": "CALL",
+      "label": "a.isSymmetric()",
+      "line": 79,
+      "column": 48,
+      "method_full_name": "com.example.math.Matrix.isSymmetric:boolean()"
+    },
+    {
+      "id": 67,
+      "type": "CALL",
+      "label": "\"A symétrique ? \" + a.isSymmetric()",
+      "line": 79,
+      "column": 28,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 68,
+      "type": "CALL",
+      "label": "System.out.println(\"A symétrique ? \" + a.isSymmetric())",
+      "line": 79,
+      "column": 9,
+      "method_full_name": "java.io.PrintStream.println:void(java.lang.String)"
+    },
+    {
+      "id": 69,
+      "type": "exit",
+      "label": "RET",
+      "line": 67,
+      "column": 20,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 60,
+      "to": 61
+    },
+    {
+      "from": 61,
+      "to": 62
+    },
+    {
+      "from": 62,
+      "to": 63
+    },
+    {
+      "from": 63,
+      "to": 64
+    },
+    {
+      "from": 64,
+      "to": 65
+    },
+    {
+      "from": 65,
+      "to": 66
+    },
+    {
+      "from": 66,
+      "to": 67
+    },
+    {
+      "from": 67,
+      "to": 68
+    },
+    {
+      "from": 68,
+      "to": 69
+    }
+  ],
+  "metrics": {
+    "nodes_count": 70,
+    "edges_count": 69,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

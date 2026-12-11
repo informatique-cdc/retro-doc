@@ -1,0 +1,22 @@
+digraph "getX" {  
+node [shape="rect"];  
+"107374182424" [label = <METHOD, 18<BR/>getX> ]
+"111669149723" [label = <PARAM, 18<BR/>this> ]
+"25769803820" [label = <BLOCK, 18<BR/>&lt;empty&gt;> ]
+"141733920779" [label = <RETURN, 19<BR/>return x;> ]
+"30064771418" [label = <&lt;operator&gt;.fieldAccess, 19<BR/>this.x> ]
+"68719476985" [label = <IDENTIFIER, 19<BR/>this<BR/>return x;> ]
+"55834574917" [label = <FIELD_IDENTIFIER, 19<BR/>x> ]
+"128849018946" [label = <MODIFIER, 18<BR/>PUBLIC> ]
+"128849018947" [label = <MODIFIER, 18<BR/>VIRTUAL> ]
+"124554051608" [label = <METHOD_RETURN, 18<BR/>double> ]
+  "107374182424" -> "111669149723" 
+  "107374182424" -> "25769803820" 
+  "107374182424" -> "128849018946" 
+  "107374182424" -> "128849018947" 
+  "107374182424" -> "124554051608" 
+  "25769803820" -> "141733920779" 
+  "141733920779" -> "30064771418" 
+  "30064771418" -> "68719476985" 
+  "30064771418" -> "55834574917" 
+}

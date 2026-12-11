@@ -1,0 +1,24 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"107374182479" [label = <METHOD, 10<BR/>&lt;init&gt;> ]
+"111669149805" [label = <PARAM, 10<BR/>this> ]
+"25769803939" [label = <BLOCK, 10<BR/>&lt;empty&gt;> ]
+"30064771993" [label = <&lt;operator&gt;.assignment, 12<BR/>int this.evaluationCount = 0> ]
+"30064771994" [label = <&lt;operator&gt;.fieldAccess, 12<BR/>this.evaluationCount> ]
+"68719477453" [label = <IDENTIFIER, 12<BR/>this<BR/>int this.evaluationCount = 0> ]
+"55834575037" [label = <FIELD_IDENTIFIER, 12<BR/>evaluationCount> ]
+"90194313425" [label = <LITERAL, 12<BR/>0<BR/>int this.evaluationCount = 0> ]
+"128849019096" [label = <MODIFIER, 10<BR/>CONSTRUCTOR> ]
+"128849019097" [label = <MODIFIER, 10<BR/>PUBLIC> ]
+"124554051663" [label = <METHOD_RETURN, 10<BR/>void> ]
+  "107374182479" -> "111669149805" 
+  "107374182479" -> "25769803939" 
+  "107374182479" -> "128849019096" 
+  "107374182479" -> "128849019097" 
+  "107374182479" -> "124554051663" 
+  "25769803939" -> "30064771993" 
+  "30064771993" -> "30064771994" 
+  "30064771993" -> "90194313425" 
+  "30064771994" -> "68719477453" 
+  "30064771994" -> "55834575037" 
+}

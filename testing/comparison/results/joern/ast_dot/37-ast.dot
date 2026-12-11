@@ -1,0 +1,140 @@
+digraph "area" {  
+node [shape="rect"];  
+"107374182437" [label = <METHOD, 28<BR/>area> ]
+"111669149740" [label = <PARAM, 28<BR/>this> ]
+"25769803843" [label = <BLOCK, 28<BR/>&lt;empty&gt;> ]
+"94489280559" [label = <LOCAL, 29<BR/>double sum: double> ]
+"30064771526" [label = <&lt;operator&gt;.assignment, 29<BR/>double sum = 0> ]
+"68719477062" [label = <IDENTIFIER, 29<BR/>sum<BR/>double sum = 0> ]
+"90194313359" [label = <LITERAL, 29<BR/>0<BR/>double sum = 0> ]
+"94489280560" [label = <LOCAL, 30<BR/>int n: int> ]
+"30064771527" [label = <&lt;operator&gt;.assignment, 30<BR/>int n = vertices.size()> ]
+"68719477063" [label = <IDENTIFIER, 30<BR/>n<BR/>int n = vertices.size()> ]
+"30064771528" [label = <size, 30<BR/>this.vertices.size()> ]
+"30064771529" [label = <&lt;operator&gt;.fieldAccess, 30<BR/>this.vertices> ]
+"68719477064" [label = <IDENTIFIER, 30<BR/>this<BR/>this.vertices.size()> ]
+"55834574951" [label = <FIELD_IDENTIFIER, 30<BR/>vertices> ]
+"47244640270" [label = <CONTROL_STRUCTURE, 31<BR/>FOR<BR/>for (int i = 0; i &lt; n; i++)> ]
+"25769803844" [label = <BLOCK, 31<BR/>&lt;empty&gt;> ]
+"94489280561" [label = <LOCAL, 31<BR/>int i: int> ]
+"30064771530" [label = <&lt;operator&gt;.assignment, 31<BR/>int i = 0> ]
+"68719477065" [label = <IDENTIFIER, 31<BR/>i<BR/>int i = 0> ]
+"90194313360" [label = <LITERAL, 31<BR/>0<BR/>int i = 0> ]
+"30064771531" [label = <&lt;operator&gt;.lessThan, 31<BR/>i &lt; n> ]
+"68719477066" [label = <IDENTIFIER, 31<BR/>i<BR/>i &lt; n> ]
+"68719477067" [label = <IDENTIFIER, 31<BR/>n<BR/>i &lt; n> ]
+"30064771532" [label = <&lt;operator&gt;.postIncrement, 31<BR/>i++> ]
+"68719477068" [label = <IDENTIFIER, 31<BR/>i<BR/>i++> ]
+"25769803845" [label = <BLOCK, 31<BR/>&lt;empty&gt;> ]
+"94489280562" [label = <LOCAL, 32<BR/>Point current: com.example.geometry.Point> ]
+"30064771533" [label = <&lt;operator&gt;.assignment, 32<BR/>Point current = vertices.get(i)> ]
+"68719477069" [label = <IDENTIFIER, 32<BR/>current<BR/>Point current = vertices.get(i)> ]
+"30064771534" [label = <get, 32<BR/>this.vertices.get(i)> ]
+"30064771535" [label = <&lt;operator&gt;.fieldAccess, 32<BR/>this.vertices> ]
+"68719477070" [label = <IDENTIFIER, 32<BR/>this<BR/>this.vertices.get(i)> ]
+"55834574952" [label = <FIELD_IDENTIFIER, 32<BR/>vertices> ]
+"68719477071" [label = <IDENTIFIER, 32<BR/>i<BR/>this.vertices.get(i)> ]
+"94489280563" [label = <LOCAL, 33<BR/>Point next: com.example.geometry.Point> ]
+"30064771536" [label = <&lt;operator&gt;.assignment, 33<BR/>Point next = vertices.get((i + 1) % n)> ]
+"68719477072" [label = <IDENTIFIER, 33<BR/>next<BR/>Point next = vertices.get((i + 1) % n)> ]
+"30064771537" [label = <get, 33<BR/>this.vertices.get((i + 1) % n)> ]
+"30064771538" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.vertices> ]
+"68719477073" [label = <IDENTIFIER, 33<BR/>this<BR/>this.vertices.get((i + 1) % n)> ]
+"55834574953" [label = <FIELD_IDENTIFIER, 33<BR/>vertices> ]
+"30064771539" [label = <&lt;operator&gt;.modulo, 33<BR/>(i + 1) % n> ]
+"30064771540" [label = <&lt;operator&gt;.addition, 33<BR/>i + 1> ]
+"68719477074" [label = <IDENTIFIER, 33<BR/>i<BR/>i + 1> ]
+"90194313361" [label = <LITERAL, 33<BR/>1<BR/>i + 1> ]
+"68719477075" [label = <IDENTIFIER, 33<BR/>n<BR/>(i + 1) % n> ]
+"30064771541" [label = <&lt;operator&gt;.assignmentPlus, 34<BR/>sum += current.getX() * next.getY() - next.getX...> ]
+"68719477076" [label = <IDENTIFIER, 34<BR/>sum<BR/>sum += current.getX() * next.getY() - next.getX...> ]
+"30064771542" [label = <&lt;operator&gt;.subtraction, 34<BR/>current.getX() * next.getY() - next.getX() * cu...> ]
+"30064771543" [label = <&lt;operator&gt;.multiplication, 34<BR/>current.getX() * next.getY()> ]
+"30064771544" [label = <getX, 34<BR/>current.getX()> ]
+"68719477077" [label = <IDENTIFIER, 34<BR/>current<BR/>current.getX()> ]
+"30064771545" [label = <getY, 34<BR/>next.getY()> ]
+"68719477078" [label = <IDENTIFIER, 34<BR/>next<BR/>next.getY()> ]
+"30064771546" [label = <&lt;operator&gt;.multiplication, 34<BR/>next.getX() * current.getY()> ]
+"30064771547" [label = <getX, 34<BR/>next.getX()> ]
+"68719477079" [label = <IDENTIFIER, 34<BR/>next<BR/>next.getX()> ]
+"30064771548" [label = <getY, 34<BR/>current.getY()> ]
+"68719477080" [label = <IDENTIFIER, 34<BR/>current<BR/>current.getY()> ]
+"141733920794" [label = <RETURN, 36<BR/>return Math.abs(sum) / 2.0;> ]
+"30064771549" [label = <&lt;operator&gt;.division, 36<BR/>Math.abs(sum) / 2.0> ]
+"30064771550" [label = <abs, 36<BR/>Math.abs(sum)> ]
+"68719477081" [label = <IDENTIFIER, 36<BR/>Math<BR/>Math.abs(sum)> ]
+"68719477082" [label = <IDENTIFIER, 36<BR/>sum<BR/>Math.abs(sum)> ]
+"90194313362" [label = <LITERAL, 36<BR/>2.0<BR/>Math.abs(sum) / 2.0> ]
+"128849018974" [label = <MODIFIER, 27<BR/>PUBLIC> ]
+"128849018975" [label = <MODIFIER, 27<BR/>VIRTUAL> ]
+"7" [label = <ANNOTATION, 27<BR/>@Override> ]
+"124554051621" [label = <METHOD_RETURN, 28<BR/>double> ]
+  "107374182437" -> "111669149740" 
+  "107374182437" -> "25769803843" 
+  "107374182437" -> "128849018974" 
+  "107374182437" -> "128849018975" 
+  "107374182437" -> "7" 
+  "107374182437" -> "124554051621" 
+  "25769803843" -> "94489280559" 
+  "25769803843" -> "30064771526" 
+  "25769803843" -> "94489280560" 
+  "25769803843" -> "30064771527" 
+  "25769803843" -> "47244640270" 
+  "25769803843" -> "141733920794" 
+  "30064771526" -> "68719477062" 
+  "30064771526" -> "90194313359" 
+  "30064771527" -> "68719477063" 
+  "30064771527" -> "30064771528" 
+  "30064771528" -> "30064771529" 
+  "30064771529" -> "68719477064" 
+  "30064771529" -> "55834574951" 
+  "47244640270" -> "25769803844" 
+  "47244640270" -> "30064771531" 
+  "47244640270" -> "30064771532" 
+  "47244640270" -> "25769803845" 
+  "25769803844" -> "94489280561" 
+  "25769803844" -> "30064771530" 
+  "30064771530" -> "68719477065" 
+  "30064771530" -> "90194313360" 
+  "30064771531" -> "68719477066" 
+  "30064771531" -> "68719477067" 
+  "30064771532" -> "68719477068" 
+  "25769803845" -> "94489280562" 
+  "25769803845" -> "30064771533" 
+  "25769803845" -> "94489280563" 
+  "25769803845" -> "30064771536" 
+  "25769803845" -> "30064771541" 
+  "30064771533" -> "68719477069" 
+  "30064771533" -> "30064771534" 
+  "30064771534" -> "30064771535" 
+  "30064771534" -> "68719477071" 
+  "30064771535" -> "68719477070" 
+  "30064771535" -> "55834574952" 
+  "30064771536" -> "68719477072" 
+  "30064771536" -> "30064771537" 
+  "30064771537" -> "30064771538" 
+  "30064771537" -> "30064771539" 
+  "30064771538" -> "68719477073" 
+  "30064771538" -> "55834574953" 
+  "30064771539" -> "30064771540" 
+  "30064771539" -> "68719477075" 
+  "30064771540" -> "68719477074" 
+  "30064771540" -> "90194313361" 
+  "30064771541" -> "68719477076" 
+  "30064771541" -> "30064771542" 
+  "30064771542" -> "30064771543" 
+  "30064771542" -> "30064771546" 
+  "30064771543" -> "30064771544" 
+  "30064771543" -> "30064771545" 
+  "30064771544" -> "68719477077" 
+  "30064771545" -> "68719477078" 
+  "30064771546" -> "30064771547" 
+  "30064771546" -> "30064771548" 
+  "30064771547" -> "68719477079" 
+  "30064771548" -> "68719477080" 
+  "141733920794" -> "30064771549" 
+  "30064771549" -> "30064771550" 
+  "30064771549" -> "90194313362" 
+  "30064771550" -> "68719477081" 
+  "30064771550" -> "68719477082" 
+}

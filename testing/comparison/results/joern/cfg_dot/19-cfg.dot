@@ -1,0 +1,24 @@
+digraph "area" {  
+node [shape="rect"];  
+"141733920775" [label = <RETURN, 31<BR/>return Math.PI * radius * radius;> ]
+"30064771387" [label = <&lt;operator&gt;.multiplication, 31<BR/>Math.PI * radius * radius> ]
+"30064771388" [label = <&lt;operator&gt;.multiplication, 31<BR/>Math.PI * radius> ]
+"30064771391" [label = <&lt;operator&gt;.fieldAccess, 31<BR/>this.radius> ]
+"30064771389" [label = <&lt;operator&gt;.fieldAccess, 31<BR/>Math.PI> ]
+"30064771390" [label = <&lt;operator&gt;.fieldAccess, 31<BR/>this.radius> ]
+"55834574904" [label = <FIELD_IDENTIFIER, 31<BR/>radius> ]
+"55834574902" [label = <FIELD_IDENTIFIER, 31<BR/>PI> ]
+"55834574903" [label = <FIELD_IDENTIFIER, 31<BR/>radius> ]
+"107374182419" [label = <METHOD, 30<BR/>area> ]
+"124554051603" [label = <METHOD_RETURN, 30<BR/>double> ]
+  "141733920775" -> "124554051603" 
+  "30064771387" -> "141733920775" 
+  "30064771388" -> "55834574904" 
+  "30064771391" -> "30064771387" 
+  "30064771389" -> "55834574903" 
+  "30064771390" -> "30064771388" 
+  "55834574904" -> "30064771391" 
+  "55834574902" -> "30064771389" 
+  "55834574903" -> "30064771390" 
+  "107374182419" -> "55834574902" 
+}

@@ -1,0 +1,22 @@
+digraph "getSymbol" {  
+node [shape="rect"];  
+"107374182522" [label = <METHOD, 20<BR/>getSymbol> ]
+"111669149879" [label = <PARAM, 20<BR/>this> ]
+"25769804066" [label = <BLOCK, 20<BR/>&lt;empty&gt;> ]
+"141733920877" [label = <RETURN, 21<BR/>return symbol;> ]
+"30064772456" [label = <&lt;operator&gt;.fieldAccess, 21<BR/>this.symbol> ]
+"68719477885" [label = <IDENTIFIER, 21<BR/>this<BR/>return symbol;> ]
+"55834575141" [label = <FIELD_IDENTIFIER, 21<BR/>symbol> ]
+"128849019218" [label = <MODIFIER, 20<BR/>PUBLIC> ]
+"128849019219" [label = <MODIFIER, 20<BR/>VIRTUAL> ]
+"124554051706" [label = <METHOD_RETURN, 20<BR/>java.lang.String> ]
+  "107374182522" -> "111669149879" 
+  "107374182522" -> "25769804066" 
+  "107374182522" -> "128849019218" 
+  "107374182522" -> "128849019219" 
+  "107374182522" -> "124554051706" 
+  "25769804066" -> "141733920877" 
+  "141733920877" -> "30064772456" 
+  "30064772456" -> "68719477885" 
+  "30064772456" -> "55834575141" 
+}

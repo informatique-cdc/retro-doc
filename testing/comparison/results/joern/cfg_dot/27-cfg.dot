@@ -1,0 +1,26 @@
+digraph "translate" {  
+node [shape="rect"];  
+"141733920782" [label = <RETURN, 33<BR/>return new Point(x + dx, y + dy);> ]
+"30064771432" [label = <&lt;operator&gt;.assignment, 33<BR/>$obj0 = new Point(x + dx, y + dy)> ]
+"30064771434" [label = <&lt;init&gt;, 33<BR/>new Point(x + dx, y + dy)> ]
+"30064771433" [label = <&lt;operator&gt;.alloc, 33<BR/>new Point(x + dx, y + dy)> ]
+"30064771435" [label = <&lt;operator&gt;.addition, 33<BR/>x + dx> ]
+"30064771437" [label = <&lt;operator&gt;.addition, 33<BR/>y + dy> ]
+"30064771436" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.x> ]
+"30064771438" [label = <&lt;operator&gt;.fieldAccess, 33<BR/>this.y> ]
+"55834574923" [label = <FIELD_IDENTIFIER, 33<BR/>x> ]
+"55834574924" [label = <FIELD_IDENTIFIER, 33<BR/>y> ]
+"107374182427" [label = <METHOD, 32<BR/>translate> ]
+"124554051611" [label = <METHOD_RETURN, 32<BR/>com.example.geometry.Point> ]
+  "141733920782" -> "124554051611" 
+  "30064771432" -> "55834574923" 
+  "30064771434" -> "141733920782" 
+  "30064771433" -> "30064771432" 
+  "30064771435" -> "55834574924" 
+  "30064771437" -> "30064771434" 
+  "30064771436" -> "30064771435" 
+  "30064771438" -> "30064771437" 
+  "55834574923" -> "30064771436" 
+  "55834574924" -> "30064771438" 
+  "107374182427" -> "30064771433" 
+}

@@ -1,0 +1,1970 @@
+{
+  "file": "src\\com\\example\\geometry\\Rectangle.java",
+  "namespace": "com.example.geometry",
+  "imports": [],
+  "types": [
+    {
+      "name": "Rectangle",
+      "full_name": "com.example.geometry.Rectangle",
+      "line_start": 3,
+      "code": "public class Rectangle",
+      "inherits_from": "com.example.geometry.AbstractShape",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "members": [
+        {
+          "name": "topLeft",
+          "type": "com.example.geometry.Point",
+          "line": 5,
+          "code": "Point topLeft",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "width",
+          "type": "double",
+          "line": 6,
+          "code": "double width",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        },
+        {
+          "name": "height",
+          "type": "double",
+          "line": 7,
+          "code": "double height",
+          "modifiers": [
+            "final",
+            "private"
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Rectangle.<init>:void(com.example.geometry.Point,double,double)",
+          "signature": "void(com.example.geometry.Point,double,double)",
+          "code": "public Rectangle(Point topLeft, double width, double height)",
+          "line_start": 9,
+          "line_end": 11,
+          "modifiers": [
+            "constructor",
+            "public"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 9
+            },
+            {
+              "name": "topLeft",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 9
+            },
+            {
+              "name": "width",
+              "type": "double",
+              "index": 2,
+              "varargs": false,
+              "line": 9
+            },
+            {
+              "name": "height",
+              "type": "double",
+              "index": 3,
+              "varargs": false,
+              "line": 9
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 9,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 5,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "this(\"Rectangle\", topLeft, width, height);",
+                "line_number": 10,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.Rectangle.<init>:void(java.lang.String,com.example.geometry.Point,double,double)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 10,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.Rectangle",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "LITERAL",
+                    "code": "\"Rectangle\"",
+                    "line_number": 10,
+                    "column_number": 14,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "topLeft",
+                    "code": "topLeft",
+                    "line_number": 10,
+                    "column_number": 27,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 3,
+                    "argument_index": 2
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "width",
+                    "code": "width",
+                    "line_number": 10,
+                    "column_number": 36,
+                    "type_full_name": "double",
+                    "order": 4,
+                    "argument_index": 3
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "height",
+                    "code": "height",
+                    "line_number": 10,
+                    "column_number": 43,
+                    "type_full_name": "double",
+                    "order": 5,
+                    "argument_index": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "<init>",
+          "full_name": "com.example.geometry.Rectangle.<init>:void(java.lang.String,com.example.geometry.Point,double,double)",
+          "signature": "void(java.lang.String,com.example.geometry.Point,double,double)",
+          "code": "protected Rectangle(String name, Point topLeft, double width, double height)",
+          "line_start": 13,
+          "line_end": 21,
+          "modifiers": [
+            "constructor",
+            "protected"
+          ],
+          "annotations": [],
+          "return_type": "void",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "name",
+              "type": "java.lang.String",
+              "index": 1,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "topLeft",
+              "type": "com.example.geometry.Point",
+              "index": 2,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "width",
+              "type": "double",
+              "index": 3,
+              "varargs": false,
+              "line": 13
+            },
+            {
+              "name": "height",
+              "type": "double",
+              "index": 4,
+              "varargs": false,
+              "line": 13
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 13,
+            "column_number": 5,
+            "type_full_name": "ANY",
+            "order": 6,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "CALL",
+                "name": "<init>",
+                "code": "super(name);",
+                "line_number": 14,
+                "column_number": 9,
+                "method_full_name": "com.example.geometry.AbstractShape.<init>:void(java.lang.String)",
+                "type_full_name": "void",
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "this",
+                    "code": "this",
+                    "line_number": 14,
+                    "column_number": 9,
+                    "type_full_name": "com.example.geometry.AbstractShape",
+                    "order": 1,
+                    "argument_index": 0
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "name",
+                    "code": "name",
+                    "line_number": 14,
+                    "column_number": 15,
+                    "type_full_name": "java.lang.String",
+                    "order": 2,
+                    "argument_index": 1
+                  }
+                ]
+              },
+              {
+                "kind": "CONTROL_STRUCTURE",
+                "code": "if (width <= 0 || height <= 0)",
+                "line_number": 15,
+                "column_number": 9,
+                "control_structure_type": "IF",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalOr",
+                    "code": "width <= 0 || height <= 0",
+                    "line_number": 15,
+                    "column_number": 13,
+                    "method_full_name": "<operator>.logicalOr",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessEqualsThan",
+                        "code": "width <= 0",
+                        "line_number": 15,
+                        "column_number": 13,
+                        "method_full_name": "<operator>.lessEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "width",
+                            "code": "width",
+                            "line_number": 15,
+                            "column_number": 13,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 15,
+                            "column_number": 22,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessEqualsThan",
+                        "code": "height <= 0",
+                        "line_number": 15,
+                        "column_number": 27,
+                        "method_full_name": "<operator>.lessEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "height",
+                            "code": "height",
+                            "line_number": 15,
+                            "column_number": 27,
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "LITERAL",
+                            "code": "0",
+                            "line_number": 15,
+                            "column_number": 37,
+                            "type_full_name": "int",
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "BLOCK",
+                    "line_number": 15,
+                    "column_number": 40,
+                    "order": 2,
+                    "argument_index": -1,
+                    "children": [
+                      {
+                        "kind": "CONTROL_STRUCTURE",
+                        "code": "throw new IllegalArgumentException(\"Dimensions invalides\");",
+                        "line_number": 16,
+                        "column_number": 13,
+                        "control_structure_type": "THROW",
+                        "order": 1,
+                        "argument_index": -1,
+                        "children": [
+                          {
+                            "kind": "BLOCK",
+                            "code": "new IllegalArgumentException(\"Dimensions invalides\")",
+                            "line_number": 16,
+                            "column_number": 19,
+                            "type_full_name": "java.lang.IllegalArgumentException",
+                            "order": 1,
+                            "argument_index": -1,
+                            "children": [
+                              {
+                                "kind": "LOCAL",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 16,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 1
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.assignment",
+                                "code": "$obj0 = new IllegalArgumentException(\"Dimensions invalides\")",
+                                "line_number": 16,
+                                "column_number": 19,
+                                "method_full_name": "<operator>.assignment",
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 2,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 16,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.alloc",
+                                    "code": "new IllegalArgumentException(\"Dimensions invalides\")",
+                                    "line_number": 16,
+                                    "column_number": 19,
+                                    "method_full_name": "<operator>.alloc",
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<init>",
+                                "code": "new IllegalArgumentException(\"Dimensions invalides\")",
+                                "line_number": 16,
+                                "method_full_name": "java.lang.IllegalArgumentException.<init>:void(java.lang.String)",
+                                "type_full_name": "void",
+                                "order": 3,
+                                "argument_index": -1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "$obj0",
+                                    "code": "$obj0",
+                                    "line_number": 16,
+                                    "column_number": 19,
+                                    "type_full_name": "java.lang.IllegalArgumentException",
+                                    "order": 1,
+                                    "argument_index": 0
+                                  },
+                                  {
+                                    "kind": "LITERAL",
+                                    "code": "\"Dimensions invalides\"",
+                                    "line_number": 16,
+                                    "column_number": 48,
+                                    "type_full_name": "java.lang.String",
+                                    "order": 2,
+                                    "argument_index": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "$obj0",
+                                "code": "$obj0",
+                                "line_number": 16,
+                                "column_number": 19,
+                                "type_full_name": "java.lang.IllegalArgumentException",
+                                "order": 4,
+                                "argument_index": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.topLeft = topLeft",
+                "line_number": 18,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "com.example.geometry.Point",
+                "order": 3,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.topLeft",
+                    "line_number": 18,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 18,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Rectangle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "topLeft",
+                        "line_number": 18,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "topLeft",
+                    "code": "topLeft",
+                    "line_number": 18,
+                    "column_number": 24,
+                    "type_full_name": "com.example.geometry.Point",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.width = width",
+                "line_number": 19,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.width",
+                    "line_number": 19,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 19,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Rectangle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "width",
+                        "line_number": 19,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "width",
+                    "code": "width",
+                    "line_number": 19,
+                    "column_number": 22,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "this.height = height",
+                "line_number": 20,
+                "column_number": 9,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "double",
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.height",
+                    "line_number": 20,
+                    "column_number": 9,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 20,
+                        "column_number": 9,
+                        "type_full_name": "com.example.geometry.Rectangle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "height",
+                        "line_number": 20,
+                        "column_number": 14,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "height",
+                    "code": "height",
+                    "line_number": 20,
+                    "column_number": 23,
+                    "type_full_name": "double",
+                    "order": 2,
+                    "argument_index": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getWidth",
+          "full_name": "com.example.geometry.Rectangle.getWidth:double()",
+          "signature": "double()",
+          "code": "public double getWidth()",
+          "line_start": 23,
+          "line_end": 25,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 23
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 23,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return width;",
+                "line_number": 24,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.width",
+                    "line_number": 24,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 24,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Rectangle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "width",
+                        "line_number": 24,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "getHeight",
+          "full_name": "com.example.geometry.Rectangle.getHeight:double()",
+          "signature": "double()",
+          "code": "public double getHeight()",
+          "line_start": 27,
+          "line_end": 29,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 27
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 27,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return height;",
+                "line_number": 28,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.fieldAccess",
+                    "code": "this.height",
+                    "line_number": 28,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.fieldAccess",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "this",
+                        "code": "this",
+                        "line_number": 28,
+                        "column_number": 16,
+                        "type_full_name": "com.example.geometry.Rectangle",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "FIELD_IDENTIFIER",
+                        "code": "height",
+                        "line_number": 28,
+                        "column_number": 16,
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "area",
+          "full_name": "com.example.geometry.Rectangle.area:double()",
+          "signature": "double()",
+          "code": "public double area()",
+          "line_start": 32,
+          "line_end": 34,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 31
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 32
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 32,
+            "column_number": 26,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return width * height;",
+                "line_number": 33,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "width * height",
+                    "line_number": 33,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.width",
+                        "line_number": 33,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 33,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Rectangle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "width",
+                            "line_number": 33,
+                            "column_number": 16,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.height",
+                        "line_number": 33,
+                        "column_number": 24,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 33,
+                            "column_number": 24,
+                            "type_full_name": "com.example.geometry.Rectangle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "height",
+                            "line_number": 33,
+                            "column_number": 24,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "perimeter",
+          "full_name": "com.example.geometry.Rectangle.perimeter:double()",
+          "signature": "double()",
+          "code": "public double perimeter()",
+          "line_start": 37,
+          "line_end": 39,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "full_name": "java.lang.Override",
+              "line": 36
+            }
+          ],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 37
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 37,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return 2 * (width + height);",
+                "line_number": 38,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.multiplication",
+                    "code": "2 * (width + height)",
+                    "line_number": 38,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.multiplication",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "LITERAL",
+                        "code": "2",
+                        "line_number": 38,
+                        "column_number": 16,
+                        "type_full_name": "int",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.addition",
+                        "code": "width + height",
+                        "line_number": 38,
+                        "column_number": 21,
+                        "method_full_name": "<operator>.addition",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.width",
+                            "line_number": 38,
+                            "column_number": 21,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 38,
+                                "column_number": 21,
+                                "type_full_name": "com.example.geometry.Rectangle",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "width",
+                                "line_number": 38,
+                                "column_number": 21,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.fieldAccess",
+                            "code": "this.height",
+                            "line_number": 38,
+                            "column_number": 29,
+                            "method_full_name": "<operator>.fieldAccess",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "this",
+                                "code": "this",
+                                "line_number": 38,
+                                "column_number": 29,
+                                "type_full_name": "com.example.geometry.Rectangle",
+                                "order": 1,
+                                "argument_index": 1
+                              },
+                              {
+                                "kind": "FIELD_IDENTIFIER",
+                                "code": "height",
+                                "line_number": 38,
+                                "column_number": 29,
+                                "order": 2,
+                                "argument_index": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "diagonal",
+          "full_name": "com.example.geometry.Rectangle.diagonal:double()",
+          "signature": "double()",
+          "code": "public double diagonal()",
+          "line_start": 41,
+          "line_end": 43,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "double",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 41
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 41,
+            "column_number": 30,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return Math.sqrt(width * width + height * height);",
+                "line_number": 42,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "sqrt",
+                    "code": "Math.sqrt(width * width + height * height)",
+                    "line_number": 42,
+                    "column_number": 16,
+                    "method_full_name": "java.lang.Math.sqrt:double(double)",
+                    "type_full_name": "double",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "Math",
+                        "code": "Math",
+                        "line_number": 42,
+                        "column_number": 16,
+                        "type_full_name": "java.lang.Math",
+                        "order": 1,
+                        "argument_index": 0
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.addition",
+                        "code": "width * width + height * height",
+                        "line_number": 42,
+                        "column_number": 26,
+                        "method_full_name": "<operator>.addition",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "width * width",
+                            "line_number": 42,
+                            "column_number": 26,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.width",
+                                "line_number": 42,
+                                "column_number": 26,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 42,
+                                    "column_number": 26,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "width",
+                                    "line_number": 42,
+                                    "column_number": 26,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.width",
+                                "line_number": 42,
+                                "column_number": 34,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 42,
+                                    "column_number": 34,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "width",
+                                    "line_number": 42,
+                                    "column_number": 34,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.multiplication",
+                            "code": "height * height",
+                            "line_number": 42,
+                            "column_number": 42,
+                            "method_full_name": "<operator>.multiplication",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.height",
+                                "line_number": 42,
+                                "column_number": 42,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 42,
+                                    "column_number": 42,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "height",
+                                    "line_number": 42,
+                                    "column_number": 42,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.height",
+                                "line_number": 42,
+                                "column_number": 51,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 42,
+                                    "column_number": 51,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "height",
+                                    "line_number": 42,
+                                    "column_number": 51,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "contains",
+          "full_name": "com.example.geometry.Rectangle.contains:boolean(com.example.geometry.Point)",
+          "signature": "boolean(com.example.geometry.Point)",
+          "code": "public boolean contains(Point p)",
+          "line_start": 45,
+          "line_end": 49,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 45
+            },
+            {
+              "name": "p",
+              "type": "com.example.geometry.Point",
+              "index": 1,
+              "varargs": false,
+              "line": 45
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 45,
+            "column_number": 38,
+            "order": 3,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "LOCAL",
+                "name": "insideX",
+                "code": "boolean insideX",
+                "line_number": 46,
+                "column_number": 9,
+                "type_full_name": "boolean",
+                "order": 1
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "boolean insideX = p.getX() >= topLeft.getX() && p.getX() <= topLeft.getX() + width",
+                "line_number": 46,
+                "column_number": 17,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "boolean",
+                "order": 2,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "insideX",
+                    "code": "insideX",
+                    "line_number": 46,
+                    "column_number": 17,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "p.getX() >= topLeft.getX() && p.getX() <= topLeft.getX() + width",
+                    "line_number": 46,
+                    "column_number": 27,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.greaterEqualsThan",
+                        "code": "p.getX() >= topLeft.getX()",
+                        "line_number": 46,
+                        "column_number": 27,
+                        "method_full_name": "<operator>.greaterEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "getX",
+                            "code": "p.getX()",
+                            "line_number": 46,
+                            "column_number": 27,
+                            "method_full_name": "com.example.geometry.Point.getX:double()",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "p",
+                                "code": "p",
+                                "line_number": 46,
+                                "column_number": 27,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "getX",
+                            "code": "this.topLeft.getX()",
+                            "line_number": 46,
+                            "column_number": 39,
+                            "method_full_name": "com.example.geometry.Point.getX:double()",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.topLeft",
+                                "line_number": 46,
+                                "column_number": 39,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 46,
+                                    "column_number": 39,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "topLeft",
+                                    "line_number": 46,
+                                    "column_number": 39,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessEqualsThan",
+                        "code": "p.getX() <= topLeft.getX() + width",
+                        "line_number": 46,
+                        "column_number": 57,
+                        "method_full_name": "<operator>.lessEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "getX",
+                            "code": "p.getX()",
+                            "line_number": 46,
+                            "column_number": 57,
+                            "method_full_name": "com.example.geometry.Point.getX:double()",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "p",
+                                "code": "p",
+                                "line_number": 46,
+                                "column_number": 57,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.addition",
+                            "code": "topLeft.getX() + width",
+                            "line_number": 46,
+                            "column_number": 69,
+                            "method_full_name": "<operator>.addition",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "getX",
+                                "code": "this.topLeft.getX()",
+                                "line_number": 46,
+                                "column_number": 69,
+                                "method_full_name": "com.example.geometry.Point.getX:double()",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.topLeft",
+                                    "line_number": 46,
+                                    "column_number": 69,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 0,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 46,
+                                        "column_number": 69,
+                                        "type_full_name": "com.example.geometry.Rectangle",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "topLeft",
+                                        "line_number": 46,
+                                        "column_number": 69,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.width",
+                                "line_number": 46,
+                                "column_number": 86,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 46,
+                                    "column_number": 86,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "width",
+                                    "line_number": 46,
+                                    "column_number": 86,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "LOCAL",
+                "name": "insideY",
+                "code": "boolean insideY",
+                "line_number": 47,
+                "column_number": 9,
+                "type_full_name": "boolean",
+                "order": 3
+              },
+              {
+                "kind": "CALL",
+                "name": "<operator>.assignment",
+                "code": "boolean insideY = p.getY() <= topLeft.getY() && p.getY() >= topLeft.getY() - height",
+                "line_number": 47,
+                "column_number": 17,
+                "method_full_name": "<operator>.assignment",
+                "type_full_name": "boolean",
+                "order": 4,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "IDENTIFIER",
+                    "name": "insideY",
+                    "code": "insideY",
+                    "line_number": 47,
+                    "column_number": 17,
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1
+                  },
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "p.getY() <= topLeft.getY() && p.getY() >= topLeft.getY() - height",
+                    "line_number": 47,
+                    "column_number": 27,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 2,
+                    "argument_index": 2,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.lessEqualsThan",
+                        "code": "p.getY() <= topLeft.getY()",
+                        "line_number": 47,
+                        "column_number": 27,
+                        "method_full_name": "<operator>.lessEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "getY",
+                            "code": "p.getY()",
+                            "line_number": 47,
+                            "column_number": 27,
+                            "method_full_name": "com.example.geometry.Point.getY:double()",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "p",
+                                "code": "p",
+                                "line_number": 47,
+                                "column_number": 27,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "getY",
+                            "code": "this.topLeft.getY()",
+                            "line_number": 47,
+                            "column_number": 39,
+                            "method_full_name": "com.example.geometry.Point.getY:double()",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.topLeft",
+                                "line_number": 47,
+                                "column_number": 39,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 47,
+                                    "column_number": 39,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "topLeft",
+                                    "line_number": 47,
+                                    "column_number": 39,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.greaterEqualsThan",
+                        "code": "p.getY() >= topLeft.getY() - height",
+                        "line_number": 47,
+                        "column_number": 57,
+                        "method_full_name": "<operator>.greaterEqualsThan",
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "CALL",
+                            "name": "getY",
+                            "code": "p.getY()",
+                            "line_number": 47,
+                            "column_number": 57,
+                            "method_full_name": "com.example.geometry.Point.getY:double()",
+                            "type_full_name": "double",
+                            "order": 1,
+                            "argument_index": 1,
+                            "children": [
+                              {
+                                "kind": "IDENTIFIER",
+                                "name": "p",
+                                "code": "p",
+                                "line_number": 47,
+                                "column_number": 57,
+                                "type_full_name": "com.example.geometry.Point",
+                                "order": 1,
+                                "argument_index": 0
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "CALL",
+                            "name": "<operator>.subtraction",
+                            "code": "topLeft.getY() - height",
+                            "line_number": 47,
+                            "column_number": 69,
+                            "method_full_name": "<operator>.subtraction",
+                            "type_full_name": "double",
+                            "order": 2,
+                            "argument_index": 2,
+                            "children": [
+                              {
+                                "kind": "CALL",
+                                "name": "getY",
+                                "code": "this.topLeft.getY()",
+                                "line_number": 47,
+                                "column_number": 69,
+                                "method_full_name": "com.example.geometry.Point.getY:double()",
+                                "type_full_name": "double",
+                                "order": 1,
+                                "argument_index": 1,
+                                "children": [
+                                  {
+                                    "kind": "CALL",
+                                    "name": "<operator>.fieldAccess",
+                                    "code": "this.topLeft",
+                                    "line_number": 47,
+                                    "column_number": 69,
+                                    "method_full_name": "<operator>.fieldAccess",
+                                    "type_full_name": "com.example.geometry.Point",
+                                    "order": 1,
+                                    "argument_index": 0,
+                                    "children": [
+                                      {
+                                        "kind": "IDENTIFIER",
+                                        "name": "this",
+                                        "code": "this",
+                                        "line_number": 47,
+                                        "column_number": 69,
+                                        "type_full_name": "com.example.geometry.Rectangle",
+                                        "order": 1,
+                                        "argument_index": 1
+                                      },
+                                      {
+                                        "kind": "FIELD_IDENTIFIER",
+                                        "code": "topLeft",
+                                        "line_number": 47,
+                                        "column_number": 69,
+                                        "order": 2,
+                                        "argument_index": 2
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "CALL",
+                                "name": "<operator>.fieldAccess",
+                                "code": "this.height",
+                                "line_number": 47,
+                                "column_number": 86,
+                                "method_full_name": "<operator>.fieldAccess",
+                                "type_full_name": "double",
+                                "order": 2,
+                                "argument_index": 2,
+                                "children": [
+                                  {
+                                    "kind": "IDENTIFIER",
+                                    "name": "this",
+                                    "code": "this",
+                                    "line_number": 47,
+                                    "column_number": 86,
+                                    "type_full_name": "com.example.geometry.Rectangle",
+                                    "order": 1,
+                                    "argument_index": 1
+                                  },
+                                  {
+                                    "kind": "FIELD_IDENTIFIER",
+                                    "code": "height",
+                                    "line_number": 47,
+                                    "column_number": 86,
+                                    "order": 2,
+                                    "argument_index": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "RETURN",
+                "code": "return insideX && insideY;",
+                "line_number": 48,
+                "column_number": 9,
+                "order": 5,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.logicalAnd",
+                    "code": "insideX && insideY",
+                    "line_number": 48,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.logicalAnd",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "insideX",
+                        "code": "insideX",
+                        "line_number": 48,
+                        "column_number": 16,
+                        "type_full_name": "boolean",
+                        "order": 1,
+                        "argument_index": 1
+                      },
+                      {
+                        "kind": "IDENTIFIER",
+                        "name": "insideY",
+                        "code": "insideY",
+                        "line_number": 48,
+                        "column_number": 27,
+                        "type_full_name": "boolean",
+                        "order": 2,
+                        "argument_index": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "isSquare",
+          "full_name": "com.example.geometry.Rectangle.isSquare:boolean()",
+          "signature": "boolean()",
+          "code": "public boolean isSquare()",
+          "line_start": 51,
+          "line_end": 53,
+          "modifiers": [
+            "public",
+            "virtual"
+          ],
+          "annotations": [],
+          "return_type": "boolean",
+          "parameters": [
+            {
+              "name": "this",
+              "type": "com.example.geometry.Rectangle",
+              "index": 0,
+              "varargs": false,
+              "line": 51
+            }
+          ],
+          "body": {
+            "kind": "BLOCK",
+            "line_number": 51,
+            "column_number": 31,
+            "order": 2,
+            "argument_index": -1,
+            "children": [
+              {
+                "kind": "RETURN",
+                "code": "return width == height;",
+                "line_number": 52,
+                "column_number": 9,
+                "order": 1,
+                "argument_index": -1,
+                "children": [
+                  {
+                    "kind": "CALL",
+                    "name": "<operator>.equals",
+                    "code": "width == height",
+                    "line_number": 52,
+                    "column_number": 16,
+                    "method_full_name": "<operator>.equals",
+                    "type_full_name": "boolean",
+                    "order": 1,
+                    "argument_index": 1,
+                    "children": [
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.width",
+                        "line_number": 52,
+                        "column_number": 16,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 1,
+                        "argument_index": 1,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 52,
+                            "column_number": 16,
+                            "type_full_name": "com.example.geometry.Rectangle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "width",
+                            "line_number": 52,
+                            "column_number": 16,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "CALL",
+                        "name": "<operator>.fieldAccess",
+                        "code": "this.height",
+                        "line_number": 52,
+                        "column_number": 25,
+                        "method_full_name": "<operator>.fieldAccess",
+                        "type_full_name": "double",
+                        "order": 2,
+                        "argument_index": 2,
+                        "children": [
+                          {
+                            "kind": "IDENTIFIER",
+                            "name": "this",
+                            "code": "this",
+                            "line_number": 52,
+                            "column_number": 25,
+                            "type_full_name": "com.example.geometry.Rectangle",
+                            "order": 1,
+                            "argument_index": 1
+                          },
+                          {
+                            "kind": "FIELD_IDENTIFIER",
+                            "code": "height",
+                            "line_number": 52,
+                            "column_number": 25,
+                            "order": 2,
+                            "argument_index": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "nested_types": []
+    }
+  ]
+}

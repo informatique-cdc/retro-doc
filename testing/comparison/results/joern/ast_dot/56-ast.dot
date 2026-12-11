@@ -1,0 +1,86 @@
+digraph "largest" {  
+node [shape="rect"];  
+"107374182456" [label = <METHOD, 24<BR/>largest> ]
+"111669149770" [label = <PARAM, 24<BR/>List&lt;? extends Shape&gt; shapes> ]
+"25769803879" [label = <BLOCK, 24<BR/>&lt;empty&gt;> ]
+"47244640283" [label = <CONTROL_STRUCTURE, 25<BR/>IF<BR/>if (shapes.isEmpty())> ]
+"30064771722" [label = <isEmpty, 25<BR/>shapes.isEmpty()> ]
+"68719477222" [label = <IDENTIFIER, 25<BR/>shapes<BR/>shapes.isEmpty()> ]
+"25769803880" [label = <BLOCK, 25<BR/>&lt;empty&gt;> ]
+"141733920808" [label = <RETURN, 26<BR/>return null;> ]
+"90194313386" [label = <LITERAL, 26<BR/>null<BR/>return null;> ]
+"94489280589" [label = <LOCAL, 28<BR/>Shape best: com.example.geometry.Shape> ]
+"30064771723" [label = <&lt;operator&gt;.assignment, 28<BR/>Shape best = shapes.get(0)> ]
+"68719477223" [label = <IDENTIFIER, 28<BR/>best<BR/>Shape best = shapes.get(0)> ]
+"30064771724" [label = <get, 28<BR/>shapes.get(0)> ]
+"68719477224" [label = <IDENTIFIER, 28<BR/>shapes<BR/>shapes.get(0)> ]
+"90194313387" [label = <LITERAL, 28<BR/>0<BR/>shapes.get(0)> ]
+"94489280590" [label = <LOCAL, 29<BR/>$iterLocal1: java.util.Iterator> ]
+"30064771725" [label = <&lt;operator&gt;.assignment, 29<BR/>shapes> ]
+"68719477225" [label = <IDENTIFIER, 29<BR/>$iterLocal1<BR/>shapes> ]
+"30064771726" [label = <iterator, 29<BR/>shapes> ]
+"68719477226" [label = <IDENTIFIER, 29<BR/>shapes> ]
+"47244640284" [label = <CONTROL_STRUCTURE, 29<BR/>WHILE<BR/>FOR> ]
+"30064771727" [label = <hasNext, 29<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"68719477227" [label = <IDENTIFIER, 29<BR/>$iterLocal1<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"25769803881" [label = <BLOCK, 29<BR/>&lt;empty&gt;> ]
+"94489280591" [label = <LOCAL, 29<BR/>s: com.example.geometry.Shape> ]
+"30064771728" [label = <&lt;operator&gt;.assignment, 29<BR/>&lt;empty&gt;> ]
+"68719477228" [label = <IDENTIFIER, 29<BR/>s<BR/>&lt;empty&gt;> ]
+"30064771729" [label = <next, 29<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"68719477229" [label = <IDENTIFIER, 29<BR/>$iterLocal1<BR/>for (Shape s : shapes) { if (s.isLargerThan...> ]
+"47244640285" [label = <CONTROL_STRUCTURE, 30<BR/>IF<BR/>if (s.isLargerThan(best))> ]
+"30064771730" [label = <isLargerThan, 30<BR/>s.isLargerThan(best)> ]
+"68719477230" [label = <IDENTIFIER, 30<BR/>s<BR/>s.isLargerThan(best)> ]
+"68719477231" [label = <IDENTIFIER, 30<BR/>best<BR/>s.isLargerThan(best)> ]
+"25769803882" [label = <BLOCK, 30<BR/>&lt;empty&gt;> ]
+"30064771731" [label = <&lt;operator&gt;.assignment, 31<BR/>best = s> ]
+"68719477232" [label = <IDENTIFIER, 31<BR/>best<BR/>best = s> ]
+"68719477233" [label = <IDENTIFIER, 31<BR/>s<BR/>best = s> ]
+"141733920809" [label = <RETURN, 34<BR/>return best;> ]
+"68719477234" [label = <IDENTIFIER, 34<BR/>best<BR/>return best;> ]
+"128849019025" [label = <MODIFIER, 24<BR/>PUBLIC> ]
+"128849019026" [label = <MODIFIER, 24<BR/>STATIC> ]
+"124554051640" [label = <METHOD_RETURN, 24<BR/>com.example.geometry.Shape> ]
+  "107374182456" -> "111669149770" 
+  "107374182456" -> "25769803879" 
+  "107374182456" -> "128849019025" 
+  "107374182456" -> "128849019026" 
+  "107374182456" -> "124554051640" 
+  "25769803879" -> "47244640283" 
+  "25769803879" -> "94489280589" 
+  "25769803879" -> "30064771723" 
+  "25769803879" -> "94489280590" 
+  "25769803879" -> "30064771725" 
+  "25769803879" -> "47244640284" 
+  "25769803879" -> "141733920809" 
+  "47244640283" -> "30064771722" 
+  "47244640283" -> "25769803880" 
+  "30064771722" -> "68719477222" 
+  "25769803880" -> "141733920808" 
+  "141733920808" -> "90194313386" 
+  "30064771723" -> "68719477223" 
+  "30064771723" -> "30064771724" 
+  "30064771724" -> "68719477224" 
+  "30064771724" -> "90194313387" 
+  "30064771725" -> "68719477225" 
+  "30064771725" -> "30064771726" 
+  "30064771726" -> "68719477226" 
+  "47244640284" -> "30064771727" 
+  "47244640284" -> "25769803881" 
+  "30064771727" -> "68719477227" 
+  "25769803881" -> "94489280591" 
+  "25769803881" -> "30064771728" 
+  "25769803881" -> "47244640285" 
+  "30064771728" -> "68719477228" 
+  "30064771728" -> "30064771729" 
+  "30064771729" -> "68719477229" 
+  "47244640285" -> "30064771730" 
+  "47244640285" -> "25769803882" 
+  "30064771730" -> "68719477230" 
+  "30064771730" -> "68719477231" 
+  "25769803882" -> "30064771731" 
+  "30064771731" -> "68719477232" 
+  "30064771731" -> "68719477233" 
+  "141733920809" -> "68719477234" 
+}

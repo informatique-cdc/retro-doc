@@ -1,0 +1,33 @@
+{
+  "method": "com.example.geometry.Shape.area:double()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "abstract double area()",
+      "line": 8,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "RET",
+      "line": 8,
+      "column": 5,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "metrics": {
+    "nodes_count": 2,
+    "edges_count": 1,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

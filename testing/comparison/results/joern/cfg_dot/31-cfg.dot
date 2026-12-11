@@ -1,0 +1,55 @@
+digraph "equals" {  
+node [shape="rect"];  
+"30064771485" [label = <&lt;operator&gt;.assignment, 69<BR/>Point p = (Point) obj> ]
+"141733920790" [label = <RETURN, 70<BR/>return Double.compare(x, p.x) == 0 &amp;&amp; Double.co...> ]
+"30064771482" [label = <&lt;operator&gt;.equals, 63<BR/>this == obj> ]
+"30064771483" [label = <&lt;operator&gt;.logicalNot, 66<BR/>!(obj instanceof Point)> ]
+"30064771486" [label = <&lt;operator&gt;.cast, 69<BR/>(Point) obj> ]
+"30064771487" [label = <&lt;operator&gt;.logicalAnd, 70<BR/>Double.compare(x, p.x) == 0 &amp;&amp; Double.compare(y...> ]
+"141733920788" [label = <RETURN, 64<BR/>return true;> ]
+"30064771484" [label = <&lt;operator&gt;.instanceOf, 66<BR/>obj instanceof Point> ]
+"141733920789" [label = <RETURN, 67<BR/>return false;> ]
+"176093659140" [label = <TYPE_REF, 69<BR/>Point> ]
+"30064771488" [label = <&lt;operator&gt;.equals, 70<BR/>Double.compare(x, p.x) == 0> ]
+"30064771492" [label = <&lt;operator&gt;.equals, 70<BR/>Double.compare(y, p.y) == 0> ]
+"176093659139" [label = <TYPE_REF, 66<BR/>Point> ]
+"30064771489" [label = <compare, 70<BR/>Double.compare(x, p.x)> ]
+"30064771493" [label = <compare, 70<BR/>Double.compare(y, p.y)> ]
+"30064771490" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.x> ]
+"30064771491" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>p.x> ]
+"30064771494" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.y> ]
+"30064771495" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>p.y> ]
+"55834574938" [label = <FIELD_IDENTIFIER, 70<BR/>x> ]
+"55834574939" [label = <FIELD_IDENTIFIER, 70<BR/>x> ]
+"55834574940" [label = <FIELD_IDENTIFIER, 70<BR/>y> ]
+"55834574941" [label = <FIELD_IDENTIFIER, 70<BR/>y> ]
+"107374182431" [label = <METHOD, 62<BR/>equals> ]
+"124554051615" [label = <METHOD_RETURN, 62<BR/>boolean> ]
+  "30064771485" -> "55834574938" 
+  "141733920790" -> "124554051615" 
+  "30064771482" -> "141733920788" 
+  "30064771482" -> "176093659139" 
+  "30064771483" -> "141733920789" 
+  "30064771483" -> "176093659140" 
+  "30064771486" -> "30064771485" 
+  "30064771487" -> "141733920790" 
+  "141733920788" -> "124554051615" 
+  "30064771484" -> "30064771483" 
+  "141733920789" -> "124554051615" 
+  "176093659140" -> "30064771486" 
+  "30064771488" -> "30064771487" 
+  "30064771488" -> "55834574940" 
+  "30064771492" -> "30064771487" 
+  "176093659139" -> "30064771484" 
+  "30064771489" -> "30064771488" 
+  "30064771493" -> "30064771492" 
+  "30064771490" -> "55834574939" 
+  "30064771491" -> "30064771489" 
+  "30064771494" -> "55834574941" 
+  "30064771495" -> "30064771493" 
+  "55834574938" -> "30064771490" 
+  "55834574939" -> "30064771491" 
+  "55834574940" -> "30064771494" 
+  "55834574941" -> "30064771495" 
+  "107374182431" -> "30064771482" 
+}

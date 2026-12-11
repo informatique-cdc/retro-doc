@@ -1,0 +1,34 @@
+digraph "multiply" {  
+node [shape="rect"];  
+"141733920833" [label = <RETURN, 50<BR/>return new Fraction(this.numerator * other.nume...> ]
+"30064772034" [label = <&lt;operator&gt;.assignment, 50<BR/>$obj1 = new Fraction(this.numerator * other.num...> ]
+"30064772036" [label = <&lt;init&gt;, 50<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"30064772035" [label = <&lt;operator&gt;.alloc, 50<BR/>new Fraction(this.numerator * other.numerator, ...> ]
+"30064772037" [label = <&lt;operator&gt;.multiplication, 50<BR/>this.numerator * other.numerator> ]
+"30064772040" [label = <&lt;operator&gt;.multiplication, 50<BR/>this.denominator * other.denominator> ]
+"30064772038" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>this.numerator> ]
+"30064772039" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>other.numerator> ]
+"30064772041" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>this.denominator> ]
+"30064772042" [label = <&lt;operator&gt;.fieldAccess, 50<BR/>other.denominator> ]
+"55834575048" [label = <FIELD_IDENTIFIER, 50<BR/>numerator> ]
+"55834575049" [label = <FIELD_IDENTIFIER, 50<BR/>numerator> ]
+"55834575050" [label = <FIELD_IDENTIFIER, 50<BR/>denominator> ]
+"55834575051" [label = <FIELD_IDENTIFIER, 50<BR/>denominator> ]
+"107374182486" [label = <METHOD, 49<BR/>multiply> ]
+"124554051670" [label = <METHOD_RETURN, 49<BR/>com.example.math.Fraction> ]
+  "141733920833" -> "124554051670" 
+  "30064772034" -> "55834575048" 
+  "30064772036" -> "141733920833" 
+  "30064772035" -> "30064772034" 
+  "30064772037" -> "55834575050" 
+  "30064772040" -> "30064772036" 
+  "30064772038" -> "55834575049" 
+  "30064772039" -> "30064772037" 
+  "30064772041" -> "55834575051" 
+  "30064772042" -> "30064772040" 
+  "55834575048" -> "30064772038" 
+  "55834575049" -> "30064772039" 
+  "55834575050" -> "30064772041" 
+  "55834575051" -> "30064772042" 
+  "107374182486" -> "30064772035" 
+}

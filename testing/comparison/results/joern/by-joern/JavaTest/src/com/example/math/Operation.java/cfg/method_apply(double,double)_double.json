@@ -1,0 +1,1093 @@
+{
+  "method": "com.example.math.Operation.apply:double(double,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public double apply(double a, double b)",
+      "line": 24,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 26,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "JUMP_TARGET",
+      "label": "ADD",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 27,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "FIELD_IDENTIFIER",
+      "label": "ADD",
+      "line": 27,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "Operation.ADD",
+      "line": 27,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 6,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 28,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 28,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 28,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "CALL",
+      "label": "a + b",
+      "line": 28,
+      "column": 26,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "result = a + b",
+      "line": 28,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 11,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 29,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 12,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 51,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "RETURN",
+      "label": "return result;",
+      "line": 51,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 14,
+      "type": "exit",
+      "label": "RET",
+      "line": 24,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "JUMP_TARGET",
+      "label": "SUBTRACT",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 16,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 30,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 17,
+      "type": "FIELD_IDENTIFIER",
+      "label": "SUBTRACT",
+      "line": 30,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 18,
+      "type": "CALL",
+      "label": "Operation.SUBTRACT",
+      "line": 30,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 19,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 31,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 20,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 31,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 21,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 31,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 22,
+      "type": "CALL",
+      "label": "a - b",
+      "line": 31,
+      "column": 26,
+      "method_full_name": "<operator>.subtraction"
+    },
+    {
+      "id": 23,
+      "type": "CALL",
+      "label": "result = a - b",
+      "line": 31,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 24,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 32,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 25,
+      "type": "JUMP_TARGET",
+      "label": "MULTIPLY",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 26,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 33,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 27,
+      "type": "FIELD_IDENTIFIER",
+      "label": "MULTIPLY",
+      "line": 33,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 28,
+      "type": "CALL",
+      "label": "Operation.MULTIPLY",
+      "line": 33,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 29,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 34,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 30,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 34,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 31,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 34,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 32,
+      "type": "CALL",
+      "label": "a * b",
+      "line": 34,
+      "column": 26,
+      "method_full_name": "<operator>.multiplication"
+    },
+    {
+      "id": 33,
+      "type": "CALL",
+      "label": "result = a * b",
+      "line": 34,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 34,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 35,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 35,
+      "type": "JUMP_TARGET",
+      "label": "DIVIDE",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 36,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 36,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 37,
+      "type": "FIELD_IDENTIFIER",
+      "label": "DIVIDE",
+      "line": 36,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 38,
+      "type": "CALL",
+      "label": "Operation.DIVIDE",
+      "line": 36,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 39,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 37,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 40,
+      "type": "LITERAL",
+      "label": "0",
+      "line": 37,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 41,
+      "type": "CALL",
+      "label": "b == 0",
+      "line": 37,
+      "column": 21,
+      "method_full_name": "<operator>.equals"
+    },
+    {
+      "id": 42,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 38,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 43,
+      "type": "CALL",
+      "label": "new ArithmeticException(\"Division par zéro\")",
+      "line": 38,
+      "column": 27,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 44,
+      "type": "CALL",
+      "label": "$obj0 = new ArithmeticException(\"Division par zéro\")",
+      "line": 38,
+      "column": 27,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 45,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 38,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 46,
+      "type": "LITERAL",
+      "label": "\"Division par zéro\"",
+      "line": 38,
+      "column": 51,
+      "method_full_name": null
+    },
+    {
+      "id": 47,
+      "type": "CALL",
+      "label": "new ArithmeticException(\"Division par zéro\")",
+      "line": 38,
+      "column": null,
+      "method_full_name": "java.lang.ArithmeticException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 48,
+      "type": "IDENTIFIER",
+      "label": "$obj0",
+      "line": 38,
+      "column": 27,
+      "method_full_name": null
+    },
+    {
+      "id": 49,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new ArithmeticException(\"Division par zéro\");",
+      "line": 38,
+      "column": 21,
+      "method_full_name": null
+    },
+    {
+      "id": 50,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 40,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 51,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 40,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 52,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 40,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 53,
+      "type": "CALL",
+      "label": "a / b",
+      "line": 40,
+      "column": 26,
+      "method_full_name": "<operator>.division"
+    },
+    {
+      "id": 54,
+      "type": "CALL",
+      "label": "result = a / b",
+      "line": 40,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 55,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 41,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 56,
+      "type": "JUMP_TARGET",
+      "label": "MODULO",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 57,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 42,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 58,
+      "type": "FIELD_IDENTIFIER",
+      "label": "MODULO",
+      "line": 42,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 59,
+      "type": "CALL",
+      "label": "Operation.MODULO",
+      "line": 42,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 60,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 43,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 61,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 43,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 62,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 43,
+      "column": 30,
+      "method_full_name": null
+    },
+    {
+      "id": 63,
+      "type": "CALL",
+      "label": "a % b",
+      "line": 43,
+      "column": 26,
+      "method_full_name": "<operator>.modulo"
+    },
+    {
+      "id": 64,
+      "type": "CALL",
+      "label": "result = a % b",
+      "line": 43,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 65,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 44,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 66,
+      "type": "JUMP_TARGET",
+      "label": "POWER",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 67,
+      "type": "TYPE_REF",
+      "label": "Operation",
+      "line": 45,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 68,
+      "type": "FIELD_IDENTIFIER",
+      "label": "POWER",
+      "line": 45,
+      "column": 18,
+      "method_full_name": null
+    },
+    {
+      "id": 69,
+      "type": "CALL",
+      "label": "Operation.POWER",
+      "line": 45,
+      "column": 18,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 70,
+      "type": "IDENTIFIER",
+      "label": "result",
+      "line": 46,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 71,
+      "type": "IDENTIFIER",
+      "label": "Math",
+      "line": 46,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 72,
+      "type": "IDENTIFIER",
+      "label": "a",
+      "line": 46,
+      "column": 35,
+      "method_full_name": null
+    },
+    {
+      "id": 73,
+      "type": "IDENTIFIER",
+      "label": "b",
+      "line": 46,
+      "column": 38,
+      "method_full_name": null
+    },
+    {
+      "id": 74,
+      "type": "CALL",
+      "label": "Math.pow(a, b)",
+      "line": 46,
+      "column": 26,
+      "method_full_name": "java.lang.Math.pow:double(double,double)"
+    },
+    {
+      "id": 75,
+      "type": "CALL",
+      "label": "result = Math.pow(a, b)",
+      "line": 46,
+      "column": 17,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 76,
+      "type": "CONTROL_STRUCTURE",
+      "label": "break;",
+      "line": 47,
+      "column": 17,
+      "method_full_name": null
+    },
+    {
+      "id": 77,
+      "type": "JUMP_TARGET",
+      "label": "default",
+      "line": null,
+      "column": null,
+      "method_full_name": null
+    },
+    {
+      "id": 78,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 49,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 79,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Opération inconnue : \" + this)",
+      "line": 49,
+      "column": 23,
+      "method_full_name": "<operator>.alloc"
+    },
+    {
+      "id": 80,
+      "type": "CALL",
+      "label": "$obj1 = new IllegalStateException(\"Opération inconnue : \" + this)",
+      "line": 49,
+      "column": 23,
+      "method_full_name": "<operator>.assignment"
+    },
+    {
+      "id": 81,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 49,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 82,
+      "type": "LITERAL",
+      "label": "\"Opération inconnue : \"",
+      "line": 49,
+      "column": 49,
+      "method_full_name": null
+    },
+    {
+      "id": 83,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 49,
+      "column": 75,
+      "method_full_name": null
+    },
+    {
+      "id": 84,
+      "type": "CALL",
+      "label": "\"Opération inconnue : \" + this",
+      "line": 49,
+      "column": 49,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 85,
+      "type": "CALL",
+      "label": "new IllegalStateException(\"Opération inconnue : \" + this)",
+      "line": 49,
+      "column": null,
+      "method_full_name": "java.lang.IllegalStateException.<init>:void(java.lang.String)"
+    },
+    {
+      "id": 86,
+      "type": "IDENTIFIER",
+      "label": "$obj1",
+      "line": 49,
+      "column": 23,
+      "method_full_name": null
+    },
+    {
+      "id": 87,
+      "type": "CONTROL_STRUCTURE",
+      "label": "throw new IllegalStateException(\"Opération inconnue : \" + this);",
+      "line": 49,
+      "column": 17,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 15
+    },
+    {
+      "from": 1,
+      "to": 25
+    },
+    {
+      "from": 1,
+      "to": 35
+    },
+    {
+      "from": 1,
+      "to": 56
+    },
+    {
+      "from": 1,
+      "to": 66
+    },
+    {
+      "from": 1,
+      "to": 77
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 12
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 12
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 39,
+      "to": 40
+    },
+    {
+      "from": 40,
+      "to": 41
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 41,
+      "to": 50
+    },
+    {
+      "from": 42,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 49,
+      "to": 14
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 52,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 12
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 60,
+      "to": 61
+    },
+    {
+      "from": 61,
+      "to": 62
+    },
+    {
+      "from": 62,
+      "to": 63
+    },
+    {
+      "from": 63,
+      "to": 64
+    },
+    {
+      "from": 64,
+      "to": 65
+    },
+    {
+      "from": 65,
+      "to": 12
+    },
+    {
+      "from": 66,
+      "to": 67
+    },
+    {
+      "from": 67,
+      "to": 68
+    },
+    {
+      "from": 68,
+      "to": 69
+    },
+    {
+      "from": 69,
+      "to": 70
+    },
+    {
+      "from": 70,
+      "to": 71
+    },
+    {
+      "from": 71,
+      "to": 72
+    },
+    {
+      "from": 72,
+      "to": 73
+    },
+    {
+      "from": 73,
+      "to": 74
+    },
+    {
+      "from": 74,
+      "to": 75
+    },
+    {
+      "from": 75,
+      "to": 76
+    },
+    {
+      "from": 76,
+      "to": 12
+    },
+    {
+      "from": 77,
+      "to": 78
+    },
+    {
+      "from": 78,
+      "to": 79
+    },
+    {
+      "from": 79,
+      "to": 80
+    },
+    {
+      "from": 80,
+      "to": 81
+    },
+    {
+      "from": 81,
+      "to": 82
+    },
+    {
+      "from": 82,
+      "to": 83
+    },
+    {
+      "from": 83,
+      "to": 84
+    },
+    {
+      "from": 84,
+      "to": 85
+    },
+    {
+      "from": 85,
+      "to": 86
+    },
+    {
+      "from": 86,
+      "to": 87
+    },
+    {
+      "from": 87,
+      "to": 14
+    }
+  ],
+  "metrics": {
+    "nodes_count": 88,
+    "edges_count": 94,
+    "cyclomatic_complexity": 8,
+    "branch_nodes": 2
+  }
+}

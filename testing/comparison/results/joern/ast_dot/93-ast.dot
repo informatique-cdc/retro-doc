@@ -1,0 +1,58 @@
+digraph "toString" {  
+node [shape="rect"];  
+"107374182493" [label = <METHOD, 93<BR/>toString> ]
+"111669149828" [label = <PARAM, 93<BR/>this> ]
+"25769803965" [label = <BLOCK, 93<BR/>&lt;empty&gt;> ]
+"141733920842" [label = <RETURN, 94<BR/>return denominator == 1 ? String.valueOf(numera...> ]
+"30064772094" [label = <&lt;operator&gt;.conditional, 94<BR/>denominator == 1 ? String.valueOf(numerator) : ...> ]
+"30064772095" [label = <&lt;operator&gt;.equals, 94<BR/>denominator == 1> ]
+"30064772096" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.denominator> ]
+"68719477539" [label = <IDENTIFIER, 94<BR/>this<BR/>denominator == 1> ]
+"55834575071" [label = <FIELD_IDENTIFIER, 94<BR/>denominator> ]
+"90194313437" [label = <LITERAL, 94<BR/>1<BR/>denominator == 1> ]
+"30064772097" [label = <valueOf, 94<BR/>String.valueOf(numerator)> ]
+"68719477540" [label = <IDENTIFIER, 94<BR/>String<BR/>String.valueOf(numerator)> ]
+"30064772098" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.numerator> ]
+"68719477541" [label = <IDENTIFIER, 94<BR/>this<BR/>String.valueOf(numerator)> ]
+"55834575072" [label = <FIELD_IDENTIFIER, 94<BR/>numerator> ]
+"30064772099" [label = <&lt;operator&gt;.addition, 94<BR/>numerator + &quot;/&quot; + denominator> ]
+"30064772100" [label = <&lt;operator&gt;.addition, 94<BR/>numerator + &quot;/&quot;> ]
+"30064772101" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.numerator> ]
+"68719477542" [label = <IDENTIFIER, 94<BR/>this<BR/>numerator + &quot;/&quot;> ]
+"55834575073" [label = <FIELD_IDENTIFIER, 94<BR/>numerator> ]
+"90194313438" [label = <LITERAL, 94<BR/>&quot;/&quot;<BR/>numerator + &quot;/&quot;> ]
+"30064772102" [label = <&lt;operator&gt;.fieldAccess, 94<BR/>this.denominator> ]
+"68719477543" [label = <IDENTIFIER, 94<BR/>this<BR/>numerator + &quot;/&quot; + denominator> ]
+"55834575074" [label = <FIELD_IDENTIFIER, 94<BR/>denominator> ]
+"128849019129" [label = <MODIFIER, 92<BR/>PUBLIC> ]
+"128849019130" [label = <MODIFIER, 92<BR/>VIRTUAL> ]
+"16" [label = <ANNOTATION, 92<BR/>@Override> ]
+"124554051677" [label = <METHOD_RETURN, 93<BR/>java.lang.String> ]
+  "107374182493" -> "111669149828" 
+  "107374182493" -> "25769803965" 
+  "107374182493" -> "128849019129" 
+  "107374182493" -> "128849019130" 
+  "107374182493" -> "16" 
+  "107374182493" -> "124554051677" 
+  "25769803965" -> "141733920842" 
+  "141733920842" -> "30064772094" 
+  "30064772094" -> "30064772095" 
+  "30064772094" -> "30064772097" 
+  "30064772094" -> "30064772099" 
+  "30064772095" -> "30064772096" 
+  "30064772095" -> "90194313437" 
+  "30064772096" -> "68719477539" 
+  "30064772096" -> "55834575071" 
+  "30064772097" -> "68719477540" 
+  "30064772097" -> "30064772098" 
+  "30064772098" -> "68719477541" 
+  "30064772098" -> "55834575072" 
+  "30064772099" -> "30064772100" 
+  "30064772099" -> "30064772102" 
+  "30064772100" -> "30064772101" 
+  "30064772100" -> "90194313438" 
+  "30064772101" -> "68719477542" 
+  "30064772101" -> "55834575073" 
+  "30064772102" -> "68719477543" 
+  "30064772102" -> "55834575074" 
+}

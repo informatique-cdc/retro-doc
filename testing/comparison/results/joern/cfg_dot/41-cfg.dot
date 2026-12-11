@@ -1,0 +1,8 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771652" [label = <&lt;init&gt;, 10<BR/>this(&quot;Rectangle&quot;, topLeft, width, height);> ]
+"107374182441" [label = <METHOD, 9<BR/>&lt;init&gt;> ]
+"124554051625" [label = <METHOD_RETURN, 9<BR/>void> ]
+  "30064771652" -> "124554051625" 
+  "107374182441" -> "30064771652" 
+}

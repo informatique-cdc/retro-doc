@@ -1,0 +1,18 @@
+digraph "&lt;init&gt;" {  
+node [shape="rect"];  
+"30064771414" [label = <&lt;operator&gt;.assignment, 14<BR/>this.x = x> ]
+"30064771416" [label = <&lt;operator&gt;.assignment, 15<BR/>this.y = y> ]
+"30064771415" [label = <&lt;operator&gt;.fieldAccess, 14<BR/>this.x> ]
+"30064771417" [label = <&lt;operator&gt;.fieldAccess, 15<BR/>this.y> ]
+"55834574915" [label = <FIELD_IDENTIFIER, 14<BR/>x> ]
+"55834574916" [label = <FIELD_IDENTIFIER, 15<BR/>y> ]
+"107374182423" [label = <METHOD, 13<BR/>&lt;init&gt;> ]
+"124554051607" [label = <METHOD_RETURN, 13<BR/>void> ]
+  "30064771414" -> "55834574916" 
+  "30064771416" -> "124554051607" 
+  "30064771415" -> "30064771414" 
+  "30064771417" -> "30064771416" 
+  "55834574915" -> "30064771415" 
+  "55834574916" -> "30064771417" 
+  "107374182423" -> "55834574915" 
+}

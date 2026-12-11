@@ -1,0 +1,116 @@
+digraph "power" {  
+node [shape="rect"];  
+"107374182500" [label = <METHOD, 80<BR/>power> ]
+"111669149837" [label = <PARAM, 80<BR/>long base> ]
+"111669149838" [label = <PARAM, 80<BR/>int exponent> ]
+"25769803986" [label = <BLOCK, 80<BR/>&lt;empty&gt;> ]
+"47244640330" [label = <CONTROL_STRUCTURE, 81<BR/>IF<BR/>if (exponent &lt; 0)> ]
+"30064772148" [label = <&lt;operator&gt;.lessThan, 81<BR/>exponent &lt; 0> ]
+"68719477599" [label = <IDENTIFIER, 81<BR/>exponent<BR/>exponent &lt; 0> ]
+"90194313465" [label = <LITERAL, 81<BR/>0<BR/>exponent &lt; 0> ]
+"25769803987" [label = <BLOCK, 81<BR/>&lt;empty&gt;> ]
+"47244640331" [label = <CONTROL_STRUCTURE, 82<BR/>THROW<BR/>throw new IllegalArgumentException(&quot;exposant n&eacute;...> ]
+"25769803988" [label = <BLOCK, 82<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"94489280649" [label = <LOCAL, 82<BR/>$obj1: java.lang.IllegalArgumentException> ]
+"30064772149" [label = <&lt;operator&gt;.assignment, 82<BR/>$obj1 = new IllegalArgumentException(&quot;exposant ...> ]
+"68719477600" [label = <IDENTIFIER, 82<BR/>$obj1<BR/>$obj1 = new IllegalArgumentException(&quot;exposant ...> ]
+"30064772150" [label = <&lt;operator&gt;.alloc, 82<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"30064772151" [label = <&lt;init&gt;, 82<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"68719477601" [label = <IDENTIFIER, 82<BR/>$obj1<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"90194313466" [label = <LITERAL, 82<BR/>&quot;exposant n&eacute;gatif&quot;<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"68719477602" [label = <IDENTIFIER, 82<BR/>$obj1<BR/>new IllegalArgumentException(&quot;exposant n&eacute;gatif&quot;)> ]
+"94489280650" [label = <LOCAL, 84<BR/>long result: long> ]
+"30064772152" [label = <&lt;operator&gt;.assignment, 84<BR/>long result = 1> ]
+"68719477603" [label = <IDENTIFIER, 84<BR/>result<BR/>long result = 1> ]
+"90194313467" [label = <LITERAL, 84<BR/>1<BR/>long result = 1> ]
+"94489280651" [label = <LOCAL, 85<BR/>long b: long> ]
+"30064772153" [label = <&lt;operator&gt;.assignment, 85<BR/>long b = base> ]
+"68719477604" [label = <IDENTIFIER, 85<BR/>b<BR/>long b = base> ]
+"68719477605" [label = <IDENTIFIER, 85<BR/>base<BR/>long b = base> ]
+"94489280652" [label = <LOCAL, 86<BR/>int e: int> ]
+"30064772154" [label = <&lt;operator&gt;.assignment, 86<BR/>int e = exponent> ]
+"68719477606" [label = <IDENTIFIER, 86<BR/>e<BR/>int e = exponent> ]
+"68719477607" [label = <IDENTIFIER, 86<BR/>exponent<BR/>int e = exponent> ]
+"47244640332" [label = <CONTROL_STRUCTURE, 87<BR/>WHILE<BR/>while (e &gt; 0)> ]
+"30064772155" [label = <&lt;operator&gt;.greaterThan, 87<BR/>e &gt; 0> ]
+"68719477608" [label = <IDENTIFIER, 87<BR/>e<BR/>e &gt; 0> ]
+"90194313468" [label = <LITERAL, 87<BR/>0<BR/>e &gt; 0> ]
+"25769803989" [label = <BLOCK, 87<BR/>&lt;empty&gt;> ]
+"47244640333" [label = <CONTROL_STRUCTURE, 88<BR/>IF<BR/>if ((e &amp; 1) == 1)> ]
+"30064772156" [label = <&lt;operator&gt;.equals, 88<BR/>(e &amp; 1) == 1> ]
+"30064772157" [label = <&lt;operator&gt;.and, 88<BR/>e &amp; 1> ]
+"68719477609" [label = <IDENTIFIER, 88<BR/>e<BR/>e &amp; 1> ]
+"90194313469" [label = <LITERAL, 88<BR/>1<BR/>e &amp; 1> ]
+"90194313470" [label = <LITERAL, 88<BR/>1<BR/>(e &amp; 1) == 1> ]
+"25769803990" [label = <BLOCK, 88<BR/>&lt;empty&gt;> ]
+"30064772158" [label = <&lt;operator&gt;.assignmentMultiplication, 89<BR/>result *= b> ]
+"68719477610" [label = <IDENTIFIER, 89<BR/>result<BR/>result *= b> ]
+"68719477611" [label = <IDENTIFIER, 89<BR/>b<BR/>result *= b> ]
+"30064772159" [label = <&lt;operator&gt;.assignmentMultiplication, 91<BR/>b *= b> ]
+"68719477612" [label = <IDENTIFIER, 91<BR/>b<BR/>b *= b> ]
+"68719477613" [label = <IDENTIFIER, 91<BR/>b<BR/>b *= b> ]
+"30064772160" [label = <&lt;operators&gt;.assignmentArithmeticShiftRight, 92<BR/>e &gt;&gt;= 1> ]
+"68719477614" [label = <IDENTIFIER, 92<BR/>e<BR/>e &gt;&gt;= 1> ]
+"90194313471" [label = <LITERAL, 92<BR/>1<BR/>e &gt;&gt;= 1> ]
+"141733920855" [label = <RETURN, 94<BR/>return result;> ]
+"68719477615" [label = <IDENTIFIER, 94<BR/>result<BR/>return result;> ]
+"128849019147" [label = <MODIFIER, 80<BR/>PUBLIC> ]
+"128849019148" [label = <MODIFIER, 80<BR/>STATIC> ]
+"124554051684" [label = <METHOD_RETURN, 80<BR/>long> ]
+  "107374182500" -> "111669149837" 
+  "107374182500" -> "111669149838" 
+  "107374182500" -> "25769803986" 
+  "107374182500" -> "128849019147" 
+  "107374182500" -> "128849019148" 
+  "107374182500" -> "124554051684" 
+  "25769803986" -> "47244640330" 
+  "25769803986" -> "94489280650" 
+  "25769803986" -> "30064772152" 
+  "25769803986" -> "94489280651" 
+  "25769803986" -> "30064772153" 
+  "25769803986" -> "94489280652" 
+  "25769803986" -> "30064772154" 
+  "25769803986" -> "47244640332" 
+  "25769803986" -> "141733920855" 
+  "47244640330" -> "30064772148" 
+  "47244640330" -> "25769803987" 
+  "30064772148" -> "68719477599" 
+  "30064772148" -> "90194313465" 
+  "25769803987" -> "47244640331" 
+  "47244640331" -> "25769803988" 
+  "25769803988" -> "94489280649" 
+  "25769803988" -> "30064772149" 
+  "25769803988" -> "30064772151" 
+  "25769803988" -> "68719477602" 
+  "30064772149" -> "68719477600" 
+  "30064772149" -> "30064772150" 
+  "30064772151" -> "68719477601" 
+  "30064772151" -> "90194313466" 
+  "30064772152" -> "68719477603" 
+  "30064772152" -> "90194313467" 
+  "30064772153" -> "68719477604" 
+  "30064772153" -> "68719477605" 
+  "30064772154" -> "68719477606" 
+  "30064772154" -> "68719477607" 
+  "47244640332" -> "30064772155" 
+  "47244640332" -> "25769803989" 
+  "30064772155" -> "68719477608" 
+  "30064772155" -> "90194313468" 
+  "25769803989" -> "47244640333" 
+  "25769803989" -> "30064772159" 
+  "25769803989" -> "30064772160" 
+  "47244640333" -> "30064772156" 
+  "47244640333" -> "25769803990" 
+  "30064772156" -> "30064772157" 
+  "30064772156" -> "90194313470" 
+  "30064772157" -> "68719477609" 
+  "30064772157" -> "90194313469" 
+  "25769803990" -> "30064772158" 
+  "30064772158" -> "68719477610" 
+  "30064772158" -> "68719477611" 
+  "30064772159" -> "68719477612" 
+  "30064772159" -> "68719477613" 
+  "30064772160" -> "68719477614" 
+  "30064772160" -> "90194313471" 
+  "141733920855" -> "68719477615" 
+}

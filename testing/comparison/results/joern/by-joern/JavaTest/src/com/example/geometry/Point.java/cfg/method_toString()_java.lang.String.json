@@ -1,0 +1,201 @@
+{
+  "method": "com.example.geometry.Point.toString:java.lang.String()",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public String toString()",
+      "line": 79,
+      "column": 19,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "LITERAL",
+      "label": "\"(\"",
+      "line": 80,
+      "column": 16,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 80,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "FIELD_IDENTIFIER",
+      "label": "x",
+      "line": 80,
+      "column": 22,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "CALL",
+      "label": "this.x",
+      "line": 80,
+      "column": 22,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 5,
+      "type": "CALL",
+      "label": "\"(\" + x",
+      "line": 80,
+      "column": 16,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 6,
+      "type": "LITERAL",
+      "label": "\", \"",
+      "line": 80,
+      "column": 26,
+      "method_full_name": null
+    },
+    {
+      "id": 7,
+      "type": "CALL",
+      "label": "\"(\" + x + \", \"",
+      "line": 80,
+      "column": 16,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 8,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 80,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 9,
+      "type": "FIELD_IDENTIFIER",
+      "label": "y",
+      "line": 80,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 10,
+      "type": "CALL",
+      "label": "this.y",
+      "line": 80,
+      "column": 33,
+      "method_full_name": "<operator>.fieldAccess"
+    },
+    {
+      "id": 11,
+      "type": "CALL",
+      "label": "\"(\" + x + \", \" + y",
+      "line": 80,
+      "column": 16,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 12,
+      "type": "LITERAL",
+      "label": "\")\"",
+      "line": 80,
+      "column": 37,
+      "method_full_name": null
+    },
+    {
+      "id": 13,
+      "type": "CALL",
+      "label": "\"(\" + x + \", \" + y + \")\"",
+      "line": 80,
+      "column": 16,
+      "method_full_name": "<operator>.addition"
+    },
+    {
+      "id": 14,
+      "type": "RETURN",
+      "label": "return \"(\" + x + \", \" + y + \")\";",
+      "line": 80,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 15,
+      "type": "exit",
+      "label": "RET",
+      "line": 79,
+      "column": 12,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    }
+  ],
+  "metrics": {
+    "nodes_count": 16,
+    "edges_count": 15,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

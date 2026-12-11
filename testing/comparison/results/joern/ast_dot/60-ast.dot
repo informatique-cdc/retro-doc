@@ -1,0 +1,30 @@
+digraph "&lt;lambda&gt;0" {  
+node [shape="rect"];  
+"107374182460" [label = <METHOD, 45<BR/>&lt;lambda&gt;0> ]
+"111669149774" [label = <PARAM, 45<BR/>java.lang.Object s> ]
+"25769803893" [label = <BLOCK, 45<BR/>&lt;empty&gt;> ]
+"94489280599" [label = <LOCAL, 45<BR/>minArea: double> ]
+"141733920813" [label = <RETURN, 45<BR/>return s.area() &gt; minArea;> ]
+"30064771759" [label = <&lt;operator&gt;.greaterThan, 45<BR/>s.area() &gt; minArea> ]
+"30064771760" [label = <area, 45<BR/>s.area()> ]
+"68719477263" [label = <IDENTIFIER, 45<BR/>s<BR/>s.area()> ]
+"68719477264" [label = <IDENTIFIER, 45<BR/>minArea<BR/>s.area() &gt; minArea> ]
+"124554051644" [label = <METHOD_RETURN, 45<BR/>boolean> ]
+"128849019033" [label = <MODIFIER, 45<BR/>VIRTUAL> ]
+"128849019034" [label = <MODIFIER, 45<BR/>STATIC> ]
+"128849019035" [label = <MODIFIER, 45<BR/>PRIVATE> ]
+"128849019036" [label = <MODIFIER, 45<BR/>LAMBDA> ]
+  "107374182460" -> "111669149774" 
+  "107374182460" -> "25769803893" 
+  "107374182460" -> "124554051644" 
+  "107374182460" -> "128849019033" 
+  "107374182460" -> "128849019034" 
+  "107374182460" -> "128849019035" 
+  "107374182460" -> "128849019036" 
+  "25769803893" -> "94489280599" 
+  "25769803893" -> "141733920813" 
+  "141733920813" -> "30064771759" 
+  "30064771759" -> "30064771760" 
+  "30064771759" -> "68719477264" 
+  "30064771760" -> "68719477263" 
+}

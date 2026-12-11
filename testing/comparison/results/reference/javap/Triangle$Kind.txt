@@ -1,0 +1,197 @@
+  Compiled from "Triangle.java"
+public final class com.example.geometry.Triangle$Kind extends java.lang.Enum<com.example.geometry.Triangle$Kind>
+  minor version: 0
+  major version: 65
+  flags: (0x4031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER, ACC_ENUM
+  this_class: #1                          // com/example/geometry/Triangle$Kind
+  super_class: #23                        // java/lang/Enum
+  interfaces: 0, fields: 4, methods: 5, attributes: 4
+Constant pool:
+   #1 = Class              #2             // com/example/geometry/Triangle$Kind
+   #2 = Utf8               com/example/geometry/Triangle$Kind
+   #3 = Fieldref           #1.#4          // com/example/geometry/Triangle$Kind.EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+   #4 = NameAndType        #5:#6          // EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+   #5 = Utf8               EQUILATERAL
+   #6 = Utf8               Lcom/example/geometry/Triangle$Kind;
+   #7 = Fieldref           #1.#8          // com/example/geometry/Triangle$Kind.ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+   #8 = NameAndType        #9:#6          // ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+   #9 = Utf8               ISOSCELES
+  #10 = Fieldref           #1.#11         // com/example/geometry/Triangle$Kind.SCALENE:Lcom/example/geometry/Triangle$Kind;
+  #11 = NameAndType        #12:#6         // SCALENE:Lcom/example/geometry/Triangle$Kind;
+  #12 = Utf8               SCALENE
+  #13 = Fieldref           #1.#14         // com/example/geometry/Triangle$Kind.$VALUES:[Lcom/example/geometry/Triangle$Kind;
+  #14 = NameAndType        #15:#16        // $VALUES:[Lcom/example/geometry/Triangle$Kind;
+  #15 = Utf8               $VALUES
+  #16 = Utf8               [Lcom/example/geometry/Triangle$Kind;
+  #17 = Methodref          #18.#19        // "[Lcom/example/geometry/Triangle$Kind;".clone:()Ljava/lang/Object;
+  #18 = Class              #16            // "[Lcom/example/geometry/Triangle$Kind;"
+  #19 = NameAndType        #20:#21        // clone:()Ljava/lang/Object;
+  #20 = Utf8               clone
+  #21 = Utf8               ()Ljava/lang/Object;
+  #22 = Methodref          #23.#24        // java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+  #23 = Class              #25            // java/lang/Enum
+  #24 = NameAndType        #26:#27        // valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+  #25 = Utf8               java/lang/Enum
+  #26 = Utf8               valueOf
+  #27 = Utf8               (Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+  #28 = Methodref          #23.#29        // java/lang/Enum."<init>":(Ljava/lang/String;I)V
+  #29 = NameAndType        #30:#31        // "<init>":(Ljava/lang/String;I)V
+  #30 = Utf8               <init>
+  #31 = Utf8               (Ljava/lang/String;I)V
+  #32 = String             #5             // EQUILATERAL
+  #33 = Methodref          #1.#29         // com/example/geometry/Triangle$Kind."<init>":(Ljava/lang/String;I)V
+  #34 = String             #9             // ISOSCELES
+  #35 = String             #12            // SCALENE
+  #36 = Methodref          #1.#37         // com/example/geometry/Triangle$Kind.$values:()[Lcom/example/geometry/Triangle$Kind;
+  #37 = NameAndType        #38:#39        // $values:()[Lcom/example/geometry/Triangle$Kind;
+  #38 = Utf8               $values
+  #39 = Utf8               ()[Lcom/example/geometry/Triangle$Kind;
+  #40 = Utf8               values
+  #41 = Utf8               Code
+  #42 = Utf8               LineNumberTable
+  #43 = Utf8               (Ljava/lang/String;)Lcom/example/geometry/Triangle$Kind;
+  #44 = Utf8               LocalVariableTable
+  #45 = Utf8               name
+  #46 = Utf8               Ljava/lang/String;
+  #47 = Utf8               MethodParameters
+  #48 = Utf8               this
+  #49 = Utf8               $enum$name
+  #50 = Utf8               $enum$ordinal
+  #51 = Utf8               Signature
+  #52 = Utf8               ()V
+  #53 = Utf8               <clinit>
+  #54 = Utf8               Ljava/lang/Enum<Lcom/example/geometry/Triangle$Kind;>;
+  #55 = Utf8               SourceFile
+  #56 = Utf8               Triangle.java
+  #57 = Utf8               NestHost
+  #58 = Class              #59            // com/example/geometry/Triangle
+  #59 = Utf8               com/example/geometry/Triangle
+  #60 = Utf8               InnerClasses
+  #61 = Utf8               Kind
+{
+  public static final com.example.geometry.Triangle$Kind EQUILATERAL;
+    descriptor: Lcom/example/geometry/Triangle$Kind;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.geometry.Triangle$Kind ISOSCELES;
+    descriptor: Lcom/example/geometry/Triangle$Kind;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  public static final com.example.geometry.Triangle$Kind SCALENE;
+    descriptor: Lcom/example/geometry/Triangle$Kind;
+    flags: (0x4019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL, ACC_ENUM
+
+  private static final com.example.geometry.Triangle$Kind[] $VALUES;
+    descriptor: [Lcom/example/geometry/Triangle$Kind;
+    flags: (0x101a) ACC_PRIVATE, ACC_STATIC, ACC_FINAL, ACC_SYNTHETIC
+
+  public static com.example.geometry.Triangle$Kind[] values();
+    descriptor: ()[Lcom/example/geometry/Triangle$Kind;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=0, args_size=0
+         0: getstatic     #13                 // Field $VALUES:[Lcom/example/geometry/Triangle$Kind;
+         3: invokevirtual #17                 // Method "[Lcom/example/geometry/Triangle$Kind;".clone:()Ljava/lang/Object;
+         6: checkcast     #18                 // class "[Lcom/example/geometry/Triangle$Kind;"
+         9: areturn
+      LineNumberTable:
+        line 5: 0
+
+  public static com.example.geometry.Triangle$Kind valueOf(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcom/example/geometry/Triangle$Kind;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: ldc           #1                  // class com/example/geometry/Triangle$Kind
+         2: aload_0
+         3: invokestatic  #22                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+         6: checkcast     #1                  // class com/example/geometry/Triangle$Kind
+         9: areturn
+      LineNumberTable:
+        line 5: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      10     0  name   Ljava/lang/String;
+    MethodParameters:
+      Name                           Flags
+      name                           mandated
+
+  private com.example.geometry.Triangle$Kind();
+    descriptor: (Ljava/lang/String;I)V
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=3, locals=3, args_size=3
+         0: aload_0
+         1: aload_1
+         2: iload_2
+         3: invokespecial #28                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+         6: return
+      LineNumberTable:
+        line 5: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       7     0  this   Lcom/example/geometry/Triangle$Kind;
+    MethodParameters:
+      Name                           Flags
+      $enum$name                     synthetic
+      $enum$ordinal                  synthetic
+    Signature: #52                          // ()V
+
+  private static com.example.geometry.Triangle$Kind[] $values();
+    descriptor: ()[Lcom/example/geometry/Triangle$Kind;
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=0, args_size=0
+         0: iconst_3
+         1: anewarray     #1                  // class com/example/geometry/Triangle$Kind
+         4: dup
+         5: iconst_0
+         6: getstatic     #3                  // Field EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+         9: aastore
+        10: dup
+        11: iconst_1
+        12: getstatic     #7                  // Field ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+        15: aastore
+        16: dup
+        17: iconst_2
+        18: getstatic     #10                 // Field SCALENE:Lcom/example/geometry/Triangle$Kind;
+        21: aastore
+        22: areturn
+      LineNumberTable:
+        line 5: 0
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=4, locals=0, args_size=0
+         0: new           #1                  // class com/example/geometry/Triangle$Kind
+         3: dup
+         4: ldc           #32                 // String EQUILATERAL
+         6: iconst_0
+         7: invokespecial #33                 // Method "<init>":(Ljava/lang/String;I)V
+        10: putstatic     #3                  // Field EQUILATERAL:Lcom/example/geometry/Triangle$Kind;
+        13: new           #1                  // class com/example/geometry/Triangle$Kind
+        16: dup
+        17: ldc           #34                 // String ISOSCELES
+        19: iconst_1
+        20: invokespecial #33                 // Method "<init>":(Ljava/lang/String;I)V
+        23: putstatic     #7                  // Field ISOSCELES:Lcom/example/geometry/Triangle$Kind;
+        26: new           #1                  // class com/example/geometry/Triangle$Kind
+        29: dup
+        30: ldc           #35                 // String SCALENE
+        32: iconst_2
+        33: invokespecial #33                 // Method "<init>":(Ljava/lang/String;I)V
+        36: putstatic     #10                 // Field SCALENE:Lcom/example/geometry/Triangle$Kind;
+        39: invokestatic  #36                 // Method $values:()[Lcom/example/geometry/Triangle$Kind;
+        42: putstatic     #13                 // Field $VALUES:[Lcom/example/geometry/Triangle$Kind;
+        45: return
+      LineNumberTable:
+        line 6: 0
+        line 5: 39
+}
+Signature: #54                          // Ljava/lang/Enum<Lcom/example/geometry/Triangle$Kind;>;
+SourceFile: "Triangle.java"
+NestHost: class com/example/geometry/Triangle
+InnerClasses:
+  public static final #61= #1 of #58;     // Kind=class com/example/geometry/Triangle$Kind of class com/example/geometry/Triangle

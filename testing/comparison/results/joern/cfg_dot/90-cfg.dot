@@ -1,0 +1,42 @@
+digraph "compareTo" {  
+node [shape="rect"];  
+"30064772067" [label = <&lt;operator&gt;.assignment, 70<BR/>long left = (long) this.numerator * other.denom...> ]
+"30064772072" [label = <&lt;operator&gt;.assignment, 71<BR/>long right = (long) other.numerator * this.deno...> ]
+"141733920837" [label = <RETURN, 72<BR/>return Long.compare(left, right);> ]
+"30064772068" [label = <&lt;operator&gt;.multiplication, 70<BR/>(long) this.numerator * other.denominator> ]
+"30064772073" [label = <&lt;operator&gt;.multiplication, 71<BR/>(long) other.numerator * this.denominator> ]
+"30064772077" [label = <compare, 72<BR/>Long.compare(left, right)> ]
+"30064772069" [label = <&lt;operator&gt;.cast, 70<BR/>(long) this.numerator> ]
+"30064772071" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>other.denominator> ]
+"30064772074" [label = <&lt;operator&gt;.cast, 71<BR/>(long) other.numerator> ]
+"30064772076" [label = <&lt;operator&gt;.fieldAccess, 71<BR/>this.denominator> ]
+"176093659157" [label = <TYPE_REF, 70<BR/>long> ]
+"30064772070" [label = <&lt;operator&gt;.fieldAccess, 70<BR/>this.numerator> ]
+"55834575062" [label = <FIELD_IDENTIFIER, 70<BR/>denominator> ]
+"176093659158" [label = <TYPE_REF, 71<BR/>long> ]
+"30064772075" [label = <&lt;operator&gt;.fieldAccess, 71<BR/>other.numerator> ]
+"55834575064" [label = <FIELD_IDENTIFIER, 71<BR/>denominator> ]
+"55834575061" [label = <FIELD_IDENTIFIER, 70<BR/>numerator> ]
+"55834575063" [label = <FIELD_IDENTIFIER, 71<BR/>numerator> ]
+"107374182490" [label = <METHOD, 69<BR/>compareTo> ]
+"124554051674" [label = <METHOD_RETURN, 69<BR/>int> ]
+  "30064772067" -> "176093659158" 
+  "30064772072" -> "30064772077" 
+  "141733920837" -> "124554051674" 
+  "30064772068" -> "30064772067" 
+  "30064772073" -> "30064772072" 
+  "30064772077" -> "141733920837" 
+  "30064772069" -> "55834575062" 
+  "30064772071" -> "30064772068" 
+  "30064772074" -> "55834575064" 
+  "30064772076" -> "30064772073" 
+  "176093659157" -> "55834575061" 
+  "30064772070" -> "30064772069" 
+  "55834575062" -> "30064772071" 
+  "176093659158" -> "55834575063" 
+  "30064772075" -> "30064772074" 
+  "55834575064" -> "30064772076" 
+  "55834575061" -> "30064772070" 
+  "55834575063" -> "30064772075" 
+  "107374182490" -> "176093659157" 
+}

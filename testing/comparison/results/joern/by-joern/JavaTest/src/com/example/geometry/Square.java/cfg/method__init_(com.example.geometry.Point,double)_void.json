@@ -1,0 +1,105 @@
+{
+  "method": "com.example.geometry.Square.<init>:void(com.example.geometry.Point,double)",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "public Square(Point topLeft, double side)",
+      "line": 8,
+      "column": 12,
+      "method_full_name": null
+    },
+    {
+      "id": 1,
+      "type": "IDENTIFIER",
+      "label": "this",
+      "line": 9,
+      "column": 9,
+      "method_full_name": null
+    },
+    {
+      "id": 2,
+      "type": "LITERAL",
+      "label": "\"Carré\"",
+      "line": 9,
+      "column": 15,
+      "method_full_name": null
+    },
+    {
+      "id": 3,
+      "type": "IDENTIFIER",
+      "label": "topLeft",
+      "line": 9,
+      "column": 24,
+      "method_full_name": null
+    },
+    {
+      "id": 4,
+      "type": "IDENTIFIER",
+      "label": "side",
+      "line": 9,
+      "column": 33,
+      "method_full_name": null
+    },
+    {
+      "id": 5,
+      "type": "IDENTIFIER",
+      "label": "side",
+      "line": 9,
+      "column": 39,
+      "method_full_name": null
+    },
+    {
+      "id": 6,
+      "type": "CALL",
+      "label": "super(\"Carré\", topLeft, side, side);",
+      "line": 9,
+      "column": 9,
+      "method_full_name": "com.example.geometry.Rectangle.<init>:void(java.lang.String,com.example.geometry.Point,double,double)"
+    },
+    {
+      "id": 7,
+      "type": "exit",
+      "label": "RET",
+      "line": 8,
+      "column": 5,
+      "method_full_name": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 7,
+    "cyclomatic_complexity": 1,
+    "branch_nodes": 0
+  }
+}

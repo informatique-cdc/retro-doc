@@ -1,0 +1,22 @@
+digraph "getRows" {  
+node [shape="rect"];  
+"107374182509" [label = <METHOD, 38<BR/>getRows> ]
+"111669149855" [label = <PARAM, 38<BR/>this> ]
+"25769804013" [label = <BLOCK, 38<BR/>&lt;empty&gt;> ]
+"141733920863" [label = <RETURN, 39<BR/>return rows;> ]
+"30064772236" [label = <&lt;operator&gt;.fieldAccess, 39<BR/>this.rows> ]
+"68719477702" [label = <IDENTIFIER, 39<BR/>this<BR/>return rows;> ]
+"55834575086" [label = <FIELD_IDENTIFIER, 39<BR/>rows> ]
+"128849019172" [label = <MODIFIER, 38<BR/>PUBLIC> ]
+"128849019173" [label = <MODIFIER, 38<BR/>VIRTUAL> ]
+"124554051693" [label = <METHOD_RETURN, 38<BR/>int> ]
+  "107374182509" -> "111669149855" 
+  "107374182509" -> "25769804013" 
+  "107374182509" -> "128849019172" 
+  "107374182509" -> "128849019173" 
+  "107374182509" -> "124554051693" 
+  "25769804013" -> "141733920863" 
+  "141733920863" -> "30064772236" 
+  "30064772236" -> "68719477702" 
+  "30064772236" -> "55834575086" 
+}

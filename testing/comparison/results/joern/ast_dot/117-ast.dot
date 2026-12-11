@@ -1,0 +1,188 @@
+digraph "minor" {  
+node [shape="rect"];  
+"107374182517" [label = <METHOD, 111<BR/>minor> ]
+"111669149867" [label = <PARAM, 111<BR/>this> ]
+"111669149868" [label = <PARAM, 111<BR/>int excludedRow> ]
+"111669149869" [label = <PARAM, 111<BR/>int excludedCol> ]
+"25769804043" [label = <BLOCK, 111<BR/>&lt;empty&gt;> ]
+"94489280679" [label = <LOCAL, 112<BR/>Matrix result: com.example.math.Matrix> ]
+"30064772372" [label = <&lt;operator&gt;.assignment, 112<BR/>Matrix result = new Matrix(rows - 1, cols - 1)> ]
+"68719477806" [label = <IDENTIFIER, 112<BR/>result<BR/>Matrix result = new Matrix(rows - 1, cols - 1)> ]
+"30064772373" [label = <&lt;operator&gt;.alloc, 112<BR/>new Matrix(rows - 1, cols - 1)> ]
+"30064772374" [label = <&lt;init&gt;, 112<BR/>new Matrix(rows - 1, cols - 1)> ]
+"68719477807" [label = <IDENTIFIER, 112<BR/>result<BR/>new Matrix(rows - 1, cols - 1)> ]
+"30064772375" [label = <&lt;operator&gt;.subtraction, 112<BR/>rows - 1> ]
+"30064772376" [label = <&lt;operator&gt;.fieldAccess, 112<BR/>this.rows> ]
+"68719477808" [label = <IDENTIFIER, 112<BR/>this<BR/>rows - 1> ]
+"55834575124" [label = <FIELD_IDENTIFIER, 112<BR/>rows> ]
+"90194313519" [label = <LITERAL, 112<BR/>1<BR/>rows - 1> ]
+"30064772377" [label = <&lt;operator&gt;.subtraction, 112<BR/>cols - 1> ]
+"30064772378" [label = <&lt;operator&gt;.fieldAccess, 112<BR/>this.cols> ]
+"68719477809" [label = <IDENTIFIER, 112<BR/>this<BR/>cols - 1> ]
+"55834575125" [label = <FIELD_IDENTIFIER, 112<BR/>cols> ]
+"90194313520" [label = <LITERAL, 112<BR/>1<BR/>cols - 1> ]
+"94489280680" [label = <LOCAL, 113<BR/>int r: int> ]
+"30064772379" [label = <&lt;operator&gt;.assignment, 113<BR/>int r = 0> ]
+"68719477810" [label = <IDENTIFIER, 113<BR/>r<BR/>int r = 0> ]
+"90194313521" [label = <LITERAL, 113<BR/>0<BR/>int r = 0> ]
+"47244640359" [label = <CONTROL_STRUCTURE, 114<BR/>FOR<BR/>for (int i = 0; i &lt; rows; i++)> ]
+"25769804044" [label = <BLOCK, 114<BR/>&lt;empty&gt;> ]
+"94489280681" [label = <LOCAL, 114<BR/>int i: int> ]
+"30064772380" [label = <&lt;operator&gt;.assignment, 114<BR/>int i = 0> ]
+"68719477811" [label = <IDENTIFIER, 114<BR/>i<BR/>int i = 0> ]
+"90194313522" [label = <LITERAL, 114<BR/>0<BR/>int i = 0> ]
+"30064772381" [label = <&lt;operator&gt;.lessThan, 114<BR/>i &lt; rows> ]
+"68719477812" [label = <IDENTIFIER, 114<BR/>i<BR/>i &lt; rows> ]
+"30064772382" [label = <&lt;operator&gt;.fieldAccess, 114<BR/>this.rows> ]
+"68719477813" [label = <IDENTIFIER, 114<BR/>this<BR/>i &lt; rows> ]
+"55834575126" [label = <FIELD_IDENTIFIER, 114<BR/>rows> ]
+"30064772383" [label = <&lt;operator&gt;.postIncrement, 114<BR/>i++> ]
+"68719477814" [label = <IDENTIFIER, 114<BR/>i<BR/>i++> ]
+"25769804045" [label = <BLOCK, 114<BR/>&lt;empty&gt;> ]
+"47244640360" [label = <CONTROL_STRUCTURE, 115<BR/>IF<BR/>if (i == excludedRow)> ]
+"30064772384" [label = <&lt;operator&gt;.equals, 115<BR/>i == excludedRow> ]
+"68719477815" [label = <IDENTIFIER, 115<BR/>i<BR/>i == excludedRow> ]
+"68719477816" [label = <IDENTIFIER, 115<BR/>excludedRow<BR/>i == excludedRow> ]
+"25769804046" [label = <BLOCK, 115<BR/>&lt;empty&gt;> ]
+"47244640361" [label = <CONTROL_STRUCTURE, 116<BR/>CONTINUE<BR/>continue;> ]
+"94489280682" [label = <LOCAL, 118<BR/>int c: int> ]
+"30064772385" [label = <&lt;operator&gt;.assignment, 118<BR/>int c = 0> ]
+"68719477817" [label = <IDENTIFIER, 118<BR/>c<BR/>int c = 0> ]
+"90194313523" [label = <LITERAL, 118<BR/>0<BR/>int c = 0> ]
+"47244640362" [label = <CONTROL_STRUCTURE, 119<BR/>FOR<BR/>for (int j = 0; j &lt; cols; j++)> ]
+"25769804047" [label = <BLOCK, 119<BR/>&lt;empty&gt;> ]
+"94489280683" [label = <LOCAL, 119<BR/>int j: int> ]
+"30064772386" [label = <&lt;operator&gt;.assignment, 119<BR/>int j = 0> ]
+"68719477818" [label = <IDENTIFIER, 119<BR/>j<BR/>int j = 0> ]
+"90194313524" [label = <LITERAL, 119<BR/>0<BR/>int j = 0> ]
+"30064772387" [label = <&lt;operator&gt;.lessThan, 119<BR/>j &lt; cols> ]
+"68719477819" [label = <IDENTIFIER, 119<BR/>j<BR/>j &lt; cols> ]
+"30064772388" [label = <&lt;operator&gt;.fieldAccess, 119<BR/>this.cols> ]
+"68719477820" [label = <IDENTIFIER, 119<BR/>this<BR/>j &lt; cols> ]
+"55834575127" [label = <FIELD_IDENTIFIER, 119<BR/>cols> ]
+"30064772389" [label = <&lt;operator&gt;.postIncrement, 119<BR/>j++> ]
+"68719477821" [label = <IDENTIFIER, 119<BR/>j<BR/>j++> ]
+"25769804048" [label = <BLOCK, 119<BR/>&lt;empty&gt;> ]
+"47244640363" [label = <CONTROL_STRUCTURE, 120<BR/>IF<BR/>if (j == excludedCol)> ]
+"30064772390" [label = <&lt;operator&gt;.equals, 120<BR/>j == excludedCol> ]
+"68719477822" [label = <IDENTIFIER, 120<BR/>j<BR/>j == excludedCol> ]
+"68719477823" [label = <IDENTIFIER, 120<BR/>excludedCol<BR/>j == excludedCol> ]
+"25769804049" [label = <BLOCK, 120<BR/>&lt;empty&gt;> ]
+"47244640364" [label = <CONTROL_STRUCTURE, 121<BR/>CONTINUE<BR/>continue;> ]
+"30064772391" [label = <&lt;operator&gt;.assignment, 123<BR/>result.data[r][c] = data[i][j]> ]
+"30064772392" [label = <&lt;operator&gt;.indexAccess, 123<BR/>result.data[r][c]> ]
+"30064772393" [label = <&lt;operator&gt;.indexAccess, 123<BR/>result.data[r]> ]
+"30064772394" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>result.data> ]
+"68719477824" [label = <IDENTIFIER, 123<BR/>result<BR/>result.data[r][c] = data[i][j]> ]
+"55834575128" [label = <FIELD_IDENTIFIER, 123<BR/>data> ]
+"68719477825" [label = <IDENTIFIER, 123<BR/>r<BR/>result.data[r][c] = data[i][j]> ]
+"68719477826" [label = <IDENTIFIER, 123<BR/>c<BR/>result.data[r][c] = data[i][j]> ]
+"30064772395" [label = <&lt;operator&gt;.indexAccess, 123<BR/>data[i][j]> ]
+"30064772396" [label = <&lt;operator&gt;.indexAccess, 123<BR/>data[i]> ]
+"30064772397" [label = <&lt;operator&gt;.fieldAccess, 123<BR/>this.data> ]
+"68719477827" [label = <IDENTIFIER, 123<BR/>this<BR/>result.data[r][c] = data[i][j]> ]
+"55834575129" [label = <FIELD_IDENTIFIER, 123<BR/>data> ]
+"68719477828" [label = <IDENTIFIER, 123<BR/>i<BR/>result.data[r][c] = data[i][j]> ]
+"68719477829" [label = <IDENTIFIER, 123<BR/>j<BR/>result.data[r][c] = data[i][j]> ]
+"30064772398" [label = <&lt;operator&gt;.postIncrement, 124<BR/>c++> ]
+"68719477830" [label = <IDENTIFIER, 124<BR/>c<BR/>c++> ]
+"30064772399" [label = <&lt;operator&gt;.postIncrement, 126<BR/>r++> ]
+"68719477831" [label = <IDENTIFIER, 126<BR/>r<BR/>r++> ]
+"141733920872" [label = <RETURN, 128<BR/>return result;> ]
+"68719477832" [label = <IDENTIFIER, 128<BR/>result<BR/>return result;> ]
+"128849019188" [label = <MODIFIER, 111<BR/>PRIVATE> ]
+"128849019189" [label = <MODIFIER, 111<BR/>VIRTUAL> ]
+"124554051701" [label = <METHOD_RETURN, 111<BR/>com.example.math.Matrix> ]
+  "107374182517" -> "111669149867" 
+  "107374182517" -> "111669149868" 
+  "107374182517" -> "111669149869" 
+  "107374182517" -> "25769804043" 
+  "107374182517" -> "128849019188" 
+  "107374182517" -> "128849019189" 
+  "107374182517" -> "124554051701" 
+  "25769804043" -> "94489280679" 
+  "25769804043" -> "30064772372" 
+  "25769804043" -> "30064772374" 
+  "25769804043" -> "94489280680" 
+  "25769804043" -> "30064772379" 
+  "25769804043" -> "47244640359" 
+  "25769804043" -> "141733920872" 
+  "30064772372" -> "68719477806" 
+  "30064772372" -> "30064772373" 
+  "30064772374" -> "68719477807" 
+  "30064772374" -> "30064772375" 
+  "30064772374" -> "30064772377" 
+  "30064772375" -> "30064772376" 
+  "30064772375" -> "90194313519" 
+  "30064772376" -> "68719477808" 
+  "30064772376" -> "55834575124" 
+  "30064772377" -> "30064772378" 
+  "30064772377" -> "90194313520" 
+  "30064772378" -> "68719477809" 
+  "30064772378" -> "55834575125" 
+  "30064772379" -> "68719477810" 
+  "30064772379" -> "90194313521" 
+  "47244640359" -> "25769804044" 
+  "47244640359" -> "30064772381" 
+  "47244640359" -> "30064772383" 
+  "47244640359" -> "25769804045" 
+  "25769804044" -> "94489280681" 
+  "25769804044" -> "30064772380" 
+  "30064772380" -> "68719477811" 
+  "30064772380" -> "90194313522" 
+  "30064772381" -> "68719477812" 
+  "30064772381" -> "30064772382" 
+  "30064772382" -> "68719477813" 
+  "30064772382" -> "55834575126" 
+  "30064772383" -> "68719477814" 
+  "25769804045" -> "47244640360" 
+  "25769804045" -> "94489280682" 
+  "25769804045" -> "30064772385" 
+  "25769804045" -> "47244640362" 
+  "25769804045" -> "30064772399" 
+  "47244640360" -> "30064772384" 
+  "47244640360" -> "25769804046" 
+  "30064772384" -> "68719477815" 
+  "30064772384" -> "68719477816" 
+  "25769804046" -> "47244640361" 
+  "30064772385" -> "68719477817" 
+  "30064772385" -> "90194313523" 
+  "47244640362" -> "25769804047" 
+  "47244640362" -> "30064772387" 
+  "47244640362" -> "30064772389" 
+  "47244640362" -> "25769804048" 
+  "25769804047" -> "94489280683" 
+  "25769804047" -> "30064772386" 
+  "30064772386" -> "68719477818" 
+  "30064772386" -> "90194313524" 
+  "30064772387" -> "68719477819" 
+  "30064772387" -> "30064772388" 
+  "30064772388" -> "68719477820" 
+  "30064772388" -> "55834575127" 
+  "30064772389" -> "68719477821" 
+  "25769804048" -> "47244640363" 
+  "25769804048" -> "30064772391" 
+  "25769804048" -> "30064772398" 
+  "47244640363" -> "30064772390" 
+  "47244640363" -> "25769804049" 
+  "30064772390" -> "68719477822" 
+  "30064772390" -> "68719477823" 
+  "25769804049" -> "47244640364" 
+  "30064772391" -> "30064772392" 
+  "30064772391" -> "30064772395" 
+  "30064772392" -> "30064772393" 
+  "30064772392" -> "68719477826" 
+  "30064772393" -> "30064772394" 
+  "30064772393" -> "68719477825" 
+  "30064772394" -> "68719477824" 
+  "30064772394" -> "55834575128" 
+  "30064772395" -> "30064772396" 
+  "30064772395" -> "68719477829" 
+  "30064772396" -> "30064772397" 
+  "30064772396" -> "68719477828" 
+  "30064772397" -> "68719477827" 
+  "30064772397" -> "55834575129" 
+  "30064772398" -> "68719477830" 
+  "30064772399" -> "68719477831" 
+  "141733920872" -> "68719477832" 
+}
