@@ -172,23 +172,12 @@ class JavaASTParserService(ASTParserService):
                     }
                     for method in (node.methods or [])
                 ]
-                fields: dict[str, dict[str, Any]] = {}
-                for field in getattr(node, "fields", None) or []:
-                    type_simple = self._get_type_name(field.type)
-                    type_fqn = self._resolve_type(type_simple, import_map, package)
-                    for declarator in field.declarators:
-                        fields[declarator.name] = {
-                            "key": self._field_key_for(
-                                owner_fqn, declarator.name, type_fqn
-                            ),
-                            "owner_fqn": owner_fqn,
-                            "type_simple": type_simple,
-                            "type_fqn": type_fqn,
-                        }
                 contexts[node.name] = {
                     "owner_fqn": owner_fqn,
                     "methods": methods,
-                    "fields": fields,
+                    "fields": self._field_contexts(
+                        node, owner_fqn, import_map, package
+                    ),
                 }
         return contexts
 
@@ -584,6 +573,38 @@ class JavaASTParserService(ASTParserService):
             )
         return methods
 
+    def _field_contexts(
+        self,
+        node: Any,
+        owner_fqn: str,
+        import_map: dict[str, str],
+        package: str | None,
+    ) -> dict[str, dict[str, Any]]:
+        """Build the field context map of `extract_method_contexts` for one owner.
+
+        Args:
+            node(Any): A javalang class or interface node.
+            owner_fqn(str): The FQN of the owning type.
+            import_map(dict[str, str]): Simple name to FQN mapping.
+            package(str | None): The package name.
+
+        Returns:
+            dict[str, dict[str, Any]]: Mapping of simple field name to its
+                canonical `key`, `owner_fqn`, `type_simple` and `type_fqn`.
+        """
+        fields: dict[str, dict[str, Any]] = {}
+        for field in getattr(node, "fields", None) or []:
+            type_simple = self._get_type_name(field.type)
+            type_fqn = self._resolve_type(type_simple, import_map, package)
+            for declarator in field.declarators:
+                fields[declarator.name] = {
+                    "key": self._field_key_for(owner_fqn, declarator.name, type_fqn),
+                    "owner_fqn": owner_fqn,
+                    "type_simple": type_simple,
+                    "type_fqn": type_fqn,
+                }
+        return fields
+
     def _method_key_for(
         self,
         method: Any,
@@ -898,60 +919,19 @@ class JavaASTParserService(ASTParserService):
         Returns:
             str: Best-effort text representation.
         """
+        renderers: tuple[tuple[type, Callable[[Any], str]], ...] = (
+            (ReturnStatement, self._return_text),
+            (Assignment, self._assignment_text),
+            (MethodInvocation, self._invocation_text),
+            (ClassCreator, self._creator_text),
+            (MemberReference, self._member_ref_text),
+            (This, self._this_text),
+            (LocalVariableDeclaration, self._local_var_text),
+        )
         try:
-            if isinstance(node, ReturnStatement):
-                if node.expression:
-                    return f"return {self._stmt_text(node.expression)}"
-                return "return"
-
-            if isinstance(node, Assignment):
-                left = self._stmt_text(node.expressionl)
-                right = self._stmt_text(node.value)
-                return f"{left} = {right}"
-
-            if isinstance(node, MethodInvocation):
-                qualifier = (
-                    f"{self._stmt_text(node.qualifier)}." if node.qualifier else ""
-                )
-                args = ", ".join(self._stmt_text(a) for a in (node.arguments or []))
-                return f"{qualifier}{node.member}({args})"
-
-            if isinstance(node, ClassCreator):
-                type_name = (
-                    node.type.name if hasattr(node.type, "name") else str(node.type)
-                )
-                args = ", ".join(self._stmt_text(a) for a in (node.arguments or []))
-                return f"new {type_name}({args})"
-
-            if isinstance(node, MemberReference):
-                if node.qualifier:
-                    return f"{self._stmt_text(node.qualifier)}.{node.member}"
-                return str(node.member)
-
-            if isinstance(node, This):
-                parts = "this"
-                if hasattr(node, "selectors") and node.selectors:
-                    for sel in node.selectors:
-                        if isinstance(sel, MethodInvocation):
-                            args = ", ".join(
-                                self._stmt_text(a) for a in (sel.arguments or [])
-                            )
-                            parts += f".{sel.member}({args})"
-                        elif isinstance(sel, MemberReference):
-                            parts += f".{sel.member}"
-                return parts
-
-            if isinstance(node, LocalVariableDeclaration):
-                type_name = (
-                    node.type.name if hasattr(node.type, "name") else str(node.type)
-                )
-                decls = []
-                for d in node.declarators:
-                    if d.initializer:
-                        decls.append(f"{d.name} = {self._stmt_text(d.initializer)}")
-                    else:
-                        decls.append(d.name)
-                return f"{type_name} {', '.join(decls)}"
+            for node_type, render in renderers:
+                if isinstance(node, node_type):
+                    return render(node)
 
             if hasattr(node, "value"):
                 return str(node.value) if node.value is not None else "null"
@@ -963,6 +943,61 @@ class JavaASTParserService(ASTParserService):
 
         except Exception:
             return type(node).__name__ if node else ""
+
+    def _args_text(self, arguments: Any) -> str:
+        """Render an invocation/creator argument list as comma-separated text."""
+        return ", ".join(self._stmt_text(a) for a in (arguments or []))
+
+    def _type_text(self, type_node: Any) -> str:
+        """Render the type of a creator/declaration as its simple name."""
+        return type_node.name if hasattr(type_node, "name") else str(type_node)
+
+    def _return_text(self, node: Any) -> str:
+        """Render a `ReturnStatement` for `_stmt_text`."""
+        if node.expression:
+            return f"return {self._stmt_text(node.expression)}"
+        return "return"
+
+    def _assignment_text(self, node: Any) -> str:
+        """Render an `Assignment` for `_stmt_text`."""
+        left = self._stmt_text(node.expressionl)
+        right = self._stmt_text(node.value)
+        return f"{left} = {right}"
+
+    def _invocation_text(self, node: Any) -> str:
+        """Render a `MethodInvocation` for `_stmt_text`."""
+        qualifier = f"{self._stmt_text(node.qualifier)}." if node.qualifier else ""
+        return f"{qualifier}{node.member}({self._args_text(node.arguments)})"
+
+    def _creator_text(self, node: Any) -> str:
+        """Render a `ClassCreator` for `_stmt_text`."""
+        return f"new {self._type_text(node.type)}({self._args_text(node.arguments)})"
+
+    def _member_ref_text(self, node: Any) -> str:
+        """Render a `MemberReference` for `_stmt_text`."""
+        if node.qualifier:
+            return f"{self._stmt_text(node.qualifier)}.{node.member}"
+        return str(node.member)
+
+    def _this_text(self, node: Any) -> str:
+        """Render a `This` expression and its selectors for `_stmt_text`."""
+        parts = "this"
+        for sel in getattr(node, "selectors", None) or []:
+            if isinstance(sel, MethodInvocation):
+                parts += f".{sel.member}({self._args_text(sel.arguments)})"
+            elif isinstance(sel, MemberReference):
+                parts += f".{sel.member}"
+        return parts
+
+    def _local_var_text(self, node: Any) -> str:
+        """Render a `LocalVariableDeclaration` for `_stmt_text`."""
+        decls = []
+        for d in node.declarators:
+            if d.initializer:
+                decls.append(f"{d.name} = {self._stmt_text(d.initializer)}")
+            else:
+                decls.append(d.name)
+        return f"{self._type_text(node.type)} {', '.join(decls)}"
 
     def _walk_statements(
         self,
@@ -984,41 +1019,62 @@ class JavaASTParserService(ASTParserService):
             if stmt is None:
                 continue
 
-            if isinstance(stmt, ReturnStatement):
-                text = self._stmt_text(stmt)
-                line = self._get_node_line(stmt)
-                result.append(
-                    self._make_stmt_entry("ReturnStatement", text, line, file_path)
-                )
-
-            elif isinstance(stmt, StatementExpression):
-                expr = stmt.expression
-                kind = self._EXPR_KIND_MAP.get(type(expr), "Expression")
-                text = self._stmt_text(expr)
-                if kind != "Expression" or text:
-                    line = self._get_node_line(stmt)
-                    result.append(self._make_stmt_entry(kind, text, line, file_path))
-
-            elif isinstance(stmt, LocalVariableDeclaration):
-                text = self._stmt_text(stmt)
-                line = self._get_node_line(stmt)
-                result.append(
-                    self._make_stmt_entry("LocalVarDecl", text, line, file_path)
-                )
+            self._record_statement(stmt, file_path, result)
 
             # Recurse into compound statements
-            if isinstance(stmt, IfStatement):
-                self._walk_statements([stmt.then_statement], file_path, result)
-                if stmt.else_statement:
-                    self._walk_statements([stmt.else_statement], file_path, result)
-            elif isinstance(stmt, (WhileStatement, ForStatement)):
-                self._walk_statements([stmt.body], file_path, result)
-            elif isinstance(stmt, BlockStatement):
-                self._walk_statements(stmt.statements, file_path, result)
-            elif isinstance(stmt, TryStatement):
-                self._walk_statements(stmt.block, file_path, result)
-                if stmt.catches:
-                    for catch in stmt.catches:
-                        self._walk_statements(catch.block, file_path, result)
-                if stmt.finally_block:
-                    self._walk_statements(stmt.finally_block, file_path, result)
+            for children in self._child_statements(stmt):
+                self._walk_statements(children, file_path, result)
+
+    def _record_statement(
+        self,
+        stmt: Any,
+        file_path: str,
+        result: list[dict[str, Any]],
+    ) -> None:
+        """Append an entry for `stmt` to `result` if it is a pertinent statement.
+
+        Args:
+            stmt(Any): A javalang statement node.
+            file_path(str): The relative file path.
+            result(list): Accumulator list for statement entries.
+        """
+        if isinstance(stmt, ReturnStatement):
+            text = self._stmt_text(stmt)
+            line = self._get_node_line(stmt)
+            result.append(
+                self._make_stmt_entry("ReturnStatement", text, line, file_path)
+            )
+
+        elif isinstance(stmt, StatementExpression):
+            expr = stmt.expression
+            kind = self._EXPR_KIND_MAP.get(type(expr), "Expression")
+            text = self._stmt_text(expr)
+            if kind != "Expression" or text:
+                line = self._get_node_line(stmt)
+                result.append(self._make_stmt_entry(kind, text, line, file_path))
+
+        elif isinstance(stmt, LocalVariableDeclaration):
+            text = self._stmt_text(stmt)
+            line = self._get_node_line(stmt)
+            result.append(self._make_stmt_entry("LocalVarDecl", text, line, file_path))
+
+    def _child_statements(self, stmt: Any) -> list[Any]:
+        """List the nested statement lists of a compound statement, in order.
+
+        Args:
+            stmt(Any): A javalang statement node.
+
+        Returns:
+            list[Any]: Statement lists to walk; `None` entries and empty
+                lists are skipped by `_walk_statements`.
+        """
+        if isinstance(stmt, IfStatement):
+            return [[stmt.then_statement, stmt.else_statement]]
+        if isinstance(stmt, (WhileStatement, ForStatement)):
+            return [[stmt.body]]
+        if isinstance(stmt, BlockStatement):
+            return [stmt.statements]
+        if isinstance(stmt, TryStatement):
+            catch_blocks = [catch.block for catch in stmt.catches or []]
+            return [stmt.block, *catch_blocks, stmt.finally_block]
+        return []

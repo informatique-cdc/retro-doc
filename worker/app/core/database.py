@@ -12,9 +12,9 @@ function instance is recycled.
 
 import asyncio
 import random
-import sys
-from collections.abc import Awaitable, Callable, Sequence
-from typing import TypeVar
+from collections.abc import Awaitable, Callable, Mapping, Sequence
+from dataclasses import dataclass
+from typing import Any, TypeVar
 
 from beanie import Document, init_beanie
 from loguru import logger
@@ -35,6 +35,74 @@ _database: AsyncDatabase[dict[str, object]] | None = None
 _write_sem = asyncio.Semaphore(settings.MONGODB_WRITE_CONCURRENCY)
 
 
+@dataclass(frozen=True, slots=True)
+class _ChunkResult:
+    """Outcome of a partially failed `insert_many` on one chunk."""
+
+    succeeded: int
+    failed: int
+    error_codes: set[int]
+    throttled: list[Document]
+    retry_after_s: float
+
+
+def _classify_bulk_write_error(
+    exc: BulkWriteError, chunk: list[Document]
+) -> _ChunkResult:
+    """Split a chunk's `BulkWriteError` into succeeded, throttled and failed docs.
+
+    Args:
+        exc (BulkWriteError): The error raised by `insert_many(ordered=False)`.
+        chunk (list[Document]): The chunk that was inserted.
+
+    Returns:
+        _ChunkResult: The per-chunk outcome.
+    """
+    succeeded = 0
+    failed = 0
+    error_codes: set[int] = set()
+    throttled: list[Document] = []
+    errored_indices: set[int] = set()
+
+    for err in exc.details.get("writeErrors", []):
+        idx = err.get("index", -1)
+        code = err.get("code", -1)
+        errored_indices.add(idx)
+
+        if code == 11000:
+            # Duplicate key: already inserted (idempotent)
+            succeeded += 1
+        elif code in settings.MONGODB_THROTTLE_CODES:
+            # Throttled: collect for retry
+            if 0 <= idx < len(chunk):
+                throttled.append(chunk[idx])
+        else:
+            # Permanent failure
+            failed += 1
+            error_codes.add(code)
+
+    # Docs NOT in errored_indices succeeded
+    succeeded += len(chunk) - len(errored_indices)
+
+    retry_after_s = _server_retry_after_s(exc.details) or 0.0
+    return _ChunkResult(succeeded, failed, error_codes, throttled, retry_after_s)
+
+
+def _server_retry_after_s(details: Mapping[str, Any] | None) -> float | None:
+    """Extract the server-provided retry delay from MongoDB error details.
+
+    Args:
+        details (Mapping[str, Any] | None): The error details.
+
+    Returns:
+        float | None: The delay in seconds, or None if the server gave none.
+    """
+    if not details:
+        return None
+    ms = details.get("retryAfterMs") or details.get("RetryAfterMs")
+    return None if ms is None else float(ms) / 1000
+
+
 def _get_retry_after_s(exc: Exception, attempt: int) -> float:
     """Get the retry delay in seconds from a MongoDB throttle exception.
 
@@ -45,20 +113,20 @@ def _get_retry_after_s(exc: Exception, attempt: int) -> float:
     Returns:
         float: The number of seconds to wait before retrying.
     """
-    if isinstance(exc, OperationFailure) and exc.details:
-        ms = exc.details.get("retryAfterMs") or exc.details.get("RetryAfterMs")
-        if ms is not None:
-            base = float(ms) / 1000
-            return base * random.uniform(0.75, 1.25)  # nosec B311
+    if isinstance(exc, OperationFailure):
+        server_s = _server_retry_after_s(exc.details)
+        if server_s is not None:
+            return server_s * random.uniform(0.75, 1.25)  # nosec B311
     base = min(2.0**attempt, settings.MONGODB_RETRY_MAX_WAIT_S)
     return base * random.uniform(0.75, 1.25)  # nosec B311
 
 
-async def _init_database_async() -> None:
+async def init_database() -> None:
     """Initialize MongoDB client and Beanie ODM.
 
     Creates the AsyncMongoClient, selects the database, and initializes
-    Beanie with the registered document models.
+    Beanie with the registered document models. Creates the collections and
+    indexes if they do not exist yet.
     """
     logger.info("Core: Initializing MongoDB resources...")
     global _client, _database
@@ -81,7 +149,7 @@ async def _init_database_async() -> None:
         logger.info("Core: MongoDB resources initialized.")
     except Exception:
         logger.exception("Core: MongoDB resources initialization failed.")
-        sys.exit(1)
+        raise
 
 
 def _is_throttle_error(exc: Exception) -> bool:
@@ -104,16 +172,6 @@ def _is_throttle_error(exc: Exception) -> bool:
             for e in exc.details.get("writeErrors", [])
         )
     return False
-
-
-def init_database() -> None:
-    """Start database initialization as a background task.
-
-    Schedules _init_database_async() on the running event loop.
-    The Azure Functions runtime awaits all pending tasks before
-    accepting requests. If initialization fails, the process exits.
-    """
-    asyncio.create_task(_init_database_async(), name="init_database_task")
 
 
 async def mongodb_retry(
@@ -205,36 +263,12 @@ async def mongodb_retry_insert_many(
                     await doc_class.insert_many(chunk, ordered=False)
                 total_succeeded += len(chunk)
             except BulkWriteError as exc:
-                write_errors = exc.details.get("writeErrors", [])
-                errored_indices: set[int] = set()
-
-                # Extract server-provided retryAfterMs if available
-                if exc.details:
-                    ms = exc.details.get("retryAfterMs") or exc.details.get(
-                        "RetryAfterMs"
-                    )
-                    if ms is not None:
-                        max_retry_after_s = max(max_retry_after_s, float(ms) / 1000)
-
-                for err in write_errors:
-                    idx = err.get("index", -1)
-                    code = err.get("code", -1)
-                    errored_indices.add(idx)
-
-                    if code == 11000:
-                        # Duplicate key: already inserted (idempotent)
-                        total_succeeded += 1
-                    elif code in settings.MONGODB_THROTTLE_CODES:
-                        # Throttled: collect for retry
-                        if 0 <= idx < len(chunk):
-                            throttled_docs.append(chunk[idx])
-                    else:
-                        # Permanent failure
-                        permanent_failures += 1
-                        error_codes.add(code)
-
-                # Docs NOT in errored_indices succeeded
-                total_succeeded += len(chunk) - len(errored_indices)
+                result = _classify_bulk_write_error(exc, chunk)
+                total_succeeded += result.succeeded
+                permanent_failures += result.failed
+                error_codes |= result.error_codes
+                throttled_docs.extend(result.throttled)
+                max_retry_after_s = max(max_retry_after_s, result.retry_after_s)
 
         pending = throttled_docs
 
@@ -253,8 +287,7 @@ async def mongodb_retry_insert_many(
     # Remaining pending docs after all attempts are permanent failures
     if pending:
         permanent_failures += len(pending)
-        for code in settings.MONGODB_THROTTLE_CODES:
-            error_codes.add(code)
+        error_codes.update(settings.MONGODB_THROTTLE_CODES)
         logger.warning(
             f"Core: MongoDB {len(pending)} doc(s) still throttled (insert many) "
             f"after {max_attempts} attempts"

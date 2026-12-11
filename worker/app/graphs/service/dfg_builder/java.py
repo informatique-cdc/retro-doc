@@ -110,59 +110,58 @@ class JavaDFGBuilderService(DFGBuilderService):
 
         results: list[dict[str, Any]] = []
 
-        for _, node in tree.filter(ClassDeclaration):
-            if not node.methods:
-                continue
-            ctx = contexts.get(node.name, {})
-            owner_fqn = ctx.get("owner_fqn", node.name)
-            method_ctxs = ctx.get("methods", [])
-            class_fields = ctx.get("fields", {})
-            for idx, method in enumerate(node.methods):
-                method_ctx = method_ctxs[idx] if idx < len(method_ctxs) else None
-                scope = method_ctx["key"] if method_ctx else ""
-                if not method_ctx or not scope:
-                    logger.warning(
-                        f"Graphs(DFG Java): DFG skipped, no canonical key for "
-                        f"'{node.name}.{method.name}' in '{file_path}'"
+        for owner_type, is_interface in (
+            (ClassDeclaration, False),
+            (InterfaceDeclaration, True),
+        ):
+            for _, node in tree.filter(owner_type):
+                results.extend(
+                    self._build_owner_dfgs(
+                        node, contexts.get(node.name, {}), file_path, is_interface
                     )
-                    continue
-                dfg = self._build_method_dfg(
-                    method,
-                    scope,
-                    owner_fqn,
-                    method_ctx["parameters"],
-                    class_fields,
-                    file_path,
                 )
-                results.append(dfg)
 
-        for _, node in tree.filter(InterfaceDeclaration):
-            if not node.methods:
+        return results
+
+    def _build_owner_dfgs(
+        self, node: Any, ctx: dict[str, Any], file_path: str, is_interface: bool
+    ) -> list[dict[str, Any]]:
+        """Build DFGs for the methods of a single class or interface.
+
+        Args:
+            node(Any): The javalang ClassDeclaration or InterfaceDeclaration node.
+            ctx(dict[str, Any]): The owner's AST context (owner_fqn, methods,
+                fields).
+            file_path(str): The file path for metadata/logging purposes.
+            is_interface(bool): Whether the owner is an interface, whose bodyless
+                (abstract) methods are skipped and whose fields are not tracked.
+
+        Returns:
+            list[dict[str, Any]]: List of dicts, one per built method DFG.
+        """
+        owner_fqn = ctx.get("owner_fqn", node.name)
+        method_ctxs = ctx.get("methods", [])
+        class_fields = {} if is_interface else ctx.get("fields", {})
+        results: list[dict[str, Any]] = []
+        for idx, method in enumerate(node.methods or []):
+            if is_interface and not method.body:
                 continue
-            ctx = contexts.get(node.name, {})
-            owner_fqn = ctx.get("owner_fqn", node.name)
-            method_ctxs = ctx.get("methods", [])
-            for idx, method in enumerate(node.methods):
-                if not method.body:
-                    continue
-                method_ctx = method_ctxs[idx] if idx < len(method_ctxs) else None
-                scope = method_ctx["key"] if method_ctx else ""
-                if not method_ctx or not scope:
-                    logger.warning(
-                        f"Graphs(DFG Java): DFG skipped, no canonical key for "
-                        f"'{node.name}.{method.name}' in '{file_path}'"
-                    )
-                    continue
-                dfg = self._build_method_dfg(
-                    method,
-                    scope,
-                    owner_fqn,
-                    method_ctx["parameters"],
-                    {},
-                    file_path,
+            method_ctx = method_ctxs[idx] if idx < len(method_ctxs) else None
+            if not method_ctx or not method_ctx["key"]:
+                logger.warning(
+                    f"Graphs(DFG Java): DFG skipped, no canonical key for "
+                    f"'{node.name}.{method.name}' in '{file_path}'"
                 )
-                results.append(dfg)
-
+                continue
+            dfg = self._build_method_dfg(
+                method,
+                method_ctx["key"],
+                owner_fqn,
+                method_ctx["parameters"],
+                class_fields,
+                file_path,
+            )
+            results.append(dfg)
         return results
 
     # ------------------------------------------------------------------
@@ -550,38 +549,29 @@ class JavaDFGBuilderService(DFGBuilderService):
             elif isinstance(stmt, StatementExpression):
                 self._analyze_expression(state, stmt.expression, stmt)
             elif isinstance(stmt, IfStatement):
-                for var in self._extract_vars(stmt.condition, state.class_fields):
-                    nid = self._add_var_node(state, var, "use", stmt)
-                    self._connect_def_to_use(state, var, nid)
+                self._add_uses(state, stmt.condition, stmt)
                 self._analyze_statement(state, stmt.then_statement)
                 if stmt.else_statement:
                     self._analyze_statement(state, stmt.else_statement)
             elif isinstance(stmt, WhileStatement):
-                for var in self._extract_vars(stmt.condition, state.class_fields):
-                    nid = self._add_var_node(state, var, "use", stmt)
-                    self._connect_def_to_use(state, var, nid)
+                self._add_uses(state, stmt.condition, stmt)
                 self._analyze_statement(state, stmt.body)
             elif isinstance(stmt, ForStatement):
-                if hasattr(stmt, "control") and stmt.control:
-                    if hasattr(stmt.control, "init"):
-                        self._analyze_expression(state, stmt.control.init, stmt)
-                    if hasattr(stmt.control, "condition"):
-                        self._analyze_expression(state, stmt.control.condition, stmt)
+                control = getattr(stmt, "control", None)
+                self._analyze_expression(state, getattr(control, "init", None), stmt)
+                self._analyze_expression(
+                    state, getattr(control, "condition", None), stmt
+                )
                 self._analyze_statement(state, stmt.body)
             elif isinstance(stmt, ReturnStatement):
-                if stmt.expression:
-                    for var in self._extract_vars(stmt.expression, state.class_fields):
-                        nid = self._add_var_node(state, var, "use", stmt)
-                        self._connect_def_to_use(state, var, nid)
+                self._add_uses(state, stmt.expression, stmt)
             elif isinstance(stmt, BlockStatement):
                 self._analyze_block(state, stmt.statements)
             elif isinstance(stmt, TryStatement):
                 self._analyze_block(state, stmt.block)
-                if stmt.catches:
-                    for catch in stmt.catches:
-                        self._analyze_block(state, catch.block)
-                if stmt.finally_block:
-                    self._analyze_block(state, stmt.finally_block)
+                for catch in stmt.catches or []:
+                    self._analyze_block(state, catch.block)
+                self._analyze_block(state, stmt.finally_block)
         except Exception:
             logger.exception(
                 f"Graphs(DFG Java): Error analyzing statement {type(stmt).__name__}"
@@ -640,48 +630,74 @@ class JavaDFGBuilderService(DFGBuilderService):
             return
         try:
             if isinstance(expr, Assignment):
-                right_nids: list[int] = []
-                for var in self._extract_vars(expr.value, state.class_fields):
-                    nid = self._add_var_node(state, var, "use", parent_stmt)
-                    self._connect_def_to_use(state, var, nid)
-                    right_nids.append(nid)
-                for var in self._extract_vars(expr.expressionl, state.class_fields):
-                    def_nid = self._add_var_node(state, var, "write", parent_stmt)
-                    def_var_kind = self._var_kind(var, state.class_fields)
-                    def_var_key = self._make_var_key(state, var, def_var_kind)
-                    for use_nid in right_nids:
-                        self._add_edge(
-                            state, use_nid, def_nid, "flow", var_key=def_var_key
-                        )
-            elif isinstance(expr, MethodInvocation):
-                if expr.qualifier:
-                    for var in self._extract_vars(expr.qualifier, state.class_fields):
-                        nid = self._add_var_node(state, var, "use", parent_stmt)
-                        self._connect_def_to_use(state, var, nid)
-                if expr.arguments:
-                    for arg in expr.arguments:
-                        for var in self._extract_vars(arg, state.class_fields):
-                            nid = self._add_var_node(state, var, "use", parent_stmt)
-                            self._connect_def_to_use(state, var, nid)
-            elif isinstance(expr, BinaryOperation):
-                for var in self._extract_vars(
-                    expr.operandl, state.class_fields
-                ) + self._extract_vars(expr.operandr, state.class_fields):
-                    nid = self._add_var_node(state, var, "use", parent_stmt)
-                    self._connect_def_to_use(state, var, nid)
+                self._analyze_assignment(state, expr, parent_stmt)
+            elif isinstance(expr, (MethodInvocation, BinaryOperation)):
+                # _extract_vars yields qualifier-then-arguments / left-then-right
+                self._add_uses(state, expr, parent_stmt)
             elif isinstance(expr, This):
-                if hasattr(expr, "selectors") and expr.selectors:
-                    for sel in expr.selectors:
-                        if isinstance(sel, MethodInvocation):
-                            self._analyze_expression(state, sel, parent_stmt)
+                for sel in getattr(expr, "selectors", None) or []:
+                    if isinstance(sel, MethodInvocation):
+                        self._analyze_expression(state, sel, parent_stmt)
         except Exception:
             logger.exception(
                 f"Graphs(DFG Java): Error analyzing expression {type(expr).__name__}"
             )
 
+    def _analyze_assignment(
+        self, state: _DFGState, expr: Assignment, parent_stmt: Any
+    ) -> None:
+        """Analyze an assignment, adding write nodes fed by the right-hand uses.
+
+        Args:
+            state(_DFGState): The per-method build state.
+            expr(Assignment): The assignment to analyze.
+            parent_stmt(Any): The enclosing statement for source positions.
+        """
+        right_nids = self._add_uses(state, expr.value, parent_stmt)
+        for var in self._extract_vars(expr.expressionl, state.class_fields):
+            def_nid = self._add_var_node(state, var, "write", parent_stmt)
+            def_var_kind = self._var_kind(var, state.class_fields)
+            def_var_key = self._make_var_key(state, var, def_var_kind)
+            for use_nid in right_nids:
+                self._add_edge(state, use_nid, def_nid, "flow", var_key=def_var_key)
+
+    def _add_uses(self, state: _DFGState, expr: Any, stmt: Any) -> list[int]:
+        """Add a use node for each variable read by an expression.
+
+        Each use node is connected to its variable's most recent definition.
+
+        Args:
+            state(_DFGState): The per-method build state.
+            expr(Any): The expression whose variables are read.
+            stmt(Any): The enclosing statement for source positions.
+
+        Returns:
+            list[int]: The IDs of the added use nodes, in extraction order.
+        """
+        nids: list[int] = []
+        for var in self._extract_vars(expr, state.class_fields):
+            nid = self._add_var_node(state, var, "use", stmt)
+            self._connect_def_to_use(state, var, nid)
+            nids.append(nid)
+        return nids
+
     # ------------------------------------------------------------------
     # Variable extraction
     # ------------------------------------------------------------------
+
+    def _extract_all(
+        self, exprs: list[Any], class_fields: dict[str, dict[str, Any]]
+    ) -> list[str]:
+        """Extract the variable names used across several expressions, in order.
+
+        Args:
+            exprs(list[Any]): The expression nodes to extract variable names from.
+            class_fields(dict[str, dict[str, Any]]): The owner's field context.
+
+        Returns:
+            list[str]: The concatenated variable names.
+        """
+        return [var for expr in exprs for var in self._extract_vars(expr, class_fields)]
 
     def _extract_vars(
         self, expr: Any, class_fields: dict[str, dict[str, Any]]
@@ -695,62 +711,88 @@ class JavaDFGBuilderService(DFGBuilderService):
         Returns:
             list[str]: A list of variable names used in the expression.
         """
-        variables: list[str] = []
         if expr is None:
-            return variables
+            return []
         try:
             if isinstance(expr, MemberReference):
-                if expr.member:
-                    if expr.qualifier:
-                        qualifier_str = str(expr.qualifier)
-                        if qualifier_str == "" or "this" in qualifier_str.lower():
-                            if expr.member in class_fields:
-                                variables.append(expr.member)
-                        else:
-                            variables.extend(
-                                self._extract_vars(expr.qualifier, class_fields)
-                            )
-                    else:
-                        variables.append(expr.member)
-                if hasattr(expr, "selectors") and expr.selectors:
-                    for sel in expr.selectors:
-                        variables.extend(self._extract_vars(sel, class_fields))
-            elif isinstance(expr, This):
-                if hasattr(expr, "selectors") and expr.selectors:
-                    for sel in expr.selectors:
-                        if isinstance(sel, MethodInvocation):
-                            if sel.arguments:
-                                for arg in sel.arguments:
-                                    variables.extend(
-                                        self._extract_vars(arg, class_fields)
-                                    )
-                        elif isinstance(sel, MemberReference):
-                            if sel.member and sel.member in class_fields:
-                                variables.append(sel.member)
-            elif isinstance(expr, MethodInvocation):
-                if expr.qualifier:
-                    variables.extend(self._extract_vars(expr.qualifier, class_fields))
-                if expr.arguments:
-                    for arg in expr.arguments:
-                        variables.extend(self._extract_vars(arg, class_fields))
-            elif isinstance(expr, Assignment):
-                variables.extend(self._extract_vars(expr.expressionl, class_fields))
-                variables.extend(self._extract_vars(expr.value, class_fields))
-            elif isinstance(expr, BinaryOperation):
-                variables.extend(self._extract_vars(expr.operandl, class_fields))
-                variables.extend(self._extract_vars(expr.operandr, class_fields))
-            elif isinstance(expr, ClassCreator):
-                if expr.arguments:
-                    for arg in expr.arguments:
-                        variables.extend(self._extract_vars(arg, class_fields))
-            elif isinstance(expr, Cast):
-                variables.extend(self._extract_vars(expr.expression, class_fields))
-            elif isinstance(expr, TernaryExpression):
-                variables.extend(self._extract_vars(expr.condition, class_fields))
-                variables.extend(self._extract_vars(expr.if_true, class_fields))
-                variables.extend(self._extract_vars(expr.if_false, class_fields))
+                selectors = getattr(expr, "selectors", None) or []
+                return self._member_vars(expr, class_fields) + self._extract_all(
+                    selectors, class_fields
+                )
+            if isinstance(expr, This):
+                return self._this_vars(expr, class_fields)
+            return self._extract_all(self._subexpressions(expr), class_fields)
         except Exception:
             logger.exception(
                 f"Graphs(DFG Java): Error extracting variables from {type(expr).__name__}"
             )
+            return []
+
+    def _member_vars(
+        self, expr: MemberReference, class_fields: dict[str, dict[str, Any]]
+    ) -> list[str]:
+        """Extract the variable named by a member reference (selectors excluded).
+
+        Args:
+            expr(MemberReference): The member reference.
+            class_fields(dict[str, dict[str, Any]]): The owner's field context.
+
+        Returns:
+            list[str]: The referenced variable name, if any.
+        """
+        if not expr.member:
+            return []
+        if not expr.qualifier:
+            return [expr.member]
+        qualifier_str = str(expr.qualifier)
+        if qualifier_str == "" or "this" in qualifier_str.lower():
+            return [expr.member] if expr.member in class_fields else []
+        return self._extract_vars(expr.qualifier, class_fields)
+
+    def _subexpressions(self, expr: Any) -> list[Any]:
+        """List the child expressions whose variables an expression reads.
+
+        Args:
+            expr(Any): The expression node.
+
+        Returns:
+            list[Any]: The child expressions in evaluation order, or [] for
+                expression types that read no variables.
+        """
+        if isinstance(expr, MethodInvocation):
+            return [expr.qualifier, *(expr.arguments or [])]
+        if isinstance(expr, Assignment):
+            return [expr.expressionl, expr.value]
+        if isinstance(expr, BinaryOperation):
+            return [expr.operandl, expr.operandr]
+        if isinstance(expr, ClassCreator):
+            return list(expr.arguments or [])
+        if isinstance(expr, Cast):
+            return [expr.expression]
+        if isinstance(expr, TernaryExpression):
+            return [expr.condition, expr.if_true, expr.if_false]
+        return []
+
+    def _this_vars(
+        self, expr: This, class_fields: dict[str, dict[str, Any]]
+    ) -> list[str]:
+        """Extract the fields and argument variables read through `this.` selectors.
+
+        Args:
+            expr(This): The `this` expression.
+            class_fields(dict[str, dict[str, Any]]): The owner's field context.
+
+        Returns:
+            list[str]: The variable names, in selector order.
+        """
+        variables: list[str] = []
+        for sel in getattr(expr, "selectors", None) or []:
+            if isinstance(sel, MethodInvocation):
+                variables.extend(self._extract_all(sel.arguments or [], class_fields))
+            elif (
+                isinstance(sel, MemberReference)
+                and sel.member
+                and sel.member in class_fields
+            ):
+                variables.append(sel.member)
         return variables

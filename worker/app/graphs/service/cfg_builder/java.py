@@ -78,35 +78,47 @@ class JavaCFGBuilderService(CFGBuilderService):
 
         results: list[dict[str, Any]] = []
 
-        for _, node in tree.filter(ClassDeclaration):
-            if node.methods:
-                owner_keys = key_map.get(node.name, [])
-                for idx, method in enumerate(node.methods):
-                    scope = owner_keys[idx] if idx < len(owner_keys) else ""
-                    if not scope:
-                        logger.warning(
-                            f"Graphs(CFG Java): CFG skipped, no canonical key for "
-                            f"'{node.name}.{method.name}' in '{file_path}'"
-                        )
-                        continue
-                    cfg = self._build_method_cfg(method, scope, file_path)
-                    results.append(cfg)
+        for owner_type, is_interface in (
+            (ClassDeclaration, False),
+            (InterfaceDeclaration, True),
+        ):
+            for _, node in tree.filter(owner_type):
+                results.extend(
+                    self._build_owner_cfgs(
+                        node, key_map.get(node.name, []), file_path, is_interface
+                    )
+                )
 
-        for _, node in tree.filter(InterfaceDeclaration):
-            if node.methods:
-                owner_keys = key_map.get(node.name, [])
-                for idx, method in enumerate(node.methods):
-                    if method.body:
-                        scope = owner_keys[idx] if idx < len(owner_keys) else ""
-                        if not scope:
-                            logger.warning(
-                                f"Graphs(CFG Java): CFG skipped, no canonical key for "
-                                f"'{node.name}.{method.name}' in '{file_path}'"
-                            )
-                            continue
-                        cfg = self._build_method_cfg(method, scope, file_path)
-                        results.append(cfg)
+        return results
 
+    def _build_owner_cfgs(
+        self, node: Any, owner_keys: list[str], file_path: str, is_interface: bool
+    ) -> list[dict[str, Any]]:
+        """Build CFGs for the methods of a single class or interface.
+
+        Args:
+            node(Any): The javalang ClassDeclaration or InterfaceDeclaration node.
+            owner_keys(list[str]): The canonical method keys of the owner, in
+                declaration order.
+            file_path(str): The file path for metadata/logging purposes.
+            is_interface(bool): Whether the owner is an interface, whose bodyless
+                (abstract) methods are skipped.
+
+        Returns:
+            list[dict[str, Any]]: List of dicts, one per built method CFG.
+        """
+        results: list[dict[str, Any]] = []
+        for idx, method in enumerate(node.methods or []):
+            if is_interface and not method.body:
+                continue
+            scope = owner_keys[idx] if idx < len(owner_keys) else ""
+            if not scope:
+                logger.warning(
+                    f"Graphs(CFG Java): CFG skipped, no canonical key for "
+                    f"'{node.name}.{method.name}' in '{file_path}'"
+                )
+                continue
+            results.append(self._build_method_cfg(method, scope, file_path))
         return results
 
     # ------------------------------------------------------------------
@@ -582,19 +594,12 @@ class JavaCFGBuilderService(CFGBuilderService):
 
         if stmt.catches:
             for catch in stmt.catches:
-                catch_type = "Exception"
-                if hasattr(catch.parameter, "types") and catch.parameter.types:
-                    catch_type = " | ".join(str(t) for t in catch.parameter.types)
-                elif hasattr(catch.parameter, "type") and hasattr(
-                    catch.parameter.type, "name"
-                ):
-                    catch_type = catch.parameter.type.name
                 catch_node = self._add_statement_node(
                     graph,
                     counter,
                     catch,
                     "statement",
-                    f"catch ({catch_type})",
+                    f"catch ({self._catch_type(catch)})",
                     "catch",
                     file_path,
                 )
@@ -621,6 +626,21 @@ class JavaCFGBuilderService(CFGBuilderService):
             )
 
         return last_nodes
+
+    def _catch_type(self, catch: Any) -> str:
+        """Get a readable label for the exception type(s) a catch clause handles.
+
+        Args:
+            catch(Any): The javalang CatchClause node.
+
+        Returns:
+            str: The caught type(s), joined by " | " for multi-catch.
+        """
+        if hasattr(catch.parameter, "types") and catch.parameter.types:
+            return " | ".join(str(t) for t in catch.parameter.types)
+        if hasattr(catch.parameter, "type") and hasattr(catch.parameter.type, "name"):
+            return str(catch.parameter.type.name)
+        return "Exception"
 
     def _process_switch(
         self,
@@ -741,12 +761,11 @@ class JavaCFGBuilderService(CFGBuilderService):
     # Label generation
     # ------------------------------------------------------------------
 
-    def _label(self, stmt: Any, max_length: int = 200) -> str:
+    def _label(self, stmt: Any) -> str:
         """Get a readable label for a statement or expression.
 
         Args:
             stmt(Any): The javalang statement or expression to label.
-            max_length(int): Maximum length of the label string.
 
         Returns:
             str: A human-readable label for the statement or expression.
@@ -754,106 +773,133 @@ class JavaCFGBuilderService(CFGBuilderService):
         if stmt is None:
             return ""
         try:
-            if isinstance(stmt, MemberReference):
-                result = ""
-                if stmt.qualifier:
-                    result = f"{self._label(stmt.qualifier)}.{stmt.member}"
-                else:
-                    result = stmt.member
-                if hasattr(stmt, "selectors") and stmt.selectors:
-                    for sel in stmt.selectors:
-                        if isinstance(sel, MethodInvocation):
-                            args = self._label_args(sel.arguments)
-                            result += f".{sel.member}({args})"
-                        elif isinstance(sel, MemberReference):
-                            result += f".{sel.member}"
-                return result
-
-            if isinstance(stmt, MethodInvocation):
-                qualifier = f"{self._label(stmt.qualifier)}." if stmt.qualifier else ""
-                args = self._label_args(stmt.arguments)
-                return f"{qualifier}{stmt.member}({args})"
-
-            if isinstance(stmt, Assignment):
-                left = self._label(stmt.expressionl)
-                right = self._label(stmt.value)
-                return f"{left} = {right}"
-
-            if isinstance(stmt, BinaryOperation):
-                left = self._label(stmt.operandl)
-                right = self._label(stmt.operandr)
-                return f"{left} {stmt.operator} {right}"
-
-            if isinstance(stmt, Literal):
-                val = stmt.value
-                if val is None or (isinstance(val, str) and val.lower() == "null"):
-                    return "null"
-                if isinstance(val, str) and val.lower() in ("true", "false", "null"):
-                    return val.lower()
-                if isinstance(val, str):
-                    return f'"{val}"'
-                return str(val)
-
-            if isinstance(stmt, This):
-                result = "this"
-                if hasattr(stmt, "selectors") and stmt.selectors:
-                    for sel in stmt.selectors:
-                        if isinstance(sel, MethodInvocation):
-                            args = self._label_args(sel.arguments)
-                            result += f".{sel.member}({args})"
-                        elif isinstance(sel, MemberReference):
-                            result += f".{sel.member}"
-                        else:
-                            result += f".{self._label(sel)}"
-                return result
-
-            if isinstance(stmt, StatementExpression):
-                return self._label(stmt.expression)
-
-            if isinstance(stmt, LocalVariableDeclaration):
-                type_name = (
-                    stmt.type.name if hasattr(stmt.type, "name") else str(stmt.type)
-                )
-                parts = []
-                for decl in stmt.declarators:
-                    if decl.initializer:
-                        parts.append(f"{decl.name} = {self._label(decl.initializer)}")
-                    else:
-                        parts.append(decl.name)
-                return f"{type_name} {', '.join(parts)}"
-
-            if isinstance(stmt, ClassCreator):
-                type_name = (
-                    stmt.type.name if hasattr(stmt.type, "name") else str(stmt.type)
-                )
-                args = self._label_args(stmt.arguments)
-                return f"new {type_name}({args})"
-
-            if isinstance(stmt, Cast):
-                type_name = (
-                    stmt.type.name if hasattr(stmt.type, "name") else str(stmt.type)
-                )
-                return f"({type_name}) {self._label(stmt.expression)}"
-
-            if isinstance(stmt, TernaryExpression):
-                cond = self._label(stmt.condition)
-                t = self._label(stmt.if_true)
-                f = self._label(stmt.if_false)
-                return f"{cond} ? {t} : {f}"
-
-            if hasattr(stmt, "__class__"):
-                return stmt.__class__.__name__  # type: ignore
-
-            result = str(stmt)
-            if len(result) > max_length:
-                return result[: max_length - 3] + "..."
-            return result
-
+            return self._label_node(stmt)
         except Exception:
             logger.exception(
                 f"Graphs(CFG Java): Error generating label for {type(stmt)}"
             )
             return type(stmt).__name__
+
+    def _label_node(self, stmt: Any) -> str:
+        """Dispatch label generation on the javalang node type.
+
+        Args:
+            stmt(Any): The javalang statement or expression to label (not None).
+
+        Returns:
+            str: A human-readable label for the statement or expression, or the
+                node's class name for unsupported types.
+        """
+        if isinstance(stmt, MemberReference):
+            return self._label_member_reference(stmt)
+        if isinstance(stmt, MethodInvocation):
+            qualifier = f"{self._label(stmt.qualifier)}." if stmt.qualifier else ""
+            return f"{qualifier}{stmt.member}({self._label_args(stmt.arguments)})"
+        if isinstance(stmt, Assignment):
+            return f"{self._label(stmt.expressionl)} = {self._label(stmt.value)}"
+        if isinstance(stmt, BinaryOperation):
+            left = self._label(stmt.operandl)
+            return f"{left} {stmt.operator} {self._label(stmt.operandr)}"
+        if isinstance(stmt, Literal):
+            return self._label_literal(stmt.value)
+        if isinstance(stmt, This):
+            selectors = getattr(stmt, "selectors", None) or []
+            return "this" + "".join(self._label_selector(sel) for sel in selectors)
+        if isinstance(stmt, StatementExpression):
+            return self._label(stmt.expression)
+        if isinstance(stmt, LocalVariableDeclaration):
+            return self._label_local_var_decl(stmt)
+        if isinstance(stmt, ClassCreator):
+            args = self._label_args(stmt.arguments)
+            return f"new {self._type_name(stmt.type)}({args})"
+        if isinstance(stmt, Cast):
+            return f"({self._type_name(stmt.type)}) {self._label(stmt.expression)}"
+        if isinstance(stmt, TernaryExpression):
+            cond = self._label(stmt.condition)
+            return (
+                f"{cond} ? {self._label(stmt.if_true)} : {self._label(stmt.if_false)}"
+            )
+        return type(stmt).__name__
+
+    def _label_member_reference(self, stmt: MemberReference) -> str:
+        """Get a readable label for a member reference and its selectors.
+
+        Args:
+            stmt(MemberReference): The javalang MemberReference to label.
+
+        Returns:
+            str: A human-readable label, e.g. `obj.field.call(args)`.
+        """
+        if stmt.qualifier:
+            result = f"{self._label(stmt.qualifier)}.{stmt.member}"
+        else:
+            result = stmt.member
+        selectors = getattr(stmt, "selectors", None) or []
+        return result + "".join(
+            self._label_selector(sel)
+            for sel in selectors
+            if isinstance(sel, (MethodInvocation, MemberReference))
+        )
+
+    def _label_selector(self, sel: Any) -> str:
+        """Get a readable label for one selector of a chained access.
+
+        Args:
+            sel(Any): The javalang selector node.
+
+        Returns:
+            str: The selector label, prefixed with ".".
+        """
+        if isinstance(sel, MethodInvocation):
+            return f".{sel.member}({self._label_args(sel.arguments)})"
+        if isinstance(sel, MemberReference):
+            return f".{sel.member}"
+        return f".{self._label(sel)}"
+
+    def _label_literal(self, val: Any) -> str:
+        """Get a readable label for a literal value.
+
+        Args:
+            val(Any): The javalang Literal value.
+
+        Returns:
+            str: The literal label (null/true/false lowercased, strings quoted).
+        """
+        if val is None or (isinstance(val, str) and val.lower() == "null"):
+            return "null"
+        if isinstance(val, str) and val.lower() in ("true", "false", "null"):
+            return val.lower()
+        if isinstance(val, str):
+            return f'"{val}"'
+        return str(val)
+
+    def _label_local_var_decl(self, stmt: LocalVariableDeclaration) -> str:
+        """Get a readable label for a local variable declaration.
+
+        Args:
+            stmt(LocalVariableDeclaration): The javalang declaration to label.
+
+        Returns:
+            str: A label of the form `Type a = init, b`.
+        """
+        parts = [
+            f"{decl.name} = {self._label(decl.initializer)}"
+            if decl.initializer
+            else decl.name
+            for decl in stmt.declarators
+        ]
+        return f"{self._type_name(stmt.type)} {', '.join(parts)}"
+
+    def _type_name(self, type_node: Any) -> str:
+        """Get the simple name of a javalang type node.
+
+        Args:
+            type_node(Any): The javalang type node.
+
+        Returns:
+            str: The type's name, or its string form when it has none.
+        """
+        return str(type_node.name) if hasattr(type_node, "name") else str(type_node)
 
     def _label_args(self, arguments: list[Any] | None) -> str:
         """Get a readable label for a list of method arguments.

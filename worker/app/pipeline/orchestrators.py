@@ -25,7 +25,8 @@ _retry = RetryOptions(
 
 
 @pipeline_orch_bp.orchestration_trigger(context_name="context")
-def analyze(context: DurableOrchestrationContext) -> Any:
+# Durable orchestrators are generators; the return value is the orchestration output
+def analyze(context: DurableOrchestrationContext) -> Any:  # NOSONAR
     """Orchestrate the analysis pipeline.
 
     Args:

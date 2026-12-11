@@ -10,6 +10,9 @@ to be long-lived and the Azure Functions runtime will handle cleanup when the
 function instance is recycled.
 """
 
+from contextlib import suppress
+
+from azure.core.exceptions import ResourceExistsError
 from azure.identity import InteractiveBrowserCredential
 from azure.identity.aio import DefaultAzureCredential
 from azure.storage.blob.aio import BlobServiceClient, ContainerClient
@@ -21,8 +24,16 @@ _blob_service: BlobServiceClient | None = None
 _container_client: ContainerClient | None = None
 
 
-def init_blob_storage() -> None:
+async def _create_container() -> None:
+    """Create the container if it does not exist yet."""
+    with suppress(ResourceExistsError):
+        await get_container_client().create_container()
+
+
+async def init_blob_storage() -> None:
     """Initialize the Azure Blob Storage client.
+
+    Creates the container if it does not exist yet.
 
     Selects the credential based on APP_DEBUG:
     - True: InteractiveBrowserCredential (interactive login)
@@ -44,6 +55,7 @@ def init_blob_storage() -> None:
     _container_client = _blob_service.get_container_client(
         settings.BLOB_STORAGE_CONTAINER_NAME
     )
+    await _create_container()
     logger.info("Core: Blob Storage resources initialized.")
 
 

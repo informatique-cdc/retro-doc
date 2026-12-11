@@ -11,6 +11,7 @@ from beanie import PydanticObjectId
 from loguru import logger
 
 from app.core.language import Language
+from app.core.resources import ensure_resources
 from app.pipeline.config import pipeline_settings
 from app.pipeline.models import PipelineMeta, PipelineStatus
 from app.pipeline.schemas import FileResult
@@ -43,6 +44,8 @@ async def clone_repo(payload: str) -> list[str]:
     Returns:
         list[str]: list of blob paths for the uploaded files.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     blob_path: str = data["blob_path"]
     pipeline_run_id = PydanticObjectId(data["pipeline_run_id"])
@@ -89,6 +92,8 @@ async def extract_zip(payload: str) -> list[str]:
     Returns:
         list[str]: list of blob paths for the extracted files.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     blob_path: str = data["blob_path"]
     pipeline_run_id = PydanticObjectId(data["pipeline_run_id"])
@@ -119,6 +124,8 @@ async def patch_pipeline_run(payload: str) -> None:
         payload(str): JSON string with key `pipeline_run_id` and optional
             `status` (RUNNING, COMPLETED, or FAILED).
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     pipeline_run_id = PydanticObjectId(data["pipeline_run_id"])
     status = PipelineStatus(data["status"]) if "status" in data else None
@@ -144,6 +151,8 @@ async def persist_file_docs(payload: str) -> dict[str, int]:
     Returns:
         dict[str, int]: `{"file_success": int, "file_failed": int}`.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     repo_id = PydanticObjectId(data["repo_id"])
     blob_paths: list[str] = data["blob_paths"]
@@ -170,6 +179,8 @@ async def process_file_batch(payload: str) -> list[FileResult]:
         list[FileResult]: one entry per file; a skipped or errored file is recorded via
             `_skipped_file_result`.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     repo_id = PydanticObjectId(data["repo_id"])
     language = Language(data["language"])
@@ -213,6 +224,8 @@ async def process_holistic_analysis(payload: str) -> None:
             `dfg_build_failed`, `doc_success`, `doc_failed`, `rag_success`,
             `rag_failed`.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     repo_id = PydanticObjectId(data["repo_id"])
     pipeline_run_id = PydanticObjectId(data["pipeline_run_id"])
@@ -263,6 +276,8 @@ async def stamp_analyzer_version(payload: str) -> None:
     Args:
         payload(str): JSON string with keys `repo_id` and `pipeline_run_id`.
     """
+    await ensure_resources()
+
     data = json.loads(payload)
     repo_id = PydanticObjectId(data["repo_id"])
     pipeline_run_id = PydanticObjectId(data["pipeline_run_id"])
