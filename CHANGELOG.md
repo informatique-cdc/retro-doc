@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Chats can display reference material (such as graphs and attached files).
+- Purge cron deleting leftovers and allowing to remove repositories after a certain period of time (configurable and can be deactivated).
 
 ## [0.2.0] - 2026-09-23
 
