@@ -1,0 +1,87 @@
+{
+  "scope": "method:com.example.geometry.ShapeUtils#sortByArea(java.util.List):java.util.List",
+  "method_name": "sortByArea",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "List copy = new ArrayList(shapes)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 38,
+          "line_end": 38
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:38:stmt:5149ec08",
+        "normalized_text": "List copy = new ArrayList(shapes)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "str.sort(str.comparingDouble(MethodReference))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 39,
+          "line_end": 39
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:39:stmt:df57fb68",
+        "normalized_text": "str.sort(str.comparingDouble(MethodReference))"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "return copy",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+          "line_start": 40,
+          "line_end": 40
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:40:return:75204c9e",
+        "normalized_text": "return copy"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 5,
+    "edges_count": 4,
+    "cyclomatic_complexity": 1
+  }
+}

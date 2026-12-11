@@ -1,0 +1,159 @@
+{
+  "scope": "method:com.example.math.MathUtils#sumOfPrimesBelow(int):int",
+  "method_name": "sumOfPrimesBelow",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "int sum = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 118,
+          "line_end": 118
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:118:stmt:3cb7075e",
+        "normalized_text": "int sum = \"0\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 119,
+          "line_end": 119
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:119:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (isPrime(i))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 120,
+          "line_end": 120
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:120:if:ef6c258d",
+        "normalized_text": "if (isPrime(i))"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "ContinueStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 121,
+          "line_end": 121
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:121:stmt:1d7d329e",
+        "normalized_text": "ContinueStatement"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "sum = i",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 123,
+          "line_end": 123
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:123:stmt:939fc80f",
+        "normalized_text": "sum = i"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return sum",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 125,
+          "line_end": 125
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:125:return:a1211cf7",
+        "normalized_text": "return sum"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 3,
+      "label": "loop"
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 10,
+    "cyclomatic_complexity": 4
+  }
+}

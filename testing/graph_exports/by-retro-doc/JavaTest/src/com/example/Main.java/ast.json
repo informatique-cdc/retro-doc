@@ -1,0 +1,1051 @@
+{
+  "file": "JavaTest2/src/com/example/Main.java",
+  "key": "file:JavaTest2/src/com/example/Main.java",
+  "package": "com.example",
+  "imports": [
+    {
+      "path": "com.example.geometry.AbstractShape",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Circle",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Point",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Polygon",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Rectangle",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Shape",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.ShapeUtils",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Square",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.geometry.Triangle",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.math.Calculator",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.math.Fraction",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.math.MathUtils",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.math.Matrix",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "com.example.math.Statistics",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.Arrays",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.List",
+      "static": false,
+      "wildcard": false
+    }
+  ],
+  "import_map": {
+    "AbstractShape": "com.example.geometry.AbstractShape",
+    "Circle": "com.example.geometry.Circle",
+    "Point": "com.example.geometry.Point",
+    "Polygon": "com.example.geometry.Polygon",
+    "Rectangle": "com.example.geometry.Rectangle",
+    "Shape": "com.example.geometry.Shape",
+    "ShapeUtils": "com.example.geometry.ShapeUtils",
+    "Square": "com.example.geometry.Square",
+    "Triangle": "com.example.geometry.Triangle",
+    "Calculator": "com.example.math.Calculator",
+    "Fraction": "com.example.math.Fraction",
+    "MathUtils": "com.example.math.MathUtils",
+    "Matrix": "com.example.math.Matrix",
+    "Statistics": "com.example.math.Statistics",
+    "Arrays": "java.util.Arrays",
+    "List": "java.util.List"
+  },
+  "classes": [
+    {
+      "name": "Main",
+      "type": "class",
+      "fqn": "com.example.Main",
+      "key": "type:com.example.Main",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "main(String[])",
+          "signature_resolved": "main(java.lang.String)",
+          "key": "method:com.example.Main#main(java.lang.String):void",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "args",
+              "type": "String[]",
+              "type_simple": "String[]",
+              "type_fqn": "java.lang.String",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "demoMath()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 24,
+                "line_end": 24
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:24:methodinvocation:503de33a"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "demoFractions()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 25,
+                "line_end": 25
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:25:methodinvocation:33d7862e"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "demoMatrix()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 26,
+                "line_end": 26
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:26:methodinvocation:953da2eb"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "demoStatistics()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 27,
+                "line_end": 27
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:27:methodinvocation:148f95a6"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "demoCalculator()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 28,
+                "line_end": 28
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:28:methodinvocation:1abeda9e"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "demoGeometry()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 29,
+                "line_end": 29
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:29:methodinvocation:5dd8733a"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 23,
+            "line_end": 31,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 23,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoMath",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoMath()",
+          "signature_resolved": "demoMath()",
+          "key": "method:com.example.Main#demoMath():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"=== MathUtils ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:33:methodinvocation:05355006"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:34:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 35,
+                "line_end": 35
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:35:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:36:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 37,
+                "line_end": 37
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:37:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 38,
+                "line_end": 38
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:38:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 39,
+                "line_end": 39
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:39:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 40,
+                "line_end": 40
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:40:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "StringBuilder primes = new StringBuilder()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 42,
+                "line_end": 42
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:42:localvardecl:c9b7ae22"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "primes.append(i)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 45,
+                "line_end": 45
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:45:methodinvocation:9a47280f"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 48,
+                "line_end": 48
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:48:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 32,
+            "line_end": 50,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 32,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoFractions",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoFractions()",
+          "signature_resolved": "demoFractions()",
+          "key": "method:com.example.Main#demoFractions():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"\\n=== Fractions ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 52,
+                "line_end": 52
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:52:methodinvocation:112e74da"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Fraction half = new Fraction(1, 2)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 53,
+                "line_end": 53
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:53:localvardecl:b9155f5b"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Fraction third = new Fraction(1, 3)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 54,
+                "line_end": 54
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:54:localvardecl:cd48a934"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:55:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 56,
+                "line_end": 56
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:56:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:57:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 58,
+                "line_end": 58
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:58:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Fraction sum = new Fraction(0)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 60,
+                "line_end": 60
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:60:localvardecl:6530f9e2"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sum = sum.add(new Fraction(1, i))",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 62,
+                "line_end": 62
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:62:assignment:292400a9"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 64,
+                "line_end": 64
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:64:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 51,
+            "line_end": 66,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 51,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoMatrix",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoMatrix()",
+          "signature_resolved": "demoMatrix()",
+          "key": "method:com.example.Main#demoMatrix():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"\\n=== Matrices ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 68,
+                "line_end": 68
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:68:methodinvocation:61b8cb36"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix a = new Matrix(ArrayCreator)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 69,
+                "line_end": 69
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:69:localvardecl:b05ef1a7"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix id = Matrix.identity(3)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 74,
+                "line_end": 74
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:74:localvardecl:32a2b7b3"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 75,
+                "line_end": 75
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:75:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 76,
+                "line_end": 76
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:76:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 77,
+                "line_end": 77
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:77:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 78,
+                "line_end": 78
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:78:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 79,
+                "line_end": 79
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:79:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 67,
+            "line_end": 81,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 67,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoStatistics",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoStatistics()",
+          "signature_resolved": "demoStatistics()",
+          "key": "method:com.example.Main#demoStatistics():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"\\n=== Statistiques ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 83,
+                "line_end": 83
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:83:methodinvocation:14431941"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Statistics stats = new Statistics(4, 8, 15, 16, 23, 42, 8)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 84,
+                "line_end": 84
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:84:localvardecl:fc1091c2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 85,
+                "line_end": 85
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:85:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 86,
+                "line_end": 86
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:86:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 87,
+                "line_end": 87
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:87:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 88,
+                "line_end": 88
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:88:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 89,
+                "line_end": 89
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:89:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 82,
+            "line_end": 91,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 82,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoCalculator",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoCalculator()",
+          "signature_resolved": "demoCalculator()",
+          "key": "method:com.example.Main#demoCalculator():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"\\n=== Calculatrice RPN ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 93,
+                "line_end": 93
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:93:methodinvocation:75232b8d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Calculator calc = new Calculator()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 94,
+                "line_end": 94
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:94:localvardecl:0396d2ff"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "String expressions = ArrayInitializer",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 95,
+                "line_end": 95
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:95:localvardecl:d528267c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double result = calc.safeEvaluate(expr, Double.NaN)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 97,
+                "line_end": 97
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:97:localvardecl:0d38777e"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 98,
+                "line_end": 98
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:98:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 100,
+                "line_end": 100
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:100:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 92,
+            "line_end": 102,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 92,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "demoGeometry",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "void",
+          "signature_simple": "demoGeometry()",
+          "signature_resolved": "demoGeometry()",
+          "key": "method:com.example.Main#demoGeometry():void",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(\"\\n=== Géométrie ===\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 104,
+                "line_end": 104
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:104:methodinvocation:b0cbf92c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Circle circle = new Circle(new Point(0, 0), 2)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 105,
+                "line_end": 105
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:105:localvardecl:5f88df09"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Rectangle rect = new Rectangle(new Point(0, 4), 5, 4)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 106,
+                "line_end": 106
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:106:localvardecl:7ffbf07b"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Square square = new Square(new Point(1, 1), 3)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 107,
+                "line_end": 107
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:107:localvardecl:11499bc9"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Triangle triangle = new Triangle(new Point(0, 0), new Point(3, 0), new Point(0, 4))",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 108,
+                "line_end": 108
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:108:localvardecl:7f1142c6"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Polygon hexagon = buildRegularPolygon(6, 1.5)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 109,
+                "line_end": 109
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:109:localvardecl:ffb68712"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "List shapes = Arrays.asList(circle, rect, square, triangle, hexagon)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 111,
+                "line_end": 111
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:localvardecl:5edb0702"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(s)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 113,
+                "line_end": 113
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:113:methodinvocation:4d7340ef"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 116,
+                "line_end": 116
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:116:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 117,
+                "line_end": 117
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:117:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 118,
+                "line_end": 118
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:118:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 119,
+                "line_end": 119
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:119:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 120,
+                "line_end": 120
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:120:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 121,
+                "line_end": 121
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:121:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 122,
+                "line_end": 122
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:122:methodinvocation:3de010e2"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "System.out.println(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 123,
+                "line_end": 123
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:123:methodinvocation:3de010e2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 103,
+            "line_end": 125,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 103,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "buildRegularPolygon",
+          "owner_fqn": "com.example.Main",
+          "return_type_fqn": "com.example.geometry.Polygon",
+          "signature_simple": "buildRegularPolygon(int,double)",
+          "signature_resolved": "buildRegularPolygon(int,double)",
+          "key": "method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon",
+          "modifiers": [
+            "static",
+            "private"
+          ],
+          "parameters": [
+            {
+              "name": "sides",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "radius",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point points = ArrayCreator",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 127,
+                "line_end": 127
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:127:localvardecl:2dad35e6"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double step = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 128,
+                "line_end": 128
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:128:localvardecl:bee2994c"
+            },
+            {
+              "kind": "Assignment",
+              "text": "points = new Point(radius, 0)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 130,
+                "line_end": 130
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:130:assignment:d9e6a6f8"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Polygon(Arrays.asList(points))",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/Main.java",
+                "line_start": 132,
+                "line_end": 132
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:132:returnstatement:a2074c29"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/Main.java",
+            "line_start": 126,
+            "line_end": 135,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 126,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 21,
+        "line_end": 135,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 21
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

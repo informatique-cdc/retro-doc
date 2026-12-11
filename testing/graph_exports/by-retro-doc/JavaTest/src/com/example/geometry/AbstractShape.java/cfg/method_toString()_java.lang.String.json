@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.AbstractShape#toString():java.lang.String",
+  "method_name": "toString",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return describe()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/AbstractShape.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/AbstractShape.java:33:return:b8d41e9c",
+        "normalized_text": "return describe()"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

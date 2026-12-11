@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Rectangle#getHeight():double",
+  "method_name": "getHeight",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return height",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Rectangle.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Rectangle.java:28:return:a6d04083",
+        "normalized_text": "return height"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

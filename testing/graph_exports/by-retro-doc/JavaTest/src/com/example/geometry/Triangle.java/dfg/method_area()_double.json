@@ -1,0 +1,347 @@
+{
+  "scope": "method:com.example.geometry.Triangle#area():double",
+  "method_name": "area",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "s",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:32:def:d944f20a",
+      "line": 32,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "ab",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ab",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:33:def:da72502b",
+      "line": 33,
+      "type_simple": "double"
+    },
+    {
+      "id": 2,
+      "variable": "b",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#b:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:33:use:e9d71f5e",
+      "line": 33,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 3,
+      "variable": "bc",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:bc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:34:def:8a40c6d8",
+      "line": 34,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "c",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#c:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:34:use:84a51684",
+      "line": 34,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 5,
+      "variable": "ca",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ca",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:35:def:367324ce",
+      "line": 35,
+      "type_simple": "double"
+    },
+    {
+      "id": 6,
+      "variable": "a",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#a:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:35:use:86f7e437",
+      "line": 35,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 7,
+      "variable": "s",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:a0f1490a",
+      "line": 36
+    },
+    {
+      "id": 8,
+      "variable": "s",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:a0f1490a",
+      "line": 36
+    },
+    {
+      "id": 9,
+      "variable": "ab",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ab",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:da23614e",
+      "line": 36
+    },
+    {
+      "id": 10,
+      "variable": "s",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:a0f1490a",
+      "line": 36
+    },
+    {
+      "id": 11,
+      "variable": "bc",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:bc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:5b250503",
+      "line": 36
+    },
+    {
+      "id": 12,
+      "variable": "s",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:a0f1490a",
+      "line": 36
+    },
+    {
+      "id": 13,
+      "variable": "ca",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ca",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:use:1c42c72c",
+      "line": 36
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:s",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ab",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ab",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:bc",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:bc",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ca",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#area():double:0:ca",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Triangle#area():double:0:s": [
+      0
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:ab": [
+      1
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:bc": [
+      3
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:ca": [
+      5
+    ]
+  },
+  "uses": {
+    "field:com.example.geometry.Triangle#b:com.example.geometry.Point": [
+      2
+    ],
+    "field:com.example.geometry.Triangle#c:com.example.geometry.Point": [
+      4
+    ],
+    "field:com.example.geometry.Triangle#a:com.example.geometry.Point": [
+      6
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:s": [
+      7,
+      8,
+      10,
+      12
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:ab": [
+      9
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:bc": [
+      11
+    ],
+    "local:method:com.example.geometry.Triangle#area():double:0:ca": [
+      13
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 10,
+    "writes_count": 0,
+    "variables_count": 7
+  }
+}

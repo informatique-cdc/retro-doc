@@ -1,0 +1,140 @@
+{
+  "scope": "method:com.example.math.Statistics#min():double",
+  "method_name": "min",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double result = values",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:57:stmt:c9fac0dc",
+        "normalized_text": "double result = values"
+      }
+    },
+    {
+      "id": 3,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 58,
+          "line_end": 58
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:58:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (values < result)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 59,
+          "line_end": 59
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:59:if:be7182e6",
+        "normalized_text": "if (values < result)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "result = values",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 60,
+          "line_end": 60
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:60:stmt:8a4f2e72",
+        "normalized_text": "result = values"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return result",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 63,
+          "line_end": 63
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:63:return:81fbf5a9",
+        "normalized_text": "return result"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "loop"
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "label": "loop"
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 9,
+    "cyclomatic_complexity": 4
+  }
+}

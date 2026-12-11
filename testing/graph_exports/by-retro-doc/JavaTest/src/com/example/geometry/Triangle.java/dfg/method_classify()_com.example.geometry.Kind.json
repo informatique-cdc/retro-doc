@@ -1,0 +1,523 @@
+{
+  "scope": "method:com.example.geometry.Triangle#classify():com.example.geometry.Kind",
+  "method_name": "classify",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "ab",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:45:def:da72502b",
+      "line": 45,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "b",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#b:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:45:use:e9d71f5e",
+      "line": 45,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 2,
+      "variable": "bc",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 46,
+        "line_end": 46
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:46:def:8a40c6d8",
+      "line": 46,
+      "type_simple": "double"
+    },
+    {
+      "id": 3,
+      "variable": "c",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#c:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 46,
+        "line_end": 46
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:46:use:84a51684",
+      "line": 46,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 4,
+      "variable": "ca",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 47,
+        "line_end": 47
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:47:def:367324ce",
+      "line": 47,
+      "type_simple": "double"
+    },
+    {
+      "id": 5,
+      "variable": "a",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Triangle#a:com.example.geometry.Point",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 47,
+        "line_end": 47
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:47:use:86f7e437",
+      "line": 47,
+      "owner_fqn": "com.example.geometry.Triangle",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 6,
+      "variable": "abEqBc",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 48,
+        "line_end": 48
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:48:def:490e01cd",
+      "line": 48,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 7,
+      "variable": "ab",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 48,
+        "line_end": 48
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:48:use:da23614e",
+      "line": 48
+    },
+    {
+      "id": 8,
+      "variable": "bc",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 48,
+        "line_end": 48
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:48:use:5b250503",
+      "line": 48
+    },
+    {
+      "id": 9,
+      "variable": "bcEqCa",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 49,
+        "line_end": 49
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:49:def:9aa1e5e9",
+      "line": 49,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 10,
+      "variable": "bc",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 49,
+        "line_end": 49
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:49:use:5b250503",
+      "line": 49
+    },
+    {
+      "id": 11,
+      "variable": "ca",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 49,
+        "line_end": 49
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:49:use:1c42c72c",
+      "line": 49
+    },
+    {
+      "id": 12,
+      "variable": "caEqAb",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 50,
+        "line_end": 50
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:50:def:29d6f53e",
+      "line": 50,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 13,
+      "variable": "ca",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 50,
+        "line_end": 50
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:50:use:1c42c72c",
+      "line": 50
+    },
+    {
+      "id": 14,
+      "variable": "ab",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 50,
+        "line_end": 50
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:50:use:da23614e",
+      "line": 50
+    },
+    {
+      "id": 15,
+      "variable": "abEqBc",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 52,
+        "line_end": 52
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:52:use:8d6d80e8",
+      "line": 52
+    },
+    {
+      "id": 16,
+      "variable": "bcEqCa",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 52,
+        "line_end": 52
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:52:use:fab5aa44",
+      "line": 52
+    },
+    {
+      "id": 17,
+      "variable": "abEqBc",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:54:use:8d6d80e8",
+      "line": 54
+    },
+    {
+      "id": 18,
+      "variable": "bcEqCa",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:54:use:fab5aa44",
+      "line": 54
+    },
+    {
+      "id": 19,
+      "variable": "caEqAb",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:54:use:2d031959",
+      "line": 54
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 17,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 16,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 18,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 9,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 19,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb",
+      "confidence": 1.0
+    },
+    {
+      "from": 13,
+      "to": 12,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 12,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab": [
+      0
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc": [
+      2
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca": [
+      4
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc": [
+      6
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa": [
+      9
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb": [
+      12
+    ]
+  },
+  "uses": {
+    "field:com.example.geometry.Triangle#b:com.example.geometry.Point": [
+      1
+    ],
+    "field:com.example.geometry.Triangle#c:com.example.geometry.Point": [
+      3
+    ],
+    "field:com.example.geometry.Triangle#a:com.example.geometry.Point": [
+      5
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ab": [
+      7,
+      14
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bc": [
+      8,
+      10
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:ca": [
+      11,
+      13
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:abEqBc": [
+      15,
+      17
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:bcEqCa": [
+      16,
+      18
+    ],
+    "local:method:com.example.geometry.Triangle#classify():com.example.geometry.Kind:0:caEqAb": [
+      19
+    ]
+  },
+  "metrics": {
+    "defs_count": 6,
+    "uses_count": 14,
+    "writes_count": 0,
+    "variables_count": 9
+  }
+}

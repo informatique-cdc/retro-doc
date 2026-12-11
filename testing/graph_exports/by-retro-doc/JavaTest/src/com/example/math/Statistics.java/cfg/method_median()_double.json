@@ -1,0 +1,149 @@
+{
+  "scope": "method:com.example.math.Statistics#median():double",
+  "method_name": "median",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double sorted = str.copyOf(values, str.length)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:32:stmt:b8fc6ded",
+        "normalized_text": "double sorted = str.copyOf(values, str.length)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "bubbleSort(sorted)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:33:stmt:a40ba742",
+        "normalized_text": "bubbleSort(sorted)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "int middle = str.length / \"2\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 34,
+          "line_end": 34
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:34:stmt:388fd802",
+        "normalized_text": "int middle = str.length / \"2\""
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "if (str.length % \"2\" == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 35,
+          "line_end": 35
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:35:if:810b8a61",
+        "normalized_text": "if (str.length % \"2\" == \"0\")"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return sorted + sorted / \"2.0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 36,
+          "line_end": 36
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:36:return:3148a2b1",
+        "normalized_text": "return sorted + sorted / \"2.0\""
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return sorted",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 38,
+          "line_end": 38
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:38:return:d387cfcf",
+        "normalized_text": "return sorted"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 8,
+    "cyclomatic_complexity": 2
+  }
+}

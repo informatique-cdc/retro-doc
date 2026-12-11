@@ -1,0 +1,292 @@
+{
+  "scope": "method:com.example.Main#demoMath():void",
+  "method_name": "demoMath",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.println(\"\"=== MathUtils ===\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:33:stmt:40be68eb",
+        "normalized_text": "str.println(\"\"=== MathUtils ===\"\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "str.println(\"\"10! = \"\" + str.factorial(\"10\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 34,
+          "line_end": 34
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:34:stmt:ca0c3ca4",
+        "normalized_text": "str.println(\"\"10! = \"\" + str.factorial(\"10\"))"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "str.println(\"\"fib(20) = \"\" + str.fibonacci(\"20\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 35,
+          "line_end": 35
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:35:stmt:cb4bebfe",
+        "normalized_text": "str.println(\"\"fib(20) = \"\" + str.fibonacci(\"20\"))"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "str.println(\"\"pgcd(84, 36) = \"\" + str.gcd(\"84\", \"36\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 36,
+          "line_end": 36
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:36:stmt:42666df9",
+        "normalized_text": "str.println(\"\"pgcd(84, 36) = \"\" + str.gcd(\"84\", \"36\"))"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.println(\"\"ppcm(4, 6) = \"\" + str.lcm(\"4\", \"6\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 37,
+          "line_end": 37
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:37:stmt:3f37bc05",
+        "normalized_text": "str.println(\"\"ppcm(4, 6) = \"\" + str.lcm(\"4\", \"6\"))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "str.println(\"\"2^10 = \"\" + str.power(\"2\", \"10\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 38,
+          "line_end": 38
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:38:stmt:f5c4bda6",
+        "normalized_text": "str.println(\"\"2^10 = \"\" + str.power(\"2\", \"10\"))"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "str.println(\"\"sqrt(2) ~ \"\" + str.sqrtNewton(\"2\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 39,
+          "line_end": 39
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:39:stmt:5b29bac2",
+        "normalized_text": "str.println(\"\"sqrt(2) ~ \"\" + str.sqrtNewton(\"2\"))"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "str.println(\"\"somme des premiers < 50 = \"\" + str.sumOfPrimesBelow(\"50\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 40,
+          "line_end": 40
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:40:stmt:870d0891",
+        "normalized_text": "str.println(\"\"somme des premiers < 50 = \"\" + str.sumOfPrimesBelow(\"50\"))"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "StringBuilder primes = new StringBuilder()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 42,
+          "line_end": 42
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:42:stmt:c9b7ae22",
+        "normalized_text": "StringBuilder primes = new StringBuilder()"
+      }
+    },
+    {
+      "id": 11,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:43:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 12,
+      "type": "branch",
+      "label": "if (str.isPrime(i))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:44:if:b1be3426",
+        "normalized_text": "if (str.isPrime(i))"
+      }
+    },
+    {
+      "id": 13,
+      "type": "statement",
+      "label": "str.append(i)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:45:stmt:b48a1c98",
+        "normalized_text": "str.append(i)"
+      }
+    },
+    {
+      "id": 14,
+      "type": "statement",
+      "label": "str.println(\"\"Premiers < 30 : \"\" + str.toString())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 48,
+          "line_end": 48
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:48:stmt:9982c964",
+        "normalized_text": "str.println(\"\"Premiers < 30 : \"\" + str.toString())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 13,
+      "label": "true"
+    },
+    {
+      "from": 11,
+      "to": 14,
+      "label": ""
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "label": "true"
+    },
+    {
+      "from": 12,
+      "to": 11,
+      "label": "loop"
+    },
+    {
+      "from": 13,
+      "to": 11,
+      "label": "loop"
+    },
+    {
+      "from": 14,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 15,
+    "edges_count": 17,
+    "cyclomatic_complexity": 4
+  }
+}

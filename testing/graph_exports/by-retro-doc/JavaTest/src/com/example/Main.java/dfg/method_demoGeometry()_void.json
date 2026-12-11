@@ -1,0 +1,404 @@
+{
+  "scope": "method:com.example.Main#demoGeometry():void",
+  "method_name": "demoGeometry",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "circle",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:circle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:105:def:9f75a4e4",
+      "line": 105,
+      "type_simple": "Circle"
+    },
+    {
+      "id": 1,
+      "variable": "rect",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:rect",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:106:def:c0d69835",
+      "line": 106,
+      "type_simple": "Rectangle"
+    },
+    {
+      "id": 2,
+      "variable": "square",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:square",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:107:def:693e2194",
+      "line": 107,
+      "type_simple": "Square"
+    },
+    {
+      "id": 3,
+      "variable": "triangle",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:triangle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 108,
+        "line_end": 108
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:108:def:18da54aa",
+      "line": 108,
+      "type_simple": "Triangle"
+    },
+    {
+      "id": 4,
+      "variable": "hexagon",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:hexagon",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 109,
+        "line_end": 109
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:109:def:f697272e",
+      "line": 109,
+      "type_simple": "Polygon"
+    },
+    {
+      "id": 5,
+      "variable": "shapes",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:def:90e11d3c",
+      "line": 111,
+      "type_simple": "List"
+    },
+    {
+      "id": 6,
+      "variable": "circle",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:circle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:use:00b7b811",
+      "line": 111
+    },
+    {
+      "id": 7,
+      "variable": "rect",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:rect",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:use:c6731fb7",
+      "line": 111
+    },
+    {
+      "id": 8,
+      "variable": "square",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:square",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:use:bfed89e8",
+      "line": 111
+    },
+    {
+      "id": 9,
+      "variable": "triangle",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:triangle",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:use:b7d045ce",
+      "line": 111
+    },
+    {
+      "id": 10,
+      "variable": "hexagon",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:hexagon",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:use:11725d3f",
+      "line": 111
+    },
+    {
+      "id": 11,
+      "variable": "s",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:s",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 113,
+        "line_end": 113
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:113:use:a0f1490a",
+      "line": 113
+    },
+    {
+      "id": 12,
+      "variable": "shapes",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 116,
+        "line_end": 116
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:116:use:44d74dd3",
+      "line": 116
+    },
+    {
+      "id": 13,
+      "variable": "shapes",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 117,
+        "line_end": 117
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:117:use:44d74dd3",
+      "line": 117
+    },
+    {
+      "id": 14,
+      "variable": "shapes",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 118,
+        "line_end": 118
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:118:use:44d74dd3",
+      "line": 118
+    },
+    {
+      "id": 15,
+      "variable": "shapes",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 119,
+        "line_end": 119
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:119:use:44d74dd3",
+      "line": 119
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:circle",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:rect",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:square",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:triangle",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:hexagon",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoGeometry():void:0:shapes",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.Main#demoGeometry():void:0:circle": [
+      0
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:rect": [
+      1
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:square": [
+      2
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:triangle": [
+      3
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:hexagon": [
+      4
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:shapes": [
+      5
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#demoGeometry():void:0:circle": [
+      6
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:rect": [
+      7
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:square": [
+      8
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:triangle": [
+      9
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:hexagon": [
+      10
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:s": [
+      11
+    ],
+    "local:method:com.example.Main#demoGeometry():void:0:shapes": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "metrics": {
+    "defs_count": 6,
+    "uses_count": 10,
+    "writes_count": 0,
+    "variables_count": 7
+  }
+}

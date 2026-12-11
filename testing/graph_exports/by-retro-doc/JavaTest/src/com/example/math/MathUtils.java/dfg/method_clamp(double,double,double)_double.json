@@ -1,0 +1,224 @@
+{
+  "scope": "method:com.example.math.MathUtils#clamp(double,double,double):double",
+  "method_name": "clamp",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "value",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#clamp(double,double,double):double:value",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "min",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#clamp(double,double,double):double:min",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "max",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#clamp(double,double,double):double:max",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:f32b67c7",
+      "line": 130
+    },
+    {
+      "id": 4,
+      "variable": "min",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:min",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:b6c935d4",
+      "line": 130
+    },
+    {
+      "id": 5,
+      "variable": "min",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:min",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:b6c935d4",
+      "line": 130
+    },
+    {
+      "id": 6,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:f32b67c7",
+      "line": 130
+    },
+    {
+      "id": 7,
+      "variable": "max",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:max",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:0706025b",
+      "line": 130
+    },
+    {
+      "id": 8,
+      "variable": "max",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:max",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:0706025b",
+      "line": 130
+    },
+    {
+      "id": 9,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:use:f32b67c7",
+      "line": 130
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:min",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:min",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:max",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:max",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#clamp(double,double,double):double:value": [
+      0
+    ],
+    "param:method:com.example.math.MathUtils#clamp(double,double,double):double:min": [
+      1
+    ],
+    "param:method:com.example.math.MathUtils#clamp(double,double,double):double:max": [
+      2
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:value": [
+      3,
+      6,
+      9
+    ],
+    "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:min": [
+      4,
+      5
+    ],
+    "local:method:com.example.math.MathUtils#clamp(double,double,double):double:0:max": [
+      7,
+      8
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 7,
+    "writes_count": 0,
+    "variables_count": 3
+  }
+}

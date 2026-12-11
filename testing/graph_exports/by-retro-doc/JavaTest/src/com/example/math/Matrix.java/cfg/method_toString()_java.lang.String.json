@@ -1,0 +1,226 @@
+{
+  "scope": "method:com.example.math.Matrix#toString():java.lang.String",
+  "method_name": "toString",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "StringBuilder sb = new StringBuilder()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 153,
+          "line_end": 153
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:153:stmt:bd811a78",
+        "normalized_text": "StringBuilder sb = new StringBuilder()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 154,
+          "line_end": 154
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:154:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "str.append(\"\"[\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 155,
+          "line_end": 155
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:155:stmt:7628efb0",
+        "normalized_text": "str.append(\"\"[\"\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 156,
+          "line_end": 156
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:156:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.append(str.format(\"\"%6.2f\"\", row))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 157,
+          "line_end": 157
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:157:stmt:d1406406",
+        "normalized_text": "str.append(str.format(\"\"%6.2f\"\", row))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "branch",
+      "label": "if (j < str.length - \"1\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 158,
+          "line_end": 158
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:158:if:db25b921",
+        "normalized_text": "if (j < str.length - \"1\")"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "str.append(\"\", \"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 159,
+          "line_end": 159
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:159:stmt:29f37901",
+        "normalized_text": "str.append(\"\", \"\")"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "str.append(\"\"]\\n\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 162,
+          "line_end": 162
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:162:stmt:d5072cb9",
+        "normalized_text": "str.append(\"\"]\\n\"\")"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "return str.toString()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 164,
+          "line_end": 164
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:164:return:d0e93d6b",
+        "normalized_text": "return str.toString()"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "label": "true"
+    },
+    {
+      "from": 3,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 5,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "label": "loop"
+    },
+    {
+      "from": 8,
+      "to": 5,
+      "label": "loop"
+    },
+    {
+      "from": 9,
+      "to": 3,
+      "label": "loop"
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 11,
+    "edges_count": 15,
+    "cyclomatic_complexity": 6
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "scope": "method:com.example.Main#demoMath():void",
+  "method_name": "demoMath",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "primes",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoMath():void:0:primes",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 42,
+        "line_end": 42
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:42:def:71117ab8",
+      "line": 42,
+      "type_simple": "StringBuilder"
+    },
+    {
+      "id": 1,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoMath():void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 43,
+        "line_end": 43
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:43:use:042dc451",
+      "line": 43
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoMath():void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 44,
+        "line_end": 44
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:44:use:042dc451",
+      "line": 44
+    },
+    {
+      "id": 3,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoMath():void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:45:use:042dc451",
+      "line": 45
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "local:method:com.example.Main#demoMath():void:0:primes": [
+      0
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#demoMath():void:0:i": [
+      1,
+      2,
+      3
+    ]
+  },
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 3,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

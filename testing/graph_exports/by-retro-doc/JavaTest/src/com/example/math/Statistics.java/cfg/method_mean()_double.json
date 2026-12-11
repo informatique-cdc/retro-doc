@@ -1,0 +1,111 @@
+{
+  "scope": "method:com.example.math.Statistics#mean():double",
+  "method_name": "mean",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double sum = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 24,
+          "line_end": 24
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:24:stmt:bf10efdf",
+        "normalized_text": "double sum = \"0\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 25,
+          "line_end": 25
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:25:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "sum = v",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 26,
+          "line_end": 26
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:26:stmt:6f779043",
+        "normalized_text": "sum = v"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return sum / str.length",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:28:return:b9141403",
+        "normalized_text": "return sum / str.length"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "true"
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "loop"
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 6,
+    "edges_count": 6,
+    "cyclomatic_complexity": 2
+  }
+}

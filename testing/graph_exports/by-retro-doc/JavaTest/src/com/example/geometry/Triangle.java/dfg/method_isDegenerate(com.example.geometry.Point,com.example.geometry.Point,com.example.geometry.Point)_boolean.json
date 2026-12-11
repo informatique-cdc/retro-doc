@@ -1,0 +1,101 @@
+{
+  "scope": "method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean",
+  "method_name": "isDegenerate",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "a",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:a",
+      "var_kind": "param",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 1,
+      "variable": "b",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:b",
+      "var_kind": "param",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 2,
+      "variable": "c",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:c",
+      "var_kind": "param",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 3,
+      "variable": "cross",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:0:cross",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 24,
+        "line_end": 24
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:24:def:35ee1a7f",
+      "line": 24,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "cross",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:0:cross",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+        "line_start": 26,
+        "line_end": 26
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:26:use:ac4280ba",
+      "line": 26
+    }
+  ],
+  "edges": [
+    {
+      "from": 3,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:0:cross",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:a": [
+      0
+    ],
+    "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:b": [
+      1
+    ],
+    "param:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:c": [
+      2
+    ],
+    "local:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:0:cross": [
+      3
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Triangle#isDegenerate(com.example.geometry.Point,com.example.geometry.Point,com.example.geometry.Point):boolean:0:cross": [
+      4
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 1,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

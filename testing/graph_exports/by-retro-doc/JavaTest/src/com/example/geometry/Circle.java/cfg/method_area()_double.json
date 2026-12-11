@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Circle#area():double",
+  "method_name": "area",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return str.PI * radius * radius",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Circle.java",
+          "line_start": 31,
+          "line_end": 31
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Circle.java:31:return:9912079e",
+        "normalized_text": "return str.PI * radius * radius"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

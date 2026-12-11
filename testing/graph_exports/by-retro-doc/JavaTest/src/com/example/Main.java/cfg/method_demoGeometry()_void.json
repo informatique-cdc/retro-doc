@@ -1,0 +1,358 @@
+{
+  "scope": "method:com.example.Main#demoGeometry():void",
+  "method_name": "demoGeometry",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.println(\"\"\\n=== Géométrie ===\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 104,
+          "line_end": 104
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:104:stmt:e7333e8b",
+        "normalized_text": "str.println(\"\"\\n=== Géométrie ===\"\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "Circle circle = new Circle(new Point(\"0\", \"0\"), \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 105,
+          "line_end": 105
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:105:stmt:ef4d0b6b",
+        "normalized_text": "Circle circle = new Circle(new Point(\"0\", \"0\"), \"2\")"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "Rectangle rect = new Rectangle(new Point(\"0\", \"4\"), \"5\", \"4\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 106,
+          "line_end": 106
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:106:stmt:4d70c347",
+        "normalized_text": "Rectangle rect = new Rectangle(new Point(\"0\", \"4\"), \"5\", \"4\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "Square square = new Square(new Point(\"1\", \"1\"), \"3\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 107,
+          "line_end": 107
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:107:stmt:cb8b063f",
+        "normalized_text": "Square square = new Square(new Point(\"1\", \"1\"), \"3\")"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "Triangle triangle = new Triangle(new Point(\"0\", \"0\"), new Point(\"3\", \"0\"), new Point(\"0\", \"4\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 108,
+          "line_end": 108
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:108:stmt:972862a7",
+        "normalized_text": "Triangle triangle = new Triangle(new Point(\"0\", \"0\"), new Point(\"3\", \"0\"), new Point(\"0\", \"4\"))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "Polygon hexagon = buildRegularPolygon(\"6\", \"1.5\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 109,
+          "line_end": 109
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:109:stmt:d5fe3857",
+        "normalized_text": "Polygon hexagon = buildRegularPolygon(\"6\", \"1.5\")"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "List shapes = str.asList(circle, rect, square, triangle, hexagon)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 111,
+          "line_end": 111
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:111:stmt:04286d89",
+        "normalized_text": "List shapes = str.asList(circle, rect, square, triangle, hexagon)"
+      }
+    },
+    {
+      "id": 9,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 112,
+          "line_end": 112
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:112:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "str.println(s)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 113,
+          "line_end": 113
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:113:stmt:ac70f938",
+        "normalized_text": "str.println(s)"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "str.println(\"\"Aire totale = \"\" + str.totalArea(shapes))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 116,
+          "line_end": 116
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:116:stmt:4637142f",
+        "normalized_text": "str.println(\"\"Aire totale = \"\" + str.totalArea(shapes))"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "str.println(\"\"Plus grande forme = \"\" + str.largest(shapes))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 117,
+          "line_end": 117
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:117:stmt:11b81596",
+        "normalized_text": "str.println(\"\"Plus grande forme = \"\" + str.largest(shapes))"
+      }
+    },
+    {
+      "id": 13,
+      "type": "statement",
+      "label": "str.println(\"\"Formes d'aire > 10 : \"\" + str.namesOfShapesBiggerThan(shapes, \"10\"))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 118,
+          "line_end": 118
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:118:stmt:82a9b3ae",
+        "normalized_text": "str.println(\"\"Formes d'aire > 10 : \"\" + str.namesOfShapesBiggerThan(shapes, \"10\"))"
+      }
+    },
+    {
+      "id": 14,
+      "type": "statement",
+      "label": "str.println(\"\"Comptage par type : \"\" + str.toString(str.countByType(shapes)))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 119,
+          "line_end": 119
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:119:stmt:25898439",
+        "normalized_text": "str.println(\"\"Comptage par type : \"\" + str.toString(str.countByType(shapes)))"
+      }
+    },
+    {
+      "id": 15,
+      "type": "statement",
+      "label": "str.println(\"\"Triangle : \"\" + str.classify() + \"\", rectangle ? \"\" + str.isRightTriangle())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 120,
+          "line_end": 120
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:120:stmt:72ec0391",
+        "normalized_text": "str.println(\"\"Triangle : \"\" + str.classify() + \"\", rectangle ? \"\" + str.isRightTriangle())"
+      }
+    },
+    {
+      "id": 16,
+      "type": "statement",
+      "label": "str.println(\"\"Hexagone convexe ? \"\" + str.isConvex())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 121,
+          "line_end": 121
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:121:stmt:840f77ca",
+        "normalized_text": "str.println(\"\"Hexagone convexe ? \"\" + str.isConvex())"
+      }
+    },
+    {
+      "id": 17,
+      "type": "statement",
+      "label": "str.println(\"\"Origine dans l'hexagone ? \"\" + str.contains(str.ORIGIN))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 122,
+          "line_end": 122
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:122:stmt:20a3747e",
+        "normalized_text": "str.println(\"\"Origine dans l'hexagone ? \"\" + str.contains(str.ORIGIN))"
+      }
+    },
+    {
+      "id": 18,
+      "type": "statement",
+      "label": "str.println(\"\"Instances de formes créées : \"\" + str.getInstanceCount())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 123,
+          "line_end": 123
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:123:stmt:6b30891d",
+        "normalized_text": "str.println(\"\"Instances de formes créées : \"\" + str.getInstanceCount())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": "true"
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "label": "loop"
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "label": ""
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "label": ""
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "label": ""
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "label": ""
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "label": ""
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "label": ""
+    },
+    {
+      "from": 18,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 19,
+    "edges_count": 19,
+    "cyclomatic_complexity": 2
+  }
+}

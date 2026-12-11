@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Square#inscribedCircle(com.example.geometry.Point):com.example.geometry.Circle",
+  "method_name": "inscribedCircle",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return new Circle(center, getSide() / \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Square.java",
+          "line_start": 17,
+          "line_end": 17
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Square.java:17:return:53e1ada1",
+        "normalized_text": "return new Circle(center, getSide() / \"2\")"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

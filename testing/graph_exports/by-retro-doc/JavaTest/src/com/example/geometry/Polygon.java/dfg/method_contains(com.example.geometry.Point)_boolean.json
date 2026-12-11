@@ -1,0 +1,357 @@
+{
+  "scope": "method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean",
+  "method_name": "contains",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "p",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:p",
+      "var_kind": "param",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 1,
+      "variable": "inside",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 74,
+        "line_end": 74
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:74:def:ec6ccda5",
+      "line": 74,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 2,
+      "variable": "n",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:75:def:80e4b9d3",
+      "line": 75,
+      "type_simple": "int"
+    },
+    {
+      "id": 3,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 76,
+        "line_end": 76
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:76:use:042dc451",
+      "line": 76
+    },
+    {
+      "id": 4,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 76,
+        "line_end": 76
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:76:use:d1854cae",
+      "line": 76
+    },
+    {
+      "id": 5,
+      "variable": "vi",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vi",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 77,
+        "line_end": 77
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:77:def:6d1a987c",
+      "line": 77,
+      "type_simple": "Point"
+    },
+    {
+      "id": 6,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 77,
+        "line_end": 77
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:77:use:042dc451",
+      "line": 77
+    },
+    {
+      "id": 7,
+      "variable": "vj",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:78:def:1783981c",
+      "line": 78,
+      "type_simple": "Point"
+    },
+    {
+      "id": 8,
+      "variable": "j",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:j",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:78:use:5c2dd944",
+      "line": 78
+    },
+    {
+      "id": 9,
+      "variable": "crosses",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:crosses",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 79,
+        "line_end": 79
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:79:def:6e83e294",
+      "line": 79,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 10,
+      "variable": "crosses",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:crosses",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 80,
+        "line_end": 80
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:80:use:f5c28870",
+      "line": 80
+    },
+    {
+      "id": 11,
+      "variable": "xIntersect",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:xIntersect",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 81,
+        "line_end": 81
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:81:def:c6abbf98",
+      "line": 81,
+      "type_simple": "double"
+    },
+    {
+      "id": 12,
+      "variable": "xIntersect",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:xIntersect",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 83,
+        "line_end": 83
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:83:use:82424a06",
+      "line": 83
+    },
+    {
+      "id": 13,
+      "variable": "inside",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:84:use:fcc53788",
+      "line": 84
+    },
+    {
+      "id": 14,
+      "variable": "inside",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:84:write:fcc53788",
+      "line": 84
+    },
+    {
+      "id": 15,
+      "variable": "inside",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 88,
+        "line_end": 88
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:88:use:fcc53788",
+      "line": 88
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vi",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vj",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:crosses",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:xIntersect",
+      "confidence": 1.0
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:p": [
+      0
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside": [
+      1,
+      14
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:n": [
+      2
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vi": [
+      5
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:vj": [
+      7
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:crosses": [
+      9
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:xIntersect": [
+      11
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:i": [
+      3,
+      6
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:n": [
+      4
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:j": [
+      8
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:crosses": [
+      10
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:xIntersect": [
+      12
+    ],
+    "local:method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean:0:inside": [
+      13,
+      15
+    ]
+  },
+  "metrics": {
+    "defs_count": 8,
+    "uses_count": 8,
+    "writes_count": 1,
+    "variables_count": 9
+  }
+}

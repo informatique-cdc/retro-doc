@@ -1,0 +1,218 @@
+{
+  "scope": "method:com.example.math.Statistics#max():double",
+  "method_name": "max",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "result",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 67,
+        "line_end": 67
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:67:def:c94bb7c6",
+      "line": 67,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "values",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Statistics#values:double[]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 67,
+        "line_end": 67
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:67:use:048b0cb1",
+      "line": 67,
+      "owner_fqn": "com.example.math.Statistics",
+      "type_simple": "double[]",
+      "type_fqn": "double[]"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 68,
+        "line_end": 68
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:68:def:bea6e81b",
+      "line": 68,
+      "type_simple": "int"
+    },
+    {
+      "id": 3,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:69:use:042dc451",
+      "line": 69
+    },
+    {
+      "id": 4,
+      "variable": "values",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Statistics#values:double[]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:70:use:048b0cb1",
+      "line": 70,
+      "owner_fqn": "com.example.math.Statistics",
+      "type_simple": "double[]",
+      "type_fqn": "double[]"
+    },
+    {
+      "id": 5,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:70:use:37a5301a",
+      "line": 70
+    },
+    {
+      "id": 6,
+      "variable": "values",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Statistics#values:double[]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 71,
+        "line_end": 71
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:71:use:048b0cb1",
+      "line": 71,
+      "owner_fqn": "com.example.math.Statistics",
+      "type_simple": "double[]",
+      "type_fqn": "double[]"
+    },
+    {
+      "id": 7,
+      "variable": "result",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 71,
+        "line_end": 71
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:71:write:37a5301a",
+      "line": 71
+    },
+    {
+      "id": 8,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:75:use:37a5301a",
+      "line": 75
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:i",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#max():double:0:result",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.math.Statistics#max():double:0:result": [
+      0,
+      7
+    ],
+    "local:method:com.example.math.Statistics#max():double:0:i": [
+      2
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Statistics#values:double[]": [
+      1,
+      4,
+      6
+    ],
+    "local:method:com.example.math.Statistics#max():double:0:i": [
+      3
+    ],
+    "local:method:com.example.math.Statistics#max():double:0:result": [
+      5,
+      8
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 6,
+    "writes_count": 1,
+    "variables_count": 3
+  }
+}

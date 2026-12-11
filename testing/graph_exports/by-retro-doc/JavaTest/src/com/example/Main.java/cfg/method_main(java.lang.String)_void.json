@@ -1,0 +1,144 @@
+{
+  "scope": "method:com.example.Main#main(java.lang.String):void",
+  "method_name": "main",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "demoMath()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 24,
+          "line_end": 24
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:24:stmt:503de33a",
+        "normalized_text": "demoMath()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "demoFractions()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 25,
+          "line_end": 25
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:25:stmt:33d7862e",
+        "normalized_text": "demoFractions()"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "demoMatrix()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 26,
+          "line_end": 26
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:26:stmt:953da2eb",
+        "normalized_text": "demoMatrix()"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "demoStatistics()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 27,
+          "line_end": 27
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:27:stmt:148f95a6",
+        "normalized_text": "demoStatistics()"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "demoCalculator()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:28:stmt:1abeda9e",
+        "normalized_text": "demoCalculator()"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "demoGeometry()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 29,
+          "line_end": 29
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:29:stmt:5dd8733a",
+        "normalized_text": "demoGeometry()"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 8,
+    "edges_count": 7,
+    "cyclomatic_complexity": 1
+  }
+}

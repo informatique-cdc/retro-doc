@@ -1,0 +1,345 @@
+{
+  "scope": "method:com.example.math.Calculator#evaluateRpn(java.lang.String):double",
+  "method_name": "evaluateRpn",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "Deque stack = new ArrayDeque()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 15,
+          "line_end": 15
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:15:stmt:c80dbc2b",
+        "normalized_text": "Deque stack = new ArrayDeque()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "String tokens = str.trim()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 16,
+          "line_end": 16
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:16:stmt:afbf7d92",
+        "normalized_text": "String tokens = str.trim()"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 18,
+          "line_end": 18
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:18:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "if (isNumber(token))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 19,
+          "line_end": 19
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:19:if:a1480b4c",
+        "normalized_text": "if (isNumber(token))"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.push(str.parseDouble(token))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 20,
+          "line_end": 20
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:20:stmt:5ecc8c2b",
+        "normalized_text": "str.push(str.parseDouble(token))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "branch",
+      "label": "if (str.size() < \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 22,
+          "line_end": 22
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:22:if:915196e7",
+        "normalized_text": "if (str.size() < \"2\")"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "ThrowStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 23,
+          "line_end": 23
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:23:stmt:867b4090",
+        "normalized_text": "ThrowStatement"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "double right = str.pop()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 25,
+          "line_end": 25
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:25:stmt:6baa296b",
+        "normalized_text": "double right = str.pop()"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "double left = str.pop()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 26,
+          "line_end": 26
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:26:stmt:0fef953b",
+        "normalized_text": "double left = str.pop()"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "Operation op = str.fromSymbol(token)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 27,
+          "line_end": 27
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:27:stmt:dc661f46",
+        "normalized_text": "Operation op = str.fromSymbol(token)"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "str.push(str.apply(left, right))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:28:stmt:9b494e1e",
+        "normalized_text": "str.push(str.apply(left, right))"
+      }
+    },
+    {
+      "id": 13,
+      "type": "branch",
+      "label": "if (str.size() != \"1\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:32:if:b62fb0bc",
+        "normalized_text": "if (str.size() != \"1\")"
+      }
+    },
+    {
+      "id": 14,
+      "type": "statement",
+      "label": "ThrowStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:33:stmt:867b4090",
+        "normalized_text": "ThrowStatement"
+      }
+    },
+    {
+      "id": 15,
+      "type": "statement",
+      "label": "evaluationCount",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 35,
+          "line_end": 35
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:35:stmt:9ec819a6",
+        "normalized_text": "evaluationCount"
+      }
+    },
+    {
+      "id": 16,
+      "type": "statement",
+      "label": "return str.pop()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 36,
+          "line_end": 36
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:36:return:54ef6148",
+        "normalized_text": "return str.pop()"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 13,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "label": "false"
+    },
+    {
+      "from": 6,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 12,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "label": "true"
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "label": ""
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "label": ""
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "label": ""
+    },
+    {
+      "from": 16,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 17,
+    "edges_count": 22,
+    "cyclomatic_complexity": 7
+  }
+}

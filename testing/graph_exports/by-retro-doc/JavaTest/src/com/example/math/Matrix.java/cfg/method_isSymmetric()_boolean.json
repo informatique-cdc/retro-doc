@@ -1,0 +1,183 @@
+{
+  "scope": "method:com.example.math.Matrix#isSymmetric():boolean",
+  "method_name": "isSymmetric",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (rows != cols)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 132,
+          "line_end": 132
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:132:if:a7d470d4",
+        "normalized_text": "if (rows != cols)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 133,
+          "line_end": 133
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:133:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 135,
+          "line_end": 135
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:135:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 136,
+          "line_end": 136
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:136:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "branch",
+      "label": "if (str.almostEqual(data, data))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 137,
+          "line_end": 137
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:137:if:27c0d031",
+        "normalized_text": "if (str.almostEqual(data, data))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 138,
+          "line_end": 138
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:138:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Matrix.java",
+          "line_start": 142,
+          "line_end": 142
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:142:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "true"
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "label": "loop"
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 9,
+    "edges_count": 12,
+    "cyclomatic_complexity": 5
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "scope": "method:com.example.geometry.Polygon#isConvex():boolean",
+  "method_name": "isConvex",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "int n = str.size()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 51,
+          "line_end": 51
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:51:stmt:c3dd7876",
+        "normalized_text": "int n = str.size()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "int sign = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 52,
+          "line_end": 52
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:52:stmt:cd9b1ab9",
+        "normalized_text": "int sign = \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 53,
+          "line_end": 53
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:53:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "Point p0 = str.get(i)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 54,
+          "line_end": 54
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:54:stmt:3cdb58ca",
+        "normalized_text": "Point p0 = str.get(i)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "Point p1 = str.get(i + \"1\" % n)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:55:stmt:fbf7d888",
+        "normalized_text": "Point p1 = str.get(i + \"1\" % n)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "Point p2 = str.get(i + \"2\" % n)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 56,
+          "line_end": 56
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:56:stmt:d9a7c28e",
+        "normalized_text": "Point p2 = str.get(i + \"2\" % n)"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "double cross = str.getX() - str.getX() * str.getY() - str.getY() - str.getY() - str.getY() * str.getX() - str.getX()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:57:stmt:295e15d2",
+        "normalized_text": "double cross = str.getX() - str.getX() * str.getY() - str.getY() - str.getY() - str.getY() * str.getX() - str.getX()"
+      }
+    },
+    {
+      "id": 9,
+      "type": "branch",
+      "label": "if (cross == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 59,
+          "line_end": 59
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:59:if:3c5355d9",
+        "normalized_text": "if (cross == \"0\")"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "ContinueStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 60,
+          "line_end": 60
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:60:stmt:1d7d329e",
+        "normalized_text": "ContinueStatement"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "int currentSign = cross > \"0\" ? \"1\" : \"1\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 62,
+          "line_end": 62
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:62:stmt:a42e9481",
+        "normalized_text": "int currentSign = cross > \"0\" ? \"1\" : \"1\""
+      }
+    },
+    {
+      "id": 12,
+      "type": "branch",
+      "label": "if (sign == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 63,
+          "line_end": 63
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:63:if:40847d21",
+        "normalized_text": "if (sign == \"0\")"
+      }
+    },
+    {
+      "id": 13,
+      "type": "statement",
+      "label": "sign = currentSign",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 64,
+          "line_end": 64
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:64:stmt:6ef29782",
+        "normalized_text": "sign = currentSign"
+      }
+    },
+    {
+      "id": 14,
+      "type": "branch",
+      "label": "if (sign != currentSign)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 65,
+          "line_end": 65
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:65:if:a360ccf9",
+        "normalized_text": "if (sign != currentSign)"
+      }
+    },
+    {
+      "id": 15,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 66,
+          "line_end": 66
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:66:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    },
+    {
+      "id": 16,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 69,
+          "line_end": 69
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:69:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 13,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 16,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": "true"
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "label": "true"
+    },
+    {
+      "from": 12,
+      "to": 14,
+      "label": "false"
+    },
+    {
+      "from": 13,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "label": ""
+    },
+    {
+      "from": 14,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 15,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 16,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 17,
+    "edges_count": 21,
+    "cyclomatic_complexity": 6
+  }
+}

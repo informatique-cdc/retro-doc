@@ -1,0 +1,437 @@
+{
+  "scope": "method:com.example.Main#demoFractions():void",
+  "method_name": "demoFractions",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "half",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:53:def:9f89b7e5",
+      "line": 53,
+      "type_simple": "Fraction"
+    },
+    {
+      "id": 1,
+      "variable": "third",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:54:def:e14e4600",
+      "line": 54,
+      "type_simple": "Fraction"
+    },
+    {
+      "id": 2,
+      "variable": "half",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:55:use:6dbdd59a",
+      "line": 55
+    },
+    {
+      "id": 3,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:55:use:34fb3300",
+      "line": 55
+    },
+    {
+      "id": 4,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:55:use:34fb3300",
+      "line": 55
+    },
+    {
+      "id": 5,
+      "variable": "half",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:56:use:6dbdd59a",
+      "line": 56
+    },
+    {
+      "id": 6,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:56:use:34fb3300",
+      "line": 56
+    },
+    {
+      "id": 7,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:56:use:34fb3300",
+      "line": 56
+    },
+    {
+      "id": 8,
+      "variable": "half",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:57:use:6dbdd59a",
+      "line": 57
+    },
+    {
+      "id": 9,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:57:use:34fb3300",
+      "line": 57
+    },
+    {
+      "id": 10,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:57:use:34fb3300",
+      "line": 57
+    },
+    {
+      "id": 11,
+      "variable": "half",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 58,
+        "line_end": 58
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:58:use:6dbdd59a",
+      "line": 58
+    },
+    {
+      "id": 12,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 58,
+        "line_end": 58
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:58:use:34fb3300",
+      "line": 58
+    },
+    {
+      "id": 13,
+      "variable": "third",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 58,
+        "line_end": 58
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:58:use:34fb3300",
+      "line": 58
+    },
+    {
+      "id": 14,
+      "variable": "sum",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 60,
+        "line_end": 60
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:60:def:b54a0ae9",
+      "line": 60,
+      "type_simple": "Fraction"
+    },
+    {
+      "id": 15,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 61,
+        "line_end": 61
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:61:use:042dc451",
+      "line": 61
+    },
+    {
+      "id": 16,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 62,
+        "line_end": 62
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:62:use:042dc451",
+      "line": 62
+    },
+    {
+      "id": 17,
+      "variable": "sum",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 62,
+        "line_end": 62
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:62:write:e9dff355",
+      "line": 62
+    },
+    {
+      "id": 18,
+      "variable": "sum",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 64,
+        "line_end": 64
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:64:use:e9dff355",
+      "line": 64
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:half",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:third",
+      "confidence": 1.0
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "type": "flow",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:sum",
+      "confidence": 1.0
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoFractions():void:0:sum",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.Main#demoFractions():void:0:half": [
+      0
+    ],
+    "local:method:com.example.Main#demoFractions():void:0:third": [
+      1
+    ],
+    "local:method:com.example.Main#demoFractions():void:0:sum": [
+      14,
+      17
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#demoFractions():void:0:half": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "local:method:com.example.Main#demoFractions():void:0:third": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "local:method:com.example.Main#demoFractions():void:0:i": [
+      15,
+      16
+    ],
+    "local:method:com.example.Main#demoFractions():void:0:sum": [
+      18
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 15,
+    "writes_count": 1,
+    "variables_count": 4
+  }
+}

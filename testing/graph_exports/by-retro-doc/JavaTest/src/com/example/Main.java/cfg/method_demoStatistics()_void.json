@@ -1,0 +1,163 @@
+{
+  "scope": "method:com.example.Main#demoStatistics():void",
+  "method_name": "demoStatistics",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.println(\"\"\\n=== Statistiques ===\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 83,
+          "line_end": 83
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:83:stmt:4b3ab31a",
+        "normalized_text": "str.println(\"\"\\n=== Statistiques ===\"\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "Statistics stats = new Statistics(\"4\", \"8\", \"15\", \"16\", \"23\", \"42\", \"8\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 84,
+          "line_end": 84
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:84:stmt:0173fc5f",
+        "normalized_text": "Statistics stats = new Statistics(\"4\", \"8\", \"15\", \"16\", \"23\", \"42\", \"8\")"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "str.println(\"\"moyenne = \"\" + str.mean())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 85,
+          "line_end": 85
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:85:stmt:c7148037",
+        "normalized_text": "str.println(\"\"moyenne = \"\" + str.mean())"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "str.println(\"\"médiane = \"\" + str.median())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 86,
+          "line_end": 86
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:86:stmt:4a5755bf",
+        "normalized_text": "str.println(\"\"médiane = \"\" + str.median())"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.println(\"\"écart-type = \"\" + str.standardDeviation())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 87,
+          "line_end": 87
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:87:stmt:cd80f273",
+        "normalized_text": "str.println(\"\"écart-type = \"\" + str.standardDeviation())"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "str.println(\"\"min = \"\" + str.min() + \"\", max = \"\" + str.max())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 88,
+          "line_end": 88
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:88:stmt:7d7616e7",
+        "normalized_text": "str.println(\"\"min = \"\" + str.min() + \"\", max = \"\" + str.max())"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "str.println(\"\"modes = \"\" + str.modes())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 89,
+          "line_end": 89
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:89:stmt:2ea0e56c",
+        "normalized_text": "str.println(\"\"modes = \"\" + str.modes())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 9,
+    "edges_count": 8,
+    "cyclomatic_complexity": 1
+  }
+}

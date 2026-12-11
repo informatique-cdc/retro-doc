@@ -1,0 +1,72 @@
+{
+  "scope": "method:com.example.math.Fraction#divide(com.example.math.Fraction):com.example.math.Fraction",
+  "method_name": "divide",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "other",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Fraction#divide(com.example.math.Fraction):com.example.math.Fraction:other",
+      "var_kind": "param",
+      "type_simple": "Fraction",
+      "type_fqn": "com.example.math.Fraction"
+    },
+    {
+      "id": 1,
+      "variable": "numerator",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Fraction#numerator:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:57:use:36a3278a",
+      "line": 57,
+      "owner_fqn": "com.example.math.Fraction",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "denominator",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Fraction#denominator:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:57:use:daffbbff",
+      "line": 57,
+      "owner_fqn": "com.example.math.Fraction",
+      "type_simple": "int",
+      "type_fqn": "int"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.math.Fraction#divide(com.example.math.Fraction):com.example.math.Fraction:other": [
+      0
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Fraction#numerator:int": [
+      1
+    ],
+    "field:com.example.math.Fraction#denominator:int": [
+      2
+    ]
+  },
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 2,
+    "writes_count": 0,
+    "variables_count": 3
+  }
+}

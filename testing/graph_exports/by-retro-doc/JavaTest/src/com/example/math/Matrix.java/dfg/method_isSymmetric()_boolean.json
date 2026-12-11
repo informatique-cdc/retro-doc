@@ -1,0 +1,172 @@
+{
+  "scope": "method:com.example.math.Matrix#isSymmetric():boolean",
+  "method_name": "isSymmetric",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 132,
+        "line_end": 132
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:132:use:6c30d261",
+      "line": 132,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 132,
+        "line_end": 132
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:132:use:136d18f2",
+      "line": 132,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#isSymmetric():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 135,
+        "line_end": 135
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:135:use:042dc451",
+      "line": 135
+    },
+    {
+      "id": 3,
+      "variable": "rows",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#rows:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 135,
+        "line_end": 135
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:135:use:6c30d261",
+      "line": 135,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 4,
+      "variable": "j",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Matrix#isSymmetric():boolean:0:j",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 136,
+        "line_end": 136
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:136:use:5c2dd944",
+      "line": 136
+    },
+    {
+      "id": 5,
+      "variable": "cols",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#cols:int",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 136,
+        "line_end": 136
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:136:use:136d18f2",
+      "line": 136,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 6,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 137,
+        "line_end": 137
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:137:use:a17c9aaa",
+      "line": 137,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    },
+    {
+      "id": 7,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 137,
+        "line_end": 137
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:137:use:a17c9aaa",
+      "line": 137,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    }
+  ],
+  "edges": [],
+  "defs": {},
+  "uses": {
+    "field:com.example.math.Matrix#rows:int": [
+      0,
+      3
+    ],
+    "field:com.example.math.Matrix#cols:int": [
+      1,
+      5
+    ],
+    "local:method:com.example.math.Matrix#isSymmetric():boolean:0:i": [
+      2
+    ],
+    "local:method:com.example.math.Matrix#isSymmetric():boolean:0:j": [
+      4
+    ],
+    "field:com.example.math.Matrix#data:double[][]": [
+      6,
+      7
+    ]
+  },
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 8,
+    "writes_count": 0,
+    "variables_count": 5
+  }
+}

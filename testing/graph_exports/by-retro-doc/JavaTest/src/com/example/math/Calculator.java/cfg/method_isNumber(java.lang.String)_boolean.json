@@ -1,0 +1,105 @@
+{
+  "scope": "method:com.example.math.Calculator#isNumber(java.lang.String):boolean",
+  "method_name": "isNumber",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.parseDouble(token)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 60,
+          "line_end": 60
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:60:stmt:5f635436",
+        "normalized_text": "str.parseDouble(token)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return true",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 61,
+          "line_end": 61
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:61:return:b36f6a25",
+        "normalized_text": "return true"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "catch (NumberFormatException)",
+      "metadata": {
+        "normalized_text": "catch (NumberFormatException)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return false",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Calculator.java",
+          "line_start": 63,
+          "line_end": 63
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Calculator.java:63:return:b3c9422c",
+        "normalized_text": "return false"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "label": "exception"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 6,
+    "edges_count": 6,
+    "cyclomatic_complexity": 2
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "method:com.example.math.Fraction#compareTo(com.example.math.Fraction):int",
+  "method_name": "compareTo",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "long left = (long) this.numerator * str.denominator",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Fraction.java",
+          "line_start": 70,
+          "line_end": 70
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:70:stmt:3669b4ba",
+        "normalized_text": "long left = (long) this.numerator * str.denominator"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "long right = (long) str.numerator * this.denominator",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Fraction.java",
+          "line_start": 71,
+          "line_end": 71
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:71:stmt:16e1acce",
+        "normalized_text": "long right = (long) str.numerator * this.denominator"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "return str.compare(left, right)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Fraction.java",
+          "line_start": 72,
+          "line_end": 72
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:72:return:b56144ea",
+        "normalized_text": "return str.compare(left, right)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 5,
+    "edges_count": 4,
+    "cyclomatic_complexity": 1
+  }
+}

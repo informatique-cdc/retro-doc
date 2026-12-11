@@ -1,0 +1,115 @@
+{
+  "scope": "method:com.example.math.MathUtils#almostEqual(double,double):boolean",
+  "method_name": "almostEqual",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "a",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#almostEqual(double,double):boolean:a",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "b",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#almostEqual(double,double):boolean:b",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "a",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:a",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 134,
+        "line_end": 134
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:134:use:86f7e437",
+      "line": 134
+    },
+    {
+      "id": 3,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 134,
+        "line_end": 134
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:134:use:e9d71f5e",
+      "line": 134
+    },
+    {
+      "id": 4,
+      "variable": "EPSILON",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.MathUtils#EPSILON:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 134,
+        "line_end": 134
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:134:use:daef7cfc",
+      "line": 134,
+      "owner_fqn": "com.example.math.MathUtils",
+      "type_simple": "double",
+      "type_fqn": "double"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:a",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:b",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#almostEqual(double,double):boolean:a": [
+      0
+    ],
+    "param:method:com.example.math.MathUtils#almostEqual(double,double):boolean:b": [
+      1
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:a": [
+      2
+    ],
+    "local:method:com.example.math.MathUtils#almostEqual(double,double):boolean:0:b": [
+      3
+    ],
+    "field:com.example.math.MathUtils#EPSILON:double": [
+      4
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 3,
+    "writes_count": 0,
+    "variables_count": 3
+  }
+}

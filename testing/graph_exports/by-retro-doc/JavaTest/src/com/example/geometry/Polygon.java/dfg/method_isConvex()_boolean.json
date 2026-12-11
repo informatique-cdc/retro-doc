@@ -1,0 +1,497 @@
+{
+  "scope": "method:com.example.geometry.Polygon#isConvex():boolean",
+  "method_name": "isConvex",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "n",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:51:def:80e4b9d3",
+      "line": 51,
+      "type_simple": "int"
+    },
+    {
+      "id": 1,
+      "variable": "sign",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 52,
+        "line_end": 52
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:52:def:bf28fb4d",
+      "line": 52,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:53:use:042dc451",
+      "line": 53
+    },
+    {
+      "id": 3,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:53:use:d1854cae",
+      "line": 53
+    },
+    {
+      "id": 4,
+      "variable": "p0",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p0",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:54:def:ff3ca62c",
+      "line": 54,
+      "type_simple": "Point"
+    },
+    {
+      "id": 5,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 54,
+        "line_end": 54
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:54:use:042dc451",
+      "line": 54
+    },
+    {
+      "id": 6,
+      "variable": "p1",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p1",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:55:def:4435b9ff",
+      "line": 55,
+      "type_simple": "Point"
+    },
+    {
+      "id": 7,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:55:use:042dc451",
+      "line": 55
+    },
+    {
+      "id": 8,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 55,
+        "line_end": 55
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:55:use:d1854cae",
+      "line": 55
+    },
+    {
+      "id": 9,
+      "variable": "p2",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p2",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:56:def:eecc2691",
+      "line": 56,
+      "type_simple": "Point"
+    },
+    {
+      "id": 10,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:56:use:042dc451",
+      "line": 56
+    },
+    {
+      "id": 11,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 56,
+        "line_end": 56
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:56:use:d1854cae",
+      "line": 56
+    },
+    {
+      "id": 12,
+      "variable": "cross",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 57,
+        "line_end": 57
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:57:def:35ee1a7f",
+      "line": 57,
+      "type_simple": "double"
+    },
+    {
+      "id": 13,
+      "variable": "cross",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 59,
+        "line_end": 59
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:59:use:ac4280ba",
+      "line": 59
+    },
+    {
+      "id": 14,
+      "variable": "currentSign",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 62,
+        "line_end": 62
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:62:def:bb02293c",
+      "line": 62,
+      "type_simple": "int"
+    },
+    {
+      "id": 15,
+      "variable": "cross",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 62,
+        "line_end": 62
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:62:use:ac4280ba",
+      "line": 62
+    },
+    {
+      "id": 16,
+      "variable": "sign",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 63,
+        "line_end": 63
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:63:use:81e9209e",
+      "line": 63
+    },
+    {
+      "id": 17,
+      "variable": "currentSign",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 64,
+        "line_end": 64
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:64:use:f5e3bf22",
+      "line": 64
+    },
+    {
+      "id": 18,
+      "variable": "sign",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 64,
+        "line_end": 64
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:64:write:81e9209e",
+      "line": 64
+    },
+    {
+      "id": 19,
+      "variable": "sign",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 65,
+        "line_end": 65
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:65:use:81e9209e",
+      "line": 65
+    },
+    {
+      "id": 20,
+      "variable": "currentSign",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 65,
+        "line_end": 65
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:65:use:f5e3bf22",
+      "line": 65
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 16,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p0",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p1",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p1",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p2",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 9,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p2",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 20,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "confidence": 1.0
+    },
+    {
+      "from": 15,
+      "to": 14,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign",
+      "confidence": 1.0
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "type": "flow",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "confidence": 1.0
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n": [
+      0
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign": [
+      1,
+      18
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p0": [
+      4
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p1": [
+      6
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:p2": [
+      9
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross": [
+      12
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign": [
+      14
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:i": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:n": [
+      3,
+      8,
+      11
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:cross": [
+      13,
+      15
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:sign": [
+      16,
+      19
+    ],
+    "local:method:com.example.geometry.Polygon#isConvex():boolean:0:currentSign": [
+      17,
+      20
+    ]
+  },
+  "metrics": {
+    "defs_count": 8,
+    "uses_count": 13,
+    "writes_count": 1,
+    "variables_count": 8
+  }
+}

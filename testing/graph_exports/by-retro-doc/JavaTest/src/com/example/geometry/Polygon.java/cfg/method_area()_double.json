@@ -1,0 +1,173 @@
+{
+  "scope": "method:com.example.geometry.Polygon#area():double",
+  "method_name": "area",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double sum = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 29,
+          "line_end": 29
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:29:stmt:bf10efdf",
+        "normalized_text": "double sum = \"0\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "int n = str.size()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 30,
+          "line_end": 30
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:30:stmt:c3dd7876",
+        "normalized_text": "int n = str.size()"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 31,
+          "line_end": 31
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:31:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "Point current = str.get(i)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:32:stmt:3a7cc79a",
+        "normalized_text": "Point current = str.get(i)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "Point next = str.get(i + \"1\" % n)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:33:stmt:bcf83b05",
+        "normalized_text": "Point next = str.get(i + \"1\" % n)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "sum = str.getX() * str.getY() - str.getX() * str.getY()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 34,
+          "line_end": 34
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:34:stmt:39025154",
+        "normalized_text": "sum = str.getX() * str.getY() - str.getX() * str.getY()"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "return str.abs(sum) / \"2.0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+          "line_start": 36,
+          "line_end": 36
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:36:return:587dad30",
+        "normalized_text": "return str.abs(sum) / \"2.0\""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 9,
+    "edges_count": 10,
+    "cyclomatic_complexity": 3
+  }
+}

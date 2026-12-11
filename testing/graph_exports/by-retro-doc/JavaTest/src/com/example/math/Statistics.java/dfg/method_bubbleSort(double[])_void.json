@@ -1,0 +1,403 @@
+{
+  "scope": "method:com.example.math.Statistics#bubbleSort(double[]):void",
+  "method_name": "bubbleSort",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "array",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Statistics#bubbleSort(double[]):void:array",
+      "var_kind": "param",
+      "type_simple": "double[]",
+      "type_fqn": "double[]"
+    },
+    {
+      "id": 1,
+      "variable": "n",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 100,
+        "line_end": 100
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:100:def:80e4b9d3",
+      "line": 100,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:101:use:042dc451",
+      "line": 101
+    },
+    {
+      "id": 3,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:101:use:d1854cae",
+      "line": 101
+    },
+    {
+      "id": 4,
+      "variable": "swapped",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 102,
+        "line_end": 102
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:102:def:8d7e41c7",
+      "line": 102,
+      "type_simple": "boolean"
+    },
+    {
+      "id": 5,
+      "variable": "j",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:j",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 103,
+        "line_end": 103
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:103:use:5c2dd944",
+      "line": 103
+    },
+    {
+      "id": 6,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 103,
+        "line_end": 103
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:103:use:d1854cae",
+      "line": 103
+    },
+    {
+      "id": 7,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 103,
+        "line_end": 103
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:103:use:042dc451",
+      "line": 103
+    },
+    {
+      "id": 8,
+      "variable": "array",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 104,
+        "line_end": 104
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:104:use:19edc121",
+      "line": 104
+    },
+    {
+      "id": 9,
+      "variable": "array",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 104,
+        "line_end": 104
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:104:use:19edc121",
+      "line": 104
+    },
+    {
+      "id": 10,
+      "variable": "tmp",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:105:def:9060ba94",
+      "line": 105,
+      "type_simple": "double"
+    },
+    {
+      "id": 11,
+      "variable": "array",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:105:use:19edc121",
+      "line": 105
+    },
+    {
+      "id": 12,
+      "variable": "array",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:106:use:19edc121",
+      "line": 106
+    },
+    {
+      "id": 13,
+      "variable": "array",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:106:write:19edc121",
+      "line": 106
+    },
+    {
+      "id": 14,
+      "variable": "tmp",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:107:use:c6ffdb35",
+      "line": 107
+    },
+    {
+      "id": 15,
+      "variable": "array",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:107:write:19edc121",
+      "line": 107
+    },
+    {
+      "id": 16,
+      "variable": "swapped",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 108,
+        "line_end": 108
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:108:write:28da533a",
+      "line": 108
+    },
+    {
+      "id": 17,
+      "variable": "swapped",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Statistics.java",
+        "line_start": 111,
+        "line_end": 111
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:111:use:28da533a",
+      "line": 111
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 11,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 14,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "type": "init",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array",
+      "confidence": 1.0
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.Statistics#bubbleSort(double[]):void:array": [
+      0
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n": [
+      1
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped": [
+      4,
+      16
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp": [
+      10
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array": [
+      13,
+      15
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:i": [
+      2,
+      7
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:n": [
+      3,
+      6
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:j": [
+      5
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:array": [
+      8,
+      9,
+      11,
+      12
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:tmp": [
+      14
+    ],
+    "local:method:com.example.math.Statistics#bubbleSort(double[]):void:0:swapped": [
+      17
+    ]
+  },
+  "metrics": {
+    "defs_count": 7,
+    "uses_count": 11,
+    "writes_count": 3,
+    "variables_count": 6
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "file": "JavaTest2/src/com/example/math/Fraction.java",
+  "key": "file:JavaTest2/src/com/example/math/Fraction.java",
+  "package": "com.example.math",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "Fraction",
+      "type": "class",
+      "fqn": "com.example.math.Fraction",
+      "key": "type:com.example.math.Fraction",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [
+        "Comparable"
+      ],
+      "fields": [
+        {
+          "name": "numerator",
+          "type": "int",
+          "type_simple": "int",
+          "type_fqn": "int",
+          "owner_fqn": "com.example.math.Fraction",
+          "key": "field:com.example.math.Fraction#numerator:int",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 8,
+            "line_end": 8,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 8,
+          "confidence": 0.5,
+          "source": "ast"
+        },
+        {
+          "name": "denominator",
+          "type": "int",
+          "type_simple": "int",
+          "type_fqn": "int",
+          "owner_fqn": "com.example.math.Fraction",
+          "key": "field:com.example.math.Fraction#denominator:int",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 9,
+            "line_end": 9,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 9,
+          "confidence": 0.5,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getNumerator",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "int",
+          "signature_simple": "getNumerator()",
+          "signature_resolved": "getNumerator()",
+          "key": "method:com.example.math.Fraction#getNumerator():int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return numerator",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 32,
+                "line_end": 32
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:32:returnstatement:5fc985db"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 31,
+            "line_end": 34,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 31,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "getDenominator",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "int",
+          "signature_simple": "getDenominator()",
+          "signature_resolved": "getDenominator()",
+          "key": "method:com.example.math.Fraction#getDenominator():int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return denominator",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:36:returnstatement:1995dc6a"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 35,
+            "line_end": 38,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 35,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "add",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "com.example.math.Fraction",
+          "signature_simple": "add(Fraction)",
+          "signature_resolved": "add(com.example.math.Fraction)",
+          "key": "method:com.example.math.Fraction#add(com.example.math.Fraction):com.example.math.Fraction",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Fraction",
+              "type_simple": "Fraction",
+              "type_fqn": "com.example.math.Fraction",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "int num = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 40,
+                "line_end": 40
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:40:localvardecl:699ee460"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int den = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 41,
+                "line_end": 41
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:41:localvardecl:9530e2ba"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Fraction(num, den)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 42,
+                "line_end": 42
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:42:returnstatement:c752b49c"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 39,
+            "line_end": 44,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 39,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "subtract",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "com.example.math.Fraction",
+          "signature_simple": "subtract(Fraction)",
+          "signature_resolved": "subtract(com.example.math.Fraction)",
+          "key": "method:com.example.math.Fraction#subtract(com.example.math.Fraction):com.example.math.Fraction",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Fraction",
+              "type_simple": "Fraction",
+              "type_fqn": "com.example.math.Fraction",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return add(other.negate())",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 46,
+                "line_end": 46
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:46:returnstatement:abfc53e3"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 45,
+            "line_end": 48,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 45,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "multiply",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "com.example.math.Fraction",
+          "signature_simple": "multiply(Fraction)",
+          "signature_resolved": "multiply(com.example.math.Fraction)",
+          "key": "method:com.example.math.Fraction#multiply(com.example.math.Fraction):com.example.math.Fraction",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Fraction",
+              "type_simple": "Fraction",
+              "type_fqn": "com.example.math.Fraction",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Fraction(BinaryOperation, BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 50,
+                "line_end": 50
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:50:returnstatement:cb21f915"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 49,
+            "line_end": 52,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 49,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "divide",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "com.example.math.Fraction",
+          "signature_simple": "divide(Fraction)",
+          "signature_resolved": "divide(com.example.math.Fraction)",
+          "key": "method:com.example.math.Fraction#divide(com.example.math.Fraction):com.example.math.Fraction",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Fraction",
+              "type_simple": "Fraction",
+              "type_fqn": "com.example.math.Fraction",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Fraction(BinaryOperation, BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:57:returnstatement:cb21f915"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 53,
+            "line_end": 59,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 53,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "negate",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "com.example.math.Fraction",
+          "signature_simple": "negate()",
+          "signature_resolved": "negate()",
+          "key": "method:com.example.math.Fraction#negate():com.example.math.Fraction",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return new Fraction(numerator, denominator)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 61,
+                "line_end": 61
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:61:returnstatement:f1cd4656"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 60,
+            "line_end": 63,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 60,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "toDouble",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "double",
+          "signature_simple": "toDouble()",
+          "signature_resolved": "toDouble()",
+          "key": "method:com.example.math.Fraction#toDouble():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 65,
+                "line_end": 65
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:65:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 64,
+            "line_end": 68,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 64,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "compareTo",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "int",
+          "signature_simple": "compareTo(Fraction)",
+          "signature_resolved": "compareTo(com.example.math.Fraction)",
+          "key": "method:com.example.math.Fraction#compareTo(com.example.math.Fraction):int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Fraction",
+              "type_simple": "Fraction",
+              "type_fqn": "com.example.math.Fraction",
+              "varargs": false
+            }
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "long left = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 70,
+                "line_end": 70
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:70:localvardecl:24803a2c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "long right = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 71,
+                "line_end": 71
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:71:localvardecl:3321a639"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return Long.compare(left, right)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 72,
+                "line_end": 72
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:72:returnstatement:62cefda4"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 69,
+            "line_end": 75,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 69,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "equals",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "boolean",
+          "signature_simple": "equals(Object)",
+          "signature_resolved": "equals(java.lang.Object)",
+          "key": "method:com.example.math.Fraction#equals(java.lang.Object):boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "obj",
+              "type": "Object",
+              "type_simple": "Object",
+              "type_fqn": "java.lang.Object",
+              "varargs": false
+            }
+          ],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 78,
+                "line_end": 78
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:78:returnstatement:b36f6a25"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 81,
+                "line_end": 81
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:81:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Fraction other = Cast",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 83,
+                "line_end": 83
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:83:localvardecl:a49e5632"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 84,
+                "line_end": 84
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:84:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 76,
+            "line_end": 87,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 76,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "hashCode",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "int",
+          "signature_simple": "hashCode()",
+          "signature_resolved": "hashCode()",
+          "key": "method:com.example.math.Fraction#hashCode():int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 89,
+                "line_end": 89
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:89:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 88,
+            "line_end": 92,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 88,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "toString",
+          "owner_fqn": "com.example.math.Fraction",
+          "return_type_fqn": "java.lang.String",
+          "signature_simple": "toString()",
+          "signature_resolved": "toString()",
+          "key": "method:com.example.math.Fraction#toString():java.lang.String",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return TernaryExpression",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Fraction.java",
+                "line_start": 94,
+                "line_end": 94
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Fraction.java:94:returnstatement:6113be2b"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Fraction.java",
+            "line_start": 93,
+            "line_end": 97,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 93,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Fraction.java",
+        "line_start": 6,
+        "line_end": 97,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 6
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

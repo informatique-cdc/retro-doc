@@ -1,0 +1,170 @@
+{
+  "scope": "method:com.example.geometry.Point#equals(java.lang.Object):boolean",
+  "method_name": "equals",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "obj",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Point#equals(java.lang.Object):boolean:obj",
+      "var_kind": "param",
+      "type_simple": "Object",
+      "type_fqn": "java.lang.Object"
+    },
+    {
+      "id": 1,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 63,
+        "line_end": 63
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:63:use:9b5c0b85",
+      "line": 63
+    },
+    {
+      "id": 2,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 66,
+        "line_end": 66
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:66:use:9b5c0b85",
+      "line": 66
+    },
+    {
+      "id": 3,
+      "variable": "p",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:p",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:69:def:1b3f9026",
+      "line": 69,
+      "type_simple": "Point"
+    },
+    {
+      "id": 4,
+      "variable": "obj",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 69,
+        "line_end": 69
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:69:use:9b5c0b85",
+      "line": 69
+    },
+    {
+      "id": 5,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:70:use:11f6ad8e",
+      "line": 70,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 6,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 70,
+        "line_end": 70
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:70:use:95cb0bfd",
+      "line": 70,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:p",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Point#equals(java.lang.Object):boolean:obj": [
+      0
+    ],
+    "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:p": [
+      3
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Point#equals(java.lang.Object):boolean:0:obj": [
+      1,
+      2,
+      4
+    ],
+    "field:com.example.geometry.Point#x:double": [
+      5
+    ],
+    "field:com.example.geometry.Point#y:double": [
+      6
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 5,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

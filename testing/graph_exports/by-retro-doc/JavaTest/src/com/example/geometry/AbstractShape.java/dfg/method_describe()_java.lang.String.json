@@ -1,0 +1,37 @@
+{
+  "scope": "method:com.example.geometry.AbstractShape#describe():java.lang.String",
+  "method_name": "describe",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "name",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.AbstractShape#name:java.lang.String",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/AbstractShape.java",
+        "line_start": 28,
+        "line_end": 28
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/AbstractShape.java:28:use:6ae99955",
+      "line": 28,
+      "owner_fqn": "com.example.geometry.AbstractShape",
+      "type_simple": "String",
+      "type_fqn": "java.lang.String"
+    }
+  ],
+  "edges": [],
+  "defs": {},
+  "uses": {
+    "field:com.example.geometry.AbstractShape#name:java.lang.String": [
+      0
+    ]
+  },
+  "metrics": {
+    "defs_count": 0,
+    "uses_count": 1,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

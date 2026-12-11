@@ -1,0 +1,141 @@
+{
+  "scope": "method:com.example.Main#demoCalculator():void",
+  "method_name": "demoCalculator",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "calc",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:calc",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 94,
+        "line_end": 94
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:94:def:2552e40c",
+      "line": 94,
+      "type_simple": "Calculator"
+    },
+    {
+      "id": 1,
+      "variable": "expressions",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:expressions",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 95,
+        "line_end": 95
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:95:def:d51305c6",
+      "line": 95,
+      "type_simple": "String"
+    },
+    {
+      "id": 2,
+      "variable": "result",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 97,
+        "line_end": 97
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:97:def:c94bb7c6",
+      "line": 97,
+      "type_simple": "double"
+    },
+    {
+      "id": 3,
+      "variable": "expr",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:expr",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 97,
+        "line_end": 97
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:97:use:0fd18602",
+      "line": 97
+    },
+    {
+      "id": 4,
+      "variable": "expr",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:expr",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 98,
+        "line_end": 98
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:98:use:0fd18602",
+      "line": 98
+    },
+    {
+      "id": 5,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 98,
+        "line_end": 98
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:98:use:37a5301a",
+      "line": 98
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#demoCalculator():void:0:result",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.Main#demoCalculator():void:0:calc": [
+      0
+    ],
+    "local:method:com.example.Main#demoCalculator():void:0:expressions": [
+      1
+    ],
+    "local:method:com.example.Main#demoCalculator():void:0:result": [
+      2
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#demoCalculator():void:0:expr": [
+      3,
+      4
+    ],
+    "local:method:com.example.Main#demoCalculator():void:0:result": [
+      5
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 3,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

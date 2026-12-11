@@ -1,0 +1,173 @@
+{
+  "scope": "method:com.example.math.MathUtils#gcd(int,int):int",
+  "method_name": "gcd",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "a = str.abs(a)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 42,
+          "line_end": 42
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:42:stmt:a81441bc",
+        "normalized_text": "a = str.abs(a)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "b = str.abs(b)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 43,
+          "line_end": 43
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:43:stmt:43c934c4",
+        "normalized_text": "b = str.abs(b)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "while (b != \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 44,
+          "line_end": 44
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:44:while:97777465",
+        "normalized_text": "while (b != \"0\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "int temp = b",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:45:stmt:665e195d",
+        "normalized_text": "int temp = b"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "b = a % b",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 46,
+          "line_end": 46
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:46:stmt:b556720c",
+        "normalized_text": "b = a % b"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "a = temp",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 47,
+          "line_end": 47
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:47:stmt:36d145e1",
+        "normalized_text": "a = temp"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "return a",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 49,
+          "line_end": 49
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:49:return:bbfcd1ec",
+        "normalized_text": "return a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 9,
+    "edges_count": 10,
+    "cyclomatic_complexity": 3
+  }
+}

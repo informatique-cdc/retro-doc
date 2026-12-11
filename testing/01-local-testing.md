@@ -73,15 +73,21 @@ Ces services ne peuvent pas tourner en local. Demande à l'équipe les valeurs d
 ### 0.5 Installer les dépendances
 
 ```bash
-cd backend && uv sync          # venv Python du backend
-cd ../worker && uv sync        # venv Python du worker
-cd ../frontend && npm install  # dépendances du front
+cd backend
+uv sync # venv Python du backend
+
+cd worker
+uv sync # venv Python du worker
+
+cd frontend
+npm install # dépendances du front
 ```
 
 ## 1. MongoDB et Gotenberg (Docker)
 
 ```bash
 docker run -d --name retro-mongo -p 27017:27017 mongo:7
+# relancer : docker start retro-mongo
 ```
 - **Ce que ça fait** : télécharge l'image MongoDB 7 et la démarre en arrière-plan (`-d`). Le conteneur s'appelle `retro-mongo`, et son port est exposé sur `localhost:27017`.
 - **Pourquoi** : c'est la base de données de l'application. Elle stocke les dépôts, les fichiers, les graphes AST/CFG/DFG, les documentations, l'état des analyses et l'historique du chatbot. En production, c'est Cosmos DB.
@@ -123,10 +129,11 @@ uv run python -c "from azure.storage.blob import BlobServiceClient as B; from ap
 
 ```bash
 cd worker
-source .venv/Scripts/activate && func start
+source .venv/Scripts/activate # PowerShell : .venv\Scripts\Activate.ps1
+func start
 ```
 - **Ce que ça fait** :
-  - `source .venv/Scripts/activate` active le venv du worker (PowerShell : `.venv\Scripts\Activate.ps1`).
+  - `source .venv/Scripts/activate` active le venv du worker.
   - `func start` démarre le runtime Azure Functions avec `host.json`, `local.settings.json` et `function_app.py`.
 - **Pourquoi** : c'est le moteur d'analyse (extraction du code, AST, CFG, DFG, documentation par le LLM, indexation dans AI Search). Le backend l'appelle sur `http://localhost:7071`.
 - Le venv est **indispensable** : `func` utilise le Python du `PATH`, et seul celui du venv a les dépendances.

@@ -1,0 +1,125 @@
+{
+  "scope": "method:com.example.geometry.Triangle#area():double",
+  "method_name": "area",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double s = perimeter() / \"2\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:32:stmt:5077a4ee",
+        "normalized_text": "double s = perimeter() / \"2\""
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "double ab = str.distanceTo(b)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:33:stmt:b7c063f2",
+        "normalized_text": "double ab = str.distanceTo(b)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "double bc = str.distanceTo(c)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 34,
+          "line_end": 34
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:34:stmt:1dd163d9",
+        "normalized_text": "double bc = str.distanceTo(c)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "double ca = str.distanceTo(a)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 35,
+          "line_end": 35
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:35:stmt:8543b1a7",
+        "normalized_text": "double ca = str.distanceTo(a)"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "return str.sqrt(s * s - ab * s - bc * s - ca)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 36,
+          "line_end": 36
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:36:return:2352961c",
+        "normalized_text": "return str.sqrt(s * s - ab * s - bc * s - ca)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 7,
+    "edges_count": 6,
+    "cyclomatic_complexity": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "method:com.example.Main#demoStatistics():void",
+  "method_name": "demoStatistics",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "stats",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#demoStatistics():void:0:stats",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:84:def:98f7a19c",
+      "line": 84,
+      "type_simple": "Statistics"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "local:method:com.example.Main#demoStatistics():void:0:stats": [
+      0
+    ]
+  },
+  "uses": {},
+  "metrics": {
+    "defs_count": 1,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 1
+  }
+}

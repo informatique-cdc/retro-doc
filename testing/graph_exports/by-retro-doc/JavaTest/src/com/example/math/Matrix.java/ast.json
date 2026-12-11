@@ -1,0 +1,941 @@
+{
+  "file": "JavaTest2/src/com/example/math/Matrix.java",
+  "key": "file:JavaTest2/src/com/example/math/Matrix.java",
+  "package": "com.example.math",
+  "imports": [],
+  "import_map": {},
+  "classes": [
+    {
+      "name": "Matrix",
+      "type": "class",
+      "fqn": "com.example.math.Matrix",
+      "key": "type:com.example.math.Matrix",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [],
+      "fields": [
+        {
+          "name": "rows",
+          "type": "int",
+          "type_simple": "int",
+          "type_fqn": "int",
+          "owner_fqn": "com.example.math.Matrix",
+          "key": "field:com.example.math.Matrix#rows:int",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 8,
+            "line_end": 8,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 8,
+          "confidence": 0.5,
+          "source": "ast"
+        },
+        {
+          "name": "cols",
+          "type": "int",
+          "type_simple": "int",
+          "type_fqn": "int",
+          "owner_fqn": "com.example.math.Matrix",
+          "key": "field:com.example.math.Matrix#cols:int",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 9,
+            "line_end": 9,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 9,
+          "confidence": 0.5,
+          "source": "ast"
+        },
+        {
+          "name": "data",
+          "type": "double[][]",
+          "type_simple": "double[][]",
+          "type_fqn": "double[][]",
+          "owner_fqn": "com.example.math.Matrix",
+          "key": "field:com.example.math.Matrix#data:double[][]",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 10,
+            "line_end": 10,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 10,
+          "confidence": 0.5,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "identity",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "com.example.math.Matrix",
+          "signature_simple": "identity(int)",
+          "signature_resolved": "identity(int)",
+          "key": "method:com.example.math.Matrix#identity(int):com.example.math.Matrix",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "size",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix m = new Matrix(size, size)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 31,
+                "line_end": 31
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:31:localvardecl:bd746344"
+            },
+            {
+              "kind": "Assignment",
+              "text": "m.data = 1.0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:33:assignment:27f7e26f"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return m",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 35,
+                "line_end": 35
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:35:returnstatement:948db8bf"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 30,
+            "line_end": 37,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 30,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "getRows",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "int",
+          "signature_simple": "getRows()",
+          "signature_resolved": "getRows()",
+          "key": "method:com.example.math.Matrix#getRows():int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return rows",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 39,
+                "line_end": 39
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:39:returnstatement:1312c23c"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 38,
+            "line_end": 41,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 38,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "getCols",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "int",
+          "signature_simple": "getCols()",
+          "signature_resolved": "getCols()",
+          "key": "method:com.example.math.Matrix#getCols():int",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return cols",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 43,
+                "line_end": 43
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:43:returnstatement:9c89d106"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 42,
+            "line_end": 45,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 42,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "get",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "double",
+          "signature_simple": "get(int,int)",
+          "signature_resolved": "get(int,int)",
+          "key": "method:com.example.math.Matrix#get(int,int):double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "i",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "j",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return data",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 47,
+                "line_end": 47
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:47:returnstatement:74086b5f"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 46,
+            "line_end": 49,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 46,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "set",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "void",
+          "signature_simple": "set(int,int,double)",
+          "signature_resolved": "set(int,int,double)",
+          "key": "method:com.example.math.Matrix#set(int,int,double):void",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "i",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "j",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "value",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "Assignment",
+              "text": "data = value",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 51,
+                "line_end": 51
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:51:assignment:386f966e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 50,
+            "line_end": 53,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 50,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "add",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "com.example.math.Matrix",
+          "signature_simple": "add(Matrix)",
+          "signature_resolved": "add(com.example.math.Matrix)",
+          "key": "method:com.example.math.Matrix#add(com.example.math.Matrix):com.example.math.Matrix",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Matrix",
+              "type_simple": "Matrix",
+              "type_fqn": "com.example.math.Matrix",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "MethodInvocation",
+              "text": "checkSameSize(other)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:55:methodinvocation:207672e8"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix result = new Matrix(rows, cols)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 56,
+                "line_end": 56
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:56:localvardecl:ee66689e"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result.data = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 59,
+                "line_end": 59
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:59:assignment:8f97acc1"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 62,
+                "line_end": 62
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:62:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 54,
+            "line_end": 64,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 54,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "multiply",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "com.example.math.Matrix",
+          "signature_simple": "multiply(Matrix)",
+          "signature_resolved": "multiply(com.example.math.Matrix)",
+          "key": "method:com.example.math.Matrix#multiply(com.example.math.Matrix):com.example.math.Matrix",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Matrix",
+              "type_simple": "Matrix",
+              "type_fqn": "com.example.math.Matrix",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix result = new Matrix(this.rows, other.cols)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 69,
+                "line_end": 69
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:69:localvardecl:ea5ca347"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sum = 0.0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 72,
+                "line_end": 72
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:72:localvardecl:6562a843"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sum = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 74,
+                "line_end": 74
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:74:assignment:b88739a9"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result.data = sum",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 76,
+                "line_end": 76
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:76:assignment:071d6c0b"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 79,
+                "line_end": 79
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:79:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 65,
+            "line_end": 81,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 65,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "transpose",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "com.example.math.Matrix",
+          "signature_simple": "transpose()",
+          "signature_resolved": "transpose()",
+          "key": "method:com.example.math.Matrix#transpose():com.example.math.Matrix",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix result = new Matrix(cols, rows)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 83,
+                "line_end": 83
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:83:localvardecl:b7448137"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result.data = data",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 86,
+                "line_end": 86
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:86:assignment:b0929b00"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 89,
+                "line_end": 89
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:89:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 82,
+            "line_end": 92,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 82,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "determinant",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "double",
+          "signature_simple": "determinant()",
+          "signature_resolved": "determinant()",
+          "key": "method:com.example.math.Matrix#determinant():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return data",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 98,
+                "line_end": 98
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:98:returnstatement:74086b5f"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 101,
+                "line_end": 101
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:101:returnstatement:87c6a67e"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double det = 0.0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 103,
+                "line_end": 103
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:103:localvardecl:47354fe7"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sign = TernaryExpression",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 105,
+                "line_end": 105
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:105:localvardecl:2ff3ad36"
+            },
+            {
+              "kind": "Assignment",
+              "text": "det = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 106,
+                "line_end": 106
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:106:assignment:8d7e7b40"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return det",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 108,
+                "line_end": 108
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:108:returnstatement:0a8e49c2"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 93,
+            "line_end": 110,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 93,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "minor",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "com.example.math.Matrix",
+          "signature_simple": "minor(int,int)",
+          "signature_resolved": "minor(int,int)",
+          "key": "method:com.example.math.Matrix#minor(int,int):com.example.math.Matrix",
+          "modifiers": [
+            "private"
+          ],
+          "parameters": [
+            {
+              "name": "excludedRow",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            },
+            {
+              "name": "excludedCol",
+              "type": "int",
+              "type_simple": "int",
+              "type_fqn": "int",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "Matrix result = new Matrix(BinaryOperation, BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 112,
+                "line_end": 112
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:112:localvardecl:34893b4f"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int r = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 113,
+                "line_end": 113
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:113:localvardecl:b0e8574b"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int c = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 118,
+                "line_end": 118
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:118:localvardecl:0b281bcc"
+            },
+            {
+              "kind": "Assignment",
+              "text": "result.data = data",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 123,
+                "line_end": 123
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:123:assignment:b0929b00"
+            },
+            {
+              "kind": "Expression",
+              "text": "c",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 124,
+                "line_end": 124
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:124:expression:84a51684"
+            },
+            {
+              "kind": "Expression",
+              "text": "r",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 126,
+                "line_end": 126
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:126:expression:4dc7c9ec"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return result",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 128,
+                "line_end": 128
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:128:returnstatement:81fbf5a9"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 111,
+            "line_end": 130,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 111,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "isSymmetric",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "boolean",
+          "signature_simple": "isSymmetric()",
+          "signature_resolved": "isSymmetric()",
+          "key": "method:com.example.math.Matrix#isSymmetric():boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 133,
+                "line_end": 133
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:133:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 138,
+                "line_end": 138
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:138:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 142,
+                "line_end": 142
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:142:returnstatement:b36f6a25"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 131,
+            "line_end": 144,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 131,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "checkSameSize",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "void",
+          "signature_simple": "checkSameSize(Matrix)",
+          "signature_resolved": "checkSameSize(com.example.math.Matrix)",
+          "key": "method:com.example.math.Matrix#checkSameSize(com.example.math.Matrix):void",
+          "modifiers": [
+            "private"
+          ],
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Matrix",
+              "type_simple": "Matrix",
+              "type_fqn": "com.example.math.Matrix",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 145,
+            "line_end": 151,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 145,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "toString",
+          "owner_fqn": "com.example.math.Matrix",
+          "return_type_fqn": "java.lang.String",
+          "signature_simple": "toString()",
+          "signature_resolved": "toString()",
+          "key": "method:com.example.math.Matrix#toString():java.lang.String",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "StringBuilder sb = new StringBuilder()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 153,
+                "line_end": 153
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:153:localvardecl:bd811a78"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "sb.append(\"[\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 155,
+                "line_end": 155
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:155:methodinvocation:e37cd81a"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "sb.append(String.format(\"%6.2f\", row))",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 157,
+                "line_end": 157
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:157:methodinvocation:fe0494f1"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "sb.append(\", \")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 159,
+                "line_end": 159
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:159:methodinvocation:cb2d60c3"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "sb.append(\"]\\n\")",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 162,
+                "line_end": 162
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:162:methodinvocation:5f6d857c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return sb.toString()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/math/Matrix.java",
+                "line_start": 164,
+                "line_end": 164
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:164:returnstatement:72b04f66"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/math/Matrix.java",
+            "line_start": 152,
+            "line_end": 167,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 152,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 6,
+        "line_end": 167,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 6
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

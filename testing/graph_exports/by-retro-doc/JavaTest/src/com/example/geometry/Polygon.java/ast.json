@@ -1,0 +1,516 @@
+{
+  "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+  "key": "file:JavaTest2/src/com/example/geometry/Polygon.java",
+  "package": "com.example.geometry",
+  "imports": [
+    {
+      "path": "java.util.ArrayList",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.Collections",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.List",
+      "static": false,
+      "wildcard": false
+    }
+  ],
+  "import_map": {
+    "ArrayList": "java.util.ArrayList",
+    "Collections": "java.util.Collections",
+    "List": "java.util.List"
+  },
+  "classes": [
+    {
+      "name": "Polygon",
+      "type": "class",
+      "fqn": "com.example.geometry.Polygon",
+      "key": "type:com.example.geometry.Polygon",
+      "modifiers": [
+        "public"
+      ],
+      "annotations": [],
+      "extends": "AbstractShape",
+      "implements": [],
+      "fields": [
+        {
+          "name": "vertices",
+          "type": "List<Point>",
+          "type_simple": "List<Point>",
+          "type_fqn": "java.util.List",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "key": "field:com.example.geometry.Polygon#vertices:java.util.List",
+          "modifiers": [
+            "private",
+            "final"
+          ],
+          "annotations": [],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 12,
+            "line_end": 12,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 12,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getVertices",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "return_type_fqn": "java.util.List",
+          "signature_simple": "getVertices()",
+          "signature_resolved": "getVertices()",
+          "key": "method:com.example.geometry.Polygon#getVertices():java.util.List",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return Collections.unmodifiableList(vertices)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 23,
+                "line_end": 23
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:23:returnstatement:13c9db30"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 22,
+            "line_end": 27,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 22,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "area",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "return_type_fqn": "double",
+          "signature_simple": "area()",
+          "signature_resolved": "area()",
+          "key": "method:com.example.geometry.Polygon#area():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double sum = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 29,
+                "line_end": 29
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:29:localvardecl:3eeca2a0"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int n = vertices.size()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 30,
+                "line_end": 30
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:30:localvardecl:7aee8583"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point current = vertices.get(i)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 32,
+                "line_end": 32
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:32:localvardecl:9f95b9f9"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point next = vertices.get(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 33,
+                "line_end": 33
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:33:localvardecl:e371596c"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sum = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:34:assignment:b88739a9"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 36,
+                "line_end": 36
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:36:returnstatement:87c6a67e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 28,
+            "line_end": 39,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 28,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "perimeter",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "return_type_fqn": "double",
+          "signature_simple": "perimeter()",
+          "signature_resolved": "perimeter()",
+          "key": "method:com.example.geometry.Polygon#perimeter():double",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [
+            {
+              "name": "Override",
+              "element": null
+            }
+          ],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double total = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 41,
+                "line_end": 41
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:41:localvardecl:aa470fa8"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int n = vertices.size()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 42,
+                "line_end": 42
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:42:localvardecl:7aee8583"
+            },
+            {
+              "kind": "Assignment",
+              "text": "total = vertices.get(i)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 44,
+                "line_end": 44
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:44:assignment:b772311d"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return total",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 46,
+                "line_end": 46
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:46:returnstatement:a068d411"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 40,
+            "line_end": 49,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 40,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "isConvex",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "return_type_fqn": "boolean",
+          "signature_simple": "isConvex()",
+          "signature_resolved": "isConvex()",
+          "key": "method:com.example.geometry.Polygon#isConvex():boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "int n = vertices.size()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 51,
+                "line_end": 51
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:51:localvardecl:7aee8583"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int sign = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 52,
+                "line_end": 52
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:52:localvardecl:72cb243c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point p0 = vertices.get(i)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 54,
+                "line_end": 54
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:54:localvardecl:dd0c8109"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point p1 = vertices.get(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:55:localvardecl:20fdbd28"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point p2 = vertices.get(BinaryOperation)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 56,
+                "line_end": 56
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:56:localvardecl:67ab9292"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double cross = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 57,
+                "line_end": 57
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:57:localvardecl:741ea274"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int currentSign = TernaryExpression",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 62,
+                "line_end": 62
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:62:localvardecl:749f3f6e"
+            },
+            {
+              "kind": "Assignment",
+              "text": "sign = currentSign",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 64,
+                "line_end": 64
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:64:assignment:6ef29782"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 66,
+                "line_end": 66
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:66:returnstatement:b3c9422c"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return true",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 69,
+                "line_end": 69
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:69:returnstatement:b36f6a25"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 50,
+            "line_end": 72,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 50,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "contains",
+          "owner_fqn": "com.example.geometry.Polygon",
+          "return_type_fqn": "boolean",
+          "signature_simple": "contains(Point)",
+          "signature_resolved": "contains(com.example.geometry.Point)",
+          "key": "method:com.example.geometry.Polygon#contains(com.example.geometry.Point):boolean",
+          "modifiers": [
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "p",
+              "type": "Point",
+              "type_simple": "Point",
+              "type_fqn": "com.example.geometry.Point",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean inside = false",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 74,
+                "line_end": 74
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:74:localvardecl:38e7318f"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int n = vertices.size()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 75,
+                "line_end": 75
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:75:localvardecl:7aee8583"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point vi = vertices.get(i)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 77,
+                "line_end": 77
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:77:localvardecl:0874ea0c"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Point vj = vertices.get(j)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 78,
+                "line_end": 78
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:78:localvardecl:f4961d3a"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "boolean crosses = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 79,
+                "line_end": 79
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:79:localvardecl:f194a7c8"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "double xIntersect = BinaryOperation",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 81,
+                "line_end": 81
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:81:localvardecl:aa8bde13"
+            },
+            {
+              "kind": "Assignment",
+              "text": "inside = inside",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 84,
+                "line_end": 84
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:84:assignment:89edf334"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return inside",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+                "line_start": 88,
+                "line_end": 88
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:88:returnstatement:853e50ce"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+            "line_start": 73,
+            "line_end": 91,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 73,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 10,
+        "line_end": 91,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 10
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

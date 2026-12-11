@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.geometry.Point#hashCode():int",
+  "method_name": "hashCode",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return str.hashCode(x) * \"31\" + str.hashCode(y)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Point.java",
+          "line_start": 75,
+          "line_end": 75
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:75:return:8e7d3cef",
+        "normalized_text": "return str.hashCode(x) * \"31\" + str.hashCode(y)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

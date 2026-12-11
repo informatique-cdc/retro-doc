@@ -1,0 +1,191 @@
+{
+  "scope": "method:com.example.math.MathUtils#sqrtNewton(double):double",
+  "method_name": "sqrtNewton",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "value",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#sqrtNewton(double):double:value",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 1,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 99,
+        "line_end": 99
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:99:use:f32b67c7",
+      "line": 99
+    },
+    {
+      "id": 2,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 102,
+        "line_end": 102
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:102:use:f32b67c7",
+      "line": 102
+    },
+    {
+      "id": 3,
+      "variable": "x",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:105:def:0d466133",
+      "line": 105,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "value",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:105:use:f32b67c7",
+      "line": 105
+    },
+    {
+      "id": 5,
+      "variable": "previous",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:previous",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 106,
+        "line_end": 106
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:106:def:b637a022",
+      "line": 106,
+      "type_simple": "double"
+    },
+    {
+      "id": 6,
+      "variable": "iterations",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:iterations",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:107:def:c3c6efe2",
+      "line": 107,
+      "type_simple": "int"
+    },
+    {
+      "id": 7,
+      "variable": "x",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 113,
+        "line_end": 113
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:113:use:11f6ad8e",
+      "line": 113
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#sqrtNewton(double):double:value": [
+      0
+    ],
+    "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x": [
+      3
+    ],
+    "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:previous": [
+      5
+    ],
+    "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:iterations": [
+      6
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:value": [
+      1,
+      2,
+      4
+    ],
+    "local:method:com.example.math.MathUtils#sqrtNewton(double):double:0:x": [
+      7
+    ]
+  },
+  "metrics": {
+    "defs_count": 4,
+    "uses_count": 4,
+    "writes_count": 0,
+    "variables_count": 4
+  }
+}

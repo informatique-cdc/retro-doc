@@ -1,0 +1,228 @@
+{
+  "scope": "method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon",
+  "method_name": "buildRegularPolygon",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "sides",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:sides",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "radius",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:radius",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 2,
+      "variable": "points",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 127,
+        "line_end": 127
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:127:def:436b6e97",
+      "line": 127,
+      "type_simple": "Point"
+    },
+    {
+      "id": 3,
+      "variable": "step",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:step",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 128,
+        "line_end": 128
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:128:def:e300d02e",
+      "line": 128,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 128,
+        "line_end": 128
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:128:use:36df3bff",
+      "line": 128
+    },
+    {
+      "id": 5,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 129,
+        "line_end": 129
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:129:use:042dc451",
+      "line": 129
+    },
+    {
+      "id": 6,
+      "variable": "sides",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:sides",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 129,
+        "line_end": 129
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:129:use:36df3bff",
+      "line": 129
+    },
+    {
+      "id": 7,
+      "variable": "radius",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:radius",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:130:use:ef7eea16",
+      "line": 130
+    },
+    {
+      "id": 8,
+      "variable": "points",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 130,
+        "line_end": 130
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:130:write:819f41f0",
+      "line": 130
+    },
+    {
+      "id": 9,
+      "variable": "points",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/Main.java",
+        "line_start": 132,
+        "line_end": 132
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:132:use:819f41f0",
+      "line": 132
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 4,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:sides",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:radius",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:step",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "type": "flow",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:sides": [
+      0
+    ],
+    "param:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:radius": [
+      1
+    ],
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points": [
+      2,
+      8
+    ],
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:step": [
+      3
+    ]
+  },
+  "uses": {
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:sides": [
+      4,
+      6
+    ],
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:i": [
+      5
+    ],
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:radius": [
+      7
+    ],
+    "local:method:com.example.Main#buildRegularPolygon(int,double):com.example.geometry.Polygon:0:points": [
+      9
+    ]
+  },
+  "metrics": {
+    "defs_count": 5,
+    "uses_count": 5,
+    "writes_count": 1,
+    "variables_count": 5
+  }
+}

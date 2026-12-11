@@ -1,0 +1,254 @@
+{
+  "scope": "method:com.example.geometry.Polygon#area():double",
+  "method_name": "area",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "sum",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 29,
+        "line_end": 29
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:29:def:a9572bce",
+      "line": 29,
+      "type_simple": "double"
+    },
+    {
+      "id": 1,
+      "variable": "n",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 30,
+        "line_end": 30
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:30:def:80e4b9d3",
+      "line": 30,
+      "type_simple": "int"
+    },
+    {
+      "id": 2,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 31,
+        "line_end": 31
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:31:use:042dc451",
+      "line": 31
+    },
+    {
+      "id": 3,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 31,
+        "line_end": 31
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:31:use:d1854cae",
+      "line": 31
+    },
+    {
+      "id": 4,
+      "variable": "current",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:current",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:32:def:1b5f4839",
+      "line": 32,
+      "type_simple": "Point"
+    },
+    {
+      "id": 5,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 32,
+        "line_end": 32
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:32:use:042dc451",
+      "line": 32
+    },
+    {
+      "id": 6,
+      "variable": "next",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:next",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:33:def:49b0de61",
+      "line": 33,
+      "type_simple": "Point"
+    },
+    {
+      "id": 7,
+      "variable": "i",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:i",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:33:use:042dc451",
+      "line": 33
+    },
+    {
+      "id": 8,
+      "variable": "n",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:n",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 33,
+        "line_end": 33
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:33:use:d1854cae",
+      "line": 33
+    },
+    {
+      "id": 9,
+      "variable": "sum",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 34,
+        "line_end": 34
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:34:write:e9dff355",
+      "line": 34
+    },
+    {
+      "id": 10,
+      "variable": "sum",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:sum",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Polygon.java",
+        "line_start": 36,
+        "line_end": 36
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Polygon.java:36:use:e9dff355",
+      "line": 36
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:n",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:current",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:next",
+      "confidence": 1.0
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:next",
+      "confidence": 1.0
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Polygon#area():double:0:sum",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "local:method:com.example.geometry.Polygon#area():double:0:sum": [
+      0,
+      9
+    ],
+    "local:method:com.example.geometry.Polygon#area():double:0:n": [
+      1
+    ],
+    "local:method:com.example.geometry.Polygon#area():double:0:current": [
+      4
+    ],
+    "local:method:com.example.geometry.Polygon#area():double:0:next": [
+      6
+    ]
+  },
+  "uses": {
+    "local:method:com.example.geometry.Polygon#area():double:0:i": [
+      2,
+      5,
+      7
+    ],
+    "local:method:com.example.geometry.Polygon#area():double:0:n": [
+      3,
+      8
+    ],
+    "local:method:com.example.geometry.Polygon#area():double:0:sum": [
+      10
+    ]
+  },
+  "metrics": {
+    "defs_count": 5,
+    "uses_count": 6,
+    "writes_count": 1,
+    "variables_count": 5
+  }
+}

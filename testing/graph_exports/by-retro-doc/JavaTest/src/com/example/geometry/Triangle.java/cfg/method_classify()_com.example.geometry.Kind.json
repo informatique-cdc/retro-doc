@@ -1,0 +1,249 @@
+{
+  "scope": "method:com.example.geometry.Triangle#classify():com.example.geometry.Kind",
+  "method_name": "classify",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "double ab = str.distanceTo(b)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 45,
+          "line_end": 45
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:45:stmt:b7c063f2",
+        "normalized_text": "double ab = str.distanceTo(b)"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "double bc = str.distanceTo(c)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 46,
+          "line_end": 46
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:46:stmt:1dd163d9",
+        "normalized_text": "double bc = str.distanceTo(c)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "double ca = str.distanceTo(a)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 47,
+          "line_end": 47
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:47:stmt:8543b1a7",
+        "normalized_text": "double ca = str.distanceTo(a)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "boolean abEqBc = str.abs(ab - bc) < \"1e-9\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 48,
+          "line_end": 48
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:48:stmt:06eefd05",
+        "normalized_text": "boolean abEqBc = str.abs(ab - bc) < \"1e-9\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "boolean bcEqCa = str.abs(bc - ca) < \"1e-9\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 49,
+          "line_end": 49
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:49:stmt:95fcef5f",
+        "normalized_text": "boolean bcEqCa = str.abs(bc - ca) < \"1e-9\""
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "boolean caEqAb = str.abs(ca - ab) < \"1e-9\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 50,
+          "line_end": 50
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:50:stmt:95e552c7",
+        "normalized_text": "boolean caEqAb = str.abs(ca - ab) < \"1e-9\""
+      }
+    },
+    {
+      "id": 8,
+      "type": "branch",
+      "label": "if (abEqBc && bcEqCa)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 52,
+          "line_end": 52
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:52:if:465e0ca9",
+        "normalized_text": "if (abEqBc && bcEqCa)"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "return str.EQUILATERAL",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 53,
+          "line_end": 53
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:53:return:1898c48e",
+        "normalized_text": "return str.EQUILATERAL"
+      }
+    },
+    {
+      "id": 10,
+      "type": "branch",
+      "label": "if (abEqBc || bcEqCa || caEqAb)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 54,
+          "line_end": 54
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:54:if:e9395733",
+        "normalized_text": "if (abEqBc || bcEqCa || caEqAb)"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "return str.ISOSCELES",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:55:return:7cb48d77",
+        "normalized_text": "return str.ISOSCELES"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "return str.SCALENE",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/geometry/Triangle.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Triangle.java:57:return:f4a150b7",
+        "normalized_text": "return str.SCALENE"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 12,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 13,
+    "edges_count": 14,
+    "cyclomatic_complexity": 3
+  }
+}

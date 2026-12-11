@@ -1,0 +1,443 @@
+{
+  "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+  "key": "file:JavaTest2/src/com/example/geometry/ShapeUtils.java",
+  "package": "com.example.geometry",
+  "imports": [
+    {
+      "path": "java.util.ArrayList",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.Comparator",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.List",
+      "static": false,
+      "wildcard": false
+    },
+    {
+      "path": "java.util.stream.Collectors",
+      "static": false,
+      "wildcard": false
+    }
+  ],
+  "import_map": {
+    "ArrayList": "java.util.ArrayList",
+    "Comparator": "java.util.Comparator",
+    "List": "java.util.List",
+    "Collectors": "java.util.stream.Collectors"
+  },
+  "classes": [
+    {
+      "name": "ShapeUtils",
+      "type": "class",
+      "fqn": "com.example.geometry.ShapeUtils",
+      "key": "type:com.example.geometry.ShapeUtils",
+      "modifiers": [
+        "public",
+        "final"
+      ],
+      "annotations": [],
+      "extends": null,
+      "implements": [],
+      "fields": [],
+      "methods": [
+        {
+          "name": "totalArea",
+          "owner_fqn": "com.example.geometry.ShapeUtils",
+          "return_type_fqn": "double",
+          "signature_simple": "totalArea(List<Shape>)",
+          "signature_resolved": "totalArea(java.util.List)",
+          "key": "method:com.example.geometry.ShapeUtils#totalArea(java.util.List):double",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "List<Shape>",
+              "type_simple": "List<Shape>",
+              "type_fqn": "java.util.List",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "double total = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 17,
+                "line_end": 17
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:17:localvardecl:aa470fa8"
+            },
+            {
+              "kind": "Assignment",
+              "text": "total = s.area()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 19,
+                "line_end": 19
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:19:assignment:5b9e44ff"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return total",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 21,
+                "line_end": 21
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:21:returnstatement:a068d411"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+            "line_start": 16,
+            "line_end": 23,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 16,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "largest",
+          "owner_fqn": "com.example.geometry.ShapeUtils",
+          "return_type_fqn": "com.example.geometry.Shape",
+          "signature_simple": "largest(List<Shape>)",
+          "signature_resolved": "largest(java.util.List)",
+          "key": "method:com.example.geometry.ShapeUtils#largest(java.util.List):com.example.geometry.Shape",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "List<Shape>",
+              "type_simple": "List<Shape>",
+              "type_fqn": "java.util.List",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return null",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 26,
+                "line_end": 26
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:26:returnstatement:2b6429af"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "Shape best = shapes.get(0)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 28,
+                "line_end": 28
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:28:localvardecl:5957f33d"
+            },
+            {
+              "kind": "Assignment",
+              "text": "best = s",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 31,
+                "line_end": 31
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:31:assignment:f2c2887d"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return best",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 34,
+                "line_end": 34
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:34:returnstatement:35f05315"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+            "line_start": 24,
+            "line_end": 36,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 24,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "sortByArea",
+          "owner_fqn": "com.example.geometry.ShapeUtils",
+          "return_type_fqn": "java.util.List",
+          "signature_simple": "sortByArea(List<Shape>)",
+          "signature_resolved": "sortByArea(java.util.List)",
+          "key": "method:com.example.geometry.ShapeUtils#sortByArea(java.util.List):java.util.List",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "List<Shape>",
+              "type_simple": "List<Shape>",
+              "type_fqn": "java.util.List",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "List copy = new ArrayList(shapes)",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 38,
+                "line_end": 38
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:38:localvardecl:5149ec08"
+            },
+            {
+              "kind": "MethodInvocation",
+              "text": "copy.sort(Comparator.comparingDouble(MethodReference))",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 39,
+                "line_end": 39
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:39:methodinvocation:ddce5a81"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return copy",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 40,
+                "line_end": 40
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:40:returnstatement:75204c9e"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+            "line_start": 37,
+            "line_end": 42,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 37,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "namesOfShapesBiggerThan",
+          "owner_fqn": "com.example.geometry.ShapeUtils",
+          "return_type_fqn": "java.util.List",
+          "signature_simple": "namesOfShapesBiggerThan(List<Shape>,double)",
+          "signature_resolved": "namesOfShapesBiggerThan(java.util.List,double)",
+          "key": "method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "List<Shape>",
+              "type_simple": "List<Shape>",
+              "type_fqn": "java.util.List",
+              "varargs": false
+            },
+            {
+              "name": "minArea",
+              "type": "double",
+              "type_simple": "double",
+              "type_fqn": "double",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "ReturnStatement",
+              "text": "return shapes.stream()",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 44,
+                "line_end": 44
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:44:returnstatement:d5bfe232"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+            "line_start": 43,
+            "line_end": 50,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 43,
+          "confidence": 1.0,
+          "source": "ast"
+        },
+        {
+          "name": "countByType",
+          "owner_fqn": "com.example.geometry.ShapeUtils",
+          "return_type_fqn": "int[]",
+          "signature_simple": "countByType(List<Shape>)",
+          "signature_resolved": "countByType(java.util.List)",
+          "key": "method:com.example.geometry.ShapeUtils#countByType(java.util.List):int[]",
+          "modifiers": [
+            "static",
+            "public"
+          ],
+          "parameters": [
+            {
+              "name": "shapes",
+              "type": "List<Shape>",
+              "type_simple": "List<Shape>",
+              "type_fqn": "java.util.List",
+              "varargs": false
+            }
+          ],
+          "annotations": [],
+          "throws": [],
+          "statements": [
+            {
+              "kind": "LocalVarDecl",
+              "text": "int circles = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 52,
+                "line_end": 52
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:52:localvardecl:1f59710d"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int squares = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 53,
+                "line_end": 53
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:53:localvardecl:c85e22b4"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int rectangles = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 54,
+                "line_end": 54
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:54:localvardecl:27e75a71"
+            },
+            {
+              "kind": "LocalVarDecl",
+              "text": "int others = 0",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 55,
+                "line_end": 55
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:55:localvardecl:ac9f1bd9"
+            },
+            {
+              "kind": "Expression",
+              "text": "circles",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 58,
+                "line_end": 58
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:58:expression:021a201c"
+            },
+            {
+              "kind": "Expression",
+              "text": "squares",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 60,
+                "line_end": 60
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:60:expression:2ea4db5c"
+            },
+            {
+              "kind": "Expression",
+              "text": "rectangles",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 62,
+                "line_end": 62
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:62:expression:3d88b18a"
+            },
+            {
+              "kind": "Expression",
+              "text": "others",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 64,
+                "line_end": 64
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:64:expression:11119f5f"
+            },
+            {
+              "kind": "ReturnStatement",
+              "text": "return ArrayCreator",
+              "source_ref": {
+                "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+                "line_start": 67,
+                "line_end": 67
+              },
+              "stmt_key": "stmt:JavaTest2/src/com/example/geometry/ShapeUtils.java:67:returnstatement:564733fa"
+            }
+          ],
+          "source_ref": {
+            "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+            "line_start": 51,
+            "line_end": 70,
+            "col_start": null,
+            "col_end": null
+          },
+          "line_start": 51,
+          "confidence": 1.0,
+          "source": "ast"
+        }
+      ],
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/ShapeUtils.java",
+        "line_start": 11,
+        "line_end": 70,
+        "col_start": null,
+        "col_end": null
+      },
+      "line_start": 11
+    }
+  ],
+  "interfaces": [],
+  "enums": []
+}

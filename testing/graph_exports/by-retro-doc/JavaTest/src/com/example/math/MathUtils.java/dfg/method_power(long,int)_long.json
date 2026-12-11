@@ -1,0 +1,371 @@
+{
+  "scope": "method:com.example.math.MathUtils#power(long,int):long",
+  "method_name": "power",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "base",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#power(long,int):long:base",
+      "var_kind": "param",
+      "type_simple": "long",
+      "type_fqn": "long"
+    },
+    {
+      "id": 1,
+      "variable": "exponent",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.MathUtils#power(long,int):long:exponent",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "exponent",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:exponent",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 81,
+        "line_end": 81
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:81:use:69cc8412",
+      "line": 81
+    },
+    {
+      "id": 3,
+      "variable": "result",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 84,
+        "line_end": 84
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:84:def:2664f2e5",
+      "line": 84,
+      "type_simple": "long"
+    },
+    {
+      "id": 4,
+      "variable": "b",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 85,
+        "line_end": 85
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:85:def:63d0febe",
+      "line": 85,
+      "type_simple": "long"
+    },
+    {
+      "id": 5,
+      "variable": "base",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:base",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 85,
+        "line_end": 85
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:85:use:1405df66",
+      "line": 85
+    },
+    {
+      "id": 6,
+      "variable": "e",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 86,
+        "line_end": 86
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:86:def:8727543f",
+      "line": 86,
+      "type_simple": "int"
+    },
+    {
+      "id": 7,
+      "variable": "exponent",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:exponent",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 86,
+        "line_end": 86
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:86:use:69cc8412",
+      "line": 86
+    },
+    {
+      "id": 8,
+      "variable": "e",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 87,
+        "line_end": 87
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:87:use:58e6b3a4",
+      "line": 87
+    },
+    {
+      "id": 9,
+      "variable": "e",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 88,
+        "line_end": 88
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:88:use:58e6b3a4",
+      "line": 88
+    },
+    {
+      "id": 10,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 89,
+        "line_end": 89
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:89:use:e9d71f5e",
+      "line": 89
+    },
+    {
+      "id": 11,
+      "variable": "result",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 89,
+        "line_end": 89
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:89:write:37a5301a",
+      "line": 89
+    },
+    {
+      "id": 12,
+      "variable": "b",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 91,
+        "line_end": 91
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:91:use:e9d71f5e",
+      "line": 91
+    },
+    {
+      "id": 13,
+      "variable": "b",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 91,
+        "line_end": 91
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:91:write:e9d71f5e",
+      "line": 91
+    },
+    {
+      "id": 14,
+      "variable": "e",
+      "type": "local",
+      "operation": "write",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 92,
+        "line_end": 92
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:92:write:58e6b3a4",
+      "line": 92
+    },
+    {
+      "id": 15,
+      "variable": "result",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:result",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/MathUtils.java",
+        "line_start": 94,
+        "line_end": 94
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:94:use:37a5301a",
+      "line": 94
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:base",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:exponent",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:exponent",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 12,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "confidence": 1.0
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "type": "init",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "confidence": 1.0
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "confidence": 1.0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "type": "init",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:e",
+      "confidence": 1.0
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "type": "def-use",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:result",
+      "confidence": 1.0
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "type": "flow",
+      "var_key": "local:method:com.example.math.MathUtils#power(long,int):long:0:b",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.math.MathUtils#power(long,int):long:base": [
+      0
+    ],
+    "param:method:com.example.math.MathUtils#power(long,int):long:exponent": [
+      1
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:result": [
+      3,
+      11
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:b": [
+      4,
+      13
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:e": [
+      6,
+      14
+    ]
+  },
+  "uses": {
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:exponent": [
+      2,
+      7
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:base": [
+      5
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:e": [
+      8,
+      9
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:b": [
+      10,
+      12
+    ],
+    "local:method:com.example.math.MathUtils#power(long,int):long:0:result": [
+      15
+    ]
+  },
+  "metrics": {
+    "defs_count": 8,
+    "uses_count": 8,
+    "writes_count": 3,
+    "variables_count": 5
+  }
+}

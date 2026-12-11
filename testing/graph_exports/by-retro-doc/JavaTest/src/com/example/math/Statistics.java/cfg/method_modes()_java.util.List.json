@@ -1,0 +1,288 @@
+{
+  "scope": "method:com.example.math.Statistics#modes():java.util.List",
+  "method_name": "modes",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "Map counts = new HashMap()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 80,
+          "line_end": 80
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:80:stmt:bbee17bd",
+        "normalized_text": "Map counts = new HashMap()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "int bestCount = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 81,
+          "line_end": 81
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:81:stmt:6bb59b67",
+        "normalized_text": "int bestCount = \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 82,
+          "line_end": 82
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:82:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "int c = str.getOrDefault(v, \"0\") + \"1\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 83,
+          "line_end": 83
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:83:stmt:115d9d12",
+        "normalized_text": "int c = str.getOrDefault(v, \"0\") + \"1\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.put(v, c)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 84,
+          "line_end": 84
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:84:stmt:b93b6972",
+        "normalized_text": "str.put(v, c)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "branch",
+      "label": "if (c > bestCount)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 85,
+          "line_end": 85
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:85:if:d45c8e48",
+        "normalized_text": "if (c > bestCount)"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "bestCount = c",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 86,
+          "line_end": 86
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:86:stmt:cbb0009d",
+        "normalized_text": "bestCount = c"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "List result = new ArrayList()",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 89,
+          "line_end": 89
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:89:stmt:ff06affb",
+        "normalized_text": "List result = new ArrayList()"
+      }
+    },
+    {
+      "id": 10,
+      "type": "branch",
+      "label": "for (EnhancedForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 90,
+          "line_end": 90
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:90:for:a5060390",
+        "normalized_text": "for (EnhancedForControl)"
+      }
+    },
+    {
+      "id": 11,
+      "type": "branch",
+      "label": "if (str.getValue() == bestCount)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 91,
+          "line_end": 91
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:91:if:177cbbf6",
+        "normalized_text": "if (str.getValue() == bestCount)"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "str.add(str.getKey())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 92,
+          "line_end": 92
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:92:stmt:dfa1263f",
+        "normalized_text": "str.add(str.getKey())"
+      }
+    },
+    {
+      "id": 13,
+      "type": "statement",
+      "label": "return result",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/Statistics.java",
+          "line_start": 95,
+          "line_end": 95
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/Statistics.java:95:return:81fbf5a9",
+        "normalized_text": "return result"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "true"
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 8,
+      "to": 4,
+      "label": "loop"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "label": "true"
+    },
+    {
+      "from": 10,
+      "to": 13,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": "true"
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "label": "loop"
+    },
+    {
+      "from": 12,
+      "to": 10,
+      "label": "loop"
+    },
+    {
+      "from": 13,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 14,
+    "edges_count": 19,
+    "cyclomatic_complexity": 7
+  }
+}

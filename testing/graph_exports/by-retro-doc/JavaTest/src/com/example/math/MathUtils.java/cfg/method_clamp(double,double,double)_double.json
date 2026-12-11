@@ -1,0 +1,49 @@
+{
+  "scope": "method:com.example.math.MathUtils#clamp(double,double,double):double",
+  "method_name": "clamp",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "return value < min ? min : value > max ? max : value",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 130,
+          "line_end": 130
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:130:return:120080ee",
+        "normalized_text": "return value < min ? min : value > max ? max : value"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 3,
+    "edges_count": 2,
+    "cyclomatic_complexity": 1
+  }
+}

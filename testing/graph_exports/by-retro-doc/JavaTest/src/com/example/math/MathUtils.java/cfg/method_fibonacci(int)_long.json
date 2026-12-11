@@ -1,0 +1,216 @@
+{
+  "scope": "method:com.example.math.MathUtils#fibonacci(int):long",
+  "method_name": "fibonacci",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (n <= \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 27,
+          "line_end": 27
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:27:if:66c2860b",
+        "normalized_text": "if (n <= \"0\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 28,
+          "line_end": 28
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:28:return:d27599fc",
+        "normalized_text": "return \"0\""
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "long previous = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 30,
+          "line_end": 30
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:30:stmt:fcdfa251",
+        "normalized_text": "long previous = \"0\""
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "long current = \"1\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 31,
+          "line_end": 31
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:31:stmt:ff1a3a21",
+        "normalized_text": "long current = \"1\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 32,
+          "line_end": 32
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:32:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "long next = previous + current",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 33,
+          "line_end": 33
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:33:stmt:41528714",
+        "normalized_text": "long next = previous + current"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "previous = current",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 34,
+          "line_end": 34
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:34:stmt:4977c6e4",
+        "normalized_text": "previous = current"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "current = next",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 35,
+          "line_end": 35
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:35:stmt:952364ad",
+        "normalized_text": "current = next"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "return current",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 37,
+          "line_end": 37
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:37:return:9381d98f",
+        "normalized_text": "return current"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "label": "true"
+    },
+    {
+      "from": 6,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 6,
+      "label": "loop"
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 11,
+    "edges_count": 13,
+    "cyclomatic_complexity": 4
+  }
+}

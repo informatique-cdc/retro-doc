@@ -1,0 +1,42 @@
+{
+  "scope": "method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List",
+  "method_name": "namesOfShapesBiggerThan",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "shapes",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List:shapes",
+      "var_kind": "param",
+      "type_simple": "List<Shape>",
+      "type_fqn": "java.util.List"
+    },
+    {
+      "id": 1,
+      "variable": "minArea",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List:minArea",
+      "var_kind": "param",
+      "type_simple": "double",
+      "type_fqn": "double"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List:shapes": [
+      0
+    ],
+    "param:method:com.example.geometry.ShapeUtils#namesOfShapesBiggerThan(java.util.List,double):java.util.List:minArea": [
+      1
+    ]
+  },
+  "uses": {},
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 0,
+    "writes_count": 0,
+    "variables_count": 2
+  }
+}

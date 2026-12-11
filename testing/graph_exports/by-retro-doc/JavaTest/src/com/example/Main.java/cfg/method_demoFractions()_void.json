@@ -1,0 +1,244 @@
+{
+  "scope": "method:com.example.Main#demoFractions():void",
+  "method_name": "demoFractions",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "statement",
+      "label": "str.println(\"\"\\n=== Fractions ===\"\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 52,
+          "line_end": 52
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:52:stmt:d24d6048",
+        "normalized_text": "str.println(\"\"\\n=== Fractions ===\"\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "Fraction half = new Fraction(\"1\", \"2\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 53,
+          "line_end": 53
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:53:stmt:65e67436",
+        "normalized_text": "Fraction half = new Fraction(\"1\", \"2\")"
+      }
+    },
+    {
+      "id": 4,
+      "type": "statement",
+      "label": "Fraction third = new Fraction(\"1\", \"3\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 54,
+          "line_end": 54
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:54:stmt:ff207d9b",
+        "normalized_text": "Fraction third = new Fraction(\"1\", \"3\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "str.println(half + \"\" + \"\" + third + \"\" = \"\" + str.add(third))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 55,
+          "line_end": 55
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:55:stmt:345e937c",
+        "normalized_text": "str.println(half + \"\" + \"\" + third + \"\" = \"\" + str.add(third))"
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "str.println(half + \"\" - \"\" + third + \"\" = \"\" + str.subtract(third))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 56,
+          "line_end": 56
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:56:stmt:b1a6a645",
+        "normalized_text": "str.println(half + \"\" - \"\" + third + \"\" = \"\" + str.subtract(third))"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "str.println(half + \"\" * \"\" + third + \"\" = \"\" + str.multiply(third))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 57,
+          "line_end": 57
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:57:stmt:214c52d2",
+        "normalized_text": "str.println(half + \"\" * \"\" + third + \"\" = \"\" + str.multiply(third))"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "str.println(half + \"\" / \"\" + third + \"\" = \"\" + str.divide(third))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 58,
+          "line_end": 58
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:58:stmt:43b932b9",
+        "normalized_text": "str.println(half + \"\" / \"\" + third + \"\" = \"\" + str.divide(third))"
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "Fraction sum = new Fraction(\"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 60,
+          "line_end": 60
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:60:stmt:7f80fda2",
+        "normalized_text": "Fraction sum = new Fraction(\"0\")"
+      }
+    },
+    {
+      "id": 10,
+      "type": "branch",
+      "label": "for (ForControl)",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 61,
+          "line_end": 61
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:61:for:2a9b7bbb",
+        "normalized_text": "for (ForControl)"
+      }
+    },
+    {
+      "id": 11,
+      "type": "statement",
+      "label": "sum = str.add(new Fraction(\"1\", i))",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 62,
+          "line_end": 62
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:62:stmt:ac9b7a1a",
+        "normalized_text": "sum = str.add(new Fraction(\"1\", i))"
+      }
+    },
+    {
+      "id": 12,
+      "type": "statement",
+      "label": "str.println(\"\"Somme harmonique H5 = \"\" + sum + \"\" ~ \"\" + str.toDouble())",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/Main.java",
+          "line_start": 64,
+          "line_end": 64
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/Main.java:64:stmt:0c15a5a0",
+        "normalized_text": "str.println(\"\"Somme harmonique H5 = \"\" + sum + \"\" ~ \"\" + str.toDouble())"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": "true"
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "label": ""
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "label": "loop"
+    },
+    {
+      "from": 12,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 13,
+    "edges_count": 13,
+    "cyclomatic_complexity": 2
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "scope": "method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double",
+  "method_name": "distanceTo",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "other",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:other",
+      "var_kind": "param",
+      "type_simple": "Point",
+      "type_fqn": "com.example.geometry.Point"
+    },
+    {
+      "id": 1,
+      "variable": "dx",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 27,
+        "line_end": 27
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:27:def:dcb45e1d",
+      "line": 27,
+      "type_simple": "double"
+    },
+    {
+      "id": 2,
+      "variable": "x",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#x:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 27,
+        "line_end": 27
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:27:use:11f6ad8e",
+      "line": 27,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 3,
+      "variable": "dy",
+      "type": "local",
+      "operation": "def",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 28,
+        "line_end": 28
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:28:def:0b7df838",
+      "line": 28,
+      "type_simple": "double"
+    },
+    {
+      "id": 4,
+      "variable": "y",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.geometry.Point#y:double",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 28,
+        "line_end": 28
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:28:use:95cb0bfd",
+      "line": 28,
+      "owner_fqn": "com.example.geometry.Point",
+      "type_simple": "double",
+      "type_fqn": "double"
+    },
+    {
+      "id": 5,
+      "variable": "dx",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 29,
+        "line_end": 29
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:29:use:4a2b94f8",
+      "line": 29
+    },
+    {
+      "id": 6,
+      "variable": "dx",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 29,
+        "line_end": 29
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:29:use:4a2b94f8",
+      "line": 29
+    },
+    {
+      "id": 7,
+      "variable": "dy",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 29,
+        "line_end": 29
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:29:use:d7dd16a4",
+      "line": 29
+    },
+    {
+      "id": 8,
+      "variable": "dy",
+      "type": "local",
+      "operation": "use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "var_kind": "local",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/geometry/Point.java",
+        "line_start": 29,
+        "line_end": 29
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/geometry/Point.java:29:use:d7dd16a4",
+      "line": 29
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 5,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "confidence": 1.0
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "confidence": 1.0
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "confidence": 1.0
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "type": "def-use",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "confidence": 1.0
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "type": "init",
+      "var_key": "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy",
+      "confidence": 1.0
+    }
+  ],
+  "defs": {
+    "param:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:other": [
+      0
+    ],
+    "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx": [
+      1
+    ],
+    "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy": [
+      3
+    ]
+  },
+  "uses": {
+    "field:com.example.geometry.Point#x:double": [
+      2
+    ],
+    "field:com.example.geometry.Point#y:double": [
+      4
+    ],
+    "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dx": [
+      5,
+      6
+    ],
+    "local:method:com.example.geometry.Point#distanceTo(com.example.geometry.Point):double:0:dy": [
+      7,
+      8
+    ]
+  },
+  "metrics": {
+    "defs_count": 3,
+    "uses_count": 6,
+    "writes_count": 0,
+    "variables_count": 5
+  }
+}

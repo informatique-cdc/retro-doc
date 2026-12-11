@@ -1,0 +1,211 @@
+{
+  "scope": "method:com.example.math.MathUtils#sqrtNewton(double):double",
+  "method_name": "sqrtNewton",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "label": "ENTRY",
+      "metadata": {}
+    },
+    {
+      "id": 1,
+      "type": "exit",
+      "label": "EXIT",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "type": "branch",
+      "label": "if (value < \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 99,
+          "line_end": 99
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:99:if:69404b06",
+        "normalized_text": "if (value < \"0\")"
+      }
+    },
+    {
+      "id": 3,
+      "type": "statement",
+      "label": "return str.NaN",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 100,
+          "line_end": 100
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:100:return:1d7f9484",
+        "normalized_text": "return str.NaN"
+      }
+    },
+    {
+      "id": 4,
+      "type": "branch",
+      "label": "if (value == \"0\")",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 102,
+          "line_end": 102
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:102:if:239315ee",
+        "normalized_text": "if (value == \"0\")"
+      }
+    },
+    {
+      "id": 5,
+      "type": "statement",
+      "label": "return \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 103,
+          "line_end": 103
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:103:return:d27599fc",
+        "normalized_text": "return \"0\""
+      }
+    },
+    {
+      "id": 6,
+      "type": "statement",
+      "label": "double x = value",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 105,
+          "line_end": 105
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:105:stmt:231c7d3e",
+        "normalized_text": "double x = value"
+      }
+    },
+    {
+      "id": 7,
+      "type": "statement",
+      "label": "double previous",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 106,
+          "line_end": 106
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:106:stmt:b637a022",
+        "normalized_text": "double previous"
+      }
+    },
+    {
+      "id": 8,
+      "type": "statement",
+      "label": "int iterations = \"0\"",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 107,
+          "line_end": 107
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:107:stmt:226b4f02",
+        "normalized_text": "int iterations = \"0\""
+      }
+    },
+    {
+      "id": 9,
+      "type": "statement",
+      "label": "DoStatement",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 108,
+          "line_end": 108
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:108:stmt:9b2d01c2",
+        "normalized_text": "DoStatement"
+      }
+    },
+    {
+      "id": 10,
+      "type": "statement",
+      "label": "return x",
+      "metadata": {
+        "source_ref": {
+          "file": "JavaTest2/src/com/example/math/MathUtils.java",
+          "line_start": 113,
+          "line_end": 113
+        },
+        "stmt_key": "stmt:JavaTest2/src/com/example/math/MathUtils.java:113:return:03c38773",
+        "normalized_text": "return x"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": ""
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "label": ""
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": ""
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": ""
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": ""
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": ""
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": ""
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": ""
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": ""
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "label": ""
+    }
+  ],
+  "metrics": {
+    "nodes_count": 11,
+    "edges_count": 12,
+    "cyclomatic_complexity": 3
+  }
+}

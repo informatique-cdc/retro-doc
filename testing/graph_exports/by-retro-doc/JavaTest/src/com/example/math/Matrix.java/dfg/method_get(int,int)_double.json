@@ -1,0 +1,64 @@
+{
+  "scope": "method:com.example.math.Matrix#get(int,int):double",
+  "method_name": "get",
+  "nodes": [
+    {
+      "id": 0,
+      "variable": "i",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#get(int,int):double:i",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 1,
+      "variable": "j",
+      "type": "param",
+      "operation": "def",
+      "var_key": "param:method:com.example.math.Matrix#get(int,int):double:j",
+      "var_kind": "param",
+      "type_simple": "int",
+      "type_fqn": "int"
+    },
+    {
+      "id": 2,
+      "variable": "data",
+      "type": "field",
+      "operation": "use",
+      "var_key": "field:com.example.math.Matrix#data:double[][]",
+      "var_kind": "field",
+      "source_ref": {
+        "file": "JavaTest2/src/com/example/math/Matrix.java",
+        "line_start": 47,
+        "line_end": 47
+      },
+      "stmt_key": "stmt:JavaTest2/src/com/example/math/Matrix.java:47:use:a17c9aaa",
+      "line": 47,
+      "owner_fqn": "com.example.math.Matrix",
+      "type_simple": "double[][]",
+      "type_fqn": "double[][]"
+    }
+  ],
+  "edges": [],
+  "defs": {
+    "param:method:com.example.math.Matrix#get(int,int):double:i": [
+      0
+    ],
+    "param:method:com.example.math.Matrix#get(int,int):double:j": [
+      1
+    ]
+  },
+  "uses": {
+    "field:com.example.math.Matrix#data:double[][]": [
+      2
+    ]
+  },
+  "metrics": {
+    "defs_count": 2,
+    "uses_count": 1,
+    "writes_count": 0,
+    "variables_count": 3
+  }
+}
