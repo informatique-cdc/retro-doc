@@ -16,6 +16,7 @@ from fastapi import HTTPException, status
 from loguru import logger
 from pymongo.results import UpdateResult
 
+from app.pipeline.auth import get_worker_auth
 from app.pipeline.config import pipeline_settings
 from app.pipeline.models import PipelineMeta, PipelineRunDocument, PipelineStatus
 
@@ -55,7 +56,8 @@ async def _probe_instance(instance_id: str) -> str | None:
     """
     try:
         async with httpx.AsyncClient(
-            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL
+            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL,
+            auth=get_worker_auth(),
         ) as client:
             # `showInput=false` keeps the caller's access token out of the response:
             # it defaults to true and a git orchestration's input carries that token.
@@ -109,7 +111,8 @@ async def get_analyzer_version() -> str:
     """
     try:
         async with httpx.AsyncClient(
-            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL
+            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL,
+            auth=get_worker_auth(),
         ) as client:
             response = await client.get("/api/version", timeout=5)
 
@@ -321,7 +324,8 @@ async def start_orchestration(
 
     try:
         async with httpx.AsyncClient(
-            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL
+            base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL,
+            auth=get_worker_auth(),
         ) as client:
             response = await client.post(path, json=payload, timeout=30)
 

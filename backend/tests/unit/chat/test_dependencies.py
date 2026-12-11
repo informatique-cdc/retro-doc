@@ -46,6 +46,7 @@ class TestGetVerifiedChatThread:
         assert exc_info.value.status_code == 404
         assert exc_info.value.detail == "Chat thread not found."
 
+    @pytest.mark.usefixtures("persisted_user_repo_doc")
     async def test_get_verified_chat_thread_returns_when_exists(
         self,
         user: User,
@@ -58,6 +59,21 @@ class TestGetVerifiedChatThread:
         )
 
         assert result.id == persisted_thread_doc.id
+
+    async def test_get_verified_chat_thread_raises_404_when_the_link_is_gone(
+        self,
+        user: User,
+        persisted_thread_doc: ChatThreadDocument,
+    ) -> None:
+        """A thread on a repository the user no longer holds is hidden."""
+        with pytest.raises(HTTPException) as exc_info:
+            await get_verified_chat_thread(
+                persisted_thread_doc.id,  # type: ignore[arg-type]
+                user,
+            )
+
+        assert exc_info.value.status_code == 404
+        assert exc_info.value.detail == "Chat thread not found."
 
 
 class TestGetVerifiedRetryTarget:

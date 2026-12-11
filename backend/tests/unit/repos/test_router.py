@@ -5,7 +5,7 @@ with mocked business logic and dependency overrides, plus direct
 endpoint-function tests that don't need HTTP transport.
 """
 
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from typing import Any
 from unittest.mock import AsyncMock, MagicMock
 
@@ -18,6 +18,7 @@ from app.auth.schemas import User
 from app.docs.models import AnalysisStats, RepoMetaDocument
 from app.languages import service as languages_service
 from app.pipeline.models import PipelineMeta, PipelineRunDocument, PipelineStatus
+from app.purge.config import purge_settings
 from app.repos import router
 from app.repos.dependencies import get_verified_file, get_verified_repo
 from app.repos.models import FileDocument, RepoDocument
@@ -447,3 +448,112 @@ class TestRelaunchRepoEndpoint:
         assert mock_relaunch.await_args_list[0].args[3] == (
             body.get("token") if body else None
         )
+
+
+class TestRepoExpiry:
+    """`expires_at` on repo responses, and `POST /repos/{repo_id}/renew`."""
+
+    async def test_get_repos_reports_the_link_expiry(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        repo_doc: RepoDocument,
+        user_repo_doc: UserRepoDocument,
+    ) -> None:
+        """The list carries each link's expiry, counted from its creation."""
+        monkeypatch.setattr(
+            router, "get_repos", AsyncMock(return_value=[(repo_doc, user_repo_doc)])
+        )
+
+        resp = await mock_client.get("/repos")
+
+        [repo] = resp.json()["repos"]
+        expected = user_repo_doc.created_at + timedelta(
+            days=purge_settings.PURGE_LINK_EXPIRY_DAYS
+        )
+        assert datetime.fromisoformat(repo["expires_at"]) == expected
+
+    async def test_get_repo_reports_the_link_expiry_from_renewal(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        user_repo_doc: UserRepoDocument,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """A renewed link counts from `renewed_at`, not `created_at`."""
+        user_repo_doc.renewed_at = datetime(2030, 1, 1, tzinfo=UTC)
+        monkeypatch.setattr(router, "get_repo_meta", AsyncMock(return_value=None))
+
+        resp = await mock_client.get(f"/repos/{repo_id}")
+
+        expected = user_repo_doc.renewed_at + timedelta(
+            days=purge_settings.PURGE_LINK_EXPIRY_DAYS
+        )
+        assert datetime.fromisoformat(resp.json()["expires_at"]) == expected
+
+    async def test_get_repo_reports_no_expiry_when_disabled(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """`expires_at` is null when link expiry is disabled."""
+        monkeypatch.setattr(purge_settings, "PURGE_LINK_EXPIRY_DAYS", 0)
+        monkeypatch.setattr(router, "get_repo_meta", AsyncMock(return_value=None))
+
+        resp = await mock_client.get(f"/repos/{repo_id}")
+
+        assert resp.json()["expires_at"] is None
+
+    async def test_update_repo_reports_the_link_expiry(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        user_repo_doc: UserRepoDocument,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """`PATCH` carries the expiry too."""
+        monkeypatch.setattr(
+            router, "update_user_repo", AsyncMock(return_value=user_repo_doc)
+        )
+
+        resp = await mock_client.patch(f"/repos/{repo_id}", json={"name": "renamed"})
+
+        assert resp.status_code == 200
+        assert resp.json()["expires_at"] is not None
+
+    async def test_renew_returns_the_new_expiry(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        user_repo_doc: UserRepoDocument,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """Renewing answers with the expiry counted from the new `renewed_at`."""
+        renewed_at = datetime(2030, 1, 1, tzinfo=UTC)
+        user_repo_doc.renewed_at = renewed_at
+        mock_renew = AsyncMock(return_value=user_repo_doc)
+        monkeypatch.setattr(router, "renew_user_repo", mock_renew)
+
+        resp = await mock_client.post(f"/repos/{repo_id}/renew")
+
+        assert resp.status_code == 200
+        expected = renewed_at + timedelta(days=purge_settings.PURGE_LINK_EXPIRY_DAYS)
+        assert datetime.fromisoformat(resp.json()["expires_at"]) == expected
+        mock_renew.assert_awaited_once_with(user_repo_doc)
+
+    async def test_delete_repo_unlinks_the_caller(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        user_repo_doc: UserRepoDocument,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """`DELETE` passes the caller's link to the service and answers 204."""
+        mock_delete = AsyncMock()
+        monkeypatch.setattr(router, "delete_repo", mock_delete)
+
+        resp = await mock_client.delete(f"/repos/{repo_id}")
+
+        assert resp.status_code == 204
+        mock_delete.assert_awaited_once_with(user_repo_doc)

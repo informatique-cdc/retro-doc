@@ -995,6 +995,23 @@ async def relaunch_repo(
     )
 
 
+async def cleanup_deleted_link(user_repo: UserRepoDocument) -> None:
+    """Release what a just-deleted link held: its slot, threads and analyses.
+
+    Must only be called by whoever actually deleted the link, so that each link
+    decrements `user_count` exactly once. The link is gone before the slot is
+    released, keeping `user_count >= live links`.
+
+    Args:
+        user_repo(UserRepoDocument): The link that was just deleted.
+    """
+    await RepoDocument.find_one(RepoDocument.id == user_repo.repo_id).update(
+        Inc({RepoDocument.user_count: -1})  # type: ignore[no-untyped-call]
+    )
+    await delete_threads_by_repo(user_repo.user_id, user_repo.repo_id)
+    await delete_analyses_by_repo(user_repo.user_id, user_repo.repo_id)
+
+
 async def create_repo(
     filename: str | None,
     file_data: BinaryIO | None,
@@ -1087,23 +1104,26 @@ async def create_repo(
     )
 
 
-async def delete_repo(user_repo: UserRepoDocument, repo: RepoDocument) -> None:
-    """Unlink a repository from the user and decrement its user count.
+async def delete_repo(user_repo: UserRepoDocument) -> None:
+    """Unlink a repository from the user, then release what the link held.
 
-    Deletes children (threads, analyses) before the parent link to ensure
-    partial failures leave the system in a retryable state. If the user
-    count reaches zero, the repository is considered garbage and should be
-    cleaned up by a separate job. Orphaned messages and checkpointer
-    data should also be handled by a separate job.
+    The link is removed first and the slot is released only if this call is the
+    one that removed it, so concurrent deletes of the same link decrement
+    `user_count` once. A count too low would let the purge hard-delete a
+    repository someone still holds.
+
+    A crash after the link is gone leaves a count too high and the user's
+    threads and analyses behind. Those are hidden on read as soon as the link
+    is gone, and the purge repairs the count and sweeps the leftovers.
 
     Args:
         user_repo(UserRepoDocument): The user-repo link.
-        repo(RepoDocument): The repository document.
     """
-    await delete_threads_by_repo(user_repo.user_id, user_repo.repo_id)
-    await delete_analyses_by_repo(user_repo.user_id, user_repo.repo_id)
-    await user_repo.delete()
-    await repo.update(Inc({RepoDocument.user_count: -1}))  # type: ignore[no-untyped-call]
+    result = await UserRepoDocument.find_one(
+        UserRepoDocument.id == user_repo.id
+    ).delete()
+    if result is not None and result.deleted_count == 1:
+        await cleanup_deleted_link(user_repo)
 
 
 async def get_file_documentation(
@@ -1364,6 +1384,35 @@ async def join_repo(repo_id: PydanticObjectId, user: User) -> str:
     await _acquire_repo_link(repo_id, user, name, None)
 
     return name
+
+
+async def renew_user_repo(user_repo: UserRepoDocument) -> UserRepoDocument:
+    """Restart the retention clock of the caller's link.
+
+    Args:
+        user_repo(UserRepoDocument): The caller's verified link.
+
+    Returns:
+        UserRepoDocument: The link with its new `renewed_at`.
+
+    Raises:
+        HTTPException: 404 if the link was purged after it was verified.
+    """
+    renewed_at = datetime.now(UTC)
+    result = await UserRepoDocument.find_one(
+        UserRepoDocument.id == user_repo.id
+    ).update(
+        Set({UserRepoDocument.renewed_at: renewed_at})  # type: ignore[no-untyped-call]
+    )
+
+    if result is None or result.matched_count == 0:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="Repository not found.",
+        )
+
+    user_repo.renewed_at = renewed_at
+    return user_repo
 
 
 async def update_user_repo(

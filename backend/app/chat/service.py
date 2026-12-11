@@ -7,11 +7,12 @@ import asyncio
 import re
 from collections import defaultdict
 from collections.abc import AsyncGenerator, AsyncIterable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from typing import Any
 
 from beanie import PydanticObjectId
+from beanie.operators import In
 from fastapi import HTTPException, status
 from fastapi.sse import ServerSentEvent
 from langchain_core.messages import AIMessageChunk
@@ -22,7 +23,6 @@ from app.auth.schemas import User
 from app.chat.config import chat_settings
 from app.chat.llm import get_agent, title_model
 from app.chat.models import (
-    SELECTED_BRANCH_FILTER,
     ChatMessageDocument,
     ChatMessageView,
     ChatThreadDocument,
@@ -39,6 +39,7 @@ from app.chat.sse import (
     sse_tool_end,
     sse_tool_start,
 )
+from app.users.service import get_linked_repo_ids
 
 
 @dataclass(frozen=True, slots=True)
@@ -78,6 +79,16 @@ class ForkPoint:
     """Carried over to the new message when replaying, since no new one is written."""
 
 
+@dataclass(slots=True)
+class _TurnState:
+    """What the stream has revealed about the turn so far."""
+
+    input_checkpoint_id: str | None
+    response: str = ""
+    sources: list[dict[str, str]] = field(default_factory=list)
+    checkpoint_id: str | None = None
+
+
 async def _active_leaf_checkpoint_id(thread_id: PydanticObjectId) -> str | None:
     """Find the resting checkpoint the selected branch currently ends on.
 
@@ -92,7 +103,7 @@ async def _active_leaf_checkpoint_id(thread_id: PydanticObjectId) -> str | None:
         await ChatMessageDocument.find(
             ChatMessageDocument.thread_id == thread_id,
             {"role": "ai"},
-            SELECTED_BRANCH_FILTER,
+            ChatMessageDocument.selected_branch_filter(),
         )
         .project(ChatMessageView)
         .sort("-_id")
@@ -191,6 +202,83 @@ def _deduplicate_sources(
         if len(unique) >= limit:
             break
     return unique
+
+
+def _handle_checkpoint(data: dict[str, Any], turn: _TurnState) -> None:
+    """Record the checkpoint IDs a root-graph checkpoint reveals.
+
+    Args:
+        data(dict[str, Any]): The `checkpoints` stream payload.
+        turn(_TurnState): The turn being streamed, updated in place.
+    """
+    if data["config"]["configurable"]["checkpoint_ns"] != "":
+        return
+    if not data.get("next"):
+        turn.checkpoint_id = data["config"]["configurable"]["checkpoint_id"]
+    elif (
+        turn.input_checkpoint_id is None
+        and data.get("metadata", {}).get("source") == "input"
+    ):
+        # Recorded now because it cannot be found again later:
+        # the checkpointer's history is scoped to the thread, not
+        # to a branch, so once this turn has siblings a search
+        # through it can surface another branch's checkpoint.
+        turn.input_checkpoint_id = data["config"]["configurable"]["checkpoint_id"]
+
+
+def _handle_step(step: dict[str, Any], turn: _TurnState) -> ServerSentEvent | None:
+    """Apply one agent stream step to the turn.
+
+    Args:
+        step(dict[str, Any]): The step yielded by `agent.astream`.
+        turn(_TurnState): The turn being streamed, updated in place.
+
+    Returns:
+        ServerSentEvent | None: The event to send to the client, if any.
+    """
+    if step["type"] == "tasks":
+        return _handle_task(step["data"], turn)
+    elif step["type"] == "messages":
+        msg, metadata = step["data"]
+        if (
+            metadata.get("langgraph_node") == "model"
+            and isinstance(msg, AIMessageChunk)
+            and (token := msg.text)
+        ):
+            return sse_token(token)
+    elif step["type"] == "checkpoints":
+        _handle_checkpoint(step["data"], turn)
+    return None
+
+
+def _handle_task(data: dict[str, Any], turn: _TurnState) -> ServerSentEvent | None:
+    """Apply a model or tool task to the turn.
+
+    Args:
+        data(dict[str, Any]): The `tasks` stream payload.
+        turn(_TurnState): The turn being streamed, updated in place.
+
+    Returns:
+        ServerSentEvent | None: The tool start or end event, if any.
+    """
+    if data["name"] == "model":
+        if msgs := (data.get("result") or {}).get("messages"):
+            turn.response = str(msgs[0].text)
+    elif data["name"] == "tools":
+        if inputs := data.get("input"):
+            tool = inputs[0]["name"]
+            id = data["id"]
+            return sse_tool_start(tool, id)
+        if msgs := (data.get("result") or {}).get("messages"):
+            msg = msgs[0]
+            tool = msg.name
+            sources = msg.artifact
+            status = msg.status
+            id = data["id"]
+            if sources:
+                turn.sources.extend(sources)
+            return sse_tool_end(tool, id, status, sources)
+    return None
 
 
 async def _load_thread_nodes(
@@ -578,7 +666,7 @@ def _variant_positions(
 
 async def create_chat_stream(
     repo_id: PydanticObjectId, message: str, user: User
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Create a new chat thread and stream the response as SSE events.
 
     Emits the new thread ID as the first event, followed by the LLM
@@ -753,7 +841,8 @@ async def get_thread_messages(
             thread.
     """
     query = ChatMessageDocument.find(
-        ChatMessageDocument.thread_id == thread.id, SELECTED_BRANCH_FILTER
+        ChatMessageDocument.thread_id == thread.id,
+        ChatMessageDocument.selected_branch_filter(),
     )
 
     if before is not None:
@@ -791,7 +880,7 @@ async def get_user_threads(
     repo_id: PydanticObjectId | None = None,
     search: str | None = None,
 ) -> list[ChatThreadDocument]:
-    """Get all chat threads belonging to a user.
+    """Get the chat threads of a user, on the repositories they still hold.
 
     Args:
         user(User): The authenticated user.
@@ -802,7 +891,10 @@ async def get_user_threads(
     Returns:
         list[ChatThreadDocument]: A list of ChatThreadDocument instances.
     """
-    query = ChatThreadDocument.find(ChatThreadDocument.user_id == user.uid)
+    query = ChatThreadDocument.find(
+        ChatThreadDocument.user_id == user.uid,
+        In(ChatThreadDocument.repo_id, await get_linked_repo_ids(user)),
+    )
     if repo_id is not None:
         query = query.find(ChatThreadDocument.repo_id == repo_id)
     if search is not None:
@@ -812,7 +904,7 @@ async def get_user_threads(
 
 async def resume_chat_stream(
     thread: ChatThreadDocument, message: str, user: User
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Resume an existing chat thread and stream the response as SSE events.
 
     Updates the thread timestamp before streaming.
@@ -851,7 +943,7 @@ async def retry_message_stream(
     target: ChatMessageDocument,
     prompt: str,
     user: User,
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Generate another answer to an already-answered question.
 
     The graph is re-entered at the checkpoint the original answer was
@@ -1024,10 +1116,7 @@ async def stream_agent_response(
         config = _copy_config_with_checkpoint_id(config, resume_checkpoint_id)
 
     agent = get_agent()
-    response: str = ""
-    response_sources: list[dict[str, str]] = []
-    checkpoint_id: str | None = None
-    input_checkpoint_id: str | None = fork.input_checkpoint_id if fork else None
+    turn = _TurnState(input_checkpoint_id=fork.input_checkpoint_id if fork else None)
 
     try:
         safe_config, parent_checkpoint_id, stream_input = await _resolve_entry_point(
@@ -1041,49 +1130,8 @@ async def stream_agent_response(
             stream_mode=["checkpoints", "messages", "tasks"],
             version="v2",
         ):
-            if step["type"] == "tasks":
-                if step["data"]["name"] == "model":
-                    if msgs := (step["data"].get("result") or {}).get("messages"):
-                        response = str(msgs[0].text)
-                elif step["data"]["name"] == "tools":
-                    if inputs := step["data"].get("input"):
-                        tool = inputs[0]["name"]
-                        id = step["data"]["id"]
-                        yield sse_tool_start(tool, id)
-                    elif msgs := (step["data"].get("result") or {}).get("messages"):
-                        msg = msgs[0]
-                        tool = msg.name
-                        sources = msg.artifact
-                        status = msg.status
-                        id = step["data"]["id"]
-                        if sources:
-                            response_sources.extend(sources)
-                        yield sse_tool_end(tool, id, status, sources)
-            elif step["type"] == "messages":
-                msg, metadata = step["data"]
-                if (
-                    metadata.get("langgraph_node") == "model"
-                    and isinstance(msg, AIMessageChunk)
-                    and (token := msg.text)
-                ):
-                    yield sse_token(token)
-            elif step["type"] == "checkpoints":
-                data = step["data"]
-                if data["config"]["configurable"]["checkpoint_ns"] != "":
-                    continue
-                if not data.get("next"):
-                    checkpoint_id = data["config"]["configurable"]["checkpoint_id"]
-                elif (
-                    input_checkpoint_id is None
-                    and data.get("metadata", {}).get("source") == "input"
-                ):
-                    # Recorded now because it cannot be found again later:
-                    # the checkpointer's history is scoped to the thread, not
-                    # to a branch, so once this turn has siblings a search
-                    # through it can surface another branch's checkpoint.
-                    input_checkpoint_id = data["config"]["configurable"][
-                        "checkpoint_id"
-                    ]
+            if (event := _handle_step(step, turn)) is not None:
+                yield event
 
     except Exception:
         logger.exception("Chat: Chat stream failed.")
@@ -1094,11 +1142,11 @@ async def stream_agent_response(
         human, ai = await _persist_turn(
             thread_id=thread_id,
             message=message,
-            response=response,
-            checkpoint_id=checkpoint_id,
+            response=turn.response,
+            checkpoint_id=turn.checkpoint_id,
             parent_checkpoint_id=parent_checkpoint_id,
-            sources=_deduplicate_sources(response_sources) or None,
-            input_checkpoint_id=input_checkpoint_id,
+            sources=_deduplicate_sources(turn.sources) or None,
+            input_checkpoint_id=turn.input_checkpoint_id,
             persist_human=fork is None,
         )
     except Exception:

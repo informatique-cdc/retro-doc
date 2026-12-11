@@ -16,6 +16,9 @@ class PipelineSettings(BaseSettings):
 
     # Azure Durable Functions
     DURABLE_FUNCTIONS_BASE_URL: str
+    # Entra ID scope of the worker app registration (e.g. "api://<id>/.default").
+    # Unset: worker calls are sent without a token (local development).
+    DURABLE_FUNCTIONS_AUTH_SCOPE: str | None = None
 
     # Analyzer version cache
     ANALYZER_VERSION_CACHE_TTL_S: int = 300

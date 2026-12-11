@@ -13,6 +13,7 @@ from app.auth.dependencies import CurrentUser
 from app.chat.models import ChatMessageDocument, ChatThreadDocument
 from app.chat.schemas import CreateChatRequest, RetryMessageRequest
 from app.users.dependencies import get_verified_user_repo
+from app.users.service import find_user_repo
 
 
 async def verify_chat_repo_access(
@@ -32,7 +33,11 @@ async def get_verified_chat_thread(
     chat_id: PydanticObjectId,
     user: CurrentUser,
 ) -> ChatThreadDocument:
-    """Fetch a chat thread and verify the user owns it.
+    """Fetch a chat thread and verify the user owns it and still holds its repo.
+
+    A thread whose repository link is gone is treated as missing, so a cleanup
+    that failed after the link was deleted leaves nothing visible until the
+    purge sweeps it.
 
     Args:
         chat_id(PydanticObjectId): The thread's document ID from the path parameter.
@@ -42,13 +47,14 @@ async def get_verified_chat_thread(
         ChatThreadDocument: The verified chat thread document.
 
     Raises:
-        HTTPException: 404 if the thread does not exist or does not belong to the user.
+        HTTPException: 404 if the thread does not exist, does not belong to the
+            user, or is on a repository the user no longer holds.
     """
     thread = await ChatThreadDocument.find_one(
         ChatThreadDocument.id == chat_id,
         ChatThreadDocument.user_id == user.uid,
     )
-    if thread is None:
+    if thread is None or await find_user_repo(user, thread.repo_id) is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Chat thread not found.",

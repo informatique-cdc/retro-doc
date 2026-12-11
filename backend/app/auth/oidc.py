@@ -52,7 +52,9 @@ async def _load_jwks(force: bool = False) -> Any:
         return jwks_keys
 
 
-async def validate_oidc_token(token: str) -> dict[str, Any]:
+async def validate_oidc_token(
+    token: str, audience: str | list[str] | None = None
+) -> dict[str, Any]:
     """Decode and verify an OIDC token using the JWKS keys.
 
     Unlike the previous implementation, token expiry IS enforced: a login may
@@ -60,6 +62,8 @@ async def validate_oidc_token(token: str) -> dict[str, Any]:
 
     Args:
         token (str): The JWT token to decode and verify.
+        audience (str | list[str] | None): The accepted `aud` claim(s); a
+            token matching any of them passes. Defaults to `OIDC_AUDIENCE`.
 
     Returns:
         dict[str, Any]: The decoded token payload if verification is successful.
@@ -91,7 +95,7 @@ async def validate_oidc_token(token: str) -> dict[str, Any]:
         token,
         public_key,
         algorithms=["RS256"],
-        audience=auth_settings.OIDC_AUDIENCE,
+        audience=audience or auth_settings.OIDC_AUDIENCE,
         issuer=auth_settings.OIDC_ALLOWED_ISSUERS,
     )
 

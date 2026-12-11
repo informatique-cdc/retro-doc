@@ -36,6 +36,12 @@ from app.chat.tools import (
 )
 from app.core.config import settings
 
+CHECKPOINT_COLLECTION_NAME = "chat_checkpoints"
+"""LangGraph checkpoints, keyed by `thread_id` (the thread's ID as a string)."""
+
+CHECKPOINT_WRITES_COLLECTION_NAME = "chat_checkpoint_writes"
+"""LangGraph pending writes, keyed by `thread_id` (the thread's ID as a string)."""
+
 _client: MongoClient | None = None  # type: ignore[type-arg]
 _checkpointer: MongoDBSaver | None = None
 _agent: CompiledStateGraph | None = None  # type: ignore[type-arg]
@@ -95,8 +101,8 @@ def init_agent_resources() -> None:
     _checkpointer = MongoDBSaver(
         _client,
         db_name=settings.MONGODB_DB_NAME,
-        checkpoint_collection_name="chat_checkpoints",
-        writes_collection_name="chat_checkpoint_writes",
+        checkpoint_collection_name=CHECKPOINT_COLLECTION_NAME,
+        writes_collection_name=CHECKPOINT_WRITES_COLLECTION_NAME,
     )
 
     middleware = [

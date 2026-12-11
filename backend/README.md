@@ -14,13 +14,13 @@ The Retro-Doc project focuses on extracting knowledge from an existing codebase.
 
 ## Requirements
 
-- [uv](https://docs.astral.sh/uv/) 0.10.9
+- [uv](https://docs.astral.sh/uv/) 0.13.10
 - [Docker](https://www.docker.com/) >=29.5.2
 
 > [!tip]
 > Don't have uv? Install it with any python version like so:
 > ```zsh
-> pip install uv==0.10.9
+> pip install uv==0.13.10
 > ```
 
 ## Installation

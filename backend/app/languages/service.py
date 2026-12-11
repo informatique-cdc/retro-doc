@@ -13,6 +13,7 @@ from fastapi import HTTPException, status
 from loguru import logger
 
 from app.languages.config import languages_settings
+from app.pipeline.auth import get_worker_auth
 from app.pipeline.config import pipeline_settings
 
 # Simple in-memory cache for the supported languages with expiration
@@ -49,7 +50,8 @@ async def get_supported_languages(force: bool = False) -> list[str]:
 
         try:
             async with httpx.AsyncClient(
-                base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL
+                base_url=pipeline_settings.DURABLE_FUNCTIONS_BASE_URL,
+                auth=get_worker_auth(),
             ) as client:
                 response = await client.get("/api/languages", timeout=5)
 

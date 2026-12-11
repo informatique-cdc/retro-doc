@@ -62,10 +62,10 @@ _STREAM_CONFIG: RunnableConfig = {
 }
 
 
-def _async_iter_error(exc: Exception) -> Callable[..., AsyncGenerator[None, None]]:
+def _async_iter_error(exc: Exception) -> Callable[..., AsyncGenerator[None]]:
     """Return a callable that produces an async iterator that raises."""
 
-    async def _factory(*args: object, **kwargs: object) -> AsyncGenerator[None, None]:
+    async def _factory(*args: object, **kwargs: object) -> AsyncGenerator[None]:
         raise exc
         yield
 
@@ -94,7 +94,7 @@ async def _collect_stream_events(
     ]
 
 
-async def _make_async_gen(items: list[MagicMock]) -> AsyncGenerator[MagicMock, None]:
+async def _make_async_gen(items: list[MagicMock]) -> AsyncGenerator[MagicMock]:
     """An async generator that yields items."""
     for item in items:
         yield item
@@ -815,6 +815,7 @@ class TestGetThreadMessages:
         assert [msg.content for msg in messages] == ["Q1"]
 
 
+@pytest.mark.usefixtures("persisted_user_repo_doc")
 class TestGetUserThreads:
     """List the threads a user owns, newest first, under optional filters."""
 
@@ -852,6 +853,22 @@ class TestGetUserThreads:
         assert [thread.id for thread in result] == (
             [persisted_thread_doc.id] if matches else []
         )
+
+    async def test_get_user_threads_hides_threads_of_unlinked_repos(
+        self,
+        user: User,
+        persisted_thread_doc: ChatThreadDocument,
+    ) -> None:
+        """A thread on a repository the user no longer holds is not listed."""
+        await ChatThreadDocument(
+            user_id=user.uid,
+            repo_id=PydanticObjectId(),
+            title="Unlinked",
+        ).insert()
+
+        result = await get_user_threads(user)
+
+        assert [thread.id for thread in result] == [persisted_thread_doc.id]
 
     async def test_get_user_threads_empty_db(self, user: User) -> None:
         """Returns an empty list when no threads exist."""

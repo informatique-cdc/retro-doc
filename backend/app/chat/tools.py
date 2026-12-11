@@ -14,7 +14,7 @@ from langchain_core.tools import tool
 from langgraph.prebuilt.tool_node import ToolRuntime
 
 from app.chat.config import chat_settings
-from app.chat.models import SELECTED_BRANCH_FILTER, ChatMessageDocument
+from app.chat.models import ChatMessageDocument
 from app.chat.vectorstore import get_vectorstore
 from app.core.blob_storage import get_container_client
 from app.docs.models import FileDocumentationDocument, RepoMetaDocument
@@ -39,6 +39,127 @@ def _filter_graphs_by_scope(
     if scope is None:
         return docs
     return [d for d in docs if d.scope == scope]
+
+
+def _graph_ref(
+    path: str, file_id: str, graph_type: str, scope: str | None, node: str | None
+) -> dict[str, str]:
+    """Build the artifact pointing the interface at the graph that was read.
+
+    Keys with no value are omitted rather than set to None, so the artifact
+    stays a flat dict of strings all the way to the stored message.
+
+    Args:
+        path(str): The file whose graph was read.
+        file_id(str): The file's id.
+        graph_type(str): The graph type that was read.
+        scope(str | None): The scope that was read, ignored for an AST.
+        node(str | None): The node the answer refers to, if any.
+
+    Returns:
+        dict[str, str]: The graph reference artifact.
+    """
+    graph_ref: dict[str, str] = {
+        "kind": "graph",
+        "path": path,
+        "file_id": file_id,
+        "graph_type": graph_type,
+    }
+    if graph_type != "ast" and scope:
+        graph_ref["scope"] = scope
+    if node:
+        graph_ref["node"] = node
+    return graph_ref
+
+
+async def _glob_directory(
+    repo_oid: PydanticObjectId,
+    prefix: str,
+    match_pattern: str | None,
+    dirs_only: bool,
+) -> list[str]:
+    """List the immediate children of a directory, optionally filtered.
+
+    Args:
+        repo_oid(PydanticObjectId): The repository to browse.
+        prefix(str): The browsed directory with a trailing slash, or `""`
+            for the repository root.
+        match_pattern(str | None): A non-recursive glob pattern to filter
+            children by name, or `None` to keep them all.
+        dirs_only(bool): Whether to keep directories only.
+
+    Returns:
+        list[str]: Child directories (with a trailing slash) followed by child
+            files, each group sorted.
+    """
+    filters: dict[str, object] = {"repo_id": repo_oid}
+    if prefix:
+        filters["path"] = {"$regex": f"^{re.escape(prefix)}"}
+
+    docs = await FileDocument.find(filters).to_list()
+
+    # Extract immediate children
+    dirs: set[str] = set()
+    files: list[str] = []
+    for doc in docs:
+        relative = doc.path[len(prefix) :]
+        slash_idx = relative.find("/")
+        if slash_idx != -1:
+            dirs.add(relative[: slash_idx + 1])
+        else:
+            files.append(relative)
+
+    # Apply optional non-recursive pattern filter
+    if match_pattern is not None:
+        dirs = {d for d in dirs if fnmatch.fnmatch(d.rstrip("/"), match_pattern)}
+        files = [f for f in files if fnmatch.fnmatch(f, match_pattern)]
+
+    if dirs_only:
+        return sorted(dirs)
+    return sorted(dirs) + sorted(files)
+
+
+async def _glob_recursive(
+    repo_oid: PydanticObjectId, full_pattern: str, dirs_only: bool
+) -> list[str]:
+    """Match files and directories anywhere below the pattern's root.
+
+    Args:
+        repo_oid(PydanticObjectId): The repository to search.
+        full_pattern(str): The recursive glob pattern, already prefixed with
+            the browsed directory.
+        dirs_only(bool): Whether to keep directories only.
+
+    Returns:
+        list[str]: Matching directories (with a trailing slash) followed by
+            matching files, each group sorted.
+    """
+    file_regex = _glob_to_regex(full_pattern)
+    dir_regex = _glob_to_regex(full_pattern + "/**")
+
+    combined_regex = f"({file_regex})|({dir_regex})"
+    filters: dict[str, object] = {
+        "repo_id": repo_oid,
+        "path": {"$regex": combined_regex},
+    }
+    docs = await FileDocument.find(filters).sort("+path").to_list()
+
+    # Collect exact file matches + infer directory matches
+    file_re = re.compile(file_regex)
+    matched_files: list[str] = []
+    matched_dirs: set[str] = set()
+    for doc in docs:
+        if not dirs_only and file_re.match(doc.path):
+            matched_files.append(doc.path)
+        # Extract all ancestor directories and keep those matching the
+        # original pattern to surface directory-only results.
+        parts = doc.path.split("/")
+        for depth in range(1, len(parts)):
+            ancestor = "/".join(parts[:depth])
+            if file_re.match(ancestor):
+                matched_dirs.add(ancestor + "/")
+
+    return sorted(matched_dirs) + sorted(matched_files)
 
 
 def _glob_to_regex(pattern: str) -> str:
@@ -114,6 +235,58 @@ def _unknown_graph_scope_message(
     return f"No {graph_type} graph for scope '{scope}' in {path}. Available scopes: {available}"
 
 
+def _render_glob_page(
+    entries: list[str],
+    prefix: str,
+    pattern: str | None,
+    offset: int,
+    is_recursive: bool,
+) -> str:
+    """Render one page of glob results for the agent.
+
+    Args:
+        entries(list[str]): Every matching entry, in display order.
+        prefix(str): The browsed directory with a trailing slash, or `""`
+            for the repository root.
+        pattern(str | None): The glob pattern as the agent passed it.
+        offset(int): The index of the first entry to show.
+        is_recursive(bool): Whether the entries come from a recursive search.
+
+    Returns:
+        str: The page with a header, or a message explaining why it is empty.
+    """
+    page_size = chat_settings.REPO_GLOB_MAX_RESULTS
+    total_entries = len(entries)
+    if total_entries == 0:
+        label = prefix.rstrip("/") if prefix else "repository root"
+        if pattern:
+            return f"No entries matching '{pattern}' in {label}."
+        return f"No files found in {label}."
+
+    page = entries[offset : offset + page_size]
+    if not page:
+        return f"No entries at offset {offset} (total: {total_entries})."
+
+    show_start = offset + 1
+    show_end = offset + len(page)
+    pagination = f"showing {show_start}-{show_end} of {total_entries}"
+
+    if is_recursive:
+        entry_type = "entr" + ("y" if total_entries == 1 else "ies")
+        header = (
+            f"Found {total_entries} {entry_type} matching {pattern} ({pagination}):"
+        )
+    else:
+        label = prefix or "/"
+        header = f"Contents of {label} ({pagination}):"
+
+    lines: list[str] = [header]
+    for entry in page:
+        lines.append(f"  {entry}")
+
+    return "\n".join(lines)
+
+
 @tool
 async def retrieve_messages(
     runtime: ToolRuntime,
@@ -141,7 +314,10 @@ async def retrieve_messages(
 
     # Scoped to the selected branch: answers the user regenerated away from
     # are no longer part of the conversation and must not be recalled
-    filters: dict[str, object] = {"thread_id": thread_id, **SELECTED_BRANCH_FILTER}
+    filters: dict[str, object] = {
+        "thread_id": thread_id,
+        **ChatMessageDocument.selected_branch_filter(),
+    }
     if role is not None:
         filters["role"] = role
     if query is not None:
@@ -264,8 +440,6 @@ async def repo_glob(
     repo_oid = PydanticObjectId(repo_id)
     prefix = directory.strip("/") + "/" if directory.strip("/") else ""
     offset = max(0, offset)
-    page_size = chat_settings.REPO_GLOB_MAX_RESULTS
-    docs: list[FileDocument] = []
     dirs_only = False
     match_pattern = None
     is_recursive = False
@@ -276,92 +450,12 @@ async def repo_glob(
         is_recursive = "**" in match_pattern
 
     if is_recursive:
-        # Recursive browsing mode (matches both files and directories)
         full_pattern = prefix + match_pattern  # type: ignore[operator]
-        file_regex = _glob_to_regex(full_pattern)
-        dir_regex = _glob_to_regex(full_pattern + "/**")
-
-        combined_regex = f"({file_regex})|({dir_regex})"
-        filters: dict[str, object] = {
-            "repo_id": repo_oid,
-            "path": {"$regex": combined_regex},
-        }
-        docs = await FileDocument.find(filters).sort("+path").to_list()
-
-        # Collect exact file matches + infer directory matches
-        file_re = re.compile(file_regex)
-        matched_files: list[str] = []
-        matched_dirs: set[str] = set()
-        for doc in docs:
-            if not dirs_only and file_re.match(doc.path):
-                matched_files.append(doc.path)
-            # Extract all ancestor directories and keep those matching the
-            # original pattern to surface directory-only results.
-            parts = doc.path.split("/")
-            for depth in range(1, len(parts)):
-                ancestor = "/".join(parts[:depth])
-                if file_re.match(ancestor):
-                    matched_dirs.add(ancestor + "/")
-
-        entries = sorted(matched_dirs) + sorted(matched_files)
+        entries = await _glob_recursive(repo_oid, full_pattern, dirs_only)
     else:
-        # Directory browsing mode
-        filters = {"repo_id": repo_oid}
-        if prefix:
-            filters["path"] = {"$regex": f"^{re.escape(prefix)}"}
+        entries = await _glob_directory(repo_oid, prefix, match_pattern, dirs_only)
 
-        docs = await FileDocument.find(filters).to_list()
-
-        # Extract immediate children
-        dirs: set[str] = set()
-        files: list[str] = []
-        for doc in docs:
-            relative = doc.path[len(prefix) :]
-            slash_idx = relative.find("/")
-            if slash_idx != -1:
-                dirs.add(relative[: slash_idx + 1])
-            else:
-                files.append(relative)
-
-        # Apply optional non-recursive pattern filter
-        if match_pattern is not None:
-            dirs = {d for d in dirs if fnmatch.fnmatch(d.rstrip("/"), match_pattern)}
-            files = [f for f in files if fnmatch.fnmatch(f, match_pattern)]
-
-        if dirs_only:
-            entries = sorted(dirs)
-        else:
-            entries = sorted(dirs) + sorted(files)
-
-    total_entries = len(entries)
-    if total_entries == 0:
-        label = prefix.rstrip("/") if prefix else "repository root"
-        if pattern:
-            return f"No entries matching '{pattern}' in {label}."
-        return f"No files found in {label}."
-
-    page = entries[offset : offset + page_size]
-    if not page:
-        return f"No entries at offset {offset} (total: {total_entries})."
-
-    show_start = offset + 1
-    show_end = offset + len(page)
-    pagination = f"showing {show_start}-{show_end} of {total_entries}"
-
-    if is_recursive:
-        entry_type = "entr" + ("y" if total_entries == 1 else "ies")
-        header = (
-            f"Found {total_entries} {entry_type} matching {pattern} ({pagination}):"
-        )
-    else:
-        label = prefix or "/"
-        header = f"Contents of {label} ({pagination}):"
-
-    lines: list[str] = [header]
-    for entry in page:
-        lines.append(f"  {entry}")
-
-    return "\n".join(lines)
+    return _render_glob_page(entries, prefix, pattern, offset, is_recursive)
 
 
 @tool(response_format="content_and_artifact")
@@ -501,32 +595,21 @@ async def repo_read_file_graph(
         if ast_doc is None:
             return f"No AST graph found for {path}.", []
         data = json.dumps(ast_doc.content, indent=2)
-    elif graph_type == "cfg":
-        cfg_docs = await CFGDocument.find(
-            CFGDocument.repo_id == repo_oid,
-            CFGDocument.file_id == file_doc.id,
-        ).to_list()
-        if not cfg_docs:
-            return f"No CFG graphs found for {path}.", []
-        scoped_cfg = _filter_graphs_by_scope(cfg_docs, scope)
-        if not scoped_cfg:
-            return _unknown_graph_scope_message("CFG", path, scope, cfg_docs), []
-        data = json.dumps(
-            [{"scope": d.scope, "content": d.content} for d in scoped_cfg],
-            indent=2,
-        )
     else:
-        dfg_docs = await DFGDocument.find(
-            DFGDocument.repo_id == repo_oid,
-            DFGDocument.file_id == file_doc.id,
+        model = CFGDocument if graph_type == "cfg" else DFGDocument
+        graph_docs = await model.find(
+            model.repo_id == repo_oid,
+            model.file_id == file_doc.id,
         ).to_list()
-        if not dfg_docs:
-            return f"No DFG graphs found for {path}.", []
-        scoped_dfg = _filter_graphs_by_scope(dfg_docs, scope)
-        if not scoped_dfg:
-            return _unknown_graph_scope_message("DFG", path, scope, dfg_docs), []
+        if not graph_docs:
+            return f"No {graph_type.upper()} graphs found for {path}.", []
+        scoped = _filter_graphs_by_scope(graph_docs, scope)
+        if not scoped:
+            return _unknown_graph_scope_message(
+                graph_type.upper(), path, scope, graph_docs
+            ), []
         data = json.dumps(
-            [{"scope": d.scope, "content": d.content} for d in scoped_dfg],
+            [{"scope": d.scope, "content": d.content} for d in scoped],
             indent=2,
         )
 
@@ -535,19 +618,7 @@ async def repo_read_file_graph(
             data, chat_settings.REPO_READ_FILE_GRAPH_MAX_CONTENT_LENGTH
         )
 
-    # Keys with no value are omitted rather than set to None, so the artifact
-    # stays a flat dict of strings all the way to the stored message.
-    graph_ref: dict[str, str] = {
-        "kind": "graph",
-        "path": path,
-        "file_id": str(file_doc.id),
-        "graph_type": graph_type,
-    }
-    if graph_type != "ast" and scope:
-        graph_ref["scope"] = scope
-    if node:
-        graph_ref["node"] = node
-
+    graph_ref = _graph_ref(path, str(file_doc.id), graph_type, scope, node)
     return f"### {path} ({graph_type.upper()})\n```json\n{data}\n```", [graph_ref]
 
 

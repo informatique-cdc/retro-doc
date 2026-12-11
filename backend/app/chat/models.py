@@ -12,9 +12,6 @@ from pymongo import IndexModel
 
 from app.chat.config import chat_settings
 
-SELECTED_BRANCH_FILTER: dict[str, Any] = {"active": True}
-"""Scopes a message query to the thread's currently selected branch."""
-
 
 class ChatThreadDocument(Document):
     user_id: str
@@ -53,6 +50,15 @@ class ChatMessageDocument(Document):
     active: bool = True
     """Whether this message lies on the thread's currently selected branch."""
     created_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
+
+    @classmethod
+    def selected_branch_filter(cls) -> dict[str, Any]:
+        """Filter scoping a message query to the selected branch.
+
+        Returns:
+            dict[str, Any]: The filter on `active`.
+        """
+        return {"active": True}
 
     class Settings:
         name = "chat_messages"

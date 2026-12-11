@@ -11,6 +11,7 @@ from fastapi import Depends, HTTPException, status
 
 from app.auth.dependencies import CurrentUser
 from app.users.models import UserRepoDocument
+from app.users.service import find_user_repo
 
 
 async def get_verified_user_repo(
@@ -29,10 +30,7 @@ async def get_verified_user_repo(
     Raises:
         HTTPException: 404 if the user does not have access to this repository.
     """
-    user_repo = await UserRepoDocument.find_one(
-        UserRepoDocument.user_id == user.uid,
-        UserRepoDocument.repo_id == repo_id,
-    )
+    user_repo = await find_user_repo(user, repo_id)
     if user_repo is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,

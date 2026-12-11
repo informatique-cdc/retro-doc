@@ -12,7 +12,7 @@ hooks = [
     id = "pyupgrade",
     name = "pyupgrade",
     description = "This hook checks Python files with pyupgrade.",
-    entry = "uv run pyupgrade --py312-plus",
+    entry = "uv run pyupgrade --py313-plus",
     language = "system",
     types_or = [
       "python",
@@ -85,5 +85,34 @@ hooks = [
     entry = "uv run pysentry-rs .",
     language = "system",
     pass_filenames = false
+  }
+]
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  {
+    id = "check-added-large-files",
+    name = "prek (builtin large file checker)"
+  },
+  {
+    id = "check-merge-conflict",
+    name = "prek (builtin merge conflict marker checker)"
+  },
+  {
+    id = "check-case-conflict",
+    name = "prek (builtin case conflict checker)"
+  },
+  {
+    id = "check-yaml",
+    name = "prek (builtin yaml syntax checker)"
+  },
+  {
+    id = "check-toml",
+    name = "prek (builtin toml syntax checker)"
+  },
+  {
+    id = "detect-private-key",
+    name = "prek (builtin secret detector)"
   }
 ]

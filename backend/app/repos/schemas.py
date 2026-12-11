@@ -60,7 +60,18 @@ class RelaunchRepoResponse(BaseModel):
     status: PipelineStatus = PipelineStatus.PENDING
 
 
+class RenewRepoResponse(BaseModel):
+    expires_at: datetime | None
+
+
 class RepoResponse(BaseModel):
+    """A repository as the caller sees it.
+
+    `expires_at` is when the caller's link becomes eligible for expiry. The link
+    is removed at the first purge run after it and stays renewable until then.
+    It is null when link expiry is disabled.
+    """
+
     repo_id: PydanticObjectId
     name: str
     repo_url: str
@@ -71,6 +82,7 @@ class RepoResponse(BaseModel):
     color: str | None = None
     created_at: datetime
     updated_at: datetime
+    expires_at: datetime | None
 
 
 class RepoDetailResponse(RepoResponse):

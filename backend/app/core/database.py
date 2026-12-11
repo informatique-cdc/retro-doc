@@ -29,7 +29,8 @@ async def init_database() -> None:
     """Initialize MongoDB client and Beanie ODM.
 
     Creates the AsyncMongoClient, selects the database, and initializes
-    Beanie with the registered document models.
+    Beanie with the registered document models. Creates the collections and
+    indexes if they do not exist yet.
     """
     global _client, _database
 

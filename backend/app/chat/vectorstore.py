@@ -21,9 +21,11 @@ _vectorstore: AzureSearch | None = None
 def _get_index_fields() -> list[SearchField]:
     """Return the Azure AI Search index field schema.
 
-    Includes a top-level filterable `repo_id` field. This is required
-    because metadata is stored as a JSON string and is not filterable
-    by itself.
+    Includes a top-level `repo_id` field. It is filterable because metadata
+    is stored as a JSON string and is not filterable by itself, and facetable
+    so the backend purge can list which repositories still have chunks
+    indexed. This schema is duplicated in the backend and the worker, and
+    whichever starts first creates the index, so both must stay identical.
 
     Returns:
         list[SearchField]: The list of index
@@ -55,6 +57,7 @@ def _get_index_fields() -> list[SearchField]:
             name="repo_id",
             type=SearchFieldDataType.String,
             filterable=True,
+            facetable=True,
         ),
     ]
 
@@ -64,6 +67,7 @@ def init_vectorstore() -> None:
 
     Creates the embedding function via `init_embeddings` (provider-agnostic)
     and the `AzureSearch` VectorStore with custom filterable fields.
+    Creates the index if it does not exist yet.
     """
     global _vectorstore
 

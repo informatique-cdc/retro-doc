@@ -15,6 +15,7 @@ from typing import Any
 
 import httpx
 from beanie import PydanticObjectId
+from beanie.operators import In
 from fastapi import HTTPException, status
 from langchain_core.messages import AIMessage
 from langchain_core.runnables import RunnableConfig
@@ -26,6 +27,7 @@ from app.chat.schemas import ChatContext
 from app.deep_analysis.config import deep_analysis_settings
 from app.deep_analysis.llm import get_deep_agent
 from app.deep_analysis.models import DeepAnalysisDocument, DeepAnalysisStatus
+from app.users.service import get_linked_repo_ids
 
 _PDF_TEMPLATE_DIR = Path(__file__).resolve().parent / "pdf_template"
 
@@ -137,6 +139,151 @@ async def _mark_stale_analyses_as_failed(
     )
 
 
+def _is_model_call_start(data: Any) -> bool:
+    """Tell whether a `messages` event marks the start of an AI model call.
+
+    Args:
+        data(Any): The event's `data`, a (payload, metadata) pair.
+
+    Returns:
+        bool: True when the payload is an AI `message-start`.
+    """
+    # data is (payload, metadata); payload is a dict with
+    # `event` ∈ {message-start, content-block-*, message-finish}.
+    # Count one AI model call per `message-start` (coordinator
+    # OR subagent — both contribute to progress_total).
+    payload = data[0] if isinstance(data, tuple | list) and data else None
+    return (
+        isinstance(payload, dict)
+        and payload.get("event") == "message-start"
+        and payload.get("role") == "ai"
+    )
+
+
+def _extract_report(result: dict[str, Any] | None) -> str:
+    """Extract the report from the agent's final coordinator state.
+
+    Args:
+        result(dict[str, Any] | None): The last coordinator state snapshot.
+
+    Returns:
+        str: The analysis report.
+
+    Raises:
+        RuntimeError: If the agent produced no usable output.
+    """
+    if result is None:
+        raise RuntimeError("Agent produced no usable output.")
+
+    # Extract the structured report from ToolStrategy response, or
+    # fall back to the last message when the agent exhausted its
+    # tool budget before calling the response tool.
+    if "structured_response" in result:
+        report: str = result["structured_response"].report
+        return report
+    for msg in reversed(result.get("messages", [])):
+        if isinstance(msg, AIMessage) and msg.text:
+            return msg.text
+    raise RuntimeError("Agent produced no usable output.")
+
+
+async def _execute_analysis(
+    analysis_id: str,
+    oid: PydanticObjectId,
+    repo_id: str,
+    query: str,
+    user: User,
+) -> None:
+    """Stream the deep analysis agent and persist its completed result.
+
+    Args:
+        analysis_id(str): The analysis document ID.
+        oid(PydanticObjectId): The analysis document ObjectId.
+        repo_id(str): The repository ID.
+        query(str): The user's analysis query.
+        user(User): The authenticated user.
+    """
+    flush_interval = deep_analysis_settings.DEEP_AGENT_PROGRESS_FLUSH_INTERVAL_S
+    progress_current = 0
+    result: dict[str, Any] | None = None
+    last_flush_at = time.monotonic()
+
+    agent = get_deep_agent()
+    config: RunnableConfig = {
+        "configurable": {"thread_id": analysis_id, "repo_id": repo_id},
+    }
+
+    stream = await agent.astream_events(
+        {"messages": [{"role": "user", "content": query}]},
+        config=config,
+        context=ChatContext(username=user.name),
+        version="v3",
+    )
+
+    async for event in stream:
+        method = event.get("method")
+        params = event.get("params") or {}
+        is_subagent = bool(params.get("namespace"))
+        data = params.get("data")
+
+        if method == "messages" and _is_model_call_start(data):
+            progress_current += 1
+            logger.debug(
+                f"Deep analysis: {analysis_id} - Model call #{progress_current} (subagent={is_subagent})."
+            )
+        elif method == "values" and not is_subagent:
+            # Capture the latest coordinator state snapshot. The final
+            # one before stream close is the agent's structured output.
+            result = data
+
+        # Inline throttle: at most one Mongo write per
+        # DEEP_AGENT_PROGRESS_FLUSH_INTERVAL_S. Also serves as the
+        # heartbeat for stale-detection (`last_heartbeat_at`).
+        mono = time.monotonic()
+        if mono - last_flush_at >= flush_interval:
+            update_result = await DeepAnalysisDocument.find_one(
+                DeepAnalysisDocument.id == oid,
+            ).set(
+                {
+                    DeepAnalysisDocument.progress_current: progress_current,
+                    DeepAnalysisDocument.last_heartbeat_at: datetime.now(UTC),
+                },
+            )
+            if update_result.matched_count == 0:
+                logger.warning(
+                    f"Deep analysis: {analysis_id} - Document deleted during execution."
+                )
+                return
+            last_flush_at = mono
+
+    logger.debug(
+        f"Deep analysis: {analysis_id} - Stream finished after {progress_current} model calls."
+    )
+
+    content = _extract_report(result)
+
+    # Atomically persist the completed result
+    update_result = await DeepAnalysisDocument.find_one(
+        DeepAnalysisDocument.id == oid,
+    ).update(
+        _build_final_status_update(
+            DeepAnalysisStatus.COMPLETED,
+            {
+                DeepAnalysisDocument.content: content,
+                DeepAnalysisDocument.progress_current: progress_current,
+            },
+        ),
+    )
+
+    if update_result.matched_count == 0:
+        logger.warning(
+            f"Deep analysis: {analysis_id} - Document deleted during execution."
+        )
+        return
+
+    logger.info(f"Deep analysis: {analysis_id} - Completed.")
+
+
 async def _run_deep_analysis(
     analysis_id: str,
     repo_id: str,
@@ -158,7 +305,6 @@ async def _run_deep_analysis(
     """
     oid = PydanticObjectId(analysis_id)
     now = datetime.now(UTC)
-    flush_interval = deep_analysis_settings.DEEP_AGENT_PROGRESS_FLUSH_INTERVAL_S
 
     # Atomically set status to RUNNING; short-circuit if document was deleted
     update_result: UpdateResult = await DeepAnalysisDocument.find_one(
@@ -174,111 +320,8 @@ async def _run_deep_analysis(
         logger.warning(f"Deep analysis: {analysis_id} - Document deleted before start.")
         return
 
-    progress_current = 0
-    result: dict[str, Any] | None = None
-    last_flush_at = time.monotonic()
-
     try:
-        agent = get_deep_agent()
-        config: RunnableConfig = {
-            "configurable": {"thread_id": analysis_id, "repo_id": repo_id},
-        }
-
-        stream = await agent.astream_events(
-            {"messages": [{"role": "user", "content": query}]},
-            config=config,
-            context=ChatContext(username=user.name),
-            version="v3",
-        )
-
-        async for event in stream:
-            method = event.get("method")
-            params = event.get("params") or {}
-            is_subagent = bool(params.get("namespace"))
-            data = params.get("data")
-
-            if method == "messages":
-                # data is (payload, metadata); payload is a dict with
-                # `event` ∈ {message-start, content-block-*, message-finish}.
-                # Count one AI model call per `message-start` (coordinator
-                # OR subagent — both contribute to progress_total).
-                payload = data[0] if isinstance(data, tuple | list) and data else None
-                if (
-                    isinstance(payload, dict)
-                    and payload.get("event") == "message-start"
-                    and payload.get("role") == "ai"
-                ):
-                    progress_current += 1
-                    logger.debug(
-                        f"Deep analysis: {analysis_id} - Model call #{progress_current} (subagent={is_subagent})."
-                    )
-            elif method == "values" and not is_subagent:
-                # Capture the latest coordinator state snapshot. The final
-                # one before stream close is the agent's structured output.
-                result = data
-
-            # Inline throttle: at most one Mongo write per
-            # DEEP_AGENT_PROGRESS_FLUSH_INTERVAL_S. Also serves as the
-            # heartbeat for stale-detection (`last_heartbeat_at`).
-            mono = time.monotonic()
-            if mono - last_flush_at >= flush_interval:
-                update_result = await DeepAnalysisDocument.find_one(
-                    DeepAnalysisDocument.id == oid,
-                ).set(
-                    {
-                        DeepAnalysisDocument.progress_current: progress_current,
-                        DeepAnalysisDocument.last_heartbeat_at: datetime.now(UTC),
-                    },
-                )
-                if update_result.matched_count == 0:
-                    logger.warning(
-                        f"Deep analysis: {analysis_id} - Document deleted "
-                        "during execution."
-                    )
-                    return
-                last_flush_at = mono
-
-        logger.debug(
-            f"Deep analysis: {analysis_id} - Stream finished after {progress_current} model calls."
-        )
-
-        if result is None:
-            raise RuntimeError("Agent produced no usable output.")
-
-        # Extract the structured report from ToolStrategy response, or
-        # fall back to the last message when the agent exhausted its
-        # tool budget before calling the response tool.
-        if "structured_response" in result:
-            content = result["structured_response"].report
-        else:
-            content = None
-            for msg in reversed(result.get("messages", [])):
-                if isinstance(msg, AIMessage) and msg.text:
-                    content = msg.text
-                    break
-            if not content:
-                raise RuntimeError("Agent produced no usable output.")
-
-        # Atomically persist the completed result
-        update_result = await DeepAnalysisDocument.find_one(
-            DeepAnalysisDocument.id == oid,
-        ).update(
-            _build_final_status_update(
-                DeepAnalysisStatus.COMPLETED,
-                {
-                    DeepAnalysisDocument.content: content,
-                    DeepAnalysisDocument.progress_current: progress_current,
-                },
-            ),
-        )
-
-        if update_result.matched_count == 0:
-            logger.warning(
-                f"Deep analysis: {analysis_id} - Document deleted during execution."
-            )
-            return
-
-        logger.info(f"Deep analysis: {analysis_id} - Completed.")
+        await _execute_analysis(analysis_id, oid, repo_id, query, user)
 
     except Exception:
         logger.exception("Deep Analysis {}: Failed.", analysis_id)
@@ -382,7 +425,7 @@ async def get_user_analyses(
     user: User,
     repo_id: PydanticObjectId | None = None,
 ) -> list[DeepAnalysisDocument]:
-    """Get all deep analyses belonging to a user.
+    """Get the deep analyses of a user, on the repositories they still hold.
 
     Stale RUNNING analyses (no heartbeat past the threshold) are flipped
     to FAILED before the read so the caller sees the resolved state.
@@ -398,6 +441,7 @@ async def get_user_analyses(
 
     query = DeepAnalysisDocument.find(
         DeepAnalysisDocument.user_id == user.uid,
+        In(DeepAnalysisDocument.repo_id, await get_linked_repo_ids(user)),
     )
     if repo_id is not None:
         query = query.find(DeepAnalysisDocument.repo_id == repo_id)

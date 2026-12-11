@@ -18,6 +18,7 @@ from fastapi import HTTPException
 from pymongo.errors import DuplicateKeyError
 
 from app.auth.schemas import User
+from app.chat.models import ChatThreadDocument
 from app.docs.models import AnalysisStats, FileDocumentationDocument, RepoMetaDocument
 from app.graphs.models import ASTDocument, CFGDocument, DFGDocument
 from app.pipeline import service as pipeline_service
@@ -48,6 +49,7 @@ from app.repos.service import (
     is_stale,
     join_repo,
     relaunch_repo,
+    renew_user_repo,
     update_user_repo,
 )
 from app.users.models import UserRepoDocument
@@ -234,15 +236,6 @@ def mock_start_orchestration(monkeypatch: pytest.MonkeyPatch) -> AsyncMock:
     mock = AsyncMock()
     monkeypatch.setattr(service, "start_orchestration", mock)
     return mock
-
-
-@pytest.fixture
-async def persisted_user_repo_doc(
-    user_repo_doc: UserRepoDocument,
-) -> UserRepoDocument:
-    """A persisted `UserRepoDocument`."""
-    await user_repo_doc.insert()
-    return user_repo_doc
 
 
 @pytest.fixture
@@ -1005,8 +998,8 @@ class TestDeleteRepo:
         persisted_repo_doc: RepoDocument,
         persisted_user_repo_doc: UserRepoDocument,
     ) -> None:
-        """Deletes children, then UserRepoDocument, then decrements user_count."""
-        await delete_repo(persisted_user_repo_doc, persisted_repo_doc)
+        """Deletes the link, then decrements user_count."""
+        await delete_repo(persisted_user_repo_doc)
 
         refreshed = await RepoDocument.get(persisted_repo_doc.id)
         assert refreshed is not None
@@ -1014,6 +1007,74 @@ class TestDeleteRepo:
 
         user_repo = await UserRepoDocument.get(persisted_user_repo_doc.id)
         assert user_repo is None
+
+    async def test_delete_repo_twice_decrements_once(
+        self,
+        persisted_repo_doc: RepoDocument,
+        persisted_user_repo_doc: UserRepoDocument,
+    ) -> None:
+        """A second delete of the same link (double click, retry) changes nothing."""
+        persisted_repo_doc.user_count = 2
+        await persisted_repo_doc.save()
+
+        await delete_repo(persisted_user_repo_doc)
+        await delete_repo(persisted_user_repo_doc)
+
+        refreshed = await RepoDocument.get(persisted_repo_doc.id)
+        assert refreshed is not None
+        assert refreshed.user_count == 1
+
+    async def test_delete_repo_removes_the_users_threads_and_analyses(
+        self,
+        persisted_repo_doc: RepoDocument,
+        persisted_user_repo_doc: UserRepoDocument,
+    ) -> None:
+        """The caller's threads and analyses go immediately, while others' stay."""
+        mine = ChatThreadDocument(
+            user_id=persisted_user_repo_doc.user_id,
+            repo_id=persisted_repo_doc.id,
+            title="mine",
+        )
+        theirs = ChatThreadDocument(
+            user_id="someone-else", repo_id=persisted_repo_doc.id, title="theirs"
+        )
+        await mine.insert()
+        await theirs.insert()
+
+        await delete_repo(persisted_user_repo_doc)
+
+        assert await ChatThreadDocument.get(mine.id) is None
+        assert await ChatThreadDocument.get(theirs.id) is not None
+
+
+class TestRenewUserRepo:
+    """`renew_user_repo` — restart the retention clock of the caller's link."""
+
+    async def test_renew_user_repo_stamps_renewed_at(
+        self,
+        persisted_user_repo_doc: UserRepoDocument,
+    ) -> None:
+        """Persists `renewed_at` and returns the link carrying it."""
+        assert persisted_user_repo_doc.renewed_at is None
+
+        renewed = await renew_user_repo(persisted_user_repo_doc)
+
+        stored = await UserRepoDocument.get(persisted_user_repo_doc.id)
+        assert stored is not None
+        assert stored.renewed_at is not None
+        assert renewed.renewed_at is not None
+
+    async def test_renew_user_repo_is_404_when_the_link_is_gone(
+        self,
+        user_repo_doc: UserRepoDocument,
+    ) -> None:
+        """A link purged after verification is not reported as renewed."""
+        user_repo_doc.id = PydanticObjectId()
+
+        with pytest.raises(HTTPException) as exc_info:
+            await renew_user_repo(user_repo_doc)
+
+        assert exc_info.value.status_code == 404
 
 
 class TestFindLatestPipelineRun:

@@ -17,12 +17,19 @@ import pytest
 from cryptography.hazmat.primitives.asymmetric import rsa
 from cryptography.hazmat.primitives.asymmetric.rsa import RSAPrivateKey, RSAPublicKey
 from jwt.algorithms import RSAAlgorithm
-from jwt.exceptions import ExpiredSignatureError, InvalidTokenError
+from jwt.exceptions import (
+    ExpiredSignatureError,
+    InvalidAudienceError,
+    InvalidTokenError,
+)
 
 from app.auth import oidc
-from app.auth.config import auth_settings
+from app.auth.config import AuthSettings, auth_settings
 from app.auth.oidc import _load_jwks, validate_oidc_token
 from tests.unit.mocks.httpx_client import mock_httpx_client
+
+_API_CLIENT_ID = "11111111-2222-3333-4444-555555555555"
+_API_AUDIENCES = [f"api://{_API_CLIENT_ID}", _API_CLIENT_ID]
 
 
 @pytest.fixture(autouse=True)
@@ -211,3 +218,39 @@ class TestValidateOidcToken:
 
         with pytest.raises(ExpiredSignatureError):
             await validate_oidc_token(token)
+
+    @pytest.mark.parametrize("aud", [f"api://{_API_CLIENT_ID}", _API_CLIENT_ID])
+    async def test_validate_accepts_any_api_audience(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        rsa_keypair: tuple[RSAPrivateKey, dict[str, Any]],
+        aud: str,
+    ) -> None:
+        """Both the v1 (`api://<id>`) and v2 (bare `<id>`) audiences pass."""
+        private_key, jwk = rsa_keypair
+        token = _sign(private_key, jwk["kid"], aud=aud)
+        monkeypatch.setattr(oidc, "_load_jwks", AsyncMock(return_value={"keys": [jwk]}))
+
+        claims = await validate_oidc_token(token, audience=_API_AUDIENCES)
+
+        assert claims["aud"] == aud
+
+    async def test_validate_rejects_unrelated_audience(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        rsa_keypair: tuple[RSAPrivateKey, dict[str, Any]],
+    ) -> None:
+        """A token issued for another audience is rejected."""
+        private_key, jwk = rsa_keypair
+        token = _sign(private_key, jwk["kid"], aud="api://another-api")
+        monkeypatch.setattr(oidc, "_load_jwks", AsyncMock(return_value={"keys": [jwk]}))
+
+        with pytest.raises(InvalidAudienceError):
+            await validate_oidc_token(token, audience=_API_AUDIENCES)
+
+
+def test_api_audience_parsed_from_json_array(monkeypatch: pytest.MonkeyPatch) -> None:
+    """`OIDC_API_AUDIENCE` is read as a JSON array, like `OIDC_ALLOWED_ISSUERS`."""
+    monkeypatch.setenv("OIDC_API_AUDIENCE", json.dumps(_API_AUDIENCES))
+
+    assert AuthSettings().OIDC_API_AUDIENCE == _API_AUDIENCES

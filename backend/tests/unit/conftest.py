@@ -7,7 +7,7 @@ Fake environment variables are set in pyproject.toml via pytest-env.
 
 from collections.abc import AsyncGenerator, Callable
 from typing import Any
-from unittest.mock import AsyncMock, MagicMock
+from unittest.mock import AsyncMock
 
 import httpx
 import mongomock.collection
@@ -134,10 +134,10 @@ def file_id() -> PydanticObjectId:
 @pytest.fixture
 async def mock_client(
     monkeypatch: pytest.MonkeyPatch,
-) -> AsyncGenerator[httpx.AsyncClient, None]:
+) -> AsyncGenerator[httpx.AsyncClient]:
     """Async HTTP client wired to the FastAPI app, with lifespan mocked."""
 
-    monkeypatch.setattr(main, "init_blob_storage", MagicMock())
+    monkeypatch.setattr(main, "init_blob_storage", AsyncMock())
     monkeypatch.setattr(main, "init_database", AsyncMock())
     monkeypatch.setattr(main, "close_database", AsyncMock())
     monkeypatch.setattr(main, "close_blob_storage", AsyncMock())
@@ -232,3 +232,12 @@ def user_repo_doc(user: User, repo_id: PydanticObjectId) -> UserRepoDocument:
         user_id=user.uid,
         repo_id=repo_id,
     )
+
+
+@pytest.fixture
+async def persisted_user_repo_doc(
+    user_repo_doc: UserRepoDocument,
+) -> UserRepoDocument:
+    """A persisted `UserRepoDocument`."""
+    await user_repo_doc.insert()
+    return user_repo_doc

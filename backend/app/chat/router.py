@@ -39,15 +39,12 @@ from app.chat.service import (
     update_thread_title,
 )
 from app.chat.utils import to_message_response
-from app.chat.vectorstore import close_vectorstore, init_vectorstore
 
 
 @asynccontextmanager
 async def chat_lifespan(_: APIRouter) -> AsyncGenerator[Any, Any]:
     init_agent_resources()
-    init_vectorstore()
     yield
-    await close_vectorstore()
     close_agent_resources()
 
 
@@ -94,7 +91,7 @@ async def create_chat_endpoint(
     request: CreateChatRequest,
     user: CurrentUser,
     _access: ChatRepoAccess,
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Create a new chat thread and stream the first response via SSE.
 
     Args:
@@ -203,7 +200,7 @@ async def retry_chat_message_endpoint(
     user: CurrentUser,
     thread: VerifiedChatThread,
     retry_target: VerifiedRetryTarget,
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Generate another answer to an already-answered question.
 
     The new answer is stored alongside the existing one rather than
@@ -283,7 +280,7 @@ async def resume_chat_endpoint(
     request: ChatMessageRequest,
     user: CurrentUser,
     thread: VerifiedChatThread,
-) -> AsyncGenerator[ServerSentEvent, None]:
+) -> AsyncGenerator[ServerSentEvent]:
     """Resume an existing chat thread and stream the response via SSE.
 
     Args:

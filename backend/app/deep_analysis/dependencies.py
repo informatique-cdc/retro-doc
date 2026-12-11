@@ -14,6 +14,7 @@ from app.deep_analysis.models import DeepAnalysisDocument
 from app.deep_analysis.schemas import CreateDeepAnalysisRequest
 from app.deep_analysis.service import _mark_stale_analyses_as_failed
 from app.users.dependencies import get_verified_user_repo
+from app.users.service import find_user_repo
 
 
 async def verify_deep_analysis_repo_access(
@@ -33,7 +34,11 @@ async def get_verified_deep_analysis(
     analysis_id: PydanticObjectId,
     user: CurrentUser,
 ) -> DeepAnalysisDocument:
-    """Fetch a deep analysis and verify the user owns it.
+    """Fetch a deep analysis and verify the user owns it and still holds its repo.
+
+    An analysis whose repository link is gone is treated as missing, so a
+    cleanup that failed after the link was deleted leaves nothing visible until
+    the purge sweeps it.
 
     Lazy stale-detection: any RUNNING analysis whose last heartbeat is
     older than the stale threshold is flipped to FAILED before the read
@@ -49,7 +54,8 @@ async def get_verified_deep_analysis(
         DeepAnalysisDocument: The verified deep analysis document.
 
     Raises:
-        HTTPException: 404 if the analysis does not exist or does not belong to the user.
+        HTTPException: 404 if the analysis does not exist, does not belong to
+            the user, or is on a repository the user no longer holds.
     """
     await _mark_stale_analyses_as_failed(user.uid)  # type: ignore[arg-type]
 
@@ -57,7 +63,7 @@ async def get_verified_deep_analysis(
         DeepAnalysisDocument.id == analysis_id,
         DeepAnalysisDocument.user_id == user.uid,
     )
-    if analysis is None:
+    if analysis is None or await find_user_repo(user, analysis.repo_id) is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Deep analysis not found.",

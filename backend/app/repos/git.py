@@ -163,13 +163,31 @@ def _parse_advertised_refs(payload: bytes) -> tuple[dict[str, str], str | None]:
         sha, refname = parts
         refs[refname.decode()] = sha.decode()
 
-        if caps and head_symref is None:
-            for cap in caps.split():
-                if cap.startswith(_SYMREF_HEAD_PREFIX):
-                    head_symref = cap[len(_SYMREF_HEAD_PREFIX) :].decode()
-                    break
+        if head_symref is None:
+            head_symref = _parse_head_symref(caps)
 
     return refs, head_symref
+
+
+def _parse_head_symref(caps: bytes) -> str | None:
+    """Extract the default branch from a ref line's capability list.
+
+    Args:
+        caps(bytes): The space-separated capabilities following the NUL byte
+            of a ref line (empty when the line carries none).
+
+    Returns:
+        str | None: The ref name of the `symref=HEAD:` capability, or `None`
+            if not advertised.
+    """
+    return next(
+        (
+            cap[len(_SYMREF_HEAD_PREFIX) :].decode()
+            for cap in caps.split()
+            if cap.startswith(_SYMREF_HEAD_PREFIX)
+        ),
+        None,
+    )
 
 
 def repo_name_from_url(url: str) -> str:
@@ -221,9 +239,8 @@ async def resolve_git_ref(
         ResolvedGitRef: The normalized URL, resolved commit, and fetch-hint ref.
 
     Raises:
-        HTTPException: 422 if the URL is malformed, the remote is inaccessible
-            or does not answer with a git advertisement, the branch does not
-            exist, or the commit is malformed. 502 if the remote is unreachable.
+        HTTPException: 422 if the branch does not exist or the commit is
+            malformed.
     """
     url = _normalize_repo_url(repo_url)
 
@@ -236,7 +253,52 @@ async def resolve_git_ref(
         commit = commit.lower()
 
     auth = httpx.BasicAuth("oauth2", token) if token else None
+    response = await _fetch_advertisement(url, auth)
+    refs, head_symref = _parse_advertised_refs(response.content)
 
+    # Explicit commit: accept it (accessibility confirmed) and reverse-map a
+    # branch tip to a fetch hint when one matches
+    if commit is not None:
+        ref = next(
+            (
+                name[len(_HEADS_PREFIX) :]
+                for name, sha in refs.items()
+                if sha == commit and name.startswith(_HEADS_PREFIX)
+            ),
+            None,
+        )
+        return ResolvedGitRef(url=url, commit=commit, ref=ref)
+
+    # Explicit branch: resolve to its tip
+    if branch:
+        sha = refs.get(f"{_HEADS_PREFIX}{branch}")
+        if sha is None:
+            raise HTTPException(
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+                detail=f"Branch '{branch}' not found in the repository.",
+            )
+        return ResolvedGitRef(url=url, commit=sha, ref=branch)
+
+    return _resolve_default_branch(url, refs, head_symref)
+
+
+async def _fetch_advertisement(
+    url: str,
+    auth: httpx.BasicAuth | None,
+) -> httpx.Response:
+    """Fetch the advertisement directly, then through `HTTP_PROXY_URL` if set.
+
+    Args:
+        url(str): The normalized repository URL.
+        auth(httpx.BasicAuth | None): Credentials for a private remote.
+
+    Returns:
+        httpx.Response: The first advertisement any route answered with.
+
+    Raises:
+        HTTPException: 502 if the last route tried was unreachable. 422 if no
+            route answered with a git advertisement.
+    """
     routes: tuple[str | None, ...] = (None,)
     if settings.HTTP_PROXY_URL:
         routes = (None, settings.HTTP_PROXY_URL)
@@ -265,33 +327,30 @@ async def resolve_git_ref(
             detail="Repository does not exist or is not accessible.",
         )
 
-    refs, head_symref = _parse_advertised_refs(response.content)
+    return response
 
-    # Explicit commit: accept it (accessibility confirmed) and reverse-map a
-    # branch tip to a fetch hint when one matches
-    if commit is not None:
-        ref = next(
-            (
-                name[len(_HEADS_PREFIX) :]
-                for name, sha in refs.items()
-                if sha == commit and name.startswith(_HEADS_PREFIX)
-            ),
-            None,
-        )
-        return ResolvedGitRef(url=url, commit=commit, ref=ref)
 
-    # Explicit branch: resolve to its tip
-    if branch:
-        sha = refs.get(f"{_HEADS_PREFIX}{branch}")
-        if sha is None:
-            raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
-                detail=f"Branch '{branch}' not found in the repository.",
-            )
-        return ResolvedGitRef(url=url, commit=sha, ref=branch)
+def _resolve_default_branch(
+    url: str,
+    refs: dict[str, str],
+    head_symref: str | None,
+) -> ResolvedGitRef:
+    """Resolve the remote's default branch to its tip.
 
-    # Neither: use the remote's default branch (HEAD symref), falling back to a
-    # heads ref sharing HEAD's SHA
+    The default branch is the `HEAD` symref, falling back to a heads ref
+    sharing `HEAD`'s SHA when the symref is not advertised.
+
+    Args:
+        url(str): The normalized repository URL.
+        refs(dict[str, str]): The advertised refs, ref name to commit SHA.
+        head_symref(str | None): The `HEAD` symref target, if advertised.
+
+    Returns:
+        ResolvedGitRef: The URL, the default branch's tip, and its name.
+
+    Raises:
+        HTTPException: 422 if the default branch cannot be determined.
+    """
     default_ref = head_symref
     head_sha = refs.get("HEAD")
     if default_ref is None and head_sha is not None:

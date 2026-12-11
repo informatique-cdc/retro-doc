@@ -8,6 +8,7 @@ from fastapi import APIRouter, Form, Response, UploadFile, status
 
 from app.auth.dependencies import CurrentUser
 from app.pipeline.service import get_cached_analyzer_version
+from app.purge.service import link_expires_at
 from app.repos.dependencies import VerifiedFile, VerifiedRepo
 from app.repos.schemas import (
     CreateRepoResponse,
@@ -20,6 +21,7 @@ from app.repos.schemas import (
     PipelineStatusResponse,
     RelaunchRepoRequest,
     RelaunchRepoResponse,
+    RenewRepoResponse,
     RepoDetailResponse,
     RepoFilesResponse,
     RepoListResponse,
@@ -40,6 +42,7 @@ from app.repos.service import (
     is_stale,
     join_repo,
     relaunch_repo,
+    renew_user_repo,
     update_user_repo,
 )
 from app.users.dependencies import VerifiedUserRepo
@@ -81,6 +84,7 @@ async def get_repos_endpoint(
                 color=user_repo.color,
                 created_at=repo.created_at,
                 updated_at=repo.updated_at,
+                expires_at=link_expires_at(user_repo),
             )
             for repo, user_repo in repos
         ]
@@ -255,6 +259,24 @@ async def relaunch_repo_endpoint(
     return RelaunchRepoResponse(repo_id=repo_id, status=repo_status)
 
 
+@repos_router.post("/{repo_id}/renew", response_model=RenewRepoResponse)
+async def renew_repo_endpoint(
+    user_repo: VerifiedUserRepo,
+) -> RenewRepoResponse:
+    """Restart the retention clock of the caller's link to a repository.
+
+    Args:
+        user_repo(VerifiedUserRepo): The verified user-repo link
+            (injected by FastAPI).
+
+    Returns:
+        RenewRepoResponse: When the renewed link becomes eligible for expiry.
+    """
+    renewed = await renew_user_repo(user_repo)
+
+    return RenewRepoResponse(expires_at=link_expires_at(renewed))
+
+
 @repos_router.get("/{repo_id}", response_model=RepoDetailResponse)
 async def get_repo_endpoint(
     user_repo: VerifiedUserRepo,
@@ -287,6 +309,7 @@ async def get_repo_endpoint(
         color=user_repo.color,
         created_at=repo.created_at,
         updated_at=repo.updated_at,
+        expires_at=link_expires_at(user_repo),
         content=meta.content if meta else None,
         stats=meta.stats if meta else None,
     )
@@ -295,17 +318,14 @@ async def get_repo_endpoint(
 @repos_router.delete("/{repo_id}", status_code=status.HTTP_204_NO_CONTENT)
 async def delete_repo_endpoint(
     user_repo: VerifiedUserRepo,
-    repo: VerifiedRepo,
 ) -> None:
     """Remove a repository from the authenticated user's list.
 
     Args:
         user_repo(VerifiedUserRepo): The verified user-repo link
             (injected by FastAPI).
-        repo(VerifiedRepo): The verified repository document (injected
-            by FastAPI).
     """
-    await delete_repo(user_repo, repo)
+    await delete_repo(user_repo)
 
 
 @repos_router.patch("/{repo_id}", response_model=RepoResponse)
@@ -344,6 +364,7 @@ async def update_user_repo_endpoint(
         color=updated.color,
         created_at=repo.created_at,
         updated_at=repo.updated_at,
+        expires_at=link_expires_at(updated),
     )
 
 
