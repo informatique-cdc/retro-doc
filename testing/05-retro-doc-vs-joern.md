@@ -202,13 +202,13 @@ combien de critères chaque outil remporte.
 | JDK Java 21 (`javac`, `javap`) | dans le `PATH` | — |
 | Python 3, sans bibliothèque supplémentaire | dans le `PATH` | — |
 | Git Bash (Windows) | — | — |
-| Projet de test | `_MON_DOSSIER\retro-doc\testing\repos-test\JavaTest` | `JAVATEST_SRC` |
-| Export retro-doc du projet ( produit par le script `retro-doc/testing/scripts/export_graphs_retro-doc.py`) | `_MON_DOSSIER\retro-doc\testing\graph_exports\by-retro-doc\JavaTest` | `RETRO_DOC_EXPORT` |
+| Projet de test | `retro-doc/testing/repos-test/JavaTest` | `JAVATEST_SRC` |
+| Export retro-doc du projet ( produit par le script `retro-doc/testing/scripts/export_graphs_retro-doc.py`) | `retro-doc/testing/graph_exports/by-retro-doc/JavaTest` | `RETRO_DOC_EXPORT` |
 
 
 ### 5.2 Une seule commande
 
-Depuis Git Bash, dans le dossier `_MON_DOSSIER\retro-doc\testing\comparison` :
+Depuis Git Bash, dans le dossier `retro-doc/testing/comparison` :
 
 ```bash
 bash scripts/run_all.sh

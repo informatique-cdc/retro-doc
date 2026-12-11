@@ -4,15 +4,15 @@
 
 ## 0. Inputs and tool versions
 
-- Analysed project: `C:\Users\esimonnet-e\Documents\_MON_DOSSIER\retro-doc\testing\repos-test\JavaTest` — 16 Java files, 17 types, 121 methods or constructors with code
-- retro-doc export: `C:\Users\esimonnet-e\Documents\_MON_DOSSIER\retro-doc\testing\graph_exports\by-retro-doc\JavaTest`
+- Analysed project: `retro-doc/testing/repos-test/JavaTest` — 16 Java files, 17 types, 121 methods or constructors with code
+- retro-doc export: `retro-doc/testing/graph_exports/by-retro-doc/JavaTest`
 - Versions:
 
 ```
 joern: 4.0.697
 javac: javac 21.0.2
 python: Python 3.13.5
-sources: /c/Users/esimonnet-e/Documents/_MON_DOSSIER/retro-doc/testing/repos-test/JavaTest
+sources: retro-doc/testing/repos-test/JavaTest
 ```
 
 ## 1. Consistency checks

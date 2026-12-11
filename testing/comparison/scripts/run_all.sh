@@ -18,7 +18,10 @@ RES="$ROOT/results"
 BY_JOERN="$TESTING/graph_exports/by-joern"                    # must match config.BY_JOERN
 export PYTHONDONTWRITEBYTECODE=1                                # no __pycache__ in scripts/
 
+REPO="$(cd "$TESTING/.." && pwd)"                             # retro-doc/
 win() { cygpath -w "$1"; }   # Joern's .bat scripts expect Windows paths
+# Path as written in results: relative to the project root ("retro-doc/..."), unchanged if outside.
+rel() { local p; p="$(cd "$1" && pwd)"; case "$p" in "$REPO"/*) echo "$(basename "$REPO")/${p#"$REPO"/}";; *) echo "$p";; esac; }
 
 echo "== 0. Clean results/"
 rm -rf "$RES"
@@ -27,7 +30,7 @@ mkdir -p "$RES/joern" "$RES/reference/javap" "$RES/analysis"
   echo "joern: $(ls "$JOERN_HOME/lib" | sed -n 's/^io\.joern\.joern-cli-\(.*\)\.jar$/\1/p')"
   echo "javac: $(javac -version 2>&1)"
   echo "python: $(python --version 2>&1)"
-  echo "sources: $JAVATEST_SRC"
+  echo "sources: $(rel "$JAVATEST_SRC")"
 } > "$RES/versions.txt"
 
 echo "== 1. Joern: build the Code Property Graph (cpg.bin)"

@@ -614,7 +614,8 @@ def main():
     ast_rows = compare_ast(classes, retro_files, J)
     cfg_rows = compare_cfg(classes, retro_cfgs, J)
     checks, inputs = consistency_checks(classes, retro_files, J, cfg_rows)
-    inputs.update({"sources": str(config.SOURCES), "retro_doc_export": str(config.RETRO_DOC)})
+    inputs.update({"sources": config.display_path(config.SOURCES),
+                   "retro_doc_export": config.display_path(config.RETRO_DOC)})
     out = {"inputs": inputs, "checks": checks, "ast": ast_rows, "cfg": cfg_rows}
     config.RESULTS_JSON.parent.mkdir(parents=True, exist_ok=True)
     config.RESULTS_JSON.write_text(json.dumps(out, indent=1, ensure_ascii=False, default=str), encoding="utf-8")

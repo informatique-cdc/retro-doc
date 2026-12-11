@@ -11,6 +11,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent           # testing/comparison/
 TESTING = ROOT.parent                                   # retro-doc/testing/
 GRAPH_EXPORTS = TESTING / "graph_exports"               # by-retro-doc/ and by-joern/
+REPO = TESTING.parent                                   # retro-doc/
+
+
+def display_path(path):
+    """Path as written in results: relative to the project root ("retro-doc/..."), absolute if outside."""
+    path = Path(path).resolve()
+    try:
+        return (Path(REPO.name) / path.relative_to(REPO)).as_posix()
+    except ValueError:
+        return path.as_posix()
 
 # ----------------------------------------------------------------------------- inputs
 SOURCES = Path(os.environ.get("JAVATEST_SRC")

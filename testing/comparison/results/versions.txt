@@ -1,4 +1,4 @@
 joern: 4.0.697
 javac: javac 21.0.2
 python: Python 3.13.5
-sources: /c/Users/esimonnet-e/Documents/_MON_DOSSIER/retro-doc/testing/repos-test/JavaTest
+sources: retro-doc/testing/repos-test/JavaTest

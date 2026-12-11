@@ -3,8 +3,8 @@
   "java_files": 16,
   "types": 17,
   "methods_with_code": 121,
-  "sources": "C:\\Users\\esimonnet-e\\Documents\\_MON_DOSSIER\\retro-doc\\testing\\repos-test\\JavaTest",
-  "retro_doc_export": "C:\\Users\\esimonnet-e\\Documents\\_MON_DOSSIER\\retro-doc\\testing\\graph_exports\\by-retro-doc\\JavaTest"
+  "sources": "retro-doc/testing/repos-test/JavaTest",
+  "retro_doc_export": "retro-doc/testing/graph_exports/by-retro-doc/JavaTest"
  },
  "checks": [
   {
