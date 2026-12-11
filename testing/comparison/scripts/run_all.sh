@@ -59,7 +59,15 @@ rm -rf "$CLASSES"
 echo "== 6. Compare Joern, retro-doc and the reference"
 python "$ROOT/scripts/compare.py"
 
-echo "== 7. Write the report and the human review sheet"
+echo "== 7. Test the comparator on known cases of JavaTest"
+TESTS_OK=1
+python "$ROOT/scripts/tests.py" || TESTS_OK=0   # the report is written anyway, with a warning
+
+echo "== 8. Write the report and the human review sheet"
 python "$ROOT/scripts/report.py"
 
+if [ "$TESTS_OK" = 0 ]; then
+  echo "== FAILED: at least one comparator test failed (see section 1.2 of results/analysis/report.md)"
+  exit 1
+fi
 echo "== Done. Results in $RES"

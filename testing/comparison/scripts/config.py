@@ -37,6 +37,7 @@ JOERN_GRAPHSON = JOERN / "graphson" / "export.json"     # full Joern graph, JSON
 JAVAP = RESULTS / "reference" / "javap"                 # disassembled bytecode (reference)
 ANALYSIS = RESULTS / "analysis"
 RESULTS_JSON = ANALYSIS / "results.json"
+TESTS_JSON = ANALYSIS / "tests.json"                    # comparator tests on known cases (tests.py)
 REPORT_MD = ANALYSIS / "report.md"
 REVIEW_SHEET_MD = ANALYSIS / "review_sheet.md"
 VERSIONS_TXT = RESULTS / "versions.txt"                 # tool versions written by run_all.sh

@@ -192,6 +192,36 @@ Pour chaque critère, l'outil qui a la valeur la plus élevée l'emporte, sauf p
 enchaînements impossibles et les textes altérés, où c'est la plus faible. Le rapport indique
 combien de critères chaque outil remporte.
 
+### 4.7 Tests du comparateur sur des cas connus (`tests.py`)
+
+Les contrôles de cohérence (§ 8.1) sont génériques : ils doivent être vrais pour n'importe quel
+projet, mais ils ne disent pas si le comparateur **juge** correctement. Pour cela, `tests.py`
+vérifie, sur des endroits précis du code de `JavaTest`, que le comparateur arrive à la conclusion
+attendue.
+
+Les valeurs attendues ont été établies une fois, en lisant le code Java et son bytecode, pendant
+la mise au point de la première version de l'outil (`testing/comparison-beta/scripts/verify.py`).
+Elles sont écrites dans le script et revérifiées automatiquement à chaque exécution. Elles ne
+produisent aucun résultat de l'étude : le rapport n'en retient que « réussi » ou « échoué ».
+
+| Famille | Ce qui est vérifié | Exemples |
+|---|---|---|
+| Référence (6 tests) | La référence tirée du bytecode correspond au code source | 17 types et 121 méthodes ; le CFG de `gcd` est exactement celui qu'on lit dans le code ; la relance d'erreur générée par `javac` pour un `finally` n'est pas exigée |
+| Vraies erreurs de retro-doc (14 tests) | Des erreurs de retro-doc vérifiées dans le code sont bien détectées, et Joern n'est pas accusé à tort | l'arête 44 → 47 de `gcd` est impossible ; `e >>= 1` noté `e = 1` est faux ; le corps du `do … while` de `sqrtNewton` est manquant ; le texte `if (swapped)` pour `if (!swapped)` est altéré ; aucun texte de Joern n'est altéré |
+| Faux positifs corrigés (8 tests) | Des cas jugés faux à tort pendant la mise au point restent jugés corrects | instruction écrite sur plusieurs lignes ; `this.` ajouté par Joern ; `double previous;` (déclaration sans valeur) ; une seule information correcte de retro-doc absente de Joern (`default`) |
+| Tolérance de forme (5 tests) | Les réécritures neutres sont acceptées, les altérations refusées | `List` pour `List<Shape>` accepté ; `str.abs` pour `Math.abs` refusé |
+
+La première version comptait 36 tests. Les 3 qui ne figurent pas ici sont devenus des contrôles de
+cohérence génériques (§ 8.1) : chaque ligne exécutée existe dans le source, chaque étape de la
+référence est dans sa méthode, chaque méthode a un chemin vers la sortie.
+
+- **Si un test échoue**, le rapport est quand même écrit, mais avec un avertissement en tête et le
+  détail de l'échec dans sa section 1.2 ; `run_all.sh` se termine alors avec le code 1. Les
+  résultats ne doivent pas être utilisés avant d'avoir compris la cause : export retro-doc
+  régénéré, autre version de Joern, ou règle du comparateur modifiée.
+- **Les tests sont propres à `JavaTest`.** Pour un autre projet (`JAVATEST_SRC`), ils sont notés
+  « non applicables » dans le rapport.
+
 ## 5. Reproduire
 
 ### 5.1 Prérequis
@@ -233,14 +263,15 @@ emplacement diffère, il suffit de le préciser devant la commande, par exemple 
 | 4 | suppression de l'ancien dossier, puis `python ../scripts/export_graphs_joern.py` (dans `retro-doc/testing/scripts/`, à côté de `export_graphs_retro-doc.py`) | `retro-doc/testing/graph_exports/by-joern/` (à côté de `by-retro-doc/`). Copie de lecture uniquement, non utilisée par la comparaison (voir § 7) |
 | 5 | `javac -g -parameters` dans un dossier temporaire, puis `javap -p -v -c -l` pour chaque classe | `results/reference/javap/` |
 | 6 | `python scripts/compare.py` | `results/analysis/results.json` |
-| 7 | `python scripts/report.py` | `results/analysis/report.md`, `results/analysis/review_sheet.md` |
+| 7 | `python scripts/tests.py` (tests du § 4.7 ; en cas d'échec, la suite continue mais la commande finit avec le code 1) | `results/analysis/tests.json` |
+| 8 | `python scripts/report.py` | `results/analysis/report.md`, `results/analysis/review_sheet.md` |
 
 ### 5.4 Ce qui est identique d'une exécution à l'autre
 
 Deux exécutions successives produisent des fichiers identiques octet par octet, à deux
 exceptions près : `cpg.bin` et `export.json`, les fichiers internes de Joern, changent à chaque
 exécution. Leur contenu est cependant équivalent : tous les fichiers qui en sont tirés sont
-identiques (DOT, `by-joern`, `results.json`, `report.md`, `review_sheet.md`).
+identiques (DOT, `by-joern`, `results.json`, `tests.json`, `report.md`, `review_sheet.md`).
 
 ## 6. Le dossier `scripts/`
 
@@ -251,7 +282,8 @@ scripts/
 ├── joern_graph.py      lecture du graphe Joern exporté en JSON
 ├── java_reference.py   lecture du code source et construction de la référence (bytecode)
 ├── compare.py          étape 6 : comparaison Joern / retro-doc / référence
-└── report.py           étape 7 : rapport de résultats et fiche de relecture
+├── tests.py            étape 7 : tests du comparateur sur des cas connus de JavaTest
+└── report.py           étape 8 : rapport de résultats et fiche de relecture
 
 retro-doc/testing/scripts/   (scripts d'export, rangés avec export_graphs_retro-doc.py)
 └── export_graphs_joern.py  étape 4 : copie des graphes Joern rangée comme l'export retro-doc
@@ -266,7 +298,8 @@ retro-doc/testing/scripts/   (scripts d'export, rangés avec export_graphs_retro
 | `java_reference.py` | **Source** : début et fin des méthodes, lignes portant une instruction, première ligne d'une instruction sur plusieurs lignes, complexité cyclomatique. **Bytecode** : déclarations exactes et plan de circulation de chaque méthode. Contient aussi la règle commune du § 3.3. | sources, `javap/` | — |
 | `../../scripts/export_graphs_joern.py` | Range les AST et CFG de Joern comme l'export retro-doc : un `ast.json` par fichier source, un `cfg/<méthode>.json` par méthode. Cette copie sert uniquement à ouvrir les deux exports côte à côte : ni `compare.py` ni les verdicts du rapport ne l'utilisent (§ 7). | `graphson/export.json` | `graph_exports/by-joern/` |
 | `compare.py` | Applique les règles du § 4 à chaque information d'AST et à chaque CFG, et fait les contrôles de cohérence (§ 8.1). | `export.json`, `javap/`, sources, export retro-doc | `results.json` |
-| `report.py` | Calcule tous les totaux, tableaux, listes et verdicts, et tire au sort l'échantillon de la fiche de relecture. | `results.json`, sources, dossiers de `results/joern/` | `report.md`, `review_sheet.md` |
+| `tests.py` | Vérifie que le comparateur juge correctement des cas connus de `JavaTest` (§ 4.7). Code de sortie 1 si un test échoue. | `results.json`, `javap/` | `tests.json` |
+| `report.py` | Calcule tous les totaux, tableaux, listes et verdicts, reprend le résultat des tests, et tire au sort l'échantillon de la fiche de relecture. | `results.json`, `tests.json`, sources, dossiers de `results/joern/` | `report.md`, `review_sheet.md` |
 
 Les scripts sont rédigés en anglais (noms, commentaires, messages).
 
@@ -286,6 +319,7 @@ results/
 │   └── javap/                   bytecode de chaque classe, en texte lisible
 └── analysis/
     ├── results.json             détail de chaque comparaison
+    ├── tests.json               résultat des tests du comparateur
     ├── report.md                rapport de résultats (en anglais)
     └── review_sheet.md          fiche de relecture humaine (en anglais)
 ```
@@ -298,8 +332,9 @@ results/
 | `joern/graphson/export.json` | 3 | Le graphe complet en JSON, avec toutes les propriétés des nœuds (code, ligne, type…) | Seule donnée Joern lue par la comparaison |
 | `reference/javap/<Classe>.txt` | 5 | Le bytecode d'une classe : déclarations, instructions, sauts, tables des lignes et des exceptions. Une classe interne s'écrit `Externe$Interne.txt`. | Base de la référence ; consultable pour vérifier un cas |
 | `analysis/results.json` | 6 | Quatre parties : `inputs` (projet analysé), `checks` (contrôles de cohérence), `ast` (une ligne par information comparée) et `cfg` (une ligne par méthode) | Source unique de tous les résultats ; permet de retrouver le verdict de n'importe quel cas |
-| `analysis/report.md` | 7 | **Tous les résultats** (voir § 8) | Lecture des résultats |
-| `analysis/review_sheet.md` | 7 | Un échantillon d'écarts tirés au sort, avec le code concerné et des cases à cocher | Relecture humaine (§ 8.2) |
+| `analysis/tests.json` | 7 | Pour chaque test du § 4.7 : famille, intitulé, réussi ou non, et détail en cas d'échec | Repris dans la section 1.2 du rapport |
+| `analysis/report.md` | 8 | **Tous les résultats** (voir § 8) | Lecture des résultats |
+| `analysis/review_sheet.md` | 8 | Un échantillon d'écarts tirés au sort, avec le code concerné et des cases à cocher | Relecture humaine (§ 8.2) |
 
 **Copie rangée comme l'export retro-doc (étape 4).** Elle n'est pas dans `results/` mais dans
 `retro-doc/testing/graph_exports/by-joern/JavaTest/…`, à côté de `by-retro-doc/JavaTest/…`, pour
@@ -340,7 +375,7 @@ Le rapport est écrit en anglais et suit les trois questions :
 | Section du rapport | Contenu |
 |---|---|
 | 0. Inputs and tool versions | Projet analysé, export retro-doc, versions des outils |
-| 1. Consistency checks | Contrôles automatiques de cohérence des entrées et de la référence. Chaque contrôle doit être vrai pour tous les fichiers, classes ou méthodes. Un contrôle en échec signale un problème dans les données, et les résultats ne doivent pas être utilisés. |
+| 1. Checks | **1.1** Contrôles automatiques de cohérence des entrées et de la référence : chaque contrôle doit être vrai pour tous les fichiers, classes ou méthodes. **1.2** Tests du comparateur sur des cas connus (§ 4.7). Un contrôle ou un test en échec est signalé par un avertissement en tête du rapport, et les résultats ne doivent pas être utilisés. |
 | 2. Summary | Les critères du § 4.6, les valeurs des deux outils et le gagnant de chaque critère |
 | 3. Step 1 | Les fichiers produits par Joern (question 1) |
 | 4. Step 2 | Pour chaque type d'information fournie par retro-doc : combien sont aussi fournies par Joern, et combien sont correctes chez Joern. Liste de toutes les informations correctes chez retro-doc mais absentes ou fausses chez Joern (question 2). |
@@ -349,9 +384,10 @@ Le rapport est écrit en anglais et suit les trois questions :
 
 ### 8.2 La fiche de relecture `results/analysis/review_sheet.md`
 
-Le programme de comparaison applique des règles (§ 4). Rien ne garantit a priori qu'il les
-applique sans erreur. La fiche permet à une personne de le vérifier sur un échantillon. Elle
-contient :
+Le programme de comparaison applique des règles (§ 4). Les tests du § 4.7 vérifient qu'il les
+applique correctement, mais seulement sur des cas connus à l'avance. La fiche complète ce
+contrôle : elle permet à une personne de vérifier le programme sur un échantillon tiré au sort.
+Elle contient :
 - des enchaînements jugés impossibles ;
 - des textes d'instructions jugés faux ;
 - des textes de points du CFG jugés altérés ;
@@ -372,6 +408,9 @@ une fiche vierge.
   se compare en changeant `JAVATEST_SRC` et `RETRO_DOC_EXPORT`.
 - **Les CFG sont comparés au niveau de l'instruction**, pas au niveau plus fin de chaque morceau
   d'expression, que retro-doc ne représente pas.
+- **Les tests du comparateur ne couvrent que des cas connus** de `JavaTest` (§ 4.7). Ils
+  garantissent que le comparateur ne se dégrade pas sur ces cas, pas qu'il juge bien tous les
+  autres : c'est le rôle de la fiche de relecture (§ 8.2).
 - **La référence dépend du compilateur** `javac`. Sa version est notée dans `versions.txt`.
 - **Les enchaînements vers un `catch` ne sont exigés d'aucun outil.** Ils sont seulement
   acceptés.
