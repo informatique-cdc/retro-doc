@@ -84,6 +84,7 @@ async def get_repos_endpoint(
                 color=user_repo.color,
                 created_at=repo.created_at,
                 updated_at=repo.updated_at,
+                added_at=user_repo.created_at,
                 expires_at=link_expires_at(user_repo),
             )
             for repo, user_repo in repos
@@ -309,6 +310,7 @@ async def get_repo_endpoint(
         color=user_repo.color,
         created_at=repo.created_at,
         updated_at=repo.updated_at,
+        added_at=user_repo.created_at,
         expires_at=link_expires_at(user_repo),
         content=meta.content if meta else None,
         stats=meta.stats if meta else None,
@@ -364,6 +366,7 @@ async def update_user_repo_endpoint(
         color=updated.color,
         created_at=repo.created_at,
         updated_at=repo.updated_at,
+        added_at=updated.created_at,
         expires_at=link_expires_at(updated),
     )
 

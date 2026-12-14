@@ -22,6 +22,7 @@ from app.purge.config import purge_settings
 from app.repos import router
 from app.repos.dependencies import get_verified_file, get_verified_repo
 from app.repos.models import FileDocument, RepoDocument
+from app.repos.schemas import RepoResponse
 from app.users.dependencies import get_verified_user_repo
 from app.users.models import UserRepoDocument
 
@@ -521,6 +522,32 @@ class TestRepoExpiry:
 
         assert resp.status_code == 200
         assert resp.json()["expires_at"] is not None
+
+    async def test_get_repo_reports_when_the_caller_added_it(
+        self,
+        monkeypatch: pytest.MonkeyPatch,
+        mock_client: httpx.AsyncClient,
+        repo_doc: RepoDocument,
+        user_repo_doc: UserRepoDocument,
+        repo_id: PydanticObjectId,
+    ) -> None:
+        """`added_at` is the link's date, distinct from the repo's `created_at`."""
+        repo_doc.created_at = datetime(2025, 1, 1, tzinfo=UTC)
+        user_repo_doc.created_at = datetime(2026, 6, 1, tzinfo=UTC)
+        monkeypatch.setattr(router, "get_repo_meta", AsyncMock(return_value=None))
+
+        resp = await mock_client.get(f"/repos/{repo_id}")
+
+        data = resp.json()
+        assert datetime.fromisoformat(data["added_at"]) == user_repo_doc.created_at
+        assert datetime.fromisoformat(data["created_at"]) == repo_doc.created_at
+
+    def test_repo_response_describes_its_dates(self) -> None:
+        """Each date field carries its description into the OpenAPI schema."""
+        properties = RepoResponse.model_json_schema()["properties"]
+
+        for field in ("created_at", "updated_at", "added_at", "expires_at"):
+            assert properties[field].get("description")
 
     async def test_renew_returns_the_new_expiry(
         self,

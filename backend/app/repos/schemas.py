@@ -7,7 +7,7 @@ from datetime import datetime
 from typing import Any
 
 from beanie import PydanticObjectId
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from app.docs.models import AnalysisStats
 from app.pipeline.models import PipelineMeta, PipelineStatus
@@ -61,16 +61,16 @@ class RelaunchRepoResponse(BaseModel):
 
 
 class RenewRepoResponse(BaseModel):
+    model_config = ConfigDict(use_attribute_docstrings=True)
+
     expires_at: datetime | None
+    """The renewed link's new `expires_at`, as in `RepoResponse`."""
 
 
 class RepoResponse(BaseModel):
-    """A repository as the caller sees it.
+    """A repository as the caller sees it."""
 
-    `expires_at` is when the caller's link becomes eligible for expiry. The link
-    is removed at the first purge run after it and stays renewable until then.
-    It is null when link expiry is disabled.
-    """
+    model_config = ConfigDict(use_attribute_docstrings=True)
 
     repo_id: PydanticObjectId
     name: str
@@ -81,8 +81,20 @@ class RepoResponse(BaseModel):
     stale: bool | None
     color: str | None = None
     created_at: datetime
+    """When the shared repository was first requested for analysis.
+
+    It can predate the caller's `added_at`.
+    """
     updated_at: datetime
+    """When the repository's latest analysis run started."""
+    added_at: datetime
+    """When the caller added the repository to their list."""
     expires_at: datetime | None
+    """When the caller's link becomes eligible for expiry.
+
+    Counted from its last renewal or else from `added_at`. It stays renewable
+    until the next purge run. Null when link expiry is disabled.
+    """
 
 
 class RepoDetailResponse(RepoResponse):
