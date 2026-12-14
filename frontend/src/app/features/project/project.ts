@@ -1,4 +1,4 @@
-import { DOCUMENT } from '@angular/common';
+import { DatePipe, DOCUMENT } from '@angular/common';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
   ChangeDetectionStrategy,
@@ -80,10 +80,7 @@ const NO_PIPELINE_RUN = 'none';
 /** A status the backend would not give us, which says nothing about the run. */
 const PIPELINE_UNKNOWN = 'unknown';
 
-type PipelineState =
-  | PipelineStatusResponse
-  | typeof NO_PIPELINE_RUN
-  | typeof PIPELINE_UNKNOWN;
+type PipelineState = PipelineStatusResponse | typeof NO_PIPELINE_RUN | typeof PIPELINE_UNKNOWN;
 
 // Greyed-out filler shown behind the "coming soon" badge when a repo has no
 // language stats yet (e.g. a freshly uploaded repo still being analyzed).
@@ -101,6 +98,7 @@ const PLACEHOLDER_LANGUAGES: LanguageBreakdown[] = [
     MarkdownPipe,
     MermaidDirective,
     TranslateModule,
+    DatePipe,
     EditRepoDialog,
     RelaunchDialog,
     UiButton,
@@ -126,15 +124,15 @@ export class Project {
 
   protected readonly repo = toSignal(
     combineLatest([this.repoId$, this.reload$]).pipe(
-      switchMap(([id]) => this.repoStore.getRepo(id))
-    )
+      switchMap(([id]) => this.repoStore.getRepo(id)),
+    ),
   );
 
   protected readonly files = toSignal(
     combineLatest([this.repoId$, this.reload$]).pipe(
-      switchMap(([id]) => this.repoStore.getRepoFiles(id))
+      switchMap(([id]) => this.repoStore.getRepoFiles(id)),
     ),
-    { initialValue: [] }
+    { initialValue: [] },
   );
 
   // Nexted after a relaunch, so polling restarts on the run it just dispatched
@@ -143,9 +141,9 @@ export class Project {
 
   private readonly pipelineState = toSignal(
     combineLatest([this.repoId$, this.pipelineReload$]).pipe(
-      switchMap(([id]) => this.watchPipeline(id))
+      switchMap(([id]) => this.watchPipeline(id)),
     ),
-    { initialValue: PIPELINE_UNKNOWN as PipelineState }
+    { initialValue: PIPELINE_UNKNOWN as PipelineState },
   );
 
   /** The latest pipeline read, or null when there is no run to describe. */
@@ -158,9 +156,7 @@ export class Project {
    * The backend holds no run for this repository, so there is nothing to
    * report and a relaunch is what dispatches one.
    */
-  protected readonly noPipelineRun = computed(
-    () => this.pipelineState() === NO_PIPELINE_RUN
-  );
+  protected readonly noPipelineRun = computed(() => this.pipelineState() === NO_PIPELINE_RUN);
 
   private previousPipelineStatus: PipelineStatus | undefined;
 
@@ -171,9 +167,7 @@ export class Project {
     return status !== undefined && isPipelineActive(status);
   });
 
-  protected readonly analysisFailed = computed(
-    () => this.pipelineStatus()?.status === 'failed'
-  );
+  protected readonly analysisFailed = computed(() => this.pipelineStatus()?.status === 'failed');
 
   /** The latest attempt's failing step and message, when it left one. */
   protected readonly failureMeta = computed(() => this.pipelineStatus()?.meta ?? null);
@@ -203,7 +197,7 @@ export class Project {
    * a failed one is offered as a retry instead.
    */
   protected readonly canRelaunch = computed(
-    () => this.repo()?.stale === true && !this.isAnalyzing() && !this.analysisFailed()
+    () => this.repo()?.stale === true && !this.isAnalyzing() && !this.analysisFailed(),
   );
 
   protected readonly repoName = computed(() => this.repo()?.name ?? '');
@@ -224,7 +218,13 @@ export class Project {
 
   protected readonly fileCount = computed(() => this.files().length);
 
-  protected readonly lastEdit = computed(() => {
+  protected readonly addedAt = computed(() => {
+    this.languageService.currentLang();
+    const repo = this.repo();
+    return repo ? timeAgo(repo.added_at, this.translateService) : '';
+  });
+
+  protected readonly lastAnalysis = computed(() => {
     this.languageService.currentLang();
     const repo = this.repo();
     return repo ? timeAgo(repo.updated_at, this.translateService) : '';
@@ -284,17 +284,14 @@ export class Project {
   protected readonly hasLanguageData = computed(() => this.languages().length > 0);
 
   protected readonly displayLanguages = computed(() =>
-    this.hasLanguageData() ? this.languages() : PLACEHOLDER_LANGUAGES
+    this.hasLanguageData() ? this.languages() : PLACEHOLDER_LANGUAGES,
   );
 
   constructor() {
     effect(() => {
       const name = this.repoName();
       if (name) {
-        this.breadcrumbService.set([
-          { label: 'common.dashboard', route: '/' },
-          { label: name },
-        ]);
+        this.breadcrumbService.set([{ label: 'common.dashboard', route: '/' }, { label: name }]);
       } else {
         this.breadcrumbService.set([
           { label: 'common.dashboard', route: '/' },
@@ -341,12 +338,9 @@ export class Project {
         return timer(0, 10_000).pipe(
           switchMap(() => this.readPipeline(id)),
           filter((state) => state !== PIPELINE_UNKNOWN),
-          takeWhile(
-            (state) => typeof state !== 'string' && isPipelineActive(state.status),
-            true
-          )
+          takeWhile((state) => typeof state !== 'string' && isPipelineActive(state.status), true),
         );
-      })
+      }),
     );
   }
 
@@ -359,11 +353,13 @@ export class Project {
    * run for this repository yet.
    */
   private readPipeline(id: string): Observable<PipelineState> {
-    return this.repoService.getPipelineStatus(id).pipe(
-      catchError((err: HttpErrorResponse) =>
-        of<PipelineState>(err.status === 404 ? NO_PIPELINE_RUN : PIPELINE_UNKNOWN)
-      )
-    );
+    return this.repoService
+      .getPipelineStatus(id)
+      .pipe(
+        catchError((err: HttpErrorResponse) =>
+          of<PipelineState>(err.status === 404 ? NO_PIPELINE_RUN : PIPELINE_UNKNOWN),
+        ),
+      );
   }
 
   protected async shareProject(): Promise<void> {
@@ -434,6 +430,18 @@ export class Project {
     this.repoStore.invalidateRepo(current);
     this.reload$.next();
     this.pipelineReload$.next();
+  }
+
+  /** Restart the link's retention clock, then reload to show the new expiry. */
+  protected renew(): void {
+    const id = this.repoId();
+    if (!id) {
+      return;
+    }
+    this.repoService.renewRepo(id).subscribe(() => {
+      this.repoStore.invalidateRepo(id);
+      this.reload$.next();
+    });
   }
 
   protected startAnalysis(): void {

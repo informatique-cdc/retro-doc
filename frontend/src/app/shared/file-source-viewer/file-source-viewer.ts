@@ -149,7 +149,7 @@ export class FileSourceViewer implements AfterViewInit {
     request
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: (data) => {

@@ -58,7 +58,21 @@ import { UiButton, UiSpinner } from '@design-system';
 @Component({
   selector: 'app-analysis',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [GraphExplorer, DeepAnalysisDialog, DeepAnalysisDetailComponent, FileSourceViewer, FormsModule, DatePipe, FileRefsDirective, MarkdownPipe, MarkdownStreamPipe, MermaidDirective, TranslateModule, UiButton, UiSpinner],
+  imports: [
+    GraphExplorer,
+    DeepAnalysisDialog,
+    DeepAnalysisDetailComponent,
+    FileSourceViewer,
+    FormsModule,
+    DatePipe,
+    FileRefsDirective,
+    MarkdownPipe,
+    MarkdownStreamPipe,
+    MermaidDirective,
+    TranslateModule,
+    UiButton,
+    UiSpinner,
+  ],
   templateUrl: './analysis.html',
   styleUrl: './analysis.scss',
 })
@@ -84,20 +98,16 @@ export class Analysis implements OnInit {
   private static readonly COLLAPSED_SOURCES = 5;
 
   protected readonly repoId = toSignal(
-    this.route.paramMap.pipe(map((params) => params.get('id')!))
+    this.route.paramMap.pipe(map((params) => params.get('id')!)),
   );
 
   protected readonly repo = toSignal(
-    this.route.paramMap.pipe(
-      switchMap((params) => this.repoStore.getRepo(params.get('id')!))
-    )
+    this.route.paramMap.pipe(switchMap((params) => this.repoStore.getRepo(params.get('id')!))),
   );
 
   protected readonly files = toSignal(
-    this.route.paramMap.pipe(
-      switchMap((params) => this.repoStore.getRepoFiles(params.get('id')!))
-    ),
-    { initialValue: [] }
+    this.route.paramMap.pipe(switchMap((params) => this.repoStore.getRepoFiles(params.get('id')!))),
+    { initialValue: [] },
   );
 
   protected readonly fileCount = computed(() => this.files().length);
@@ -179,8 +189,7 @@ export class Analysis implements OnInit {
   private readonly messagesCursor = signal<string | null>(null);
   /** The server sends a cursor only while older messages remain. */
   protected readonly hasMoreMessages = computed(() => this.messagesCursor() !== null);
-  private readonly messagesContainer =
-    viewChild<ElementRef<HTMLElement>>('messagesContainer');
+  private readonly messagesContainer = viewChild<ElementRef<HTMLElement>>('messagesContainer');
   private readonly topSentinel = viewChild<ElementRef<HTMLElement>>('topSentinel');
   private topObserver: IntersectionObserver | null = null;
   private awaitingInitialScroll = false;
@@ -267,7 +276,7 @@ export class Analysis implements OnInit {
             this.loadOlderMessages();
           }
         },
-        { root: container, rootMargin: '200px 0px 0px 0px' }
+        { root: container, rootMargin: '200px 0px 0px 0px' },
       );
       this.topObserver.observe(sentinel);
     });
@@ -821,11 +830,7 @@ export class Analysis implements OnInit {
    * bubble, addressed by key because loading older pages prepends to the
    * list and would shift any captured index.
    */
-  private applyStreamEvent(
-    event: ChatStreamEvent,
-    assistantKey: string,
-    userKey?: string
-  ): void {
+  private applyStreamEvent(event: ChatStreamEvent, assistantKey: string, userKey?: string): void {
     if (event.type === 'tool_start') {
       this.activeTools.update((m) => {
         const next = new Map(m);
@@ -846,7 +851,7 @@ export class Analysis implements OnInit {
         const updated = segs.map((seg) =>
           seg.type === 'tool' && seg.toolId === event.id
             ? { ...seg, toolStatus: event.status }
-            : seg
+            : seg,
         );
         return [...updated, { type: 'text' as const, content: '' }];
       });
@@ -884,8 +889,8 @@ export class Analysis implements OnInit {
       });
       this.chatMessages.update((msgs) =>
         msgs.map((msg) =>
-          msg.key === assistantKey ? { ...msg, content: msg.content + event.content } : msg
-        )
+          msg.key === assistantKey ? { ...msg, content: msg.content + event.content } : msg,
+        ),
       );
     } else if (event.type === 'title') {
       // Applied straight away so the sidebar renames as the answer is being
@@ -909,14 +914,14 @@ export class Analysis implements OnInit {
   /** Merge changes into one message, leaving its `key` and the rest untouched. */
   private patchMessage(key: string, patch: Partial<ChatMessage>): void {
     this.chatMessages.update((msgs) =>
-      msgs.map((msg) => (msg.key === key ? { ...msg, ...patch } : msg))
+      msgs.map((msg) => (msg.key === key ? { ...msg, ...patch } : msg)),
     );
   }
 
   /** Put a message back as it was, after a regeneration that produced nothing. */
   private restoreMessage(previous: ChatMessage): void {
     this.chatMessages.update((msgs) =>
-      msgs.map((msg) => (msg.key === previous.key ? previous : msg))
+      msgs.map((msg) => (msg.key === previous.key ? previous : msg)),
     );
     this.streamSegments.set([]);
     this.streamSources.set([]);
@@ -936,11 +941,10 @@ export class Analysis implements OnInit {
         msg.key === assistantKey
           ? {
               ...msg,
-              content:
-                detail || msg.content || this.translateService.instant('analysis.chatError'),
+              content: detail || msg.content || this.translateService.instant('analysis.chatError'),
             }
-          : msg
-      )
+          : msg,
+      ),
     );
   }
 
@@ -1021,9 +1025,7 @@ export class Analysis implements OnInit {
   /** The citations to draw, trimmed until the reader asks for the rest. */
   protected visibleSources(msg: ChatMessage): ChatSource[] {
     const sources = msg.sources ?? [];
-    return this.isSourcesExpanded(msg.key)
-      ? sources
-      : sources.slice(0, Analysis.COLLAPSED_SOURCES);
+    return this.isSourcesExpanded(msg.key) ? sources : sources.slice(0, Analysis.COLLAPSED_SOURCES);
   }
 
   protected hiddenSourceCount(msg: ChatMessage): number {
@@ -1217,8 +1219,8 @@ export class Analysis implements OnInit {
               list.map((a) =>
                 a.id === analysisId
                   ? { ...a, status: detail.status, finished_at: detail.finished_at }
-                  : a
-              )
+                  : a,
+              ),
             );
             if (detail.status !== 'pending' && detail.status !== 'running') {
               clearInterval(intervalId);
@@ -1263,8 +1265,8 @@ export class Analysis implements OnInit {
 
     this.chatMessages.update((msgs) =>
       msgs.map((msg) =>
-        msg.key === assistantKey ? { ...msg, content: finalContent, reasoning } : msg
-      )
+        msg.key === assistantKey ? { ...msg, content: finalContent, reasoning } : msg,
+      ),
     );
   }
 
@@ -1277,7 +1279,7 @@ export class Analysis implements OnInit {
 
   private parseMessageContext(
     content: string,
-    role: ChatRole
+    role: ChatRole,
   ): { content: string; context?: { fileName: string; nodeLabel: string } } {
     if (role === 'user' || role === 'human') {
       const match = content.match(/^\[Context:\s*(.+?)\s*>\s*(.+?)]\s*([\s\S]*)$/);
@@ -1301,7 +1303,7 @@ export class Analysis implements OnInit {
     const chatId = this.activeChatId();
     if (!chatId) return;
     this.threads.update((list) =>
-      list.map((thread) => (thread.chat_id === chatId ? { ...thread, title } : thread))
+      list.map((thread) => (thread.chat_id === chatId ? { ...thread, title } : thread)),
     );
   }
 

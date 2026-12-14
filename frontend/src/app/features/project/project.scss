@@ -64,7 +64,9 @@
   background: var(--color-surface, #fff);
   color: var(--color-text-secondary, #6b7280);
   cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 
   &:hover {
     background-color: var(--color-surface-alt, #f3f4f6);
@@ -81,15 +83,12 @@
 
 .project__stats {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
-
-  @media (max-width: 48rem) {
-    flex-wrap: wrap;
-  }
 }
 
 .project__stat {
-  flex: 1;
+  flex: 1 1 10rem;
   min-width: 0;
   background: var(--color-surface-alt, #f9fafb);
   border: 1px solid var(--color-border, #e5e7eb);
@@ -107,6 +106,7 @@
 }
 
 .project__stat-value {
+  white-space: nowrap;
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--color-text-primary, #1a1a1a);
@@ -401,13 +401,30 @@
   // come from the global .markdown-body class. ::ng-deep is required because
   // [innerHTML] content doesn't receive Angular's emulated encapsulation attributes.
   ::ng-deep {
-    h1 { margin-block-start: 1.75rem; }
-    h2 { margin-block-start: 1.75rem; }
-    p { margin-block-end: 1rem; }
-    ul, ol { margin-block-end: 1rem; }
-    pre { margin-block-end: 1rem; }
-    blockquote { margin-block-end: 1rem; }
-    table { margin-block-end: 1rem; }
-    hr { margin: 1.5rem 0; }
+    h1 {
+      margin-block-start: 1.75rem;
+    }
+    h2 {
+      margin-block-start: 1.75rem;
+    }
+    p {
+      margin-block-end: 1rem;
+    }
+    ul,
+    ol {
+      margin-block-end: 1rem;
+    }
+    pre {
+      margin-block-end: 1rem;
+    }
+    blockquote {
+      margin-block-end: 1rem;
+    }
+    table {
+      margin-block-end: 1rem;
+    }
+    hr {
+      margin: 1.5rem 0;
+    }
   }
 }

@@ -3,9 +3,7 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "schematicCollections": [
-      "angular-eslint"
-    ],
+    "schematicCollections": ["angular-eslint"],
     "analytics": false
   },
   "newProjectRoot": "projects",
@@ -47,10 +45,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss",
-              "src/design-system/styles/design-system.css"
-            ]
+            "styles": ["src/styles.scss", "src/design-system/styles/design-system.css"]
           },
           "configurations": {
             "production": {
@@ -93,15 +88,37 @@
           "defaultConfiguration": "development"
         },
         "test": {
-          "builder": "@angular/build:unit-test"
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "setupFiles": ["src/test-setup.ts"],
+            "coverageInclude": ["src/**/*.ts"],
+            "coverageExclude": [
+              "src/**/*.spec.ts",
+              "src/main.ts",
+              "src/test-setup.ts",
+              "src/testing/**"
+            ]
+          },
+          "configurations": {
+            "ci": {
+              "watch": false,
+              "coverage": true,
+              "coverageReporters": ["text", "lcov", "cobertura"],
+              "reporters": [
+                "default",
+                ["junit", { "outputFile": "report/junit.xml" }],
+                [
+                  "./node_modules/vitest-sonar-reporter/dist/index.js",
+                  { "outputFile": "report/sonar-report.xml" }
+                ]
+              ]
+            }
+          }
         },
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
-            "lintFilePatterns": [
-              "src/**/*.ts",
-              "src/**/*.html"
-            ]
+            "lintFilePatterns": ["src/**/*.ts", "src/**/*.html"]
           }
         }
       }

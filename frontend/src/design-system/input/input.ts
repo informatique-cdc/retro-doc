@@ -34,13 +34,22 @@ const WRAPPER_SIZE_CLASSES: Record<InputSize, string> = {
 };
 
 const WRAPPER_STATE_CLASSES: Record<InputState, Record<InputTheme, string>> = {
-  default: { light: 'border-border', dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-500)]' },
+  default: {
+    light: 'border-border',
+    dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-500)]',
+  },
   focus: {
     light: 'border-border-black shadow-[0_0_0_4px_var(--white-version-grey-450)]',
     dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-100)] shadow-[0_0_0_4px_var(--black-version-grey-500)]',
   },
-  filled: { light: 'border-border', dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-500)]' },
-  error: { light: 'border-border-error', dark: 'bg-[var(--black-version-grey-800)] border-border-error' },
+  filled: {
+    light: 'border-border',
+    dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-500)]',
+  },
+  error: {
+    light: 'border-border-error',
+    dark: 'bg-[var(--black-version-grey-800)] border-border-error',
+  },
   disabled: {
     light: 'bg-background-secondary cursor-not-allowed',
     dark: 'bg-[var(--black-version-grey-800)] border-[var(--black-version-grey-500)] opacity-60 cursor-not-allowed',
@@ -228,9 +237,11 @@ export class UiInput {
   });
 
   protected readonly wrapperClasses = computed(() =>
-    [WRAPPER_BASE_CLASSES, WRAPPER_SIZE_CLASSES[this.size()], WRAPPER_STATE_CLASSES[this.inputState()][this.theme()]].join(
-      ' ',
-    ),
+    [
+      WRAPPER_BASE_CLASSES,
+      WRAPPER_SIZE_CLASSES[this.size()],
+      WRAPPER_STATE_CLASSES[this.inputState()][this.theme()],
+    ].join(' '),
   );
 
   protected readonly inputClasses = computed(() => {

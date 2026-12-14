@@ -116,7 +116,7 @@ export class EditRepoDialog implements AfterViewInit {
       .updateUserRepo(this.repo().repo_id, { name, color })
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: () => {
@@ -125,9 +125,7 @@ export class EditRepoDialog implements AfterViewInit {
           this.saved.emit();
         },
         error: () => {
-          this.serverError.set(
-            this.translateService.instant('editRepoDialog.saveFailed')
-          );
+          this.serverError.set(this.translateService.instant('editRepoDialog.saveFailed'));
         },
       });
   }
@@ -149,7 +147,7 @@ export class EditRepoDialog implements AfterViewInit {
       .deleteRepo(this.repo().repo_id)
       .pipe(
         finalize(() => this.deleting.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: () => {
@@ -158,9 +156,7 @@ export class EditRepoDialog implements AfterViewInit {
           this.deleted.emit();
         },
         error: () => {
-          this.serverError.set(
-            this.translateService.instant('editRepoDialog.deleteFailed')
-          );
+          this.serverError.set(this.translateService.instant('editRepoDialog.deleteFailed'));
         },
       });
   }

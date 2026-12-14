@@ -300,7 +300,9 @@
   white-space: nowrap;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.15s ease, visibility 0.15s ease;
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease;
   pointer-events: none;
 
   &::after {
@@ -567,7 +569,9 @@
   font-size: 0.75rem;
   margin-block-end: 0.5rem;
 
-  svg { flex-shrink: 0; }
+  svg {
+    flex-shrink: 0;
+  }
 }
 
 .analysis__chat-messages {
@@ -633,11 +637,18 @@
     ::ng-deep {
       a {
         color: #e0e7ff;
-        &:hover { color: #fff; }
+        &:hover {
+          color: #fff;
+        }
       }
 
-      code { background: rgb(255 255 255 / 0.15); color: #fff; }
-      strong { color: #fff; }
+      code {
+        background: rgb(255 255 255 / 0.15);
+        color: #fff;
+      }
+      strong {
+        color: #fff;
+      }
     }
   }
 }
@@ -657,7 +668,9 @@
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .analysis__chat-cursor {
@@ -765,7 +778,8 @@
       }
     }
 
-    ul, ol {
+    ul,
+    ol {
       padding-inline-start: 1.25rem;
       margin: 0.25rem 0;
     }
@@ -815,7 +829,8 @@
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  padding-inline-start: 3rem;  margin-block-start: 0.25rem;
+  padding-inline-start: 3rem;
+  margin-block-start: 0.25rem;
 }
 
 // Citation strip: the files and graph points an answer drew on. Aligned with
@@ -1103,9 +1118,15 @@
   }
 }
 
-.analysis__chat-tools-wrapper { position: relative; }
+.analysis__chat-tools-wrapper {
+  position: relative;
+}
 
-.analysis__chat-tools-backdrop { position: fixed; inset: 0; z-index: 10; }
+.analysis__chat-tools-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+}
 
 .analysis__chat-tools-menu {
   position: absolute;
@@ -1135,14 +1156,19 @@
   cursor: pointer;
   white-space: nowrap;
 
-  &:hover { background-color: var(--color-surface-alt, #f3f4f6); }
+  &:hover {
+    background-color: var(--color-surface-alt, #f3f4f6);
+  }
 
   &:focus-visible {
     outline: 2px solid var(--color-focus, #4f46e5);
     outline-offset: -2px;
   }
 
-  svg { flex-shrink: 0; color: var(--color-text-secondary, #6b7280); }
+  svg {
+    flex-shrink: 0;
+    color: var(--color-text-secondary, #6b7280);
+  }
 }
 
 .analysis__chat-input {

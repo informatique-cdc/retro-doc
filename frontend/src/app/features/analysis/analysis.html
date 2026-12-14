@@ -1,12 +1,21 @@
 <div class="analysis">
   <!-- Sidebar -->
   <aside class="analysis__sidebar">
-    <ui-button variant="primary" size="medium" class="analysis__new-btn" (click)="startNewAnalysis()">
+    <ui-button
+      variant="primary"
+      size="medium"
+      class="analysis__new-btn"
+      (click)="startNewAnalysis()"
+    >
       <span slot="icon-left" aria-hidden="true">+</span>
       {{ 'analysis.newAnalysis' | translate }}
     </ui-button>
 
-    <div class="analysis__history-tabs" role="tablist" [attr.aria-label]="'analysis.history' | translate">
+    <div
+      class="analysis__history-tabs"
+      role="tablist"
+      [attr.aria-label]="'analysis.history' | translate"
+    >
       <button
         type="button"
         role="tab"
@@ -16,7 +25,13 @@
         (click)="setHistoryTab('chat')"
       >
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M2 3C2 1.89543 2.89543 1 4 1H12C13.1046 1 14 1.89543 14 3V9C14 10.1046 13.1046 11 12 11H5L2 14V3Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path
+            d="M2 3C2 1.89543 2.89543 1 4 1H12C13.1046 1 14 1.89543 14 3V9C14 10.1046 13.1046 11 12 11H5L2 14V3Z"
+            stroke="currentColor"
+            stroke-width="1.3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
         </svg>
         {{ 'analysis.chatHistory' | translate }}
       </button>
@@ -29,8 +44,12 @@
         (click)="setHistoryTab('deepAnalysis')"
       >
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M4 2h5.586a1 1 0 0 1 .707.293l2.414 2.414A1 1 0 0 1 13 5.414V13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.3"/>
-          <path d="M9 2v3a1 1 0 0 0 1 1h3" stroke="currentColor" stroke-width="1.3"/>
+          <path
+            d="M4 2h5.586a1 1 0 0 1 .707.293l2.414 2.414A1 1 0 0 1 13 5.414V13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z"
+            stroke="currentColor"
+            stroke-width="1.3"
+          />
+          <path d="M9 2v3a1 1 0 0 0 1 1h3" stroke="currentColor" stroke-width="1.3" />
         </svg>
         {{ 'analysis.deepAnalysisHistory' | translate }}
       </button>
@@ -39,9 +58,29 @@
     @if (activeHistoryTab() === 'chat') {
       @if (threads().length === 0) {
         <div class="analysis__history-empty">
-          <svg class="analysis__history-empty-icon" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <circle cx="20" cy="20" r="18" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 3"/>
-            <path d="M20 12V20L25 25" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg
+            class="analysis__history-empty-icon"
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              stroke="#d1d5db"
+              stroke-width="1.5"
+              stroke-dasharray="4 3"
+            />
+            <path
+              d="M20 12V20L25 25"
+              stroke="#9ca3af"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
           </svg>
           <p class="analysis__history-empty-title">{{ 'analysis.noConversations' | translate }}</p>
           <p class="analysis__history-empty-desc">{{ 'analysis.historyEmpty' | translate }}</p>
@@ -49,15 +88,38 @@
       } @else {
         <ul class="analysis__history" role="list">
           @for (thread of threads(); track thread.chat_id) {
-            <li class="analysis__history-item"
-                [class.analysis__history-item--active]="activeChatId() === thread.chat_id"
-                (click)="selectThread(thread)"
-                (keydown.enter)="selectThread(thread)"
-                tabindex="0"
-                role="button">
-              <svg class="analysis__history-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                <rect x="1" y="1" width="16" height="12" rx="2" stroke="#9CA3AF" stroke-width="1.5"/>
-                <path d="M1 11L5 8L9 11" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <li
+              class="analysis__history-item"
+              [class.analysis__history-item--active]="activeChatId() === thread.chat_id"
+              (click)="selectThread(thread)"
+              (keydown.enter)="selectThread(thread)"
+              tabindex="0"
+              role="button"
+            >
+              <svg
+                class="analysis__history-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 18 18"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="16"
+                  height="12"
+                  rx="2"
+                  stroke="#9CA3AF"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M1 11L5 8L9 11"
+                  stroke="#9CA3AF"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
               <div class="analysis__history-text">
                 <span class="analysis__history-title">
@@ -67,13 +129,18 @@
                   {{ threadTimeAgo(thread.updated_at) }}
                 </span>
               </div>
-              <button type="button"
-                      class="analysis__history-delete-btn"
-                      [attr.aria-label]="'analysis.deleteThread' | translate"
-                      (click)="deleteThread($event, thread.chat_id)">
+              <button
+                type="button"
+                class="analysis__history-delete-btn"
+                [attr.aria-label]="'analysis.deleteThread' | translate"
+                (click)="deleteThread($event, thread.chat_id)"
+              >
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M5 2V1h6v1h4v1.5H1V2h4ZM3 5h10l-.8 9.4a1 1 0 0 1-1 .6H4.8a1 1 0 0 1-1-.6L3 5Z"
-                        stroke="currentColor" stroke-width="1.3"/>
+                  <path
+                    d="M5 2V1h6v1h4v1.5H1V2h4ZM3 5h10l-.8 9.4a1 1 0 0 1-1 .6H4.8a1 1 0 0 1-1-.6L3 5Z"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                  />
                 </svg>
               </button>
             </li>
@@ -83,32 +150,71 @@
     } @else {
       @if (deepAnalyses().length === 0) {
         <div class="analysis__history-empty">
-          <svg class="analysis__history-empty-icon" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <circle cx="20" cy="20" r="18" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 3"/>
-            <path d="M14 14h12M14 20h8M14 26h10" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+          <svg
+            class="analysis__history-empty-icon"
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              stroke="#d1d5db"
+              stroke-width="1.5"
+              stroke-dasharray="4 3"
+            />
+            <path
+              d="M14 14h12M14 20h8M14 26h10"
+              stroke="#9ca3af"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
           </svg>
-          <p class="analysis__history-empty-title">{{ 'analysis.deepAnalysisEmpty' | translate }}</p>
-          <p class="analysis__history-empty-desc">{{ 'analysis.deepAnalysisEmptyDesc' | translate }}</p>
+          <p class="analysis__history-empty-title">
+            {{ 'analysis.deepAnalysisEmpty' | translate }}
+          </p>
+          <p class="analysis__history-empty-desc">
+            {{ 'analysis.deepAnalysisEmptyDesc' | translate }}
+          </p>
         </div>
       } @else {
         <ul class="analysis__history" role="list">
           @for (analysis of deepAnalyses(); track analysis.id) {
-            <li class="analysis__history-item"
-                [class.analysis__history-item--active]="activeDeepAnalysisId() === analysis.id"
-                (click)="selectDeepAnalysis(analysis)"
-                (keydown.enter)="selectDeepAnalysis(analysis)"
-                tabindex="0"
-                role="button">
-              <svg class="analysis__history-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                <path d="M5 2h5.586a1 1 0 0 1 .707.293l2.414 2.414A1 1 0 0 1 14 5.414V15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z" stroke="#9CA3AF" stroke-width="1.3"/>
-                <path d="M10 2v3a1 1 0 0 0 1 1h3" stroke="#9CA3AF" stroke-width="1.3"/>
+            <li
+              class="analysis__history-item"
+              [class.analysis__history-item--active]="activeDeepAnalysisId() === analysis.id"
+              (click)="selectDeepAnalysis(analysis)"
+              (keydown.enter)="selectDeepAnalysis(analysis)"
+              tabindex="0"
+              role="button"
+            >
+              <svg
+                class="analysis__history-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 18 18"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 2h5.586a1 1 0 0 1 .707.293l2.414 2.414A1 1 0 0 1 14 5.414V15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z"
+                  stroke="#9CA3AF"
+                  stroke-width="1.3"
+                />
+                <path d="M10 2v3a1 1 0 0 0 1 1h3" stroke="#9CA3AF" stroke-width="1.3" />
               </svg>
               <div class="analysis__history-text">
                 <span class="analysis__history-title">
                   {{ analysis.query }}
                 </span>
                 <div class="analysis__history-meta">
-                  <span class="analysis__history-status" [class]="deepAnalysisStatusClass(analysis.status)">
+                  <span
+                    class="analysis__history-status"
+                    [class]="deepAnalysisStatusClass(analysis.status)"
+                  >
                     {{ deepAnalysisStatusLabel(analysis.status) }}
                   </span>
                   <span class="analysis__history-time">
@@ -116,13 +222,18 @@
                   </span>
                 </div>
               </div>
-              <button type="button"
-                      class="analysis__history-delete-btn"
-                      [attr.aria-label]="'analysis.deepAnalysisDeleteConfirm' | translate"
-                      (click)="deleteDeepAnalysis($event, analysis.id)">
+              <button
+                type="button"
+                class="analysis__history-delete-btn"
+                [attr.aria-label]="'analysis.deepAnalysisDeleteConfirm' | translate"
+                (click)="deleteDeepAnalysis($event, analysis.id)"
+              >
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M5 2V1h6v1h4v1.5H1V2h4ZM3 5h10l-.8 9.4a1 1 0 0 1-1 .6H4.8a1 1 0 0 1-1-.6L3 5Z"
-                        stroke="currentColor" stroke-width="1.3"/>
+                  <path
+                    d="M5 2V1h6v1h4v1.5H1V2h4ZM3 5h10l-.8 9.4a1 1 0 0 1-1 .6H4.8a1 1 0 0 1-1-.6L3 5Z"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                  />
                 </svg>
               </button>
             </li>
@@ -139,7 +250,11 @@
       <div class="analysis__stats">
         <div class="analysis__stat">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M2 3C2 2.44772 2.44772 2 3 2H5.58579C5.851 2 6.10536 2.10536 6.29289 2.29289L7.70711 3.70711C7.89464 3.89464 8.149 4 8.41421 4H13C13.5523 4 14 4.44772 14 5V13C14 13.5523 13.5523 14 13 14H3C2.44772 14 2 13.5523 2 13V3Z" stroke="#6B7280" stroke-width="1.5"/>
+            <path
+              d="M2 3C2 2.44772 2.44772 2 3 2H5.58579C5.851 2 6.10536 2.10536 6.29289 2.29289L7.70711 3.70711C7.89464 3.89464 8.149 4 8.41421 4H13C13.5523 4 14 4.44772 14 5V13C14 13.5523 13.5523 14 13 14H3C2.44772 14 2 13.5523 2 13V3Z"
+              stroke="#6B7280"
+              stroke-width="1.5"
+            />
           </svg>
           <span class="analysis__stat-label">{{ 'analysis.files' | translate }}</span>
           <span class="analysis__stat-value">{{ fileCount() }}</span>
@@ -148,7 +263,12 @@
         @if (!isZipUpload()) {
           <div class="analysis__stat">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M5 3V13M11 3V13M5 8H11" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+              <path
+                d="M5 3V13M11 3V13M5 8H11"
+                stroke="#6B7280"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
             </svg>
             <span class="analysis__stat-label">{{ 'analysis.branches' | translate }}</span>
             <span class="analysis__stat-value">{{ branchCount() }}</span>
@@ -156,9 +276,14 @@
 
           <div class="analysis__stat">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="5.5" cy="5" r="2.5" stroke="#6B7280" stroke-width="1.5"/>
-              <circle cx="10.5" cy="5" r="2.5" stroke="#6B7280" stroke-width="1.5"/>
-              <path d="M1 14C1 11.5 3 10 5.5 10C6.5 10 7.5 10.3 8 10.8C8.5 10.3 9.5 10 10.5 10C13 10 15 11.5 15 14" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="5.5" cy="5" r="2.5" stroke="#6B7280" stroke-width="1.5" />
+              <circle cx="10.5" cy="5" r="2.5" stroke="#6B7280" stroke-width="1.5" />
+              <path
+                d="M1 14C1 11.5 3 10 5.5 10C6.5 10 7.5 10.3 8 10.8C8.5 10.3 9.5 10 10.5 10C13 10 15 11.5 15 14"
+                stroke="#6B7280"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
             </svg>
             <span class="analysis__stat-label">{{ 'analysis.contributors' | translate }}</span>
             <span class="analysis__stat-value">{{ contributorCount() }}</span>
@@ -166,7 +291,11 @@
         }
       </div>
 
-      <div class="analysis__role-toggle" role="group" [attr.aria-label]="'analysis.selectRole' | translate">
+      <div
+        class="analysis__role-toggle"
+        role="group"
+        [attr.aria-label]="'analysis.selectRole' | translate"
+      >
         <button
           type="button"
           class="analysis__role-btn"
@@ -175,7 +304,13 @@
           [attr.aria-pressed]="activeRole() === 'Developer'"
         >
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M4 6L8 2L12 6M4 10L8 14L12 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path
+              d="M4 6L8 2L12 6M4 10L8 14L12 10"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
           </svg>
           {{ 'analysis.developer' | translate }}
         </button>
@@ -187,12 +322,26 @@
             aria-disabled="true"
           >
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <rect x="2" y="4" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M5 4V3C5 1.89543 5.89543 1 7 1H9C10.1046 1 11 1.89543 11 3V4" stroke="currentColor" stroke-width="1.5"/>
+              <rect
+                x="2"
+                y="4"
+                width="12"
+                height="10"
+                rx="1"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <path
+                d="M5 4V3C5 1.89543 5.89543 1 7 1H9C10.1046 1 11 1.89543 11 3V4"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
             </svg>
             {{ 'analysis.business' | translate }}
           </button>
-          <span class="analysis__role-tooltip" aria-hidden="true">{{ 'analysis.comingSoon' | translate }}</span>
+          <span class="analysis__role-tooltip" aria-hidden="true">{{
+            'analysis.comingSoon' | translate
+          }}</span>
         </span>
       </div>
     </div>
@@ -205,10 +354,27 @@
         (retry)="retryDeepAnalysis($event)"
       />
     } @else if (isChatOpen()) {
-      <div class="analysis__chat" role="log" [attr.aria-label]="'analysis.chatConversation' | translate">
+      <div
+        class="analysis__chat"
+        role="log"
+        [attr.aria-label]="'analysis.chatConversation' | translate"
+      >
         <div class="analysis__chat-header">
-          <svg class="analysis__chat-sparkle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 2L13.09 8.26L18 6L14.74 10.91L21 12L14.74 13.09L18 18L13.09 15.74L12 22L10.91 15.74L6 18L9.26 13.09L3 12L9.26 10.91L6 6L10.91 8.26L12 2Z" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg
+            class="analysis__chat-sparkle"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2L13.09 8.26L18 6L14.74 10.91L21 12L14.74 13.09L18 18L13.09 15.74L12 22L10.91 15.74L6 18L9.26 13.09L3 12L9.26 10.91L6 6L10.91 8.26L12 2Z"
+              stroke="#6366f1"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
           </svg>
           <h1 class="analysis__chat-title">{{ 'analysis.codeAssistant' | translate }}</h1>
         </div>
@@ -218,262 +384,546 @@
             <ui-spinner size="large" [ariaLabel]="'common.loading' | translate"></ui-spinner>
           </div>
         } @else {
-        <div class="analysis__chat-messages" #messagesContainer>
-          @if (hasMoreMessages()) {
-            <div class="analysis__chat-load-older" #topSentinel aria-live="polite">
-              @if (loadingOlderMessages()) {
-                <ui-spinner size="small" [ariaLabel]="'analysis.loadingOlderMessages' | translate"></ui-spinner>
-              }
-            </div>
-          }
-          @for (msg of chatMessages(); track msg.key) {
-            <div class="analysis__chat-row" [class.analysis__chat-row--user]="isUserRole(msg.role)">
-              @if (isAssistantRole(msg.role)) {
-                <div class="analysis__chat-avatar" aria-hidden="true">
-                  <span class="analysis__chat-avatar-label">A*</span>
-                </div>
-              }
-              <div class="analysis__chat-bubble" [class.analysis__chat-bubble--user]="isUserRole(msg.role)">
-                @if (msg.context; as ctx) {
-                  <div class="analysis__chat-context-inline">
-                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                      <path d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                    <span>{{ ctx.fileName }} &rsaquo; {{ ctx.nodeLabel }}</span>
-                  </div>
+          <div class="analysis__chat-messages" #messagesContainer>
+            @if (hasMoreMessages()) {
+              <div class="analysis__chat-load-older" #topSentinel aria-live="polite">
+                @if (loadingOlderMessages()) {
+                  <ui-spinner
+                    size="small"
+                    [ariaLabel]="'analysis.loadingOlderMessages' | translate"
+                  ></ui-spinner>
                 }
-                @if (isStreaming() && $last && isAssistantRole(msg.role)) {
-                  @if (streamSegments().length === 0 && !msg.content) {
-                    <div class="analysis__chat-tool-indicator" role="status">
-                      <svg class="analysis__chat-tool-spinner" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                        <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-dasharray="32.5 8" stroke-linecap="round"/>
-                      </svg>
-                      <span>{{ 'analysis.thinking' | translate }}</span>
-                    </div>
-                  }
-                  @for (seg of streamSegments(); track $index) {
-                    @if (seg.type === 'text' && seg.content) {
-                      <!-- No `appMermaid` here: the directive renders a diagram once and
-                           marks the node done, so a half-streamed source would be stuck as
-                           an error. Diagrams are drawn on the finished message below. -->
-                      <div class="markdown-body" [innerHTML]="seg.content | markdownStream"></div>
-                    } @else if (seg.type === 'tool') {
-                      <div class="analysis__chat-tool-indicator" role="status">
-                        @if (seg.toolStatus === 'success') {
-                          <svg class="analysis__chat-tool-status-icon analysis__chat-tool-status-icon--success" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
-                            <path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                          </svg>
-                        } @else if (seg.toolStatus === 'error') {
-                          <svg class="analysis__chat-tool-status-icon analysis__chat-tool-status-icon--error" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
-                            <path d="M5.5 5.5L10.5 10.5M10.5 5.5L5.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                          </svg>
-                        } @else {
-                          <svg class="analysis__chat-tool-spinner" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-dasharray="32.5 8" stroke-linecap="round"/>
-                          </svg>
-                        }
-                        <span>{{ 'analysis.usingTool' | translate: { tool: seg.content } }}</span>
-                      </div>
-                    }
-                  }
-                  @if (hasActiveTool()) {
-                    <div class="analysis__chat-tool-indicator" role="status">
-                      <svg class="analysis__chat-tool-spinner" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                        <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-dasharray="32.5 8" stroke-linecap="round"/>
-                      </svg>
-                    </div>
-                  } @else if (msg.content) {
-                    <span class="analysis__chat-cursor" aria-hidden="true"></span>
-                  }
-                } @else {
-                  @if (msg.reasoning && msg.reasoning.length > 0) {
-                    <div class="analysis__chat-reasoning-wrapper">
-                      <button
-                        type="button"
-                        class="analysis__chat-reasoning-toggle"
-                        [attr.aria-expanded]="isReasoningExpanded(msg.key)"
-                        (click)="toggleReasoning(msg.key)"
-                      >
-                        <svg
-                          class="analysis__chat-reasoning-chevron"
-                          [class.analysis__chat-reasoning-chevron--open]="isReasoningExpanded(msg.key)"
-                          width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"
-                        >
-                          <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        @if (isReasoningExpanded(msg.key)) {
-                          {{ 'analysis.hideReasoning' | translate }}
-                        } @else {
-                          {{ 'analysis.showReasoning' | translate }}
-                        }
-                      </button>
-                      @if (isReasoningExpanded(msg.key)) {
-                        <div class="analysis__chat-reasoning">
-                          @for (seg of msg.reasoning; track $index) {
-                            @if (seg.type === 'text' && seg.content) {
-                              <div class="analysis__chat-reasoning-segment" [innerHTML]="seg.content | markdown"></div>
-                            } @else if (seg.type === 'tool') {
-                              <div class="analysis__chat-reasoning-tool"
-                                   [class.analysis__chat-reasoning-tool--success]="seg.toolStatus === 'success'"
-                                   [class.analysis__chat-reasoning-tool--error]="seg.toolStatus === 'error'">
-                                @if (seg.toolStatus === 'success') {
-                                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/>
-                                    <path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-                                  </svg>
-                                } @else if (seg.toolStatus === 'error') {
-                                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/>
-                                    <path d="M5.5 5.5L10.5 10.5M10.5 5.5L5.5 10.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-                                  </svg>
-                                } @else {
-                                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                    <path d="M6.86 1.45a1.2 1.2 0 0 1 2.28 0l.26.8a1.2 1.2 0 0 0 1.48.74l.8-.26a1.2 1.2 0 0 1 1.61 1.61l-.26.8a1.2 1.2 0 0 0 .74 1.48l.8.26a1.2 1.2 0 0 1 0 2.28l-.8.26a1.2 1.2 0 0 0-.74 1.48l.26.8a1.2 1.2 0 0 1-1.61 1.61l-.8-.26a1.2 1.2 0 0 0-1.48.74l-.26.8a1.2 1.2 0 0 1-2.28 0l-.26-.8a1.2 1.2 0 0 0-1.48-.74l-.8.26a1.2 1.2 0 0 1-1.61-1.61l.26-.8a1.2 1.2 0 0 0-.74-1.48l-.8-.26a1.2 1.2 0 0 1 0-2.28l.8-.26a1.2 1.2 0 0 0 .74-1.48l-.26-.8A1.2 1.2 0 0 1 4.32 1.93l.8.26a1.2 1.2 0 0 0 1.48-.74l.26-.8Z" stroke="currentColor" stroke-width="1.2"/>
-                                    <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.2"/>
-                                  </svg>
-                                }
-                                <span>{{ seg.content }}</span>
-                              </div>
-                            }
-                          }
-                        </div>
-                      }
-                    </div>
-                  }
-                  <div
-                    class="markdown-body"
-                    [innerHTML]="msg.content | markdown"
-                    [appMermaid]="msg.content | markdown"
-                    [appFileRefs]="msg.content"
-                    [fileIndex]="fileIndex()"
-                    (fileRefClick)="openFileFromPath($event)"
-                  ></div>
-                }
-              </div>
-            </div>
-            @if (isAssistantRole(msg.role) && msg.sources?.length) {
-              <div class="analysis__chat-sources">
-                <span class="analysis__chat-sources-label">{{ 'analysis.sources' | translate }}</span>
-                <ul class="analysis__chat-sources-list">
-                  @for (source of visibleSources(msg); track sourceKey(source)) {
-                    <li>
-                      <button
-                        type="button"
-                        class="analysis__chat-source"
-                        [class.analysis__chat-source--graph]="isGraphSource(source)"
-                        [attr.aria-label]="sourceAriaLabel(source)"
-                        [title]="source.path"
-                        (click)="openSource(source)"
-                      >
-                        @if (isGraphSource(source)) {
-                          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <circle cx="3.5" cy="8" r="2" stroke="currentColor" stroke-width="1.2"/>
-                            <circle cx="12.5" cy="4" r="2" stroke="currentColor" stroke-width="1.2"/>
-                            <circle cx="12.5" cy="12" r="2" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M5.3 7.1 10.7 4.6M5.3 8.9l5.4 2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-                          </svg>
-                          <span class="analysis__chat-source-badge">{{ sourceBadge(source) }}</span>
-                        } @else {
-                          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <path d="M9 1.5H4.5A1.5 1.5 0 0 0 3 3v10a1.5 1.5 0 0 0 1.5 1.5h7A1.5 1.5 0 0 0 13 13V5.5L9 1.5Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-                            <path d="M9 1.5V5.5H13" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-                          </svg>
-                        }
-                        <span class="analysis__chat-source-name">{{ sourceLabel(source) }}</span>
-                      </button>
-                    </li>
-                  }
-                  @if (hiddenSourceCount(msg) > 0) {
-                    <li>
-                      <button
-                        type="button"
-                        class="analysis__chat-source analysis__chat-source--more"
-                        [attr.aria-expanded]="isSourcesExpanded(msg.key)"
-                        (click)="toggleSources(msg.key)"
-                      >
-                        @if (isSourcesExpanded(msg.key)) {
-                          {{ 'analysis.collapseSources' | translate }}
-                        } @else {
-                          {{ 'analysis.moreSources' | translate: { count: hiddenSourceCount(msg) } }}
-                        }
-                      </button>
-                    </li>
-                  }
-                </ul>
               </div>
             }
-            @if (isAssistantRole(msg.role)) {
-              <div class="analysis__chat-actions">
-                @if (msg.variantCount && msg.variantCount > 1) {
-                  <div
-                    class="analysis__chat-pager"
-                    role="group"
-                    [attr.aria-label]="'analysis.variantPagerLabel' | translate"
-                  >
-                    <button
-                      type="button"
-                      class="analysis__chat-action-btn"
-                      [attr.aria-label]="'analysis.previousVariant' | translate"
-                      [disabled]="!msg.prevVariantId || isStreaming() || isSwitchingVariant()"
-                      (click)="switchVariant(msg.prevVariantId)"
-                    >
-                      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                        <path d="M10 4L6 8L10 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-                      </svg>
-                    </button>
-                    <span
-                      class="analysis__chat-pager-count"
-                      aria-live="polite"
-                      [attr.aria-label]="'analysis.variantPosition' | translate: { index: msg.variantIndex, count: msg.variantCount }"
-                    >{{ msg.variantIndex }}/{{ msg.variantCount }}</span>
-                    <button
-                      type="button"
-                      class="analysis__chat-action-btn"
-                      [attr.aria-label]="'analysis.nextVariant' | translate"
-                      [disabled]="!msg.nextVariantId || isStreaming() || isSwitchingVariant()"
-                      (click)="switchVariant(msg.nextVariantId)"
-                    >
-                      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                        <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-                      </svg>
-                    </button>
+            @for (msg of chatMessages(); track msg.key) {
+              <div
+                class="analysis__chat-row"
+                [class.analysis__chat-row--user]="isUserRole(msg.role)"
+              >
+                @if (isAssistantRole(msg.role)) {
+                  <div class="analysis__chat-avatar" aria-hidden="true">
+                    <span class="analysis__chat-avatar-label">A*</span>
                   </div>
                 }
-                <button
-                  type="button"
-                  class="analysis__chat-action-btn"
-                  [attr.aria-label]="'analysis.copyMessage' | translate"
-                  (click)="copyMessage(msg)"
+                <div
+                  class="analysis__chat-bubble"
+                  [class.analysis__chat-bubble--user]="isUserRole(msg.role)"
                 >
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <rect x="5" y="5" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
-                    <path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.3"/>
-                  </svg>
-                </button>
-                @if ($last && msg.id) {
+                  @if (msg.context; as ctx) {
+                    <div class="analysis__chat-context-inline">
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                      <span>{{ ctx.fileName }} &rsaquo; {{ ctx.nodeLabel }}</span>
+                    </div>
+                  }
+                  @if (isStreaming() && $last && isAssistantRole(msg.role)) {
+                    @if (streamSegments().length === 0 && !msg.content) {
+                      <div class="analysis__chat-tool-indicator" role="status">
+                        <svg
+                          class="analysis__chat-tool-spinner"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <circle
+                            cx="8"
+                            cy="8"
+                            r="6.5"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-dasharray="32.5 8"
+                            stroke-linecap="round"
+                          />
+                        </svg>
+                        <span>{{ 'analysis.thinking' | translate }}</span>
+                      </div>
+                    }
+                    @for (seg of streamSegments(); track $index) {
+                      @if (seg.type === 'text' && seg.content) {
+                        <!-- No `appMermaid` here: the directive renders a diagram once and
+                           marks the node done, so a half-streamed source would be stuck as
+                           an error. Diagrams are drawn on the finished message below. -->
+                        <div class="markdown-body" [innerHTML]="seg.content | markdownStream"></div>
+                      } @else if (seg.type === 'tool') {
+                        <div class="analysis__chat-tool-indicator" role="status">
+                          @if (seg.toolStatus === 'success') {
+                            <svg
+                              class="analysis__chat-tool-status-icon analysis__chat-tool-status-icon--success"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <circle
+                                cx="8"
+                                cy="8"
+                                r="7"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                              />
+                              <path
+                                d="M5 8L7 10L11 6"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          } @else if (seg.toolStatus === 'error') {
+                            <svg
+                              class="analysis__chat-tool-status-icon analysis__chat-tool-status-icon--error"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <circle
+                                cx="8"
+                                cy="8"
+                                r="7"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                              />
+                              <path
+                                d="M5.5 5.5L10.5 10.5M10.5 5.5L5.5 10.5"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                              />
+                            </svg>
+                          } @else {
+                            <svg
+                              class="analysis__chat-tool-spinner"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <circle
+                                cx="8"
+                                cy="8"
+                                r="6.5"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-dasharray="32.5 8"
+                                stroke-linecap="round"
+                              />
+                            </svg>
+                          }
+                          <span>{{ 'analysis.usingTool' | translate: { tool: seg.content } }}</span>
+                        </div>
+                      }
+                    }
+                    @if (hasActiveTool()) {
+                      <div class="analysis__chat-tool-indicator" role="status">
+                        <svg
+                          class="analysis__chat-tool-spinner"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <circle
+                            cx="8"
+                            cy="8"
+                            r="6.5"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-dasharray="32.5 8"
+                            stroke-linecap="round"
+                          />
+                        </svg>
+                      </div>
+                    } @else if (msg.content) {
+                      <span class="analysis__chat-cursor" aria-hidden="true"></span>
+                    }
+                  } @else {
+                    @if (msg.reasoning && msg.reasoning.length > 0) {
+                      <div class="analysis__chat-reasoning-wrapper">
+                        <button
+                          type="button"
+                          class="analysis__chat-reasoning-toggle"
+                          [attr.aria-expanded]="isReasoningExpanded(msg.key)"
+                          (click)="toggleReasoning(msg.key)"
+                        >
+                          <svg
+                            class="analysis__chat-reasoning-chevron"
+                            [class.analysis__chat-reasoning-chevron--open]="
+                              isReasoningExpanded(msg.key)
+                            "
+                            width="14"
+                            height="14"
+                            viewBox="0 0 16 16"
+                            fill="none"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M6 4L10 8L6 12"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                          @if (isReasoningExpanded(msg.key)) {
+                            {{ 'analysis.hideReasoning' | translate }}
+                          } @else {
+                            {{ 'analysis.showReasoning' | translate }}
+                          }
+                        </button>
+                        @if (isReasoningExpanded(msg.key)) {
+                          <div class="analysis__chat-reasoning">
+                            @for (seg of msg.reasoning; track $index) {
+                              @if (seg.type === 'text' && seg.content) {
+                                <div
+                                  class="analysis__chat-reasoning-segment"
+                                  [innerHTML]="seg.content | markdown"
+                                ></div>
+                              } @else if (seg.type === 'tool') {
+                                <div
+                                  class="analysis__chat-reasoning-tool"
+                                  [class.analysis__chat-reasoning-tool--success]="
+                                    seg.toolStatus === 'success'
+                                  "
+                                  [class.analysis__chat-reasoning-tool--error]="
+                                    seg.toolStatus === 'error'
+                                  "
+                                >
+                                  @if (seg.toolStatus === 'success') {
+                                    <svg
+                                      width="14"
+                                      height="14"
+                                      viewBox="0 0 16 16"
+                                      fill="none"
+                                      aria-hidden="true"
+                                    >
+                                      <circle
+                                        cx="8"
+                                        cy="8"
+                                        r="7"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                      />
+                                      <path
+                                        d="M5 8L7 10L11 6"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                      />
+                                    </svg>
+                                  } @else if (seg.toolStatus === 'error') {
+                                    <svg
+                                      width="14"
+                                      height="14"
+                                      viewBox="0 0 16 16"
+                                      fill="none"
+                                      aria-hidden="true"
+                                    >
+                                      <circle
+                                        cx="8"
+                                        cy="8"
+                                        r="7"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                      />
+                                      <path
+                                        d="M5.5 5.5L10.5 10.5M10.5 5.5L5.5 10.5"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                        stroke-linecap="round"
+                                      />
+                                    </svg>
+                                  } @else {
+                                    <svg
+                                      width="14"
+                                      height="14"
+                                      viewBox="0 0 16 16"
+                                      fill="none"
+                                      aria-hidden="true"
+                                    >
+                                      <path
+                                        d="M6.86 1.45a1.2 1.2 0 0 1 2.28 0l.26.8a1.2 1.2 0 0 0 1.48.74l.8-.26a1.2 1.2 0 0 1 1.61 1.61l-.26.8a1.2 1.2 0 0 0 .74 1.48l.8.26a1.2 1.2 0 0 1 0 2.28l-.8.26a1.2 1.2 0 0 0-.74 1.48l.26.8a1.2 1.2 0 0 1-1.61 1.61l-.8-.26a1.2 1.2 0 0 0-1.48.74l-.26.8a1.2 1.2 0 0 1-2.28 0l-.26-.8a1.2 1.2 0 0 0-1.48-.74l-.8.26a1.2 1.2 0 0 1-1.61-1.61l.26-.8a1.2 1.2 0 0 0-.74-1.48l-.8-.26a1.2 1.2 0 0 1 0-2.28l.8-.26a1.2 1.2 0 0 0 .74-1.48l-.26-.8A1.2 1.2 0 0 1 4.32 1.93l.8.26a1.2 1.2 0 0 0 1.48-.74l.26-.8Z"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                      />
+                                      <circle
+                                        cx="8"
+                                        cy="8"
+                                        r="2.5"
+                                        stroke="currentColor"
+                                        stroke-width="1.2"
+                                      />
+                                    </svg>
+                                  }
+                                  <span>{{ seg.content }}</span>
+                                </div>
+                              }
+                            }
+                          </div>
+                        }
+                      </div>
+                    }
+                    <div
+                      class="markdown-body"
+                      [innerHTML]="msg.content | markdown"
+                      [appMermaid]="msg.content | markdown"
+                      [appFileRefs]="msg.content"
+                      [fileIndex]="fileIndex()"
+                      (fileRefClick)="openFileFromPath($event)"
+                    ></div>
+                  }
+                </div>
+              </div>
+              @if (isAssistantRole(msg.role) && msg.sources?.length) {
+                <div class="analysis__chat-sources">
+                  <span class="analysis__chat-sources-label">{{
+                    'analysis.sources' | translate
+                  }}</span>
+                  <ul class="analysis__chat-sources-list">
+                    @for (source of visibleSources(msg); track sourceKey(source)) {
+                      <li>
+                        <button
+                          type="button"
+                          class="analysis__chat-source"
+                          [class.analysis__chat-source--graph]="isGraphSource(source)"
+                          [attr.aria-label]="sourceAriaLabel(source)"
+                          [title]="source.path"
+                          (click)="openSource(source)"
+                        >
+                          @if (isGraphSource(source)) {
+                            <svg
+                              width="13"
+                              height="13"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <circle
+                                cx="3.5"
+                                cy="8"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                              />
+                              <circle
+                                cx="12.5"
+                                cy="4"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                              />
+                              <circle
+                                cx="12.5"
+                                cy="12"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                              />
+                              <path
+                                d="M5.3 7.1 10.7 4.6M5.3 8.9l5.4 2.5"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                                stroke-linecap="round"
+                              />
+                            </svg>
+                            <span class="analysis__chat-source-badge">{{
+                              sourceBadge(source)
+                            }}</span>
+                          } @else {
+                            <svg
+                              width="13"
+                              height="13"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <path
+                                d="M9 1.5H4.5A1.5 1.5 0 0 0 3 3v10a1.5 1.5 0 0 0 1.5 1.5h7A1.5 1.5 0 0 0 13 13V5.5L9 1.5Z"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M9 1.5V5.5H13"
+                                stroke="currentColor"
+                                stroke-width="1.2"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          }
+                          <span class="analysis__chat-source-name">{{ sourceLabel(source) }}</span>
+                        </button>
+                      </li>
+                    }
+                    @if (hiddenSourceCount(msg) > 0) {
+                      <li>
+                        <button
+                          type="button"
+                          class="analysis__chat-source analysis__chat-source--more"
+                          [attr.aria-expanded]="isSourcesExpanded(msg.key)"
+                          (click)="toggleSources(msg.key)"
+                        >
+                          @if (isSourcesExpanded(msg.key)) {
+                            {{ 'analysis.collapseSources' | translate }}
+                          } @else {
+                            {{
+                              'analysis.moreSources' | translate: { count: hiddenSourceCount(msg) }
+                            }}
+                          }
+                        </button>
+                      </li>
+                    }
+                  </ul>
+                </div>
+              }
+              @if (isAssistantRole(msg.role)) {
+                <div class="analysis__chat-actions">
+                  @if (msg.variantCount && msg.variantCount > 1) {
+                    <div
+                      class="analysis__chat-pager"
+                      role="group"
+                      [attr.aria-label]="'analysis.variantPagerLabel' | translate"
+                    >
+                      <button
+                        type="button"
+                        class="analysis__chat-action-btn"
+                        [attr.aria-label]="'analysis.previousVariant' | translate"
+                        [disabled]="!msg.prevVariantId || isStreaming() || isSwitchingVariant()"
+                        (click)="switchVariant(msg.prevVariantId)"
+                      >
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M10 4L6 8L10 12"
+                            stroke="currentColor"
+                            stroke-width="1.3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </button>
+                      <span
+                        class="analysis__chat-pager-count"
+                        aria-live="polite"
+                        [attr.aria-label]="
+                          'analysis.variantPosition'
+                            | translate: { index: msg.variantIndex, count: msg.variantCount }
+                        "
+                        >{{ msg.variantIndex }}/{{ msg.variantCount }}</span
+                      >
+                      <button
+                        type="button"
+                        class="analysis__chat-action-btn"
+                        [attr.aria-label]="'analysis.nextVariant' | translate"
+                        [disabled]="!msg.nextVariantId || isStreaming() || isSwitchingVariant()"
+                        (click)="switchVariant(msg.nextVariantId)"
+                      >
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M6 4L10 8L6 12"
+                            stroke="currentColor"
+                            stroke-width="1.3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  }
                   <button
                     type="button"
                     class="analysis__chat-action-btn"
-                    [attr.aria-label]="'analysis.regenerate' | translate"
-                    [disabled]="isStreaming() || isRetrying() || isSwitchingVariant()"
-                    (click)="retry(msg)"
+                    [attr.aria-label]="'analysis.copyMessage' | translate"
+                    (click)="copyMessage(msg)"
                   >
                     <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                      <path d="M13 8a5 5 0 1 1-1.46-3.54" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-                      <path d="M13 2.5V5.5H10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                      <rect
+                        x="5"
+                        y="5"
+                        width="9"
+                        height="9"
+                        rx="1.5"
+                        stroke="currentColor"
+                        stroke-width="1.3"
+                      />
+                      <path
+                        d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"
+                        stroke="currentColor"
+                        stroke-width="1.3"
+                      />
                     </svg>
                   </button>
-                }
-              </div>
+                  @if ($last && msg.id) {
+                    <button
+                      type="button"
+                      class="analysis__chat-action-btn"
+                      [attr.aria-label]="'analysis.regenerate' | translate"
+                      [disabled]="isStreaming() || isRetrying() || isSwitchingVariant()"
+                      (click)="retry(msg)"
+                    >
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M13 8a5 5 0 1 1-1.46-3.54"
+                          stroke="currentColor"
+                          stroke-width="1.3"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M13 2.5V5.5H10"
+                          stroke="currentColor"
+                          stroke-width="1.3"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </button>
+                  }
+                </div>
+              }
+              <span
+                class="analysis__chat-time"
+                [class.analysis__chat-time--user]="isUserRole(msg.role)"
+                >{{ msg.timestamp | date: 'h:mm:ss a' }}</span
+              >
             }
-            <span
-              class="analysis__chat-time"
-              [class.analysis__chat-time--user]="isUserRole(msg.role)"
-            >{{ msg.timestamp | date:'h:mm:ss a' }}</span>
-          }
-        </div>
+          </div>
         }
 
         @if (retryFailed()) {
@@ -484,7 +934,9 @@
 
         <div class="analysis__chat-footer">
           <div class="analysis__chat-suggestions">
-            <span class="analysis__chat-suggestions-label">{{ 'analysis.suggestedQuestions' | translate }}</span>
+            <span class="analysis__chat-suggestions-label">{{
+              'analysis.suggestedQuestions' | translate
+            }}</span>
             <div class="analysis__chat-chips">
               @for (q of chatSuggestions(); track q) {
                 <button
@@ -494,7 +946,13 @@
                   (click)="onSuggestionClick(q)"
                 >
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 2L13.09 8.26L18 6L14.74 10.91L21 12L14.74 13.09L18 18L13.09 15.74L12 22L10.91 15.74L6 18L9.26 13.09L3 12L9.26 10.91L6 6L10.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path
+                      d="M12 2L13.09 8.26L18 6L14.74 10.91L21 12L14.74 13.09L18 18L13.09 15.74L12 22L10.91 15.74L6 18L9.26 13.09L3 12L9.26 10.91L6 6L10.91 8.26L12 2Z"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
                   </svg>
                   {{ q }}
                 </button>
@@ -505,9 +963,17 @@
           @if (chatContext(); as ctx) {
             <div class="analysis__chat-context-tag">
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path
+                  d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
-              <span class="analysis__chat-context-label">{{ ctx.fileName }} &rsaquo; {{ ctx.nodeLabel }}</span>
+              <span class="analysis__chat-context-label"
+                >{{ ctx.fileName }} &rsaquo; {{ ctx.nodeLabel }}</span
+              >
               <button
                 type="button"
                 class="analysis__chat-context-remove"
@@ -515,7 +981,12 @@
                 (click)="clearChatContext()"
               >
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M10.5 3.5L3.5 10.5M3.5 3.5l7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path
+                    d="M10.5 3.5L3.5 10.5M3.5 3.5l7 7"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
                 </svg>
               </button>
             </div>
@@ -532,8 +1003,12 @@
                   (click)="toggleToolsMenu()"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M6.86 1.45a1.2 1.2 0 0 1 2.28 0l.26.8a1.2 1.2 0 0 0 1.48.74l.8-.26a1.2 1.2 0 0 1 1.61 1.61l-.26.8a1.2 1.2 0 0 0 .74 1.48l.8.26a1.2 1.2 0 0 1 0 2.28l-.8.26a1.2 1.2 0 0 0-.74 1.48l.26.8a1.2 1.2 0 0 1-1.61 1.61l-.8-.26a1.2 1.2 0 0 0-1.48.74l-.26.8a1.2 1.2 0 0 1-2.28 0l-.26-.8a1.2 1.2 0 0 0-1.48-.74l-.8.26a1.2 1.2 0 0 1-1.61-1.61l.26-.8a1.2 1.2 0 0 0-.74-1.48l-.8-.26a1.2 1.2 0 0 1 0-2.28l.8-.26a1.2 1.2 0 0 0 .74-1.48l-.26-.8A1.2 1.2 0 0 1 4.32 1.93l.8.26a1.2 1.2 0 0 0 1.48-.74l.26-.8Z" stroke="currentColor" stroke-width="1.2"/>
-                    <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.2"/>
+                    <path
+                      d="M6.86 1.45a1.2 1.2 0 0 1 2.28 0l.26.8a1.2 1.2 0 0 0 1.48.74l.8-.26a1.2 1.2 0 0 1 1.61 1.61l-.26.8a1.2 1.2 0 0 0 .74 1.48l.8.26a1.2 1.2 0 0 1 0 2.28l-.8.26a1.2 1.2 0 0 0-.74 1.48l.26.8a1.2 1.2 0 0 1-1.61 1.61l-.8-.26a1.2 1.2 0 0 0-1.48.74l-.26.8a1.2 1.2 0 0 1-2.28 0l-.26-.8a1.2 1.2 0 0 0-1.48-.74l-.8.26a1.2 1.2 0 0 1-1.61-1.61l.26-.8a1.2 1.2 0 0 0-.74-1.48l-.8-.26a1.2 1.2 0 0 1 0-2.28l.8-.26a1.2 1.2 0 0 0 .74-1.48l-.26-.8A1.2 1.2 0 0 1 4.32 1.93l.8.26a1.2 1.2 0 0 0 1.48-.74l.26-.8Z"
+                      stroke="currentColor"
+                      stroke-width="1.2"
+                    />
+                    <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.2" />
                   </svg>
                   {{ 'analysis.tools' | translate }}
                 </button>
@@ -554,8 +1029,20 @@
                       role="menuitem"
                       (click)="openGraphFromToolsMenu()"
                     >
-                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                        <path d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M4 4L8 2L12 4M4 12L8 14L12 12M4 4V12M12 4V12M8 2V14"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
                       </svg>
                       {{ 'analysis.browseGraph' | translate }}
                     </button>
@@ -564,8 +1051,21 @@
               </div>
               <button type="button" class="analysis__chat-toolbar-btn" aria-label="Lock">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <rect x="3" y="7" width="10" height="7" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
-                  <path d="M5 7V5a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                  <rect
+                    x="3"
+                    y="7"
+                    width="10"
+                    height="7"
+                    rx="1.5"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                  />
+                  <path
+                    d="M5 7V5a3 3 0 0 1 6 0v2"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                    stroke-linecap="round"
+                  />
                 </svg>
               </button>
             </div>
@@ -585,7 +1085,13 @@
               (click)="sendMessage()"
             >
               <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M10 16V4M10 4L5 9M10 4L15 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path
+                  d="M10 16V4M10 4L5 9M10 4L15 9"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
             </button>
           </div>
@@ -599,16 +1105,35 @@
         <div class="analysis__cta-group">
           <button type="button" class="analysis__cta" (click)="openGraph()">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M7 2L3 10H8L7 18L17 8H11L13 2H7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path
+                d="M7 2L3 10H8L7 18L17 8H11L13 2H7Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
             {{ 'analysis.exploreGraph' | translate }}
             <span aria-hidden="true">&#8594;</span>
           </button>
-          <button type="button" class="analysis__cta analysis__cta--secondary" (click)="openDeepAnalysisDialog()">
+          <button
+            type="button"
+            class="analysis__cta analysis__cta--secondary"
+            (click)="openDeepAnalysisDialog()"
+          >
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M6 2h5.586a1 1 0 0 1 .707.293l3.414 3.414A1 1 0 0 1 16 6.414V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M11 2v4a1 1 0 0 0 1 1h4" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M8 12h5M8 15h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path
+                d="M6 2h5.586a1 1 0 0 1 .707.293l3.414 3.414A1 1 0 0 1 16 6.414V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <path d="M11 2v4a1 1 0 0 0 1 1h4" stroke="currentColor" stroke-width="1.5" />
+              <path
+                d="M8 12h5M8 15h3"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
             </svg>
             {{ 'analysis.deepAnalysis' | translate }}
             <span aria-hidden="true">&#8594;</span>
@@ -621,10 +1146,28 @@
 
         <div class="analysis__suggestions">
           @for (question of suggestions(); track question) {
-            <button type="button" class="analysis__suggestion" (click)="onDefaultSuggestionClick(question)">
+            <button
+              type="button"
+              class="analysis__suggestion"
+              (click)="onDefaultSuggestionClick(question)"
+            >
               <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                <rect x="1" y="1" width="16" height="12" rx="2" stroke="#9CA3AF" stroke-width="1.5"/>
-                <path d="M1 11L5 8L9 11" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect
+                  x="1"
+                  y="1"
+                  width="16"
+                  height="12"
+                  rx="2"
+                  stroke="#9CA3AF"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M1 11L5 8L9 11"
+                  stroke="#9CA3AF"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
               {{ question }}
             </button>
@@ -648,7 +1191,13 @@
             (click)="onCustomQuestionSubmit()"
           >
             <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M10 16V4M10 4L5 9M10 4L15 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path
+                d="M10 16V4M10 4L5 9M10 4L15 9"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
           </button>
         </div>

@@ -16,6 +16,7 @@
     "empty": "No projects found.",
     "searchPlaceholder": "Type your search",
     "filesPlaceholder": "files",
+    "expires": "Expires",
     "stale": "Outdated",
     "staleHint": "A newer analyzer is available. Open the project to relaunch it."
   },
@@ -79,7 +80,11 @@
   "project": {
     "startAnalysis": "Start Analysis",
     "files": "Files",
-    "lastEdit": "Last Edit",
+    "addedAt": "Added",
+    "lastAnalysis": "Last analysis",
+    "expires": "Expires",
+    "renew": "Extend retention",
+    "renewHint": "Push back this project's expiry date",
     "branches": "Branches",
     "contributors": "Contributors",
     "analysisInProgress": "Analysis in Progress",

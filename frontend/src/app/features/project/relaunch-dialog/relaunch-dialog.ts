@@ -146,7 +146,7 @@ export class RelaunchDialog implements AfterViewInit {
       .relaunchRepo(this.repo().repo_id, this.token().trim() || undefined)
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: (response) => {

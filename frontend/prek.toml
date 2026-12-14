@@ -1,0 +1,90 @@
+# Configuration file for `prek`, a git hook framework written in Rust.
+# See https://prek.j178.dev for more information.
+#:schema https://www.schemastore.org/prek.json
+
+default_stages = ["pre-commit"]
+default_install_hook_types = ["pre-commit"]
+
+[[repos]]
+repo = "local"
+hooks = [
+  {
+    id = "prettier",
+    name = "prettier (formatter)",
+    description = "This hook formats JS/TS, JSON, YAML, CSS/SCSS and HTML files with prettier.",
+    entry = "npx prettier --write --ignore-unknown",
+    language = "system",
+    types_or = [
+      "javascript",
+      "jsx",
+      "ts",
+      "tsx",
+      "json",
+      "yaml",
+      "css",
+      "scss",
+      "html"
+    ]
+  },
+  {
+    id = "eslint",
+    name = "eslint (linter, fixer & security)",
+    description = "This hook checks JS/TS files and Angular templates with eslint.",
+    entry = "npx eslint --fix --no-warn-ignored",
+    language = "system",
+    types_or = [
+      "javascript",
+      "jsx",
+      "ts",
+      "tsx",
+      "html"
+    ]
+  },
+  {
+    id = "ngc",
+    name = "ngc (type-check)",
+    description = "This hook type-checks the app and specs (including templates) with ngc.",
+    entry = "npm run typecheck",
+    language = "system",
+    types_or = [
+      "ts",
+      "tsx",
+      "html"
+    ],
+    pass_filenames = false
+  }
+]
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  {
+    id = "check-added-large-files",
+    name = "prek (builtin large file checker)"
+  },
+  {
+    id = "check-merge-conflict",
+    name = "prek (builtin merge conflict marker checker)"
+  },
+  {
+    id = "check-case-conflict",
+    name = "prek (builtin case conflict checker)"
+  },
+  {
+    id = "check-yaml",
+    name = "prek (builtin yaml syntax checker)"
+  },
+  {
+    id = "check-json",
+    name = "prek (builtin json syntax checker)",
+    exclude = '(^|/)(tsconfig[^/]*|\.vscode/[^/]*)\.json$'
+  },
+  {
+    id = "check-toml",
+    name = "prek (builtin toml syntax checker)"
+  },
+  {
+    id = "detect-private-key",
+    name = "prek (builtin secret detector)"
+  }
+]

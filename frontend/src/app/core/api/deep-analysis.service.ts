@@ -22,15 +22,11 @@ export class DeepAnalysisService {
   }
 
   getAnalysis(id: string): Observable<DeepAnalysisDetail> {
-    return this.http.get<DeepAnalysisDetail>(
-      `/api/v0/deep-analysis/${encodeURIComponent(id)}`
-    );
+    return this.http.get<DeepAnalysisDetail>(`/api/v0/deep-analysis/${encodeURIComponent(id)}`);
   }
 
   deleteAnalysis(id: string): Observable<void> {
-    return this.http.delete<void>(
-      `/api/v0/deep-analysis/${encodeURIComponent(id)}`
-    );
+    return this.http.delete<void>(`/api/v0/deep-analysis/${encodeURIComponent(id)}`);
   }
 
   downloadPdf(id: string): void {

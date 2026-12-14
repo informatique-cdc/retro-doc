@@ -54,9 +54,10 @@ function hasLegacyAstMethod(ast: Record<string, unknown> | null): boolean {
       ? (ast['content'] as Record<string, unknown>)
       : ast;
 
-  const containers = [root['classes'], root['interfaces']]
-    .filter(Array.isArray)
-    .flat() as Record<string, unknown>[];
+  const containers = [root['classes'], root['interfaces']].filter(Array.isArray).flat() as Record<
+    string,
+    unknown
+  >[];
 
   for (const container of containers) {
     const methods = container['methods'];
@@ -184,7 +185,7 @@ export function convertAstToElements(raw: Record<string, unknown>): GraphElement
         for (const field of fields) {
           const fname = (field['name'] as string) ?? '';
           const ftype = simpleName(
-            (field['type_simple'] as string) ?? (field['type_fqn'] as string) ?? ''
+            (field['type_simple'] as string) ?? (field['type_fqn'] as string) ?? '',
           );
           addNode(ftype ? `${fname}: ${ftype}` : fname, 'field', classId);
         }

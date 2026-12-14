@@ -34,6 +34,7 @@ yarn-error.log
 .sass-cache/
 /connect.lock
 /coverage
+/report
 /libpeerconnection.log
 testem.log
 /typings
@@ -43,3 +44,6 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 .yalc
+
+# Easy Auth dev fixture (holds real tokens, never commit)
+/public/.auth/

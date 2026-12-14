@@ -45,7 +45,10 @@ const DROP_AREA_STATE_CLASSES: Record<string, Record<DropzoneTheme, string>> = {
 };
 
 const TEXT_CLASSES = {
-  uploadIcon: { light: 'text-text-tertiary', dark: 'text-text-tertiary' } as Record<DropzoneTheme, string>,
+  uploadIcon: { light: 'text-text-tertiary', dark: 'text-text-tertiary' } as Record<
+    DropzoneTheme,
+    string
+  >,
   instruction: {
     light: 'text-xs leading-relaxed text-text-tertiary text-center mt-[var(--spacing-md)]',
     dark: 'text-xs leading-relaxed text-text-tertiary text-center mt-[var(--spacing-md)]',
@@ -58,7 +61,8 @@ const TEXT_CLASSES = {
     light: 'text-xs text-text-tertiary text-center mt-[var(--spacing-xs)]',
     dark: 'text-xs text-text-tertiary text-center mt-[var(--spacing-xs)]',
   } as Record<DropzoneTheme, string>,
-  error: 'text-xs leading-relaxed text-[var(--color-text-danger)] text-center mt-[var(--spacing-md)]',
+  error:
+    'text-xs leading-relaxed text-[var(--color-text-danger)] text-center mt-[var(--spacing-md)]',
 };
 
 const FILE_ITEM_BASE_CLASSES =
@@ -66,23 +70,35 @@ const FILE_ITEM_BASE_CLASSES =
 
 const FILE_ITEM_STATE_CLASSES: Record<FileStatus, Record<DropzoneTheme, string>> = {
   uploaded: { light: 'bg-background-secondary', dark: 'bg-background-inverse/10' },
-  uploading: { light: 'bg-background-secondary border border-border', dark: 'bg-background-inverse/10 border border-border' },
-  error: { light: 'bg-background-secondary border border-border', dark: 'bg-background-inverse/10 border border-border' },
-  failed: { light: 'bg-background-secondary border border-border', dark: 'bg-background-inverse/10 border border-border' },
+  uploading: {
+    light: 'bg-background-secondary border border-border',
+    dark: 'bg-background-inverse/10 border border-border',
+  },
+  error: {
+    light: 'bg-background-secondary border border-border',
+    dark: 'bg-background-inverse/10 border border-border',
+  },
+  failed: {
+    light: 'bg-background-secondary border border-border',
+    dark: 'bg-background-inverse/10 border border-border',
+  },
 };
 
 const FILE_ELEMENT_CLASSES = {
-  icon: { light: 'text-text-tertiary flex-shrink-0', dark: 'text-text-tertiary flex-shrink-0' } as Record<DropzoneTheme, string>,
+  icon: {
+    light: 'text-text-tertiary flex-shrink-0',
+    dark: 'text-text-tertiary flex-shrink-0',
+  } as Record<DropzoneTheme, string>,
   errorIcon: 'text-[var(--color-text-danger)] flex-shrink-0',
-  name: { light: 'text-sm font-medium text-text-primary truncate', dark: 'text-sm font-medium text-text-inverse truncate' } as Record<
-    DropzoneTheme,
-    string
-  >,
+  name: {
+    light: 'text-sm font-medium text-text-primary truncate',
+    dark: 'text-sm font-medium text-text-inverse truncate',
+  } as Record<DropzoneTheme, string>,
   errorName: 'text-sm font-medium text-[var(--color-text-danger)] underline truncate',
-  size: { light: 'text-xs text-text-tertiary flex-shrink-0', dark: 'text-xs text-text-tertiary flex-shrink-0' } as Record<
-    DropzoneTheme,
-    string
-  >,
+  size: {
+    light: 'text-xs text-text-tertiary flex-shrink-0',
+    dark: 'text-xs text-text-tertiary flex-shrink-0',
+  } as Record<DropzoneTheme, string>,
   actions: 'flex items-center gap-[var(--spacing-xs)] ml-auto flex-shrink-0',
 };
 
@@ -161,9 +177,12 @@ function formatFileSize(bytes: number): string {
             <span class="{{ TEXT.uploadIcon[theme()] }}">
               <ng-container [ngTemplateOutlet]="uploadIcon"></ng-container>
             </span>
-            <span class="{{ TEXT.dragOver[theme()] }} mt-[var(--spacing-xl)]">Déposez votre fichier ici</span>
+            <span class="{{ TEXT.dragOver[theme()] }} mt-[var(--spacing-xl)]"
+              >Déposez votre fichier ici</span
+            >
             <span class="{{ TEXT.dragOverSubtext[theme()] }}"
-              >Nous acceptons les fichiers : {{ acceptedFormats() }}. jusqu'à {{ maxSizeLabel() }}.</span
+              >Nous acceptons les fichiers : {{ acceptedFormats() }}. jusqu'à
+              {{ maxSizeLabel() }}.</span
             >
           </div>
         } @else {
@@ -186,11 +205,17 @@ function formatFileSize(bytes: number): string {
             @switch (file.status) {
               @case ('uploaded') {
                 <div class="{{ FILE_ITEM_BASE }} {{ FILE_ITEM_STATE.uploaded[theme()] }}">
-                  <span class="{{ FILE_EL.icon[theme()] }}"><ng-container [ngTemplateOutlet]="fileIcon"></ng-container></span>
+                  <span class="{{ FILE_EL.icon[theme()] }}"
+                    ><ng-container [ngTemplateOutlet]="fileIcon"></ng-container
+                  ></span>
                   <span class="{{ FILE_EL.name[theme()] }}">{{ file.name }}</span>
                   <span class="{{ FILE_EL.size[theme()] }}">{{ formatSize(file.size) }}</span>
                   <div class="{{ FILE_EL.actions }}">
-                    <button class="{{ BUTTON.action[theme()] }}" (click)="onRemove(file)" aria-label="Supprimer le fichier">
+                    <button
+                      class="{{ BUTTON.action[theme()] }}"
+                      (click)="onRemove(file)"
+                      aria-label="Supprimer le fichier"
+                    >
                       <ng-container [ngTemplateOutlet]="deleteIcon"></ng-container>
                     </button>
                     <button class="{{ BUTTON.action[theme()] }}" aria-label="Voir le fichier">
@@ -201,11 +226,16 @@ function formatFileSize(bytes: number): string {
               }
               @case ('uploading') {
                 <div class="{{ FILE_ITEM_BASE }} {{ FILE_ITEM_STATE.uploading[theme()] }}">
-                  <span class="{{ FILE_EL.icon[theme()] }}"><ng-container [ngTemplateOutlet]="fileIcon"></ng-container></span>
+                  <span class="{{ FILE_EL.icon[theme()] }}"
+                    ><ng-container [ngTemplateOutlet]="fileIcon"></ng-container
+                  ></span>
                   <span class="{{ FILE_EL.name[theme()] }}">{{ file.name }}</span>
                   <div class="{{ PROGRESS.container }}">
                     <div class="{{ PROGRESS.track[theme()] }}">
-                      <div class="{{ PROGRESS.fill[theme()] }}" [style.width.%]="file.progress ?? 0"></div>
+                      <div
+                        class="{{ PROGRESS.fill[theme()] }}"
+                        [style.width.%]="file.progress ?? 0"
+                      ></div>
                     </div>
                     <span class="{{ PROGRESS.text[theme()] }}">{{ file.progress ?? 0 }}%</span>
                   </div>
@@ -216,10 +246,18 @@ function formatFileSize(bytes: number): string {
               }
               @case ('error') {
                 <div class="{{ FILE_ITEM_BASE }} {{ FILE_ITEM_STATE.error[theme()] }}">
-                  <span class="{{ FILE_EL.errorIcon }}"><ng-container [ngTemplateOutlet]="fileIcon"></ng-container></span>
-                  <span class="{{ FILE_EL.errorName }}">{{ file.error || "Quelque chose s'est mal passé" }}</span>
+                  <span class="{{ FILE_EL.errorIcon }}"
+                    ><ng-container [ngTemplateOutlet]="fileIcon"></ng-container
+                  ></span>
+                  <span class="{{ FILE_EL.errorName }}">{{
+                    file.error || "Quelque chose s'est mal passé"
+                  }}</span>
                   <div class="{{ FILE_EL.actions }}">
-                    <button class="{{ BUTTON.action[theme()] }}" (click)="onRemove(file)" aria-label="Supprimer le fichier">
+                    <button
+                      class="{{ BUTTON.action[theme()] }}"
+                      (click)="onRemove(file)"
+                      aria-label="Supprimer le fichier"
+                    >
                       <ng-container [ngTemplateOutlet]="deleteIcon"></ng-container>
                     </button>
                     <button class="{{ BUTTON.action[theme()] }}" aria-label="Voir le fichier">
@@ -230,7 +268,9 @@ function formatFileSize(bytes: number): string {
               }
               @case ('failed') {
                 <div class="{{ FILE_ITEM_BASE }} {{ FILE_ITEM_STATE.failed[theme()] }}">
-                  <span class="{{ FILE_EL.icon[theme()] }}"><ng-container [ngTemplateOutlet]="fileIcon"></ng-container></span>
+                  <span class="{{ FILE_EL.icon[theme()] }}"
+                    ><ng-container [ngTemplateOutlet]="fileIcon"></ng-container
+                  ></span>
                   <span class="{{ FILE_EL.name[theme()] }}">{{ file.name }}</span>
                   <div class="ml-auto">
                     <button class="{{ BUTTON.retry[theme()] }}" (click)="onRetry(file)">
@@ -246,38 +286,94 @@ function formatFileSize(bytes: number): string {
     </div>
 
     <ng-template #uploadIcon>
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
         <polyline points="17 8 12 3 7 8"></polyline>
         <line x1="12" y1="3" x2="12" y2="15"></line>
       </svg>
     </ng-template>
     <ng-template #fileIcon>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
         <polyline points="14 2 14 8 20 8"></polyline>
       </svg>
     </ng-template>
     <ng-template #deleteIcon>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <polyline points="3 6 5 6 21 6"></polyline>
-        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+        <path
+          d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+        ></path>
       </svg>
     </ng-template>
     <ng-template #viewIcon>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
         <circle cx="12" cy="12" r="3"></circle>
       </svg>
     </ng-template>
     <ng-template #closeIcon>
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="12"
+        height="12"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <line x1="18" y1="6" x2="6" y2="18"></line>
         <line x1="6" y1="6" x2="18" y2="18"></line>
       </svg>
     </ng-template>
     <ng-template #retryIcon>
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg
+        width="12"
+        height="12"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
         <polyline points="23 4 23 10 17 10"></polyline>
         <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
       </svg>

@@ -7,8 +7,7 @@ export const routes: Routes = [
   },
   {
     path: 'import',
-    loadComponent: () =>
-      import('./features/import/import-project').then((m) => m.ImportProject),
+    loadComponent: () => import('./features/import/import-project').then((m) => m.ImportProject),
   },
   {
     path: 'project/:id',

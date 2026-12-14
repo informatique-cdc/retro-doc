@@ -59,14 +59,16 @@ describe('ChatService.getMessages', () => {
     let response: ChatThreadMessagesResponse | undefined;
     service.getMessages('abc', { limit: 2 }).subscribe((res) => (response = res));
 
-    httpMock.expectOne((r) => r.url === '/api/v0/chat/abc').flush({
-      chat_id: 'abc',
-      messages: [
-        { id: 'm1', role: 'human', content: 'Hello' },
-        { id: 'm2', role: 'ai', content: 'Hi there!' },
-      ],
-      next_cursor: 'm1',
-    });
+    httpMock
+      .expectOne((r) => r.url === '/api/v0/chat/abc')
+      .flush({
+        chat_id: 'abc',
+        messages: [
+          { id: 'm1', role: 'human', content: 'Hello' },
+          { id: 'm2', role: 'ai', content: 'Hi there!' },
+        ],
+        next_cursor: 'm1',
+      });
 
     expect(response?.next_cursor).toBe('m1');
     expect(response?.messages.map((m) => m.id)).toEqual(['m1', 'm2']);
@@ -76,10 +78,12 @@ describe('ChatService.getMessages', () => {
     let response: ChatThreadMessagesResponse | undefined;
     service.getMessages('abc').subscribe((res) => (response = res));
 
-    httpMock.expectOne((r) => r.url === '/api/v0/chat/abc').flush({
-      chat_id: 'abc',
-      messages: [{ id: 'm1', role: 'human', content: 'Hello' }],
-    });
+    httpMock
+      .expectOne((r) => r.url === '/api/v0/chat/abc')
+      .flush({
+        chat_id: 'abc',
+        messages: [{ id: 'm1', role: 'human', content: 'Hello' }],
+      });
 
     expect(response?.next_cursor).toBeUndefined();
   });
@@ -115,20 +119,22 @@ describe('ChatService.selectVariant', () => {
     let response: ChatThreadMessagesResponse | undefined;
     service.selectVariant('abc', 'm2').subscribe((res) => (response = res));
 
-    httpMock.expectOne((r) => r.url === '/api/v0/chat/abc/variant').flush({
-      chat_id: 'abc',
-      messages: [
-        { id: 'm1', role: 'human', content: 'Hello' },
-        {
-          id: 'm2',
-          role: 'ai',
-          content: 'Second try',
-          variant_index: 2,
-          variant_count: 2,
-          prev_variant_id: 'm1b',
-        },
-      ],
-    });
+    httpMock
+      .expectOne((r) => r.url === '/api/v0/chat/abc/variant')
+      .flush({
+        chat_id: 'abc',
+        messages: [
+          { id: 'm1', role: 'human', content: 'Hello' },
+          {
+            id: 'm2',
+            role: 'ai',
+            content: 'Second try',
+            variant_index: 2,
+            variant_count: 2,
+            prev_variant_id: 'm1b',
+          },
+        ],
+      });
 
     expect(response?.messages[1].variant_index).toBe(2);
     expect(response?.messages[1].variant_count).toBe(2);
@@ -196,7 +202,7 @@ describe('ChatService SSE event parsing', () => {
         variant_index: 2,
         variant_count: 2,
         prev_variant_id: 'm1b',
-      })}\n\n`
+      })}\n\n`,
     );
 
     expect(events).toEqual([
@@ -213,7 +219,7 @@ describe('ChatService SSE event parsing', () => {
 
   it('treats a message with no siblings as the only answer', async () => {
     const events = await parseBody(
-      `event: message_saved\ndata: ${JSON.stringify({ message_id: 'm1' })}\n\n`
+      `event: message_saved\ndata: ${JSON.stringify({ message_id: 'm1' })}\n\n`,
     );
 
     expect(events[0]).toMatchObject({ type: 'message_saved', variantIndex: 1, variantCount: 1 });
@@ -225,7 +231,7 @@ describe('ChatService SSE event parsing', () => {
     const events = await parseBody(
       'event: message_saved\ndata: {"message_id":"m1"}\n\n' +
         'event: title\ndata: {"title":"A thread"}\n\n' +
-        'event: error\ndata: {"error":"boom"}\n\n'
+        'event: error\ndata: {"error":"boom"}\n\n',
     );
 
     expect(events.map((event) => event.type)).toEqual(['message_saved', 'title', 'error']);

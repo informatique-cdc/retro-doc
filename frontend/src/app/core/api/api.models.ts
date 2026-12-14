@@ -21,6 +21,10 @@ export interface Repo {
   color: string | null;
   created_at: string;
   updated_at: string;
+  /** When the caller added the repository to their list. */
+  added_at: string;
+  /** When the caller's link becomes eligible for expiry; null when expiry is disabled. */
+  expires_at: string | null;
 }
 
 export interface RepoListResponse {

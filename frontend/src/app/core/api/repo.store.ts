@@ -13,7 +13,7 @@ export class RepoStore {
 
   private readonly repos$ = this.reposRefresh$.pipe(
     switchMap(() => this.repoService.getRepos()),
-    shareReplay(1)
+    shareReplay(1),
   );
 
   /** Emits whenever the repos list is invalidated. Use in combineLatest to re-trigger queries. */

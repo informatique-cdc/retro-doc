@@ -37,7 +37,11 @@
 
     <div class="edit-dialog__body">
       <!-- Upload Method Tabs (disabled) -->
-      <div class="edit-dialog__tabs edit-dialog__tabs--disabled" role="tablist" aria-disabled="true">
+      <div
+        class="edit-dialog__tabs edit-dialog__tabs--disabled"
+        role="tablist"
+        aria-disabled="true"
+      >
         <button
           type="button"
           role="tab"
@@ -46,7 +50,11 @@
           disabled
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 4C3 3.44772 3.44772 3 4 3H7.17157C7.43679 3 7.69114 3.10536 7.87868 3.29289L9.29289 4.70711C9.48043 4.89464 9.73478 5 10 5H16C16.5523 5 17 5.44772 17 6V16C17 16.5523 16.5523 17 16 17H4C3.44772 17 3 16.5523 3 16V4Z" stroke="currentColor" stroke-width="1.5"/>
+            <path
+              d="M3 4C3 3.44772 3.44772 3 4 3H7.17157C7.43679 3 7.69114 3.10536 7.87868 3.29289L9.29289 4.70711C9.48043 4.89464 9.73478 5 10 5H16C16.5523 5 17 5.44772 17 6V16C17 16.5523 16.5523 17 16 17H4C3.44772 17 3 16.5523 3 16V4Z"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
           </svg>
           {{ 'analyzeDialog.gitRepository' | translate }}
         </button>
@@ -58,8 +66,19 @@
           disabled
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M10 3V13M10 3L7 6M10 3L13 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 13V15C3 16.1046 3.89543 17 5 17H15C16.1046 17 17 16.1046 17 15V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path
+              d="M10 3V13M10 3L7 6M10 3L13 6"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M3 13V15C3 16.1046 3.89543 17 5 17H15C16.1046 17 17 16.1046 17 15V13"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
           </svg>
           {{ 'analyzeDialog.uploadZip' | translate }}
         </button>
@@ -70,11 +89,7 @@
         <label class="edit-dialog__label" for="edit-language-select">
           {{ 'analyzeDialog.language' | translate }}
         </label>
-        <select
-          id="edit-language-select"
-          class="edit-dialog__select"
-          disabled
-        >
+        <select id="edit-language-select" class="edit-dialog__select" disabled>
           <option [value]="languageLabel()">{{ languageLabel() }}</option>
         </select>
       </div>
@@ -87,7 +102,11 @@
       ></ui-input>
 
       <!-- Color Picker (interactive) -->
-      <div class="edit-dialog__colors" role="radiogroup" [attr.aria-label]="'analyzeDialog.projectColor' | translate">
+      <div
+        class="edit-dialog__colors"
+        role="radiogroup"
+        [attr.aria-label]="'analyzeDialog.projectColor' | translate"
+      >
         @for (color of colorOptions; track color.value) {
           <button
             type="button"
@@ -141,7 +160,9 @@
         {{ 'editRepoDialog.delete' | translate }}
       </ui-button>
       <div class="edit-dialog__footer-actions">
-        <ui-button variant="secondary" (click)="close()">{{ 'analyzeDialog.cancel' | translate }}</ui-button>
+        <ui-button variant="secondary" (click)="close()">{{
+          'analyzeDialog.cancel' | translate
+        }}</ui-button>
         <ui-button
           variant="primary"
           [loading]="loading()"

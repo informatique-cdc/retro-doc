@@ -4,9 +4,16 @@
       {{ 'graphExplorer.fileTree.searchLabel' | translate }}
     </label>
     <div class="file-tree__search-field">
-      <svg class="file-tree__search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-        <circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M11 11L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <svg
+        class="file-tree__search-icon"
+        width="16"
+        height="16"
+        viewBox="0 0 16 16"
+        fill="none"
+        aria-hidden="true"
+      >
+        <circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.5" />
+        <path d="M11 11L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
       </svg>
       <input
         id="file-tree-search"
@@ -19,13 +26,19 @@
     </div>
   </div>
 
-  <ul class="file-tree__list" role="tree" [attr.aria-label]="'graphExplorer.fileTree.treeLabel' | translate">
+  <ul
+    class="file-tree__list"
+    role="tree"
+    [attr.aria-label]="'graphExplorer.fileTree.treeLabel' | translate"
+  >
     <ng-template #treeNodes let-nodes let-level="level">
       @for (node of nodes; track node.id) {
         <li
           role="treeitem"
           [attr.aria-expanded]="node.type === 'folder' ? effectiveExpandedIds().has(node.id) : null"
-          [attr.aria-selected]="node.type === 'file' && node.fileId === selectedFileId() ? true : null"
+          [attr.aria-selected]="
+            node.type === 'file' && node.fileId === selectedFileId() ? true : null
+          "
         >
           @if (node.type === 'folder') {
             <button
@@ -44,14 +57,23 @@
                 fill="none"
                 aria-hidden="true"
               >
-                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path
+                  d="M6 4L10 8L6 12"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
               <span class="file-tree__name">{{ node.name }}</span>
             </button>
             @if (effectiveExpandedIds().has(node.id) && node.children) {
               <ul role="group" class="file-tree__group">
                 <ng-container
-                  *ngTemplateOutlet="treeNodes; context: { $implicit: node.children, level: level + 1 }"
+                  *ngTemplateOutlet="
+                    treeNodes;
+                    context: { $implicit: node.children, level: level + 1 }
+                  "
                 ></ng-container>
               </ul>
             }

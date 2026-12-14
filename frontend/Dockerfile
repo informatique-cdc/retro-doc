@@ -1,6 +1,7 @@
 # Stage 1: Build the Angular application
-ARG NODE_IMAGE
-ARG NGINX_IMAGE
+ARG NODE_IMAGE=node:24.18-alpine
+# Slim variant: no unused dynamic modules (xslt, image-filter, geoip, njs, acme) nor curl
+ARG NGINX_IMAGE=nginx:1.30.8-alpine-slim
 
 FROM ${NODE_IMAGE} AS build
 

@@ -56,7 +56,9 @@
     </div>
 
     <footer class="deep-analysis-dialog__footer">
-      <ui-button variant="secondary" (click)="close()">{{ 'analyzeDialog.cancel' | translate }}</ui-button>
+      <ui-button variant="secondary" (click)="close()">{{
+        'analyzeDialog.cancel' | translate
+      }}</ui-button>
       <ui-button
         variant="primary"
         [loading]="loading()"

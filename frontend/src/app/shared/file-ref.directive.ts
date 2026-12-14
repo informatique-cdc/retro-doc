@@ -56,7 +56,7 @@ export function buildFileIndex(files: readonly RepoFile[]): ReadonlyMap<string, 
  */
 export function resolveFileRef(
   text: string,
-  index: ReadonlyMap<string, string>
+  index: ReadonlyMap<string, string>,
 ): FileRefActivation | null {
   const path = normalizeMention(text);
   if (!path) return null;

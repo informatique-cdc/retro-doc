@@ -170,7 +170,7 @@ export class GraphExplorer implements AfterViewInit, OnDestroy {
       .getFileGraphs(this.repoId(), fileId)
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: (data) => {
@@ -323,7 +323,7 @@ export class GraphExplorer implements AfterViewInit, OnDestroy {
     // graph that had to be shrunk still deserves a readable node.
     this.cy.animate(
       { center: { eles: found }, zoom: Math.max(this.cy.zoom(), 1) },
-      { duration: 300 }
+      { duration: 300 },
     );
   }
 

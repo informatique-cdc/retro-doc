@@ -7,9 +7,21 @@ const SIZE_CONFIG: Record<
   SpinnerSize,
   { dimension: number; strokeWidth: number; className: string }
 > = {
-  small: { dimension: 16, strokeWidth: 2, className: 'w-[var(--spacing-2xl)] h-[var(--spacing-2xl)]' },
-  medium: { dimension: 24, strokeWidth: 2, className: 'w-[var(--spacing-4xl)] h-[var(--spacing-4xl)]' },
-  large: { dimension: 32, strokeWidth: 3, className: 'w-[var(--spacing-5xl)] h-[var(--spacing-5xl)]' },
+  small: {
+    dimension: 16,
+    strokeWidth: 2,
+    className: 'w-[var(--spacing-2xl)] h-[var(--spacing-2xl)]',
+  },
+  medium: {
+    dimension: 24,
+    strokeWidth: 2,
+    className: 'w-[var(--spacing-4xl)] h-[var(--spacing-4xl)]',
+  },
+  large: {
+    dimension: 32,
+    strokeWidth: 3,
+    className: 'w-[var(--spacing-5xl)] h-[var(--spacing-5xl)]',
+  },
 };
 
 const THEME_CLASSES: Record<SpinnerTheme, string> = {

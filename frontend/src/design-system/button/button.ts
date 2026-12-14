@@ -21,15 +21,21 @@ const baseClasses = `
 `;
 
 const sizeClasses: Record<ButtonSize, string> = {
-  small: 'h-[var(--spacing-5xl)] px-[var(--spacing-xl)] py-[var(--spacing-sm)] text-xs leading-sm rounded-[var(--radius-xs)]',
-  medium: 'h-[var(--spacing-7xl)] px-[var(--spacing-xl)] py-[var(--spacing-md)] text-xs leading-sm rounded-[var(--radius-xs)]',
-  large: 'h-[var(--spacing-8xl)] px-[var(--spacing-2xl)] py-[var(--spacing-xl)] text-sm leading-sm rounded-[var(--radius-xs)]',
+  small:
+    'h-[var(--spacing-5xl)] px-[var(--spacing-xl)] py-[var(--spacing-sm)] text-xs leading-sm rounded-[var(--radius-xs)]',
+  medium:
+    'h-[var(--spacing-7xl)] px-[var(--spacing-xl)] py-[var(--spacing-md)] text-xs leading-sm rounded-[var(--radius-xs)]',
+  large:
+    'h-[var(--spacing-8xl)] px-[var(--spacing-2xl)] py-[var(--spacing-xl)] text-sm leading-sm rounded-[var(--radius-xs)]',
 };
 
 const iconSizeClasses: Record<ButtonSize, string> = {
-  small: 'w-[var(--spacing-5xl)] h-[var(--spacing-5xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
-  medium: 'w-[var(--spacing-7xl)] h-[var(--spacing-7xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
-  large: 'w-[var(--spacing-8xl)] h-[var(--spacing-8xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
+  small:
+    'w-[var(--spacing-5xl)] h-[var(--spacing-5xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
+  medium:
+    'w-[var(--spacing-7xl)] h-[var(--spacing-7xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
+  large:
+    'w-[var(--spacing-8xl)] h-[var(--spacing-8xl)] p-[var(--spacing-none)] rounded-[var(--radius-xs)]',
 };
 
 const variantClasses: Record<ButtonVariant, Record<ButtonTheme, string>> = {

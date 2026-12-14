@@ -39,7 +39,7 @@ export class ChatService {
    */
   getMessages(
     chatId: string,
-    opts?: { limit?: number; before?: string }
+    opts?: { limit?: number; before?: string },
   ): Observable<ChatThreadMessagesResponse> {
     let params = new HttpParams();
     if (opts?.limit != null) {
@@ -48,10 +48,9 @@ export class ChatService {
     if (opts?.before) {
       params = params.set('before', opts.before);
     }
-    return this.http.get<ChatThreadMessagesResponse>(
-      `/api/v0/chat/${encodeURIComponent(chatId)}`,
-      { params }
-    );
+    return this.http.get<ChatThreadMessagesResponse>(`/api/v0/chat/${encodeURIComponent(chatId)}`, {
+      params,
+    });
   }
 
   deleteThread(chatId: string): Observable<void> {
@@ -87,7 +86,7 @@ export class ChatService {
   selectVariant(
     chatId: string,
     messageId: string,
-    opts?: { limit?: number }
+    opts?: { limit?: number },
   ): Observable<ChatThreadMessagesResponse> {
     let params = new HttpParams();
     if (opts?.limit != null) {
@@ -96,7 +95,7 @@ export class ChatService {
     return this.http.post<ChatThreadMessagesResponse>(
       `/api/v0/chat/${encodeURIComponent(chatId)}/variant`,
       { message_id: messageId },
-      { params }
+      { params },
     );
   }
 
@@ -119,7 +118,7 @@ export class ChatService {
     url: string,
     body: object,
     signal: AbortSignal,
-    subscriber: Subscriber<ChatStreamEvent>
+    subscriber: Subscriber<ChatStreamEvent>,
   ): Promise<void> {
     try {
       const token = await this.userService.getValidAccessToken();

@@ -152,9 +152,7 @@ export class AnalyzeDialog implements AfterViewInit {
     // remote has to be describable, and the branch may be left to the backend
     if (this.uploadMethod() === 'git') {
       const commit = this.gitCommit().trim();
-      return (
-        isHttpUrl(this.gitUrl().trim()) && (commit === '' || COMMIT_PATTERN.test(commit))
-      );
+      return isHttpUrl(this.gitUrl().trim()) && (commit === '' || COMMIT_PATTERN.test(commit));
     }
 
     const languageChosen = this.autoDetect() || this.selectedLanguages().length > 0;
@@ -222,7 +220,7 @@ export class AnalyzeDialog implements AfterViewInit {
 
   protected toggleLanguage(code: string): void {
     this.selectedLanguages.update((langs) =>
-      langs.includes(code) ? langs.filter((l) => l !== code) : [...langs, code]
+      langs.includes(code) ? langs.filter((l) => l !== code) : [...langs, code],
     );
   }
 
@@ -272,13 +270,13 @@ export class AnalyzeDialog implements AfterViewInit {
           this.selectedFile()!,
           name,
           this.autoDetect() ? [] : this.selectedLanguages(),
-          color
+          color,
         );
 
     request$
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: (response) => {

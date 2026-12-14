@@ -27,7 +27,7 @@ const marked = new Marked(
         return `<pre><code class="${langClass}">${text}</code></pre>`;
       },
     },
-  }
+  },
 );
 
 /**

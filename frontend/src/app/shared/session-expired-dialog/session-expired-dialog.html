@@ -23,16 +23,15 @@
       {{ 'auth.sessionExpiredMessage' | translate }}
     </p>
 
-    <div class="session-expired__timer-track" role="progressbar"
+    <div
+      class="session-expired__timer-track"
+      role="progressbar"
       [attr.aria-valuenow]="countdown()"
       aria-valuemin="0"
       aria-valuemax="10"
       [attr.aria-label]="'auth.redirectingIn' | translate: { seconds: countdown() }"
     >
-      <div
-        class="session-expired__timer-bar"
-        [style.width.%]="progressPercent()"
-      ></div>
+      <div class="session-expired__timer-bar" [style.width.%]="progressPercent()"></div>
     </div>
 
     <p class="session-expired__countdown">

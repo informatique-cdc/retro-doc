@@ -63,7 +63,9 @@
             [appMermaid]="content() | markdown"
           ></div>
         } @else {
-          <pre class="file-source-viewer__code"><code class="hljs" [innerHTML]="highlightedSource()"></code></pre>
+          <pre
+            class="file-source-viewer__code"
+          ><code class="hljs" [innerHTML]="highlightedSource()"></code></pre>
         }
       }
     </div>

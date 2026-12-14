@@ -2,16 +2,13 @@ import {
   ChangeDetectionStrategy,
   Component,
   computed,
-  DestroyRef,
   inject,
   model,
-  OnInit,
   output,
   signal,
 } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
-import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { Router, RouterLink } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
 import { Repo, RepoStore } from '../../core/api';
@@ -19,8 +16,6 @@ import { UserService } from '../../core/auth';
 import { AppLanguage, LanguageService } from '../../core/i18n';
 import { AnalyzeDialog } from '../../features/dashboard/analyze-dialog/analyze-dialog';
 import { version } from '../../../../package.json';
-
-const GRAPH_PHOTO_URL = 'https://graph.microsoft.com/v1.0/me/photo/$value';
 
 const ICON_COLORS: Record<string, string> = {
   typescript: '#6366F1',
@@ -38,11 +33,9 @@ const DEFAULT_ICON_COLOR = '#F59E0B';
   templateUrl: './navbar.html',
   styleUrl: './navbar.scss',
 })
-export class Navbar implements OnInit {
+export class Navbar {
   private readonly document = inject(DOCUMENT);
   private readonly router = inject(Router);
-  private readonly http = inject(HttpClient);
-  private readonly destroyRef = inject(DestroyRef);
   private readonly repoStore = inject(RepoStore);
   protected readonly userService = inject(UserService);
   protected readonly languageService = inject(LanguageService);
@@ -57,7 +50,6 @@ export class Navbar implements OnInit {
   protected readonly isProfileMenuOpen = signal(false);
   private previousFocus: HTMLElement | null = null;
 
-  protected readonly photoUrl = signal<string | null>(null);
   protected readonly currentLang = this.languageService.currentLang;
 
   protected readonly initials = computed(() => {
@@ -69,10 +61,6 @@ export class Navbar implements OnInit {
   });
 
   protected readonly userName = computed(() => this.userService.user()?.name ?? '');
-
-  ngOnInit(): void {
-    this.loadPhoto();
-  }
 
   protected toggleCollapsed(): void {
     this.collapsed.update((v) => !v);
@@ -124,19 +112,5 @@ export class Navbar implements OnInit {
   protected refreshSession(): void {
     this.userService.clearAzureCookies();
     this.document.defaultView?.location.reload();
-  }
-
-  private loadPhoto(): void {
-    this.http
-      .get(GRAPH_PHOTO_URL, { responseType: 'blob' })
-      .pipe(takeUntilDestroyed(this.destroyRef))
-      .subscribe({
-        next: (blob) => {
-          this.photoUrl.set(URL.createObjectURL(blob));
-        },
-        error: () => {
-          this.photoUrl.set(null);
-        },
-      });
   }
 }

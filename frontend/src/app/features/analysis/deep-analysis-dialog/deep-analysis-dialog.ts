@@ -71,7 +71,7 @@ export class DeepAnalysisDialog implements AfterViewInit {
       .createAnalysis(this.repoId(), q)
       .pipe(
         finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef)
+        takeUntilDestroyed(this.destroyRef),
       )
       .subscribe({
         next: (analysis) => {
@@ -79,9 +79,7 @@ export class DeepAnalysisDialog implements AfterViewInit {
           this.started.emit(analysis.id);
         },
         error: () => {
-          this.serverError.set(
-            this.translateService.instant('analysis.deepAnalysisError')
-          );
+          this.serverError.set(this.translateService.instant('analysis.deepAnalysisError'));
         },
       });
   }

@@ -57,7 +57,11 @@ describe('ChatService streaming', () => {
     stream = openStream();
     originalFetch = globalThis.fetch;
     globalThis.fetch = (() =>
-      Promise.resolve({ ok: true, status: 200, body: stream.body } as unknown as Response)) as typeof globalThis.fetch;
+      Promise.resolve({
+        ok: true,
+        status: 200,
+        body: stream.body,
+      } as unknown as Response)) as typeof globalThis.fetch;
   });
 
   afterEach(() => {
@@ -65,7 +69,11 @@ describe('ChatService streaming', () => {
   });
 
   /** Subscribe and collect everything the stream produces. */
-  function collect(): { events: ChatStreamEvent[]; completed: () => boolean; error: () => unknown } {
+  function collect(): {
+    events: ChatStreamEvent[];
+    completed: () => boolean;
+    error: () => unknown;
+  } {
     const events: ChatStreamEvent[] = [];
     let done = false;
     let failure: unknown = undefined;
@@ -143,7 +151,7 @@ describe('ChatService streaming', () => {
     await stream.push('event: chat_id\ndata: {"chat_id": "thread-1"}\n\n');
     await stream.push('data: {"token": "Done."}\n\n');
     await stream.push(
-      'event: message_saved\ndata: {"message_id": "m2", "human_message_id": "m1", "variant_index": 1, "variant_count": 1}\n\n'
+      'event: message_saved\ndata: {"message_id": "m2", "human_message_id": "m1", "variant_index": 1, "variant_count": 1}\n\n',
     );
     await stream.push('event: title\ndata: {"title": "A short title"}\n\n');
     await stream.push('event: done\ndata: [DONE]\n\n');
@@ -176,7 +184,7 @@ describe('ChatService streaming', () => {
 
     await stream.push('event: tool_start\ndata: {"tool": "repo_glob", "id": "t1"}\n\n');
     await stream.push(
-      'event: tool_end\ndata: {"tool": "repo_glob", "id": "t1", "status": "success", "sources": [{"path": "a.py", "file_id": "f1"}]}\n\n'
+      'event: tool_end\ndata: {"tool": "repo_glob", "id": "t1", "status": "success", "sources": [{"path": "a.py", "file_id": "f1"}]}\n\n',
     );
 
     expect(collected.events).toEqual([
@@ -198,7 +206,7 @@ describe('ChatService streaming', () => {
     await stream.push(
       'event: tool_end\ndata: {"tool": "repo_read_file_graph", "id": "t2", "status": "success",' +
         ' "sources": [{"kind": "graph", "path": "a.py", "file_id": "f1", "graph_type": "cfg",' +
-        ' "scope": "method:A#run():void", "node": "7"}]}\n\n'
+        ' "scope": "method:A#run():void", "node": "7"}]}\n\n',
     );
 
     expect(collected.events).toEqual([
@@ -227,7 +235,7 @@ describe('ChatService streaming', () => {
 
     await stream.push(
       'event: tool_end\ndata: {"tool": "repo_read_file_graph", "id": "t3", "status": "success",' +
-        ' "sources": [{"kind": "graph", "path": "a.py", "file_id": "f1", "graph_type": "pdg"}]}\n\n'
+        ' "sources": [{"kind": "graph", "path": "a.py", "file_id": "f1", "graph_type": "pdg"}]}\n\n',
     );
 
     // A chip that opens nothing is worse than one that opens the file.
@@ -248,9 +256,7 @@ describe('ChatService streaming', () => {
 
     await stream.push('event: error\ndata: {"error": "Failed to create chat thread."}\n\n');
 
-    expect(collected.events).toEqual([
-      { type: 'error', detail: 'Failed to create chat thread.' },
-    ]);
+    expect(collected.events).toEqual([{ type: 'error', detail: 'Failed to create chat thread.' }]);
   });
 
   it('parses events terminated with CRLF', async () => {

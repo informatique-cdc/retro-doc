@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-  output,
-} from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, output } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { DeepAnalysisDetail as DeepAnalysisDetailModel } from '../../../core/api';
 import { MarkdownPipe } from '../../../shared/markdown.pipe';

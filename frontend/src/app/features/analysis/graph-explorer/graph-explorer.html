@@ -46,7 +46,11 @@
 
       <div class="graph-explorer__content">
         <div class="graph-explorer__controls">
-          <div class="graph-explorer__graph-tabs" role="group" [attr.aria-label]="'graphExplorer.selectGraphType' | translate">
+          <div
+            class="graph-explorer__graph-tabs"
+            role="group"
+            [attr.aria-label]="'graphExplorer.selectGraphType' | translate"
+          >
             @for (type of ['ast', 'cfg', 'dfg']; track type) {
               <button
                 type="button"
@@ -122,7 +126,9 @@
 
         @if (availableScopes().length > 1) {
           <div class="graph-explorer__scope-bar">
-            <label class="graph-explorer__scope-label" for="graph-scope-select">{{ 'graphExplorer.scope' | translate }}</label>
+            <label class="graph-explorer__scope-label" for="graph-scope-select">{{
+              'graphExplorer.scope' | translate
+            }}</label>
             <select
               id="graph-scope-select"
               class="graph-explorer__scope-select"
@@ -188,7 +194,7 @@
 
     <footer class="graph-explorer__footer">
       <span class="graph-explorer__node-count">
-        {{ 'graphExplorer.nodesVisible' | translate:{ count: visibleNodeCount() } }}
+        {{ 'graphExplorer.nodesVisible' | translate: { count: visibleNodeCount() } }}
       </span>
       @if (selectedFileName(); as name) {
         <span class="graph-explorer__legend-sep" aria-hidden="true">&bull;</span>

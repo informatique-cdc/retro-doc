@@ -75,7 +75,7 @@ class ChatServiceStub {
 
   getMessages(
     _chatId?: string,
-    opts?: { limit?: number; before?: string }
+    opts?: { limit?: number; before?: string },
   ): Observable<ChatThreadMessagesResponse> {
     // A `before` cursor is what makes it a request for the preceding page.
     if (!opts?.before) {
@@ -232,7 +232,14 @@ describe('Analysis variant switching', () => {
     component.activeChatId.set('chat-1');
     component.chatMessages.set([
       { key: 'm1', id: 'm1', role: 'user', content: 'A question' },
-      { key: 'm3', id: 'm3', role: 'ai', content: 'Second answer', variantIndex: 2, variantCount: 2 },
+      {
+        key: 'm3',
+        id: 'm3',
+        role: 'ai',
+        content: 'Second answer',
+        variantIndex: 2,
+        variantCount: 2,
+      },
       { key: 'm4', id: 'm4', role: 'user', content: 'A follow-up' },
       { key: 'm5', id: 'm5', role: 'ai', content: 'Its answer' },
     ]);

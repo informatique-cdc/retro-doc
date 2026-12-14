@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
+import { DatePipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { combineLatest, debounceTime, distinctUntilChanged, map, switchMap, tap } from 'rxjs';
@@ -39,7 +40,7 @@ function hexToTint(hex: string): string {
 @Component({
   selector: 'app-dashboard',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslateModule, FormsModule, EditRepoDialog],
+  imports: [TranslateModule, FormsModule, DatePipe, EditRepoDialog],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
 })
@@ -55,7 +56,7 @@ export class Dashboard {
 
   private readonly searchQuery$ = toObservable(this.searchQuery).pipe(
     debounceTime(300),
-    distinctUntilChanged()
+    distinctUntilChanged(),
   );
 
   protected readonly searching = signal(false);
@@ -68,8 +69,8 @@ export class Dashboard {
         const trimmed = query.trim();
         return this.repoService.getRepos(trimmed || undefined);
       }),
-      tap(() => this.searching.set(false))
-    )
+      tap(() => this.searching.set(false)),
+    ),
   );
 
   protected readonly loading = computed(() => this.filteredRepos() === undefined);

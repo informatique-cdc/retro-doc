@@ -36,7 +36,9 @@ export class RepoService {
     if (search) {
       params = params.set('search', search);
     }
-    return this.http.get<RepoListResponse>('/api/v0/repos', { params }).pipe(map((res) => res.repos));
+    return this.http
+      .get<RepoListResponse>('/api/v0/repos', { params })
+      .pipe(map((res) => res.repos));
   }
 
   getRepo(id: string): Observable<RepoDetail> {
@@ -51,25 +53,25 @@ export class RepoService {
 
   getPipelineStatus(id: string): Observable<PipelineStatusResponse> {
     return this.http.get<PipelineStatusResponse>(
-      `/api/v0/repos/${encodeURIComponent(id)}/pipeline`
+      `/api/v0/repos/${encodeURIComponent(id)}/pipeline`,
     );
   }
 
   getFileGraphs(repoId: string, fileId: string): Observable<FileGraphsResponse> {
     return this.http.get<FileGraphsResponse>(
-      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/graphs`
+      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/graphs`,
     );
   }
 
   getFileSource(repoId: string, fileId: string): Observable<FileSourceResponse> {
     return this.http.get<FileSourceResponse>(
-      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/src`
+      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/src`,
     );
   }
 
   getFileDoc(repoId: string, fileId: string): Observable<FileDocumentationResponse> {
     return this.http.get<FileDocumentationResponse>(
-      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/doc`
+      `/api/v0/repos/${encodeURIComponent(repoId)}/files/${encodeURIComponent(fileId)}/doc`,
     );
   }
 
@@ -77,7 +79,7 @@ export class RepoService {
     file: File,
     name: string,
     languages: string[],
-    color: string
+    color: string,
   ): Observable<AnalyzeFileResponse> {
     const formData = new FormData();
     formData.append('file', file);
@@ -92,7 +94,7 @@ export class RepoService {
   importRepo(repoId: string): Observable<ImportRepoResponse> {
     return this.http.post<ImportRepoResponse>(
       `/api/v0/repos/${encodeURIComponent(repoId)}/join`,
-      null
+      null,
     );
   }
 
@@ -111,15 +113,17 @@ export class RepoService {
     const request: RelaunchRepoRequest = token ? { token } : {};
     return this.http.post<RelaunchRepoResponse>(
       `/api/v0/repos/${encodeURIComponent(repoId)}/relaunch`,
-      request
+      request,
     );
   }
 
+  /** Restart the retention clock of the caller's link to a repository. */
+  renewRepo(repoId: string): Observable<unknown> {
+    return this.http.post(`/api/v0/repos/${encodeURIComponent(repoId)}/renew`, null);
+  }
+
   updateUserRepo(repoId: string, request: UpdateUserRepoRequest): Observable<Repo> {
-    return this.http.patch<Repo>(
-      `/api/v0/repos/${encodeURIComponent(repoId)}`,
-      request
-    );
+    return this.http.patch<Repo>(`/api/v0/repos/${encodeURIComponent(repoId)}`, request);
   }
 
   deleteRepo(repoId: string): Observable<void> {
