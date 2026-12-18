@@ -338,10 +338,39 @@ class TestGetSourceCodeFromBlob:
     async def test_decodes_with_replacement(
         self, mock_get_container: MagicMock
     ) -> None:
-        """Undecodable bytes are replaced rather than failing the file."""
-        mock_get_container.download_blob.return_value = make_stream(b"ok \xff")
+        """Bytes undefined in Windows-1252 are replaced rather than failing the file."""
+        mock_get_container.download_blob.return_value = make_stream(b"ok \x81")
 
         assert await get_source_code_from_blob("blob") == "ok \ufffd"
+
+    async def test_strips_utf8_byte_order_mark(
+        self, mock_get_container: MagicMock
+    ) -> None:
+        """A leading UTF-8 BOM, added by Windows editors, is not kept in the source."""
+        source = "package fr.cdc;\n\npublic class Compte {}\n"
+        mock_get_container.download_blob.return_value = make_stream(
+            b"\xef\xbb\xbf" + source.encode("utf-8")
+        )
+
+        assert await get_source_code_from_blob("blob") == source
+
+    async def test_decodes_windows_1252(self, mock_get_container: MagicMock) -> None:
+        """Legacy sources in Windows-1252 keep their accented characters."""
+        source = "// Règle de gestion : calcul de la rémunération\n"
+        mock_get_container.download_blob.return_value = make_stream(
+            source.encode("cp1252")
+        )
+
+        assert await get_source_code_from_blob("blob") == source
+
+    async def test_keeps_utf8(self, mock_get_container: MagicMock) -> None:
+        """Valid UTF-8 is decoded unchanged."""
+        source = 'class Paie { String libelle = "Prime d\'été"; }\n'
+        mock_get_container.download_blob.return_value = make_stream(
+            source.encode("utf-8")
+        )
+
+        assert await get_source_code_from_blob("blob") == source
 
 
 class TestPersistFileDocuments:
