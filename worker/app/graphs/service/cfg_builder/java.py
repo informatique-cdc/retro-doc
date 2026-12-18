@@ -790,6 +790,10 @@ class JavaCFGBuilderService(CFGBuilderService):
             str: A human-readable label for the statement or expression, or the
                 node's class name for unsupported types.
         """
+        # javalang keeps a qualifier (`lignes` in `lignes.add(x)`, `System.out`
+        # in `System.out.println(x)`) as a plain string
+        if isinstance(stmt, str):
+            return stmt
         if isinstance(stmt, MemberReference):
             return self._label_member_reference(stmt)
         if isinstance(stmt, MethodInvocation):
@@ -859,19 +863,16 @@ class JavaCFGBuilderService(CFGBuilderService):
     def _label_literal(self, val: Any) -> str:
         """Get a readable label for a literal value.
 
+        javalang keeps the literal as written in the source, quotes included
+        (`"x"`, `'c'`, `42`, `1.5f`, `true`, `null`).
+
         Args:
             val(Any): The javalang Literal value.
 
         Returns:
-            str: The literal label (null/true/false lowercased, strings quoted).
+            str: The literal label, as written in the source.
         """
-        if val is None or (isinstance(val, str) and val.lower() == "null"):
-            return "null"
-        if isinstance(val, str) and val.lower() in ("true", "false", "null"):
-            return val.lower()
-        if isinstance(val, str):
-            return f'"{val}"'
-        return str(val)
+        return "null" if val is None else str(val)
 
     def _label_local_var_decl(self, stmt: LocalVariableDeclaration) -> str:
         """Get a readable label for a local variable declaration.
