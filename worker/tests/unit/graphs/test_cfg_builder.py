@@ -89,7 +89,8 @@ class TestBuild:
         """A switch branches to each case and the default."""
         labels = _edge_labels(cfgs["describe"])
 
-        assert {'case:"1"', 'case:"2"', "default"} <= labels
+        # `case 1:` is an int literal, so its label carries no quotes
+        assert {"case:1", "case:2", "default"} <= labels
 
     def test_try_adds_exception_edges(self, cfgs: dict[str, dict[str, Any]]) -> None:
         """A try block flows to its catch handlers through `exception` edges."""
